@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-12",
+  "source": "Thomas am 2026-12-12 in der Claude-Code-Desktopsitzung zu zam-os/zam-academy#337, als Antwort auf die Frage, ob er die Kartenzuordnung wie vorgeschlagen (4 A / 0 B / 12 C) freigibt: „Mapping approved“.",
+  "authorization": "Die Freigabe gilt den 16 Zuordnungen dieser Datei: 4 A-Übernahmen (Franck-Hertz J01, Massendefekt J03, Photoeffekt J01 auf dem eA-Atom qo-photoeffekt, De-Broglie J03), 0 B und 12 C, die ohne Nachfolger aktiv bleiben (keine Stilllegung). Ob physik-gymnasium-11 die alte Relativitätszelle der Jahrgangsstufe 13 übernimmt, ist damit nicht entschieden.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-physik-atomphysik-bohrsches-atommodell-linien-spektren-kernspaltung-kvt.json",
+      "tile_id": "de-by:gymnasium-12-physik-atomphysik-bohrsches-atommodell-linien-spektren-kernspaltung",
+      "version": "2026.08.1",
+      "sha256": "d45068f9dc00e0e70f5bf88686c4c8c261375785c8fdc7adaccb3c27f3ca6d4c"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-physik-quantenphysik-lichtelektrischer-effekt-de-broglie-heisenberg-kvt.json",
+      "tile_id": "de-by:gymnasium-12-physik-quantenphysik-lichtelektrischer-effekt-de-broglie-heisenberg",
+      "version": "2026.08.1",
+      "sha256": "827c0e87f46fcbfa3b2fd3e501606ee8e7580159399402bb36702a169b864de2"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-physik-astrophysik-hrd-sternentwicklung-kosmologie-hubble-kvt.json",
+      "tile_id": "de-by:gymnasium-13-physik-astrophysik-hrd-sternentwicklung-kosmologie-hubble",
+      "version": "2026.08.1",
+      "sha256": "9dccca91cdc8835f1f3cbb8ecc5bb9219ad06b0e4bca1fc4a8c5ca9778921706"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-physik-relativitaetstheorie-zeitdilatation-laengenkontraktion-e-mc2-kvt.json",
+      "tile_id": "de-by:gymnasium-13-physik-relativitaetstheorie-zeitdilatation-laengenkontraktion-e-mc2",
+      "version": "2026.08.1",
+      "sha256": "a4ce3aa8360e0efee8e3a8ede23d2099f077b62d9ce77c71dbfc7c4dbff7b3a8"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-12-physik-atomphysik-bohrsches-atommodell-linien-spektren-kernspaltung",
+      "de_by_id": "01K8GC40000000000000000J01",
+      "de_by_question": "Was beweist der Franck-Hertz-Versuch (1914 mit Quecksilberdampf) durch periodische Stromabfälle im Abstand von jeweils 4,9 V?",
+      "category": "A",
+      "academy_slug": "ph13-franck-hertz-diskrete-energie",
+      "action": "replace",
+      "reason": "Derselbe Einzelabruf: Was zeigen die Stromabfälle im Abstand von 4,9 V beim Franck-Hertz-Versuch mit Quecksilberdampf? Antwort jeweils: diskrete Energieportionen von 4,9 eV durch unelastische Elektronenstöße, also diskrete Energieniveaus der Hülle. Lektion at-franck-hertz (gA und eA)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-physik-atomphysik-bohrsches-atommodell-linien-spektren-kernspaltung",
+      "de_by_id": "01K8GC40000000000000000J02",
+      "de_by_question": "Analysiere das Bohrsche Atommodell und Spektrallinien des Wasserstoffs: 1. Bohrs Postulate (1913):   * 1. Bahnen-Postulat: Elektronen kreisen strahlungsfrei auf bestimmten stationären Bahnen.   * 2. Quantenbedingung: Der Bahndrehimpuls ist ein ganzzahliges Vielfaches von h quer: L gleich m e mal v mal r gleich n mal h durch 2 Pi gleich n mal h quer (n Element der Menge 1, 2, 3 und so weiter).   * 3. Frequenz-Bedingung: Beim Übergang zwischen zwei Niveaus E m und E n wird ein Photon emittiert/absorbiert: Delta E gleich E m minus E n gleich h mal f, 2. Energieniveaus des Wasserstoffs:   * E n gleich minus 13,6 Elektronenvolt durch n Quadrat (Grundzustand E eins gleich minus 13,6 Elektronenvolt, Ionisationsgrenze E unendlich gleich 0 Elektronenvolt), 3. Spektralserien (Rydberg-Formel):   * 1 durch Lambda gleich R H mal Klammer auf 1 durch n Quadrat minus 1 durch m Quadrat Klammer zu mit R H ungefähr 1,097 mal 10 hoch 7 pro Meter.   * Lyman-Serie (n gleich 1, UV-Bereich), Balmer-Serie (n gleich 2, sichtbares Licht), Paschen-Serie (n gleich 3, Infrarot).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Analyse des Bohr’schen Atommodells mit Postulaten und Rydberg-Formel. Der LehrplanPLUS Physik 13 ersetzt das Bohr-Modell durch Potentialtopf und Orbitale; keine Ph13-Karte hält den ganzen alten Abruf. Bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-physik-atomphysik-bohrsches-atommodell-linien-spektren-kernspaltung",
+      "de_by_id": "01K8GC40000000000000000J03",
+      "de_by_question": "Warum ist die Masse eines gebundenen Atomkerns stets geringer als die Summe der Ruhemassen seiner freien Protonen und Neutronen (Massendefekt Delta m)?",
+      "category": "A",
+      "academy_slug": "ph13-massendefekt-ursache",
+      "action": "replace",
+      "reason": "Derselbe Einzelabruf: Warum ist die Kernmasse kleiner als die Summe der freien Nukleonenmassen? Antwort jeweils: freigesetzte Bindungsenergie, Δm = E_B / c². Lektion kp-bindungsenergie (gA und eA). Die gleichnamige Grade-10-Karte (G10 J03) ist bereits Physik 10 zugeordnet; hier geht es um die eigene Karte der alten Grade-12-Zelle."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-physik-atomphysik-bohrsches-atommodell-linien-spektren-kernspaltung",
+      "de_by_id": "01K8GC40000000000000000J04",
+      "de_by_question": "Analysiere den Massendefekt, die Bindungsenergie pro Nukleon und vergleiche Kernspaltung mit Kernfusion: 1. Der Massendefekt Delta m:   * Für einen Kern X mit Massenzahl A und Kernladungszahl Z mit Z Protonen und N gleich A minus Z Neutronen:     Delta m gleich Z mal m p plus Klammer auf A minus Z Klammer zu mal m n minus m Kern größer als 0   * Kernbindungsenergie: E B gleich Delta m mal c Quadrat (1 atomare Masseneinheit ungefähr 931,49 Megaelektronenvolt), 2. Kurve der Bindungsenergie pro Nukleon E B durch A:   * Steigt steil von Wasserstoff 1 bis zum Maximum bei Eisen-56 (Eisen mit Massenzahl 56 und Kernladungszahl 26) mit ca. 8,8 Megaelektronenvolt pro Nukleon an und sinkt bei schweren Kernen wie Uran-238 langsam auf ca. 7,6 Megaelektronenvolt pro Nukleon ab.   * Folge: Energiefreisetzung ist möglich durch:     - Kernfusion: Verschmelzung extrem leichter Kerne (Deuterium plus Tritium reagiert zu Helium 4 plus n plus 17,6 Megaelektronenvolt).     - Kernspaltung: Spaltung schwerer Kerne (Uran 235 plus n reagiert zu Barium 144 plus Krypton 89 plus 3 n plus 200 Megaelektronenvolt), 3. Die Kettenreaktion der Kernspaltung:   * Spaltung durch thermische Neutronen setzt 2 bis 3 schnelle Neutronen frei.   * Multiplikationsfaktor k: Unterkritisch (k kleiner als 1), Kritisch (k gleich 1, kontrollierter Leistungsbetrieb im Reaktor mit Steuerstäben/Bor), Überkritisch (k größer als 1, exponentielles Anwachsen / Atombombe).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Synthese zu Massendefekt, Bindungsenergiekurve, Spaltung und Fusion; die Ph13-Karten zerlegen den Inhalt auf mehrere Abrufe. Eine Geschichte darf nicht auf mehrere Karten verteilt werden. Bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-physik-quantenphysik-lichtelektrischer-effekt-de-broglie-heisenberg",
+      "de_by_id": "01K8GC30000000000000000J01",
+      "de_by_question": "Wovon hängt beim äußeren photoelektrischen Effekt die maximale kinetische Energie E kin max der aus einer Metalloberfläche herausgelösten Fotoelektronen ausschließlich ab?",
+      "category": "A",
+      "academy_slug": "ph13-photoeffekt-ekin-abhaengigkeit",
+      "action": "replace",
+      "reason": "Derselbe Einzelabruf: Wovon hängt die maximale kinetische Energie der Photoelektronen ab? Antwort jeweils: nur von Frequenz und Kathodenmaterial, nicht von der Intensität. Nachfolger liegt auf dem eA-Atom qo-photoeffekt, weil der Photoeffekt im LehrplanPLUS Ph13 nur im eA steht; gA-Lernende mit dieser Karte behalten sie über den Nachfolger."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-physik-quantenphysik-lichtelektrischer-effekt-de-broglie-heisenberg",
+      "de_by_id": "01K8GC30000000000000000J02",
+      "de_by_question": "Analysiere den photoelektrischen Effekt und Einsteins Lichtquantenhypothese: 1. Klassisches Scheitern vs. Experimentelle Befunde:   * Klassisch: Die Energie einer Welle hängt von der Intensität (Amplitude) ab daraus folgt Höhere Intensität müsste schnellere Elektronen erzeugen und bei schwachem Licht müsste eine zeitliche Verzögerung auftreten.   * Experiment: Elektronen treten verzögerungsfrei aus; ihre kinetische Energie wächst linear mit der Frequenz f; unterhalb einer Grenzfrequenz f grenz tritt kein Effekt auf (selbst bei extrem starkem Licht), 2. Einsteinsche Photoeffekt-Gleichung (Albert Einstein, Nobelpreis 1921):   * Licht besteht aus Energiequanten (Photonen) der Energie E gleich h mal f gleich h mal c durch Lambda.   * Energiebilanz beim Stoß eines Photons mit einem Elektron:     E kin max gleich h mal f minus W A gleich e mal U G   * W A gleich h mal f grenz: Materialabhängige Austrittsarbeit.   * U G: Gegenspannung bei Stromlosigkeit in der Gegenfeldmethode, 3. Graphische Auswertung (U G-f-Diagramm):   * Steigung der Geraden: m gleich h durch e, daraus folgt experimentelle Bestimmung des Planckschen Wirkungsquantums h ungefähr 6,626 mal 10 hoch minus 34 Joulesekunden.   * y-Achsenabschnitt: minus W A durch e; Nullstelle: f grenz.",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Synthese zu Photoeffekt, Wellentheorie, Einstein-Gleichung und Gegenfeldmethode; die Ph13-Karten zerlegen sie. Bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-physik-quantenphysik-lichtelektrischer-effekt-de-broglie-heisenberg",
+      "de_by_id": "01K8GC30000000000000000J03",
+      "de_by_question": "Wie lautet die De-Broglie-Gleichung für die Wellenlänge Lambda de Broglie eines sich mit Geschwindigkeit v bewegenden materiellen Teilchens der Masse m?",
+      "category": "A",
+      "academy_slug": "ph13-de-broglie-beziehung",
+      "action": "replace",
+      "reason": "Derselbe Einzelabruf: De-Broglie-Wellenlänge eines Teilchens der Masse m mit Geschwindigkeit v, λ = h / (m · v) = h / p. Lektion qo-de-broglie (gA und eA)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-physik-quantenphysik-lichtelektrischer-effekt-de-broglie-heisenberg",
+      "de_by_id": "01K8GC30000000000000000J04",
+      "de_by_question": "Analysiere Materiewellen, Elektronenbeugung und die Heisenbergsche Unschärferelation: 1. Louis de Broglies Hypothese der Materiewellen (1924):   * Wenn Licht (klassisch Welle) Teilcheneigenschaften besitzt, müssen materielle Teilchen (wie Elektronen, Protonen, C60-Fullerene) auch Welleneigenschaften aufweisen:     Lambda de Broglie gleich h durch p gleich h durch m mal v gleich h durch Wurzel aus 2 mal m mal e mal U Beschleunigung 2. Experimenteller Nachweis (Davisson-Germer / Elektronenbeugungsröhre):   * Elektronenstrahl wird an einer polykristallinen Graphitfolie gebeugt daraus folgt Bragg-Interferenz an Netzebenenabständen d daraus folgt Entstehung kreisförmiger Debye-Scherrer-Interferenzringe auf dem Leuchtschirm, 3. Die Heisenbergsche Unschärferelation (Werner Heisenberg, 1927):   * Es ist prinzipiell unmöglich, Ort x und Impuls p eines Quantenobjekts gleichzeitig beliebig genau zu messen:     Delta x mal Delta p x größer gleich h durch 4 Pi gleich h quer durch 2   * Konsequenz: Keine klassischen Bahnen (Trajektorien) mehr; das Elektron im Atom wird durch eine Wahrscheinlichkeitswelle Psi von Vektor r und t (Orbital) mit Aufenthaltswahrscheinlichkeitsdichte Betrag von Psi zum Quadrat beschrieben (Max Born).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Synthese zu Materiewellen, Elektronenbeugung und Heisenberg; im LehrplanPLUS Ph13 ist die Unbestimmtheitsrelation nur eA-Stoff, die Teile liegen auf verschiedenen Ph13-Karten. Bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-physik-astrophysik-hrd-sternentwicklung-kosmologie-hubble",
+      "de_by_id": "01K8GD30000000000000000J01",
+      "de_by_question": "Welche beiden physikalischen Hauptgrößen werden im Hertzsprung-Russell-Diagramm (HRD) gegeneinander aufgetragen, um Sternpopulationen und Entwicklungsphasen zu klassifizieren?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Astrophysik ist im LehrplanPLUS Ph13 nur Lehrplanalternative und nicht Teil dieses Pakets. Bleibt aktiv, bis ein Paket zur Lehrplanalternative Astrophysik sie übernimmt."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-physik-astrophysik-hrd-sternentwicklung-kosmologie-hubble",
+      "de_by_id": "01K8GD30000000000000000J02",
+      "de_by_question": "Analysiere die thermischen Strahlungsgesetze, das HRD und die Lebenszyklen von Sternen: 1. Strahlungsgesetze schwarzer Körper:   * Wiensches Verschiebungsgesetz: Lambda max mal T gleich b gleich 2,898 mal 10 hoch minus 3 Meter mal Kelvin (Höhere Temperatur daraus folgt Maximum verschiebt sich ins kurzwellige Blaue/UV).   * Stefan-Boltzmann-Gesetz: P gleich Sigma mal A mal T hoch 4 gleich Sigma mal Klammer auf 4 Pi R Quadrat Klammer zu mal T hoch 4 (mit Sigma ungefähr 5,67 mal 10 hoch minus 8 Watt pro Quadratmeter Kelvin hoch 4), 2. Das Hertzsprung-Russell-Diagramm (HRD):   * Hauptreihe: 90 Prozent aller Sterne; hydrostatisches Gleichgewicht (Gravitationsdruck = Strahlungsdruck) durch Wasserstoffbrennen im Kern.   * Rote Riesen / Überriesen (oben rechts): Hohe Leuchtkraft bei kühler Oberfläche daraus folgt enormer Radius R; Heliumbrennen (Drei-Alpha-Prozess).   * Weiße Zwerge (unten links): Geringe Leuchtkraft bei extrem heißer Oberfläche daraus folgt extrem kleiner Radius (R ungefähr R Erde), 3. Endstadien der Sternentwicklung in Abhängigkeit von der Masse:   * M kleiner als 8 Sonnenmassen (z. B. Sonne): Roter Riese führt zu Planetarischer Nebel führt zu Weißer Zwerg (stabilisiert durch entarteten Elektronendruck, Chandrasekhar-Grenze M kleiner gleich 1,44 Sonnenmassen).   * 8 Sonnenmassen kleiner als M kleiner als 25 Sonnenmassen: Supernova Typ II führt zu Neutronenstern (stabilisiert durch entarteten Neutronendruck).   * M größer als 25 Sonnenmassen: Gravitationskollaps führt zu Schwarzes Loch (Singularität, Ereignishorizont mit Schwarzschild-Radius r s gleich 2 G M durch c Quadrat).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Astrophysik (Lehrplanalternative), mehrteilige Synthese. Bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-physik-astrophysik-hrd-sternentwicklung-kosmologie-hubble",
+      "de_by_id": "01K8GD30000000000000000J03",
+      "de_by_question": "Wie lautet die fundamentale Gleichung des Hubble-Lemaître-Gesetzes, die den linearen Zusammenhang zwischen der Fluchtgeschwindigkeit v entfernter Galaxien und ihrer Entfernung r beschreibt?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Kosmologie gehört zur Lehrplanalternative Astrophysik, nicht zu diesem Paket. Bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-physik-astrophysik-hrd-sternentwicklung-kosmologie-hubble",
+      "de_by_id": "01K8GD30000000000000000J04",
+      "de_by_question": "Analysiere das Hubble-Lemaître-Gesetz, die kosmologische Rotverschiebung und die drei experimentellen Säulen des Urknallmodells: 1. Die Kosmologische Rotverschiebung:   * Spektrallinien entfernter Galaxien sind zu längeren (roteren) Wellenlängen verschoben: z gleich Delta Lambda durch Lambda null gleich, Lambda beobachtet minus Lambda null, geteilt durch Lambda null.   * Für v sehr viel kleiner als c gilt näherungsweise: z ungefähr v durch c.   * Wichtige physikalische Unterscheidung: Dies ist kein Doppler-Effekt durch Bewegung von Körpern durch den Raum, sondern eine Dehnung der Lichtwellen während ihrer Reise durch den sich ausdehnenden Raum selbst! 2. Das Hubble-Lemaître-Gesetz (1927/1929):   * v gleich H null mal r (mit H null ungefähr 70 Kilometer pro Sekunde und Megaparsec).   * Hubble-Zeit (Weltalter): Unter Annahme konstanter Expansion ergibt der Kehrwert der Hubble-Konstante das Alter des Universums:     t Hubble gleich 1 durch H null ungefähr 13,8 mal 10 hoch 9 Jahre, 3. Die drei Hauptbeweise für das Urknallmodell (Big Bang):   * 1. Expansion des Raumes: Nachgewiesen durch Galaxienflucht nach Hubble.   * 2. Die Kosmische Mikrowellen-Hintergrundstrahlung (CMB): Entdeckt 1964 von Penzias & Wilson; isotrope Schwarzkörperstrahlung mit T gleich 2,725 Kelvin als 'Nachglimmen' des Urknalls (Entkopplung von Strahlung und Materie ca. 380.000 Jahre nach dem Urknall).   * 3. Primordiale Nukleosynthese: Häufigkeitsverteilung der leichten Elemente im Kosmos (ca. 75 Prozent Wasserstoff, 25 Prozent Helium-4, Spuren von Deuterium und Lithium-7).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Kosmologie (Lehrplanalternative Astrophysik), mehrteilige Synthese. Bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-physik-relativitaetstheorie-zeitdilatation-laengenkontraktion-e-mc2",
+      "de_by_id": "01K8GD40000000000000000J01",
+      "de_by_question": "Wie verändert sich die im Laborsystem gemessene Zeitdauer Delta t eines bewegten Vorgangs im Vergleich zur im Ruhesystem gemessenen Eigenzeit Delta t null bei einer Geschwindigkeit v größer als 0?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Spezielle Relativitätstheorie steht im LehrplanPLUS in Physik 11 (physik-gymnasium-11), nicht in Physik 13. Thomas entschied am 2026-12-12, dass Physik 11 diese Zelle übernimmt (zam-os/zam-academy#338: A → ph11-zeitdilatation). Physik 13 hat keinen Nachfolger."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-physik-relativitaetstheorie-zeitdilatation-laengenkontraktion-e-mc2",
+      "de_by_id": "01K8GD40000000000000000J02",
+      "de_by_question": "Analysiere die Grundlagen der Speziellen Relativitätstheorie und das atmosphärische Myonenexperiment: 1. Die zwei Postulate von Albert Einstein (1905):   * 1. Relativitätsprinzip: Die Naturgesetze haben in allen Inertialsystemen dieselbe mathematische Form. Es gibt keinen ausgezeichneten absoluten Äther-Ruhezustand.   * 2. Konstanz der Lichtgeschwindigkeit: Die Vakuumlichtgeschwindigkeit c ungefähr 3 mal 10 hoch 8 Meter pro Sekunde ist in allen Inertialsystemen exakt gleich groß – völlig unabhängig von der Bewegung von Quelle und Empfänger, 2. Der Lorentz-Faktor & Kinematische Konsequenzen:   * Lorentz-Faktor: Gamma gleich 1 durch Wurzel aus 1 minus v Quadrat durch c Quadrat, größer gleich 1.   * Zeitdilatation: Delta t gleich Gamma mal Delta t null (Eigenzeit Delta t null: Uhr ruht am selben Ort).   * Längenkontraktion: L gleich L null durch Gamma gleich L null mal Wurzel aus 1 minus v Quadrat durch c Quadrat (Eigenlänge L null: Maßstab ruht relativ zum Beobachter; Kontraktion tritt nur in Bewegungsrichtung auf), 3. Das Myonen-Experiment (Frisch & Smith, 1963):   * Myonen entstehen in h gleich 10 Kilometer Höhe durch kosmische Strahlung und bewegen sich mit v gleich 0,998 c zur Erdoberfläche.   * Ihre Eigenlebensdauer im Ruhezustand beträgt nur Delta t null gleich 2,2 Mikrosekunden.   * a) Zeige klassisch (ohne SRT), wie weit Myonen fliegen könnten (s gleich v mal Delta t null).   * b) Erkläre quantitativ, warum Myonen dennoch die Erdoberfläche erreichen – sowohl aus der Sicht eines irdischen Beobachters (Zeitdilatation) als auch aus der Sicht des mitbewegten Myons (Längenkontraktion).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Relativitätstheorie (Physik 11), mehrteilige Synthese. Bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-physik-relativitaetstheorie-zeitdilatation-laengenkontraktion-e-mc2",
+      "de_by_id": "01K8GD40000000000000000J03",
+      "de_by_question": "Wie lautet die berühmte Einsteinsche Masse-Energie-Äquivalenz für die Ruheenergie E_0 eines Körpers mit unveränderlicher Ruhemasse m_0?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "E₀ = m₀ · c² ist Stoff aus Physik 10 und 11; in Ph13 nur vorausgesetzt. Die Zelle wird von Physik 11 zugeordnet (zam-os/zam-academy#338, dort C keep-active)."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-physik-relativitaetstheorie-zeitdilatation-laengenkontraktion-e-mc2",
+      "de_by_id": "01K8GD40000000000000000J04",
+      "de_by_question": "Analysiere den relativistischen Impuls, die kinetische Energie und die Energie-Impuls-Beziehung: 1. Relativistischer Impuls:   * Vektor p gleich Gamma mal m null mal Vektor v gleich m null mal Vektor v durch Wurzel aus 1 minus v Quadrat durch c Quadrat.   * Für v gegen c divergiert der Impuls gegen Unendlich daraus folgt Ein massebehafteter Körper (m null größer als 0) kann niemals die Lichtgeschwindigkeit c erreichen, da unendlich viel Energie und Beschleunigungsarbeit nötig wäre, 2. Relativistische Energieformen:   * Ruheenergie: E null gleich m null mal c Quadrat.   * Gesamtenergie: E gleich Gamma mal m null mal c Quadrat.   * Kinetische Energie: E kin gleich E minus E null gleich, Gamma minus 1, mal m null mal c Quadrat.   * (Grenzfall für v sehr viel kleiner als c: Taylorentwicklung Gamma ungefähr 1 plus ein halb v Quadrat durch c Quadrat daraus folgt E kin ungefähr ein halb m null v Quadrat), 3. Die relativistische Energie-Impuls-Beziehung:   * Universelle Verknüpfung: E Quadrat gleich, p mal c, Quadrat, plus, m null mal c Quadrat, Quadrat.   * Für masselose Teilchen wie Photonen (m null gleich 0): E gleich p mal c, daraus folgt p gleich E durch c gleich h durch Lambda (De-Broglie-Impuls).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Relativistische Dynamik (Physik 11), mehrteilige Synthese. Bleibt aktiv."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-07",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "source": "Thomas (@Josefczak) hat die Zuordnung und den Merge im Copilot-Chat zu zam-os/zam-academy#303 am 2026-12-07 ausdrücklich freigegeben: „Du darfst dann als Admin mergen. Falls noch eine Mapping-Freigabe nötig ist, erteile ich sie hiermit.“",
+  "neighbouring_grade_review": "Thomas hat am 2026-12-07 ausdrücklich entschieden, dass die F10-J01-Gérondif-Historie diesem F11-Paket zugeordnet werden darf. Der atomare Abruf wird genau einmal nach fr11-gerondif-check übertragen; die sieben C-Karten bleiben aktiv.",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-11-franzoesisch-existentialisme-absurde-camus-sartre-kvt.json",
+      "tile_id": "de-by:gymnasium-11-franzoesisch-existentialisme-absurde-camus-sartre",
+      "version": "2026.08.1",
+      "sha256": "75fffc55cd79e4e580f66127e7ee16ec3305203f4748e3b857392e9e8f3e76a2",
+      "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-10-franzoesisch-francophonie-passif-gerondif-kvt.json",
+      "tile_id": "de-by:gymnasium-10-franzoesisch-francophonie-passif-gerondif",
+      "version": "2026.08.1",
+      "sha256": "a70cc872f01a884275c8717260c28f40249f363cf6a25e87d09a69658169974a",
+      "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-11-franzoesisch-existentialisme-absurde-camus-sartre",
+      "de_by_id": "01K8GBF0000000000000000J01",
+      "category": "C",
+      "action": "keep-active",
+      "reason": "Sartres Formulierung « l’existence précède l’essence » ist im aktuellen F11-Plan kein ausdrücklich angegebener Lerninhalt. Ein begrifflich ähnlicher Kulturkommentar wäre kein identischer atomarer Nachfolger; die Karte bleibt aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-franzoesisch-existentialisme-absurde-camus-sartre",
+      "de_by_id": "01K8GBF0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "reason": "Die Sammelaufgabe verbindet Sartre, Camus und L’Étranger vollständig. F11 verlangt heute einen selbst gewählten Jugendroman und eine nicht festgelegte kulturelle Identitätssequenz; die vollständige alte Aufgabe darf weder aufgeteilt noch verkürzt werden."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-franzoesisch-existentialisme-absurde-camus-sartre",
+      "de_by_id": "01K8GBF0000000000000000J03",
+      "category": "C",
+      "action": "keep-active",
+      "reason": "Die Nashorn-Metapher aus Ionescos Rhinocéros ist im aktuellen F11-Fachlehrplan nicht ausdrücklich ausgewiesen. Allgemeine Figuren- oder Theateranalyse wäre kein identischer atomarer Abruf."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-franzoesisch-existentialisme-absurde-camus-sartre",
+      "de_by_id": "01K8GBF0000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "reason": "Die Gesamtdarstellung zu Beckett, Ionesco, Godot und Rhinocéros ist ein unteilbarer B-Komplex. Der aktuelle Plan gibt weder diese Werke noch die gleiche Sequenz vor; ohne vollständigen Nachfolger bleibt sie aktiv."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-franzoesisch-francophonie-passif-gerondif",
+      "de_by_id": "01K8GAD0000000000000000J01",
+      "category": "A",
+      "academy_slug": "fr11-gerondif-check",
+      "action": "replace",
+      "reason": "Der atomare Abruf zur primären Funktion des gérondif mit en + participe présent ist im aktuellen F11-Grammatikplan ausdrücklich wieder enthalten. Die dedizierte Nachfolgekarte übernimmt Frage, Antwort und Schnellcheck bytegleich; Thomas hat diese Übertragung am 2026-12-07 in PR #303 ausdrücklich genehmigt."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-franzoesisch-francophonie-passif-gerondif",
+      "de_by_id": "01K8GAD0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "reason": "Die Sammelkarte verbindet Passiv, gérondif und zusammengesetzte Relativpronomen. F11 nennt gérondif und Relativpronomen, aber nicht mehr das Passiv als neuen Inhalt; eine ganze Historie darf weder gekürzt noch auf mehrere Karten verteilt werden."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-franzoesisch-francophonie-passif-gerondif",
+      "de_by_id": "01K8GAD0000000000000000J03",
+      "category": "C",
+      "action": "keep-active",
+      "reason": "Québecs alleinige Amtssprache gehört nicht zu den aktuellen F11-Themeninhalten. Belgien, französischsprachige Kultur und Europa bilden einen anderen, nicht identischen Lernzusammenhang."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-franzoesisch-francophonie-passif-gerondif",
+      "de_by_id": "01K8GAD0000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "reason": "Die Francophonie-Karte bündelt Québec, Maghreb, Westafrika und OIF in einer einzigen Aufgabe. F11 nennt Belgien und Mehrsprachigkeit, bewahrt jedoch nicht den ganzen alten Abruf; eine Aufteilung der Historie ist unzulässig."
+    }
+  ]
+}

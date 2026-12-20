@@ -1,9 +1,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type {
+  AcademyCatalogEntry,
   AnswerFormat,
   AnswerPresentation,
   BloomLevel,
+  BundledCellStatus,
+  BundledTile,
   CardText,
   ChoiceEvidence,
   Database,
@@ -22,6 +25,7 @@ import {
   addPrerequisite,
   admitPresentation,
   analyzeObservation,
+  applyPendingItemReplacements,
   assertPrerequisitePlanets,
   assessPrecondition,
   assignTokenToContext,
@@ -32,11 +36,15 @@ import {
   buildReviewQueue,
   bundledCellInfoForTile,
   cardTextFields,
+  cardTopicTitle,
   clearTokenMaintenance,
   closeSessionObservation,
+  countUserAcademyAppCards,
   createAssignment,
   createToken,
   decideUpdate,
+  type EnrolBundledCellProgress,
+  enrichAcademyCells,
   enrolBonusAtom,
   enrolBundledCell,
   ensureCard,
@@ -44,6 +52,7 @@ import {
   executeReviewAction,
   exportSnapshot,
   findBundledCellsForScope,
+  formatAcademyGrades,
   generateConceptFreeCue,
   generatePrompt,
   getBundledCell,
@@ -69,6 +78,7 @@ import {
   installedTileVersion,
   isAnswerFormat,
   isObserverPolicyConfigured,
+  isProviderTileId,
   isScreenObservationEnabled,
   isStudyLearningMode,
   endSession as kernelEndSession,
@@ -77,6 +87,7 @@ import {
   listAssignmentsByAssigner,
   listAssignmentsForLearner,
   listLibraryTopics,
+  listSubtasks,
   listTokens,
   monitorLogExists,
   needsGenericCurriculumImport,
@@ -115,10 +126,17 @@ import {
   writeCardText,
 } from "../kernel/index.js";
 import {
-  cachedCatalogTiles,
+  enrolProviderCellForAgent,
+  providerCellsForAgents,
+} from "./academy/agent-cells.js";
+import {
+  readCachedCatalog,
+  readCachedCell,
+  readCachedIndex,
   readCachedTileVersion,
   resolveCachedTile,
 } from "./academy/cache.js";
+import { providerFeedbackFor } from "./academy/feedback.js";
 import { resolveOperationKnowledgeContexts } from "./knowledge-contexts.js";
 import { ensureHighQualityQuestion } from "./llm/client.js";
 import {
@@ -351,6 +369,8 @@ export async function getReview(db: Database, params: GetReviewParams) {
   if (params.noResolve !== true) {
     try {
       resolvedContext = await resolveReviewContext(item.sourceLink, {
+        db,
+        tokenId: item.tokenId,
         roots: params.roots,
       });
     } catch {
@@ -382,6 +402,11 @@ export async function getReview(db: Database, params: GetReviewParams) {
         item.tokenId,
       ) ?? null)
     : null;
+  // „Fehler melden ↗“ on a private provider's card (ADR 2026-11-25 D8), for
+  // a rendering surface only, which opens it on the learner's click.
+  const feedbackUrl = params.includeMedia
+    ? await providerFeedbackFor(db, item.tokenId).catch(() => null)
+    : null;
 
   return {
     userId,
@@ -395,6 +420,7 @@ export async function getReview(db: Database, params: GetReviewParams) {
           }
         : {}),
       media,
+      ...(feedbackUrl ? { feedbackUrl } : {}),
     },
     prompt,
     questionSource,
@@ -453,6 +479,9 @@ export async function getReviewsBatch(
   params: GetReviewsBatchParams,
 ) {
   const userId = await resolveHandlerUser(db, params.user);
+  if (!params.respectWorkload && !params.tokenIds) {
+    await applyPendingItemReplacements(db, userId);
+  }
   const sourceCards =
     params.respectWorkload || params.tokenIds
       ? (
@@ -470,6 +499,7 @@ export async function getReviewsBatch(
           slug: item.slug,
           concept: item.concept,
           domain: item.domain,
+          topicTitle: item.topicTitle,
           bloomLevel: item.bloomLevel,
           state: item.state,
           dueAt: item.dueAt,
@@ -491,6 +521,7 @@ export async function getReviewsBatch(
           slug: card.slug,
           concept: card.concept,
           domain: card.domain,
+          topicTitle: cardTopicTitle(card.topic_title),
           bloomLevel: card.bloom_level,
           state: card.state,
           dueAt: card.due_at,
@@ -513,6 +544,7 @@ export async function getReviewsBatch(
           slug: card.slug,
           concept: card.concept,
           domain: card.domain,
+          topicTitle: card.topicTitle,
           bloomLevel: card.bloomLevel,
           state: card.state,
           dueAt: card.dueAt,
@@ -570,6 +602,8 @@ export async function getReviewsBatch(
       if (params.noResolve !== true && token.source_link) {
         try {
           resolvedContext = await resolveReviewContext(token.source_link, {
+            db,
+            tokenId: token.id,
             roots: params.roots,
           });
         } catch {
@@ -587,6 +621,7 @@ export async function getReviewsBatch(
         slug: card.slug,
         concept: card.concept,
         domain: card.domain,
+        topicTitle: card.topicTitle,
         bloomLevel: card.bloomLevel,
         state: card.state,
         dueAt: card.dueAt,
@@ -608,6 +643,7 @@ export async function getReviewsBatch(
         slug: card.slug,
         concept: card.concept,
         domain: card.domain,
+        topicTitle: card.topicTitle,
         bloomLevel: card.bloomLevel,
         state: card.state,
         dueAt: card.dueAt,
@@ -1524,8 +1560,12 @@ export async function findTokens(db: Database, params: FindTokensParams) {
       score: t.score,
       similarity: t.similarity,
       knowledgeContexts: contextMap.get(t.id) ?? [],
+      // The card id lets a caller record a review for a card the learner
+      // already has (ADR 2026-11-15, Decision 8). A token without a card
+      // stays null: a review for it would enrol the learner.
       card: card
         ? {
+            id: card.id,
             state: card.state,
             due_at: card.due_at,
             blocked: card.blocked,
@@ -1797,6 +1837,9 @@ export async function endSession(db: Database, params: EndSessionParams) {
     : undefined;
   const session = await kernelEndSession(db, params.session);
   const summary = await getSessionSummary(db, params.session);
+  // Guided work (ADR 2026-11-15): the session's subtasks travel with its
+  // end, so a harness without the work tools can still show them.
+  const subtasks = await listSubtasks(db, params.session);
   // The raw log is evidence only while it is captured (ADR 2026-10-08 R6):
   // once the synthesis above was prepared, the session's raw files go and a
   // value-free digest stays; the confirmed candidates carry their own texts.
@@ -1814,6 +1857,7 @@ export async function endSession(db: Database, params: EndSessionParams) {
     startedAt: session.started_at,
     completedAt: session.completed_at,
     summary,
+    subtasks,
     ...(synthesis ? { synthesis } : {}),
   };
 }
@@ -2262,22 +2306,113 @@ export async function listBundledCellsHandler(
 ) {
   const userId = await resolveHandlerUser(db, params.user);
 
-  // Without a scope this is the plain catalogue. With one it answers the
-  // precedence question of ADR 2026-08-14 Decision 10: an import surface asks
-  // before offering the generic wizard, and gets both the covering cells and
-  // the verdict, so it cannot read the empty list as "no opinion".
+  // Without a scope this is the plain catalogue. With one it answers which
+  // bundled cells cover a curriculum position (ADR 2026-08-14 D10, updated by
+  // ADR 2026-11-22: ZAM Academy and free import replace the removed wizard).
   if (!params.provider) {
-    // Academy cells the learner's last catalog check cached are listed too
-    // (ADR 2026-10-19 D4). Nothing here reaches the network.
-    const extra = cachedCatalogTiles().filter(
-      (tile) => !BUNDLED_TILES[tile.tile_id],
+    // Academy cells from the learner's last catalog check are listed too
+    // (ADR 2026-10-19 D4, amended by ADR 2026-11-22). Nothing here reaches
+    // the network. Use the exact same local tile version resolution as
+    // `enrolBundledCellHandler` so an installed, cached v1 stays enrollable
+    // offline for another learner even after v2 appears in catalog.json.
+    const cachedCatalog = readCachedCatalog();
+    const cachedIndex = readCachedIndex();
+    const localTilesById = new Map<string, BundledTile>();
+    const uncachedEntries: AcademyCatalogEntry[] = [];
+    const previews = new Set(
+      cachedCatalog?.cells
+        .filter((entry) => entry.preview)
+        .map((entry) => entry.id),
     );
-    const cells = await getBundledCellsWithStatus(
+    for (const entry of cachedCatalog?.cells ?? []) {
+      if (BUNDLED_TILES[entry.id]) continue;
+      const installed = await installedTileVersion(db, entry.id);
+      const localTile = installed
+        ? readCachedTileVersion(entry.id, installed)
+        : readCachedCell(entry);
+      if (localTile) {
+        localTilesById.set(entry.id, localTile);
+      } else {
+        uncachedEntries.push(entry);
+      }
+    }
+    const cells: BundledCellStatus[] = await getBundledCellsWithStatus(
       db,
       userId,
-      [...BUNDLED_CELLS, ...extra.map(bundledCellInfoForTile)],
-      (cellId) => BUNDLED_TILES[cellId] ?? resolveCachedTile(cellId),
+      [
+        ...BUNDLED_CELLS,
+        ...[...localTilesById.values()].map((tile) => ({
+          ...bundledCellInfoForTile(tile),
+          preview: previews.has(tile.tile_id),
+        })),
+      ],
+      (cellId) => BUNDLED_TILES[cellId] ?? localTilesById.get(cellId),
     );
+
+    // Catalog-only cells whose usable `cell.json` is not cached locally yet:
+    // list them from cached `catalog.json`/`academy.json` metadata so agents
+    // can discover them and point the learner to „Aufnehmen“ in ZAM Academy.
+    if (uncachedEntries.length > 0) {
+      const enriched = enrichAcademyCells(
+        uncachedEntries.map((entry) => ({
+          id: entry.id,
+          title: entry.title,
+          description: entry.description,
+          appUrl: entry.appUrl,
+        })),
+        cachedIndex,
+      ).cells;
+      const facetById = new Map(enriched.map((row) => [row.id, row.facet]));
+      for (const entry of uncachedEntries) {
+        const facet = facetById.get(entry.id);
+        const gradeParts: string[] = [];
+        if (facet?.schoolName) gradeParts.push(facet.schoolName);
+        if (facet && facet.grades.length > 0) {
+          gradeParts.push(
+            formatAcademyGrades(facet.grades, {
+              gradeSingle: (n) => `Klasse ${n}`,
+              gradeRange: (range) => `Klassen ${range}`,
+              crossGrade: "Jahrgangsübergreifend",
+            }),
+          );
+        }
+        const gradeLabel =
+          gradeParts.length > 0 ? gradeParts.join(" ") : "ZAM Academy";
+        const installedVersion = await installedTileVersion(db, entry.id);
+        const installed = installedVersion !== null;
+        const cardCount = installed
+          ? await countUserAcademyAppCards(db, userId, entry.appUrl)
+          : 0;
+        cells.push({
+          id: entry.id,
+          title: entry.title,
+          gradeLabel,
+          description: entry.description,
+          publisher: "ZAM Academy",
+          publishedAt: entry.version,
+          atomCount: 0,
+          inScopeAtomIds: [],
+          curriculumScopes: [],
+          preview: entry.preview,
+          installed,
+          enrolled: installed && cardCount > 0,
+          cardCount,
+          requiresLearnerEnrol: true,
+        });
+      }
+    }
+
+    // Private Academy providers (ADR 2026-11-25 D9): cells cached from each
+    // confirmed provider's last check, and the provider packages the library
+    // holds. Still nothing here reaches the network.
+    cells.push(
+      ...(await providerCellsForAgents(
+        db,
+        userId,
+        new Set(cells.map((cell) => cell.id)),
+      )),
+    );
+
     return { success: true as const, cells, scoped: false as const };
   }
 
@@ -2303,6 +2438,7 @@ export async function listBundledCellsHandler(
 export interface EnrolBundledCellParams {
   cellId: string;
   user?: string;
+  onProgress?: (progress: EnrolBundledCellProgress) => void;
 }
 
 export async function enrolBundledCellHandler(
@@ -2314,13 +2450,31 @@ export async function enrolBundledCellHandler(
   }
   const userId = await resolveHandlerUser(db, params.user);
   const cellId = params.cellId.trim();
-  // An agent may enrol a cell from the learner's last catalog check, but
-  // never update a held one: that is the learner's „Aktualisieren“
-  // (ADR 2026-10-19 D4). So a held cell resolves to its installed version.
+  // A private provider's package (ADR 2026-11-25 D9): from the library, or
+  // from the cache of the learner's last check. Never a download.
+  if (isProviderTileId(cellId)) {
+    return enrolProviderCellForAgent(db, userId, cellId, params.onProgress);
+  }
+  // An agent may enrol a bundled cell or one already cached locally, but never
+  // reaches the network and never updates a held cell: that is the learner's
+  // „Aufnehmen“ / „Aktualisieren“ (ADR 2026-10-19 D4, amended by ADR 2026-11-22).
+  // So a held cell resolves to its installed version.
   const installed = await installedTileVersion(db, cellId);
+  const resolveTile = (id: string) =>
+    installed ? readCachedTileVersion(id, installed) : resolveCachedTile(id);
+  if (!BUNDLED_TILES[cellId] && !resolveTile(cellId)) {
+    const catalogEntry = readCachedCatalog()?.cells.find(
+      (entry) => entry.id === cellId,
+    );
+    if (catalogEntry) {
+      throw new Error(
+        `Academy cell "${cellId}" is in the catalog but not downloaded locally yet. Ask the learner to open ZAM Academy and click „Aufnehmen“ to download and enrol it.`,
+      );
+    }
+  }
   const result = await enrolBundledCell(db, userId, cellId, {
-    resolveTile: (id) =>
-      installed ? readCachedTileVersion(id, installed) : resolveCachedTile(id),
+    onProgress: params.onProgress,
+    resolveTile,
   });
   return result;
 }

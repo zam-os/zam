@@ -6,6 +6,7 @@ import {
   attachCardTextEditor,
   type CardTextEditor,
 } from "./card-text-editor.js";
+import { locateCardForEditor } from "./editor-card-selection.js";
 import { runBridge } from "./bridge-transport.js";
 import { currentLocale, t, tf } from "./i18n.js";
 import { webSourceLink } from "./source-link.js";
@@ -13,13 +14,13 @@ import {
   applyLearningContentSourceChrome,
   initLearningContentSources,
   refreshLearningContentSources,
-  reopenCurriculumBrowserIfSelected,
-  selectLearningContentCurriculum,
 } from "./learning-content-sources.js";
 import {
+  academyPreviewLabel,
   academyUpdateButton,
   initAcademyList,
-  isAcademyCellId,
+  isAcademyOrProviderCellId,
+  openAcademyList,
 } from "./academy-list.js";
 import { initLibraryTopics, startLibraryTopic } from "./library-topics.js";
 import { initMaterialBonus, refreshMaterialBonus } from "./material-bonus.js";
@@ -463,6 +464,20 @@ export function unchosenGroupLabel(group: { name: string }): string {
   return name || t("lbl_no_source_group");
 }
 
+/** Primary label for a card row in the Learning Content list: title, then question, then concept. */
+export function learningCardListLabel(item: {
+  title?: string | null;
+  question?: string | null;
+  concept?: string | null;
+}): string {
+  return (
+    item.title?.trim() ||
+    item.question?.trim() ||
+    item.concept?.trim() ||
+    t("lbl_question")
+  );
+}
+
 /** Entwurf / In Prüfung, from the token's editorial state. */
 export function editorialStatusLabel(state: string | null | undefined): string {
   if (state === "in_review") return t("lbl_editorial_in_review");
@@ -535,6 +550,7 @@ export function applyLearningContentChrome(): void {
   setText("btn-content-segment-unpublished", t("content_segment_unpublished"));
   setText("btn-content-open-graph", t("btn_open_atlas"));
   setText("btn-content-take-card", t("btn_take_card"));
+  setText("btn-bundled-cells-open-academy", t("academy_menu"));
   applyLearningContentSourceChrome();
   syncAreaChrome();
   syncSegmentChrome();
@@ -579,11 +595,17 @@ function showArea(next: LearningArea): void {
   if (next === "sources") void refreshLearningContentSources();
 }
 
-/** One door for the curriculum: Quellen → Lehrplan. */
-export async function openLearningContentCurriculum(): Promise<void> {
-  area = "sources";
-  syncAreaChrome();
-  await selectLearningContentCurriculum();
+/** Open the ZAM Academy browser and refresh the Studio card list on enrolment. */
+export async function openLearningContentAcademy(
+  options: { onEnrolled?: () => void | Promise<void> } = {},
+): Promise<void> {
+  await openAcademyList({
+    openExternal: (url) => externalOpener?.(url),
+    onEnrolled: async () => {
+      await loadStudioData();
+      await options.onEnrolled?.();
+    },
+  });
 }
 
 function blankCard(
@@ -1018,29 +1040,35 @@ export function initLearningContentStudio(): void {
   void initializeStudioContextFilter();
 }
 
-async function initializeStudioContextFilter(): Promise<void> {
-  try {
-    const list = await runBridge<{
-      contexts: Array<{ name: string; label: string | null }>;
-    }>("list-knowledge-contexts");
-    const active = await runBridge<{ activeContext: string | null }>(
-      "get-active-knowledge-context",
-    );
+let contextFilterInitPromise: Promise<void> | null = null;
 
-    contextFilter.innerHTML = `<option value="">${t("lbl_all_contexts")}</option>`;
-    for (const context of list.contexts ?? []) {
-      const option = document.createElement("option");
-      option.value = context.name;
-      option.textContent = context.label
-        ? `${context.label} (${context.name})`
-        : context.name;
-      contextFilter.appendChild(option);
+async function initializeStudioContextFilter(): Promise<void> {
+  const run = (async () => {
+    try {
+      const list = await runBridge<{
+        contexts: Array<{ name: string; label: string | null }>;
+      }>("list-knowledge-contexts");
+      const active = await runBridge<{ activeContext: string | null }>(
+        "get-active-knowledge-context",
+      );
+
+      contextFilter.innerHTML = `<option value="">${t("lbl_all_contexts")}</option>`;
+      for (const context of list.contexts ?? []) {
+        const option = document.createElement("option");
+        option.value = context.name;
+        option.textContent = context.label
+          ? `${context.label} (${context.name})`
+          : context.name;
+        contextFilter.appendChild(option);
+      }
+      contextFilter.value = active.activeContext ?? "";
+    } catch (error) {
+      console.warn("Failed to load Studio knowledge contexts", error);
     }
-    contextFilter.value = active.activeContext ?? "";
-  } catch (error) {
-    console.warn("Failed to load Studio knowledge contexts", error);
-  }
-  await loadStudioData();
+    await loadStudioData();
+  })();
+  contextFilterInitPromise = run;
+  await run;
 }
 
 function bindLearningContentAreas(): void {
@@ -1173,7 +1201,6 @@ export async function loadStudioData(): Promise<void> {
     rebuildCategoryFilter(currentDomains());
     await loadBundledCells();
     if (generation !== loadGeneration) return;
-    if (area === "sources") reopenCurriculumBrowserIfSelected();
     refreshCardsList();
     updateUIForSelection();
   } catch (err) {
@@ -1331,7 +1358,7 @@ function groupRow(group: UnchosenGroupRow): HTMLElement {
 
 function memberRow(member: UnchosenMemberRow): HTMLElement {
   return tokenRow(
-    member.concept || member.title || t("lbl_question"),
+    learningCardListLabel(member),
     member.domain,
     t("lbl_unchosen_token"),
     "not-started",
@@ -1365,7 +1392,7 @@ function cardRow(card: PersonalCard): HTMLElement {
     statusClass = card.state;
   }
   const row = tokenRow(
-    card.concept || t("lbl_question"),
+    learningCardListLabel(card),
     card.domain,
     statusText,
     statusClass,
@@ -1498,30 +1525,49 @@ function selectCard(card: PersonalCard): void {
 
   updateUIForSelection();
   refreshCardsList(); // Update selected highlight
+  listContainer
+    ?.querySelector(".content-list-item.selected")
+    ?.scrollIntoView({ block: "nearest" });
   void refreshPublicationNotes();
 }
 
+let openEditorGeneration = 0;
+
 /**
  * Focus the editor on a specific card by slug — the "Open in full editor"
- * jump from the study view (ADR 2026-07-16b). Reloads the card list so a card
- * edited elsewhere is present, then selects it. Returns false if the slug is
- * not among the learner's cards.
+ * jump from the study view (ADR 2026-07-16b). Waits for initial context setup,
+ * clears Studio search/category filters that hide the item in the list, widens
+ * a mismatched knowledge context filter, then checks unpublished drafts before
+ * reverting to Personal if the card is still missing.
  */
 export async function openCardInEditor(slug: string): Promise<boolean> {
+  const requestGen = ++openEditorGeneration;
+  if (contextFilterInitPromise) {
+    await contextFilterInitPromise;
+  }
+  if (requestGen !== openEditorGeneration) return false;
   area = "cards";
   syncAreaChrome();
-  segment = "personal";
   openUnchosenKey = null;
-  syncSegmentChrome();
-  await loadStudioData();
-  let card = cardsList.find((item) => item.slug === slug);
-  if (!card) {
-    segment = "unpublished";
-    syncSegmentChrome();
-    await loadStudioData();
-    card = cardsList.find((item) => item.slug === slug);
-  }
-  if (!card) return false;
+  const card = await locateCardForEditor(slug, {
+    getContext: () => contextFilter?.value ?? "",
+    setSegment: (nextSegment) => {
+      segment = nextSegment;
+      syncSegmentChrome();
+    },
+    clearSearchAndCategory: () => {
+      if (searchInput) searchInput.value = "";
+      if (categoryFilter) categoryFilter.value = "all";
+    },
+    clearContext: () => {
+      if (contextFilter) contextFilter.value = "";
+    },
+    loadCards: async () => {
+      await loadStudioData();
+      return cardsList;
+    },
+  });
+  if (requestGen !== openEditorGeneration || !card) return false;
   selectCard(card);
   return true;
 }
@@ -3354,19 +3400,20 @@ interface BundledCellItem {
   installed: boolean;
   enrolled: boolean;
   cardCount: number;
+  preview: boolean;
+  installedInLibrary?: boolean;
+  newItems?: number;
 }
 
 let bundledCellsListEl: HTMLElement | null = null;
 let bundledCellsOpenWired = false;
 
 function wireBundledCellsOpen(): void {
-  const openButton = document.getElementById(
-    "btn-bundled-cells-open-curriculum",
-  );
+  const openButton = document.getElementById("btn-bundled-cells-open-academy");
   if (!openButton || bundledCellsOpenWired) return;
-  openButton.textContent = t("btn_curriculum_wizard");
+  openButton.textContent = t("academy_menu");
   openButton.addEventListener("click", () => {
-    void openLearningContentCurriculum();
+    void openLearningContentAcademy();
   });
   bundledCellsOpenWired = true;
 }
@@ -3458,8 +3505,7 @@ function renderBundledCells(cells: BundledCellItem[]): void {
     const inScopeCount = cell.inScopeAtomIds?.length ?? cell.atomCount;
     countEl.textContent = tf("lbl_cell_atom_count", { count: inScopeCount });
 
-    // This list shows active paths only; enrolling happens in the curriculum
-    // wizard, which is the surface that knows which cells cover a position.
+    // This list shows active paths only; enrolling happens in ZAM Academy.
     const stateBtn = document.createElement("button");
     stateBtn.type = "button";
     stateBtn.className = "btn secondary-btn btn-xs";
@@ -3467,16 +3513,23 @@ function renderBundledCells(cells: BundledCellItem[]): void {
     stateBtn.disabled = true;
 
     // A held academy cell is updated only on the learner's click (ADR
-    // 2026-10-19 D4): check the catalog, then „Aktualisieren auf …“.
+    // 2026-10-19 D4): check the catalog, then „Aktualisieren auf …“. A
+    // confirmed provider's package works the same way (ADR 2026-11-25).
     const buttons = document.createElement("span");
     buttons.style.display = "flex";
     buttons.style.gap = "6px";
-    if (isAcademyCellId(cell.id)) {
+    if (cell.installedInLibrary) {
+      if (cell.newItems) {
+        buttons.append(academyUpdateButton(cell.id, () => loadBundledCells(), true));
+      }
+    } else if (isAcademyOrProviderCellId(cell.id)) {
       buttons.append(academyUpdateButton(cell.id, () => loadBundledCells()));
     }
     buttons.append(stateBtn);
     footer.append(countEl, buttons);
-    cardEl.append(header, desc, footer);
+    cardEl.append(header);
+    if (cell.preview) cardEl.append(academyPreviewLabel());
+    cardEl.append(desc, footer);
     bundledCellsListEl.appendChild(cardEl);
   }
 }

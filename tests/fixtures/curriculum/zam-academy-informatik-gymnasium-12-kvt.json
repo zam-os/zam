@@ -1,0 +1,2090 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "publisher": "ZAM Academy",
+  "tile_id": "zam-academy:informatik-gymnasium-12",
+  "version": "2026.12.2",
+  "title": "Informatik 12 Gymnasium (ZAM Academy)",
+  "description": "Rekursion, Datenstrukturen und Softwareentwicklung auf drei Lernpfaden nach LehrplanPLUS Bayern.",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/informatik/grundlegend",
+      "checked": "2026-12-11",
+      "label": "LehrplanPLUS Bayern · gA"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/informatik/erhoeht",
+      "checked": "2026-12-11",
+      "label": "LehrplanPLUS Bayern · eA"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/informatik/grundlegend-spaet",
+      "checked": "2026-12-11",
+      "label": "LehrplanPLUS Bayern · spaet"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9K42EKJ6HK0GK88FJKB947R",
+      "atom_uri": "urn:zam:atom:01M9K42EKJ6HK0GK88FJKB947R",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-rekursion",
+      "title": "Rekursive Aufrufe und Abbruch",
+      "domain": "informatik/structures",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-rekursion",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "rekursion",
+          "topic_title": "Rekursive Aufrufe und Abbruch"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Rekursion",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Rekursion",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "spaet",
+          "topic_code": "lb2",
+          "topic_title": "Rekursion",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKJTEC3BE4Y1AMRN1C4",
+          "slug": "inf12-rekursion-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woraus besteht der rekursive Lösungsplan?",
+          "concept": "Aus Basisfall und Aufruf für ein kleineres Teilproblem.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-rekursion",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus Basisfall und Aufruf für ein kleineres Teilproblem.",
+              "Aus zwei unveränderten Aufrufen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKJ7RF3AWH61P4X6M9E",
+          "slug": "inf12-rekursion-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum endet Euklids rekursiver ggT?",
+          "concept": "Der nichtnegative zweite Parameter sinkt bis null.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-rekursion",
+          "sample_solution": "Für b größer null liegt a modulo b zwischen null und b minus eins."
+        },
+        {
+          "id": "01M9K42EKJ7D4187VQ990PH7VF",
+          "slug": "inf12-rekursion-stapelueberlauf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was kann passieren, wenn ein rekursiver Aufruf seine Abbruchbedingung nie erreicht?",
+          "concept": "Die verschachtelten Aufrufe können den Aufrufstapel überlaufen lassen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-rekursion",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die verschachtelten Aufrufe können den Aufrufstapel überlaufen lassen.",
+              "Der Aufrufstapel leert sich zwischen den offenen Aufrufen."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GA90000000000000000J01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJZX6EGGEN9CQ7JP22",
+      "atom_uri": "urn:zam:atom:01M9K42EKJZX6EGGEN9CQ7JP22",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-verzweigung",
+      "title": "Verzweigte Rekursion",
+      "domain": "informatik/structures",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-verzweigung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJ6HK0GK88FJKB947R"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "verzweigung",
+          "topic_title": "Verzweigte Rekursion"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Rekursion",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Rekursion",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "spaet",
+          "topic_code": "lb2",
+          "topic_title": "Rekursion",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKJ4EW7897FK5MKN1R6",
+          "slug": "inf12-verzweigung-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was unterscheidet lineare und verzweigte Rekursion?",
+          "concept": "Ein Aufruf erzeugt höchstens einen bzw. möglicherweise mehrere Teilaufrufe.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-verzweigung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Aufruf erzeugt höchstens einen bzw. möglicherweise mehrere Teilaufrufe.",
+              "Die eine hat einen Basisfall, die andere keinen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKJY7T7Y8TK54S8X45X",
+          "slug": "inf12-verzweigung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum unterschätzt Stapeltiefe den Aufwand bei Hanoi?",
+          "concept": "Der Stapel erfasst nur einen Zweig zur selben Zeit.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-verzweigung",
+          "sample_solution": "Viele weitere Aufrufe werden nach der Rückkehr in anderen Zweigen ausgeführt."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJR4K50JMT1TCC2S2D",
+      "atom_uri": "urn:zam:atom:01M9K42EKJR4K50JMT1TCC2S2D",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-tiefensuche",
+      "title": "Tiefensuche im Graphen",
+      "domain": "informatik/graphs",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-tiefensuche",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJ6HK0GK88FJKB947R"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "tiefensuche",
+          "topic_title": "Tiefensuche im Graphen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Rekursion",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Rekursion",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "spaet",
+          "topic_code": "lb4",
+          "topic_title": "Graphen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKJ32T9S9Q8S714B750",
+          "slug": "inf12-tiefensuche-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie werden Zyklen bei Tiefensuche behandelt?",
+          "concept": "Knoten beim Betreten markieren und markierte Nachbarn überspringen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-tiefensuche",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Knoten beim Betreten markieren und markierte Nachbarn überspringen.",
+              "Nur Blätter markieren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKJCEQHH28RPPJMQF37",
+          "slug": "inf12-tiefensuche-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann ein Ausgabefilter die Tiefensuche verändern, wenn man ihn zu früh anwendet?",
+          "concept": "Er kann notwendige Zwischenknoten ausschließen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-tiefensuche",
+          "sample_solution": "Die Suche darf durch einen Knoten laufen, auch wenn dieser nicht ins Ergebnis gehört."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJ74ZYRSJRZ91VCYMB",
+      "atom_uri": "urn:zam:atom:01M9K42EKJ74ZYRSJRZ91VCYMB",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-listen",
+      "title": "Verkettete Liste und Rekursion",
+      "domain": "informatik/structures2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-listen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJ6HK0GK88FJKB947R"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "listen",
+          "topic_title": "Verkettete Liste und Rekursion"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Listen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Listen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "spaet",
+          "topic_code": "lb3",
+          "topic_title": "Listen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKJ60HJNN75VTWJNWBY",
+          "slug": "inf12-listen-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist der Basisfall der rekursiven Listenlänge?",
+          "concept": "Die leere Teilliste hat Länge 0.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-listen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die leere Teilliste hat Länge 0.",
+              "Der erste Knoten hat immer Länge 0."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKJ9PKEV5B5B63AT5XV",
+          "slug": "inf12-listen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum darf ein Listenknoten Inhalt und Nachfolger getrennt halten?",
+          "concept": "Daten und Verkettung haben unterschiedliche Aufgaben.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-listen",
+          "sample_solution": "Ein Liedobjekt lässt sich etwa in zwei Playlists verwenden, ohne einen gemeinsamen Nachfolger zu erzwingen."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJD7R32RXFBM2Q5QFB",
+      "atom_uri": "urn:zam:atom:01M9K42EKJD7R32RXFBM2Q5QFB",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-kompositum",
+      "title": "Kompositum und Sequenzdiagramm",
+      "domain": "informatik/structures2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-kompositum",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJ74ZYRSJRZ91VCYMB"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "kompositum",
+          "topic_title": "Kompositum und Sequenzdiagramm"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Listen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Listen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKJM6QYA1KY7GX52450",
+          "slug": "inf12-kompositum-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Rolle hat der Abschluss im Listenkompositum?",
+          "concept": "Er repräsentiert die leere Restliste und implementiert den Basisfall.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-kompositum",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er repräsentiert die leere Restliste und implementiert den Basisfall.",
+              "Er enthält den letzten Datensatz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKJR1C79R5G3H18P0WB",
+          "slug": "inf12-kompositum-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wozu dient der gemeinsame Typ von Knoten und Abschluss?",
+          "concept": "Der Aufrufer kann dieselbe Nachricht an beide senden.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-kompositum",
+          "sample_solution": "Jeder Empfänger beantwortet etwa laenge() auf die zu seiner Rolle passende Art."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJKKFV71VKK8PVSZH9",
+      "atom_uri": "urn:zam:atom:01M9K42EKJKKFV71VKK8PVSZH9",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-stapel-warteschlange",
+      "title": "Stapel und Warteschlange",
+      "domain": "informatik/structures2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-stapel-warteschlange",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJ74ZYRSJRZ91VCYMB"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "stapel-warteschlange",
+          "topic_title": "Stapel und Warteschlange"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Listen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Listen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKJQV9P5RJK5YXBJKCW",
+          "slug": "inf12-stapel-warteschlange-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wofür stehen LIFO und FIFO?",
+          "concept": "Zuletzt hinein, zuerst heraus; zuerst hinein, zuerst heraus.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-stapel-warteschlange",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zuletzt hinein, zuerst heraus; zuerst hinein, zuerst heraus.",
+              "Beide bedeuten zufällige Entnahme."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKJ3VBYGA865M67ZAE5",
+          "slug": "inf12-stapel-warteschlange-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum verwaltet eine verkettete Warteschlange ein Ende und einen Kopf?",
+          "concept": "Einfügen und Entfernen greifen auf verschiedene Enden zu.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-stapel-warteschlange",
+          "sample_solution": "Mit beiden Referenzen erreicht man die Enden direkt."
+        },
+        {
+          "id": "01M9K42EKJRQ1JBXDFXDA962F9",
+          "slug": "inf12-stapel-warteschlange-lifo",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Nach welchem Zugriffsprinzip arbeitet ein Stapel?",
+          "concept": "LIFO: Das zuletzt eingefügte Element wird zuerst entnommen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-stapel-warteschlange",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "LIFO: Das zuletzt eingefügte Element wird zuerst entnommen.",
+              "FIFO: Das zuerst eingefügte Element wird zuerst entnommen."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GA90000000000000000J03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJS9YKN4VWNWPD6JM8",
+      "atom_uri": "urn:zam:atom:01M9K42EKJS9YKN4VWNWPD6JM8",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-suchbaum",
+      "title": "Geordneter Binärbaum",
+      "domain": "informatik/structures2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-suchbaum",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJ6HK0GK88FJKB947R"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "suchbaum",
+          "topic_title": "Geordneter Binärbaum"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Binärbäume",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Bäume",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKJQS2N7R54346MG59K",
+          "slug": "inf12-suchbaum-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Ordnung gilt für einen binären Suchbaum mit eindeutigen Schlüsseln?",
+          "concept": "Im linken Teilbaum kleiner, im rechten größer.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-suchbaum",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Im linken Teilbaum kleiner, im rechten größer.",
+              "Nur direkte Kinder müssen passend geordnet sein."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKJBRYA60H105VTFP2P",
+          "slug": "inf12-suchbaum-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wann endet eine erfolglose Suche im Suchbaum?",
+          "concept": "Wenn der nächste passende Teilbaum leer ist.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-suchbaum",
+          "sample_solution": "Die Vergleichsentscheidungen haben alle anderen Teilbäume ausgeschlossen."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJ8A28FXS635CJCTK9",
+      "atom_uri": "urn:zam:atom:01M9K42EKJ8A28FXS635CJCTK9",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-traversierung",
+      "title": "Traversierung und Baumform",
+      "domain": "informatik/structures2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-traversierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJS9YKN4VWNWPD6JM8"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "traversierung",
+          "topic_title": "Traversierung und Baumform"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Binärbäume",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Bäume",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKJT7PXAZ95G4GM7892",
+          "slug": "inf12-traversierung-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wo steht die Wurzel bei Postorder?",
+          "concept": "Nach beiden Teilbäumen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-traversierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nach beiden Teilbäumen.",
+              "Vor beiden Teilbäumen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKJ5DES8YB74FY2TQCG",
+          "slug": "inf12-traversierung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann ein Suchbaum so viele Vergleiche wie eine Liste brauchen?",
+          "concept": "Ein entarteter Baum hat nur einen langen Suchpfad.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-traversierung",
+          "sample_solution": "Sortiertes Einfügen in einen einfachen Suchbaum kann eine Kette der Länge n erzeugen."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJ9972JBJ40D9XCE5A",
+      "atom_uri": "urn:zam:atom:01M9K42EKJ9972JBJ40D9XCE5A",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-monitor",
+      "title": "Nebenläufigkeit und Monitor",
+      "domain": "informatik/systems",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-monitor",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "monitor",
+          "topic_title": "Nebenläufigkeit und Monitor"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Nebenläufige Prozesse",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Betriebssysteme, Prozesse und Nebenläufigkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKJGGJEYMDCKJHHHXS9",
+          "slug": "inf12-monitor-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woraus besteht der kritische Abschnitt einer Zählererhöhung?",
+          "concept": "Aus Lesen, Ändern und Schreiben gemeinsam.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-monitor",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus Lesen, Ändern und Schreiben gemeinsam.",
+              "Nur aus dem letzten Schreibzugriff."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKJN0MC0JV4Q93516QT",
+          "slug": "inf12-monitor-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum können zwei Threads ohne gemeinsame Sperre gemeinsam nur einmal erhöhen?",
+          "concept": "Beide lesen denselben alten Wert und überschreiben einander mit demselben Ergebnis.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-monitor",
+          "sample_solution": "Nach zweimaligem Lesen von 0 schreiben beide anschließend 1."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJY321N8ND8FP5VNYR",
+      "atom_uri": "urn:zam:atom:01M9K42EKJY321N8ND8FP5VNYR",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-deadlock",
+      "title": "Betriebsmittel, Coffman und Deadlock",
+      "domain": "informatik/systems",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-deadlock",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJ9972JBJ40D9XCE5A"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "deadlock",
+          "topic_title": "Betriebsmittel, Coffman und Deadlock"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Nebenläufige Prozesse",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Betriebssysteme, Prozesse und Nebenläufigkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKJQDW2S5CBVHV35P22",
+          "slug": "inf12-deadlock-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche vier Bedingungen nennt Coffman?",
+          "concept": "Exklusiver Zugriff, Halten und Warten, keine erzwungene Entziehung, zyklisches Warten.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-deadlock",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Exklusiver Zugriff, Halten und Warten, keine erzwungene Entziehung, zyklisches Warten.",
+              "Hohe Priorität, geringe CPU-Zeit, zwei Kerne und kein Zeitquantum."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKJ7V9Z6NTP3H9520XN",
+          "slug": "inf12-deadlock-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie liest du einen Betriebsmittelzyklus mit je einer Instanz?",
+          "concept": "Jeder Prozess wartet auf eine Ressource, die der nächste Prozess im Kreis hält.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-deadlock",
+          "sample_solution": "Keiner der Beteiligten kann im Modell seine angeforderte Ressource erhalten."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJK6WAYW6A7GZ8W9TP",
+      "atom_uri": "urn:zam:atom:01M9K42EKJK6WAYW6A7GZ8W9TP",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-puffer",
+      "title": "Puffer und Semaphore",
+      "domain": "informatik/systems",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-puffer",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJ9972JBJ40D9XCE5A"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "puffer",
+          "topic_title": "Puffer und Semaphore"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Nebenläufige Prozesse",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Betriebssysteme, Prozesse und Nebenläufigkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKJYGM21QT9XY9PK1V6",
+          "slug": "inf12-puffer-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Bedingungen bremsen Erzeuger und Verbraucher in einem begrenzten Puffer?",
+          "concept": "Voll stoppt den Erzeuger; leer stoppt den Verbraucher.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-puffer",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Voll stoppt den Erzeuger; leer stoppt den Verbraucher.",
+              "Leer stoppt den Erzeuger; voll stoppt den Verbraucher."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKJP4BS46MVRSH53DAR",
+          "slug": "inf12-puffer-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum trennt das Semaphormodell Zähler und Zugriffssperre?",
+          "concept": "Freie oder belegte Plätze regeln Zulassung; die Sperre schützt Änderungen am Puffer.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-puffer",
+          "sample_solution": "Ein zulässiger Zugriff kann noch auf die exklusive Änderung warten."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJ11H5D0AN76GRK8QW",
+      "atom_uri": "urn:zam:atom:01M9K42EKJ11H5D0AN76GRK8QW",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-schutzziele",
+      "title": "Schutzziele und Gefährdungen",
+      "domain": "informatik/projects",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-schutzziele",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "schutzziele",
+          "topic_title": "Schutzziele und Gefährdungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb5",
+          "topic_title": "Informationssicherheit",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb6",
+          "topic_title": "Informationssicherheit",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "spaet",
+          "topic_code": "lb5",
+          "topic_title": "Informationssicherheit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKJGP10R0CNH3D4N9W4",
+          "slug": "inf12-schutzziele-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche vier Schutzziele werden hier geprüft?",
+          "concept": "Vertraulichkeit, Integrität, Verfügbarkeit und Authentizität.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-schutzziele",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vertraulichkeit, Integrität, Verfügbarkeit und Authentizität.",
+              "Geschwindigkeit, Kapazität, Portabilität und Usability."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKJ8AMH77XSDRCFWSH4",
+          "slug": "inf12-schutzziele-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum prüft man ein Backup durch Wiederherstellung?",
+          "concept": "Nur ein tatsächlich wiederherstellbares Backup stützt die Verfügbarkeit.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-schutzziele",
+          "sample_solution": "Dateien können vorhanden und trotzdem beschädigt oder ohne passende Schlüssel unlesbar sein."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJYNXASY8A1S84ME9M",
+      "atom_uri": "urn:zam:atom:01M9K42EKJYNXASY8A1S84ME9M",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-mvc",
+      "title": "Bibliotheken, Oberfläche und MVC",
+      "domain": "informatik/projects",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-mvc",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "mvc",
+          "topic_title": "Bibliotheken, Oberfläche und MVC"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb6",
+          "topic_title": "Praktische Softwareentwicklung, Projekt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb7",
+          "topic_title": "Praktische Softwareentwicklung, Projekt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "spaet",
+          "topic_code": "lb6",
+          "topic_title": "Praktische Softwareentwicklung, Projekt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKJDJBNYVKXZFE76BF0",
+          "slug": "inf12-mvc-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Rollen haben Model, View und Controller?",
+          "concept": "Fachzustand und Regeln, Darstellung, Eingabesteuerung.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-mvc",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fachzustand und Regeln, Darstellung, Eingabesteuerung.",
+              "Drei getrennte Ablagen für denselben Datenbestand."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKJAM9M3CMEEY48D7K0",
+          "slug": "inf12-mvc-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wozu dient Observer bei mehreren Anzeigen?",
+          "concept": "Alle registrierten Anzeigen können bei Modelländerung aktualisiert werden.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-mvc",
+          "sample_solution": "Das Modell kann eine Änderung melden, ohne jede Anzeige einzeln zu kennen."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJ7HRGDRDWRBCPBCBR",
+      "atom_uri": "urn:zam:atom:01M9K42EKJ7HRGDRDWRBCPBCBR",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-qualitaet",
+      "title": "Softwarequalität, Tests und Refaktorierung",
+      "domain": "informatik/projects",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-qualitaet",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJYNXASY8A1S84ME9M"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "qualitaet",
+          "topic_title": "Softwarequalität, Tests und Refaktorierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb6",
+          "topic_title": "Praktische Softwareentwicklung, Projekt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb7",
+          "topic_title": "Praktische Softwareentwicklung, Projekt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "spaet",
+          "topic_code": "lb6",
+          "topic_title": "Praktische Softwareentwicklung, Projekt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKJTJ68Q5FQP2W1367B",
+          "slug": "inf12-qualitaet-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was soll Refaktorierung erhalten?",
+          "concept": "Das beobachtbare Verhalten.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-qualitaet",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das beobachtbare Verhalten.",
+              "Jede alte Quelltextzeile."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKJG6FY307TRZF1XF1E",
+          "slug": "inf12-qualitaet-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wann passt ein Integrationstest besser als ein Komponententest?",
+          "concept": "Wenn Schnittstellen und Zusammenwirken mehrerer Teile geprüft werden.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-qualitaet",
+          "sample_solution": "Zum Beispiel kann ein Klick das richtige Ereignis auslösen, aber die Anzeige trotzdem nicht aktualisieren."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJD2JF4NDNTMT7GCC7",
+      "atom_uri": "urn:zam:atom:01M9K42EKJD2JF4NDNTMT7GCC7",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-projekt",
+      "title": "Vorgehensmodelle und Versionsverwaltung",
+      "domain": "informatik/projects",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-projekt",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJ7HRGDRDWRBCPBCBR"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "projekt",
+          "topic_title": "Vorgehensmodelle und Versionsverwaltung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "gA",
+          "topic_code": "lb6",
+          "topic_title": "Praktische Softwareentwicklung, Projekt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb7",
+          "topic_title": "Praktische Softwareentwicklung, Projekt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "spaet",
+          "topic_code": "lb6",
+          "topic_title": "Praktische Softwareentwicklung, Projekt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKJXGAPWHXWZ0ZRQAGY",
+          "slug": "inf12-projekt-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist ein nutzbares Inkrement?",
+          "concept": "Ein bereits einsetzbarer Teil des Produkts.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-projekt",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein bereits einsetzbarer Teil des Produkts.",
+              "Ein Plan ohne ausführbare Funktion."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKJ7FDE2S938S3D92PG",
+          "slug": "inf12-projekt-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheiden sich Produktprüfung und Retrospektive?",
+          "concept": "Die Produktprüfung betrachtet Eigenschaften der Software; die Retrospektive die Zusammenarbeit.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-projekt",
+          "sample_solution": "Ein Test belegt zum Beispiel korrekte Suche, die Retrospektive bessert etwa die Abstimmung über Schnittstellen."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJVTMWRFCPAP1BFFS2",
+      "atom_uri": "urn:zam:atom:01M9K42EKJVTMWRFCPAP1BFFS2",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-huffman",
+      "title": "Huffman-Baum und Präfixcode",
+      "domain": "informatik/structures2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-huffman",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJ8A28FXS635CJCTK9"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "huffman",
+          "topic_title": "Huffman-Baum und Präfixcode"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Bäume",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKKTDXYMGYMX7KARTHR",
+          "slug": "inf12-huffman-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie werden Huffman-Teilbäume ausgewählt?",
+          "concept": "Jeweils die zwei leichtesten Teilbäume werden vereinigt.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-huffman",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Jeweils die zwei leichtesten Teilbäume werden vereinigt.",
+              "Jeweils die zwei schwersten werden vereinigt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKK3TSCACFEGT4ZJCNY",
+          "slug": "inf12-huffman-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Weshalb kennt der Decoder die Zeichenlänge ohne Trennzeichen?",
+          "concept": "Er gibt ein Zeichen aus, sobald er ein Blatt erreicht.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-huffman",
+          "sample_solution": "Kein Codewort reicht über dieses Blatt hinaus; danach beginnt der Decoder wieder an der Wurzel."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJZZ2KWCSVYKSG8ZDX",
+      "atom_uri": "urn:zam:atom:01M9K42EKJZZ2KWCSVYKSG8ZDX",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-von-neumann",
+      "title": "Von-Neumann-Architektur",
+      "domain": "informatik/hardware",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-von-neumann",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "von-neumann",
+          "topic_title": "Von-Neumann-Architektur"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Funktionsweise eines Rechners",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKKMNVN5GVJD23R40MM",
+          "slug": "inf12-von-neumann-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Aufgabe hat der Steuerbus bei einem Speicherzugriff?",
+          "concept": "Er überträgt Steuersignale wie Lesen und Schreiben.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-von-neumann",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er überträgt Steuersignale wie Lesen und Schreiben.",
+              "Er überträgt ausschließlich die Adresse der Zelle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKK71S3RESBADXYKD8V",
+          "slug": "inf12-von-neumann-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum sind Adresse und gelesener Wert verschiedenartige Informationen?",
+          "concept": "Die Adresse bezeichnet den Speicherort; der Wert ist dessen Inhalt.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-von-neumann",
+          "sample_solution": "Ein Zugriff auf Adresse 12 kann beispielsweise ein Befehlswort mit ganz anderer Bitfolge liefern."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJ376ZQPRWXXKTW48T",
+      "atom_uri": "urn:zam:atom:01M9K42EKJ376ZQPRWXXKTW48T",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-zweierkomplement",
+      "title": "Zweierkomplement und Überlauf",
+      "domain": "informatik/hardware",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-zweierkomplement",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJZZ2KWCSVYKSG8ZDX"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "zweierkomplement",
+          "topic_title": "Zweierkomplement und Überlauf"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Funktionsweise eines Rechners",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKK1GGNKSDPVYSQ85J5",
+          "slug": "inf12-zweierkomplement-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Werte deckt 4-Bit-Zweierkomplement ab?",
+          "concept": "−8 bis 7.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-zweierkomplement",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "−8 bis 7.",
+              "−7 bis 8."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKKCD7FWPC8XJ3HPE1P",
+          "slug": "inf12-zweierkomplement-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Woran erkennt man Vorzeichenüberlauf bei der Addition?",
+          "concept": "Gleiches Eingabevorzeichen und entgegengesetztes Ergebnisvorzeichen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-zweierkomplement",
+          "sample_solution": "Das herausfallende Carry-Bit ist ein separates Merkmal."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJB8SC49G6SVD8HQ6V",
+      "atom_uri": "urn:zam:atom:01M9K42EKJB8SC49G6SVD8HQ6V",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-gatter",
+      "title": "Logikgatter, DNF und Addierer",
+      "domain": "informatik/hardware",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-gatter",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJ376ZQPRWXXKTW48T"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "gatter",
+          "topic_title": "Logikgatter, DNF und Addierer"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Funktionsweise eines Rechners",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKK8S4RDHWKS5NNRM47",
+          "slug": "inf12-gatter-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was berechnet NAND?",
+          "concept": "Die Negation von AND.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-gatter",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Negation von AND.",
+              "Die Negation von OR."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKK8D36CPHNRTSFYC2R",
+          "slug": "inf12-gatter-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wann ist beim Volladdierer der Übertrag 1?",
+          "concept": "Wenn mindestens zwei der drei Eingänge 1 sind.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-gatter",
+          "sample_solution": "Bei zwei Einsen ist das Ergebnis binär 10 und bei drei Einsen binär 11."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJCHRGJ02WS5261Y1D",
+      "atom_uri": "urn:zam:atom:01M9K42EKJCHRGJ02WS5261Y1D",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-register",
+      "title": "Registermaschine und Assembly",
+      "domain": "informatik/hardware",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-register",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJZZ2KWCSVYKSG8ZDX"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "register",
+          "topic_title": "Registermaschine und Assembly"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Funktionsweise eines Rechners",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKKS932G5C0DE9YVWJE",
+          "slug": "inf12-register-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wozu dient der Befehlszähler?",
+          "concept": "Er bezeichnet den nächsten zu holenden Befehl.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-register",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er bezeichnet den nächsten zu holenden Befehl.",
+              "Er enthält den aktuellen Rechenwert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKK18SZZ5M6Q5MSNZPK",
+          "slug": "inf12-register-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was unterscheidet direkte und indirekte Adressierung?",
+          "concept": "Indirekt liefert die angegebene Speicherzelle erst die Zieladresse.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-register",
+          "sample_solution": "Direkt wird der Wert aus der bereits angegebenen Adresse gelesen."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJVKMK4BT8DNGD4VFJ",
+      "atom_uri": "urn:zam:atom:01M9K42EKJVKMK4BT8DNGD4VFJ",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-betriebssystem",
+      "title": "Betriebssystem, Systemaufrufe und Rechte",
+      "domain": "informatik/systems",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-betriebssystem",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "betriebssystem",
+          "topic_title": "Betriebssystem, Systemaufrufe und Rechte"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Betriebssysteme, Prozesse und Nebenläufigkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKK0M1XS9SBK2TMAWK6",
+          "slug": "inf12-betriebssystem-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was prüft die Zugriffskontrolle?",
+          "concept": "Ob eine Identität eine konkrete Aktion ausführen darf.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-betriebssystem",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ob eine Identität eine konkrete Aktion ausführen darf.",
+              "Wie schnell die CPU arbeitet."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKK5D5KA5AP0KDXDXV0",
+          "slug": "inf12-betriebssystem-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum schützt Benutzermodus allein die Datei eines anderen Kontos nur zusammen mit einer Rechteprüfung?",
+          "concept": "Eine Anwendung darf den Kernel um Zugriff bitten; er muss die Anfrage prüfen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-betriebssystem",
+          "sample_solution": "Die Betriebsmodi sperren direkte Zugriffe, die Autorisierung entscheidet am Systemaufruf."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJ7K2M4C8YWV7GYKNX",
+      "atom_uri": "urn:zam:atom:01M9K42EKJ7K2M4C8YWV7GYKNX",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-scheduling",
+      "title": "Prozesszustände und Scheduling",
+      "domain": "informatik/systems",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-scheduling",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJVKMK4BT8DNGD4VFJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "scheduling",
+          "topic_title": "Prozesszustände und Scheduling"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Betriebssysteme, Prozesse und Nebenläufigkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKKVRWRD07WC9N1BV86",
+          "slug": "inf12-scheduling-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Zustand ist bei Warten auf Eingabe plausibel?",
+          "concept": "Blockiert.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-scheduling",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Blockiert.",
+              "Aktiv."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKKHN3KST7K75MZKERA",
+          "slug": "inf12-scheduling-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheidet sich Round-Robin von FCFS bei langen, laufenden Prozessen?",
+          "concept": "Round-Robin kann nach dem Quantum unterbrechen; FCFS lässt den laufenden Prozess im Modell weiterlaufen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-scheduling",
+          "sample_solution": "Das kann neuen kurzen Prozessen früher Zugang zur CPU geben."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJSHRN00DYJDDWE8FT",
+      "atom_uri": "urn:zam:atom:01M9K42EKJSHRN00DYJDDWE8FT",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-klassen",
+      "title": "Klassen, Objekte und Methoden",
+      "domain": "informatik/structures",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-klassen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "klassen",
+          "topic_title": "Klassen, Objekte und Methoden"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "spaet",
+          "topic_code": "lb1",
+          "topic_title": "Objektorientierte Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKK13K3FA4D09BSBN4H",
+          "slug": "inf12-klassen-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was unterscheidet Attribut und lokale Variable?",
+          "concept": "Ein Attribut gehört zum Objekt; eine lokale Variable gilt nur in ihrem Block.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-klassen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Attribut gehört zum Objekt; eine lokale Variable gilt nur in ihrem Block.",
+              "Beide gelten immer für das ganze Programm."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKK8FZEMT62HXSQPJYV",
+          "slug": "inf12-klassen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann ein öffentliches Schreibfeld eine Klassenregel verletzen?",
+          "concept": "Es umgeht die Prüfung der vorgesehenen Methode.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-klassen",
+          "sample_solution": "Beispielsweise könnte fremder Code ein bereits ausgeliehenes Rad erneut als frei markieren."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJNS0GY4QDJFAA4XGC",
+      "atom_uri": "urn:zam:atom:01M9K42EKJNS0GY4QDJFAA4XGC",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-referenzen",
+      "title": "Referenzen und Beziehungen",
+      "domain": "informatik/structures",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-referenzen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJSHRN00DYJDDWE8FT"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "referenzen",
+          "topic_title": "Referenzen und Beziehungen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "spaet",
+          "topic_code": "lb1",
+          "topic_title": "Objektorientierte Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKKFTHA6W4TNGCNRR45",
+          "slug": "inf12-referenzen-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum kann ein Array der Länge 3 zwei Räder enthalten?",
+          "concept": "Ein Platz kann null sein.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-referenzen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Platz kann null sein.",
+              "Die Länge verkürzt sich automatisch."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKKXDGP5FF2HQ7AF8RT",
+          "slug": "inf12-referenzen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie liest du die Multiplizität 0..1?",
+          "concept": "Ein zugehöriges Objekt ist optional und höchstens eines ist zulässig.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-referenzen",
+          "sample_solution": "Ob die Beziehung belegt ist, lässt sich an der Referenz erkennen."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJF7T0XKTWFVQ5QDD8",
+      "atom_uri": "urn:zam:atom:01M9K42EKJF7T0XKTWFVQ5QDD8",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-vererbung",
+      "title": "Vererbung und Polymorphismus",
+      "domain": "informatik/structures",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-vererbung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJSHRN00DYJDDWE8FT"
+        },
+        {
+          "atom_id": "01M9K42EKJNS0GY4QDJFAA4XGC"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "vererbung",
+          "topic_title": "Vererbung und Polymorphismus"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "spaet",
+          "topic_code": "lb1",
+          "topic_title": "Objektorientierte Modellierung und Programmierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKKAVHQRE4WAG15HZ7Q",
+          "slug": "inf12-vererbung-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was heißt Polymorphismus bei überschriebenen Methoden?",
+          "concept": "Der tatsächliche Objekttyp bestimmt die ausgeführte Instanzmethode.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-vererbung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der tatsächliche Objekttyp bestimmt die ausgeführte Instanzmethode.",
+              "Der Variablenname bestimmt die Methode."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKKBPQFVRMFMNYYGWJJ",
+          "slug": "inf12-vererbung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ist eine Referenz oft die bessere Wahl als Vererbung für „hat ein“?",
+          "concept": "Die Objekte erfüllen unterschiedliche Rollen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-vererbung",
+          "sample_solution": "Ein Verein hat Mitglieder; er ist selbst kein Mitglied."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJ7ZG3SFVPH4WNWKXM",
+      "atom_uri": "urn:zam:atom:01M9K42EKJ7ZG3SFVPH4WNWKXM",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-matrix",
+      "title": "Graph und Adjazenzmatrix",
+      "domain": "informatik/graphs",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-matrix",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "matrix",
+          "topic_title": "Graph und Adjazenzmatrix"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "spaet",
+          "topic_code": "lb4",
+          "topic_title": "Graphen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKKNX2DK2W3Q1QRRJJE",
+          "slug": "inf12-matrix-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Matrixposition beschreibt eine gerichtete Kante?",
+          "concept": "Zeile der Quelle, Spalte des Ziels.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-matrix",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zeile der Quelle, Spalte des Ziels.",
+              "Spalte der Quelle, Zeile des Ziels."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKKH2H68JZMTK73DGX1",
+          "slug": "inf12-matrix-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheidest du schwachen und starken Zusammenhang?",
+          "concept": "Starker Zusammenhang verlangt gerichtete Wege in beide Richtungen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-matrix",
+          "sample_solution": "Beim schwachen Zusammenhang genügt Zusammenhang, wenn du alle Richtungen ignorierst."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJ78XTZX15QSZZX2KH",
+      "atom_uri": "urn:zam:atom:01M9K42EKJ78XTZX15QSZZX2KH",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-dijkstra",
+      "title": "Kürzeste Wege mit Dijkstra",
+      "domain": "informatik/graphs",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-dijkstra",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJ7ZG3SFVPH4WNWKXM"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "dijkstra",
+          "topic_title": "Kürzeste Wege mit Dijkstra"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "spaet",
+          "topic_code": "lb4",
+          "topic_title": "Graphen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKK4S61ASZ2HABF7FYK",
+          "slug": "inf12-dijkstra-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Nach welchem Kriterium wählt Dijkstra den nächsten Knoten?",
+          "concept": "Kleinste vorläufige Distanz unter den offenen Knoten.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-dijkstra",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kleinste vorläufige Distanz unter den offenen Knoten.",
+              "Kleinste einzelne Kante des Graphen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKKM0E11QA5GCQ25GB0",
+          "slug": "inf12-dijkstra-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum benötigt die Festlegung nichtnegative Kanten?",
+          "concept": "Ein späterer Umweg darf eine festgeschriebene Distanz nicht verkürzen können.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-dijkstra",
+          "sample_solution": "Bei negativen Kanten kann ein zunächst teurerer Weg nachträglich günstiger werden."
+        }
+      ]
+    },
+    {
+      "id": "01M9K42EKJTDMB215536YYVFWN",
+      "atom_uri": "urn:zam:atom:01M9K42EKJTDMB215536YYVFWN",
+      "namespace": "zam-academy-informatik-gymnasium-12",
+      "slug": "inf12-datenschutz",
+      "title": "Datenschutz und Interessenabwägung",
+      "domain": "informatik/projects",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-datenschutz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9K42EKJ11H5D0AN76GRK8QW"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-12",
+          "topic_code": "datenschutz",
+          "topic_title": "Datenschutz und Interessenabwägung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "informatik",
+          "track": "spaet",
+          "topic_code": "lb5",
+          "topic_title": "Informationssicherheit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9K42EKKEPKZFPZSRYDC3279",
+          "slug": "inf12-datenschutz-abruf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Prinzip beschränkt die Menge personenbezogener Daten?",
+          "concept": "Datenminimierung.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-datenschutz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Datenminimierung.",
+              "Unbegrenzte Aufbewahrung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9K42EKK8X1B44VCK00158QP",
+          "slug": "inf12-datenschutz-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ersetzt Zugriffsschutz keine Rechtsgrundlage?",
+          "concept": "Beides betrifft verschiedene Voraussetzungen der Verarbeitung.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-12/#lesson=inf12-datenschutz",
+          "sample_solution": "Zugriffsschutz begrenzt Einsicht, während die Rechtsgrundlage beantwortet, ob diese Verarbeitung überhaupt zulässig ist."
+        }
+      ]
+    }
+  ]
+}

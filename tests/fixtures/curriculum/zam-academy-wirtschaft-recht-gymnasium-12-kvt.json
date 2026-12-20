@@ -1,0 +1,2278 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:wirtschaft-recht-gymnasium-12",
+  "version": "2026.12.0",
+  "title": "Wirtschaft und Recht 12 Gymnasium (ZAM Academy)",
+  "description": "Betriebswirtschaft, Volkswirtschaft und Zivilrecht für die 12. Klasse des bayerischen Gymnasiums (gA und eA).",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-10T00:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/",
+      "checked": "2026-12-10",
+      "label": "ZAM Academy · Wirtschaft und Recht 12 Gymnasium"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/wirtschaft-und-recht/grundlegend",
+      "checked": "2026-12-10",
+      "label": "LehrplanPLUS · Wirtschaft und Recht 12 (gA)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/wirtschaft-und-recht/erhoeht",
+      "checked": "2026-12-10",
+      "label": "LehrplanPLUS · Wirtschaft und Recht 12 (eA)"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9GZ2JEQKBA18XKG3J78HX4R",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQKBA18XKG3J78HX4R",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-unternehmensziele",
+      "title": "Unternehmensziele und Stakeholder",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=unternehmensziele",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb1",
+          "topic_title": "BWL"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "BWL",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.1",
+          "topic_title": "Unternehmensaufbau und -ziele",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQJQV50DKMFQF9YW6S",
+          "slug": "wrg12-unternehmensziele-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=unternehmensziele",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann liegt Zielharmonie vor?",
+          "concept": "Wenn eine Maßnahme zwei Ziele zugleich fördert.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn eine Maßnahme zwei Ziele zugleich fördert.",
+              "Wenn Ziele von zwei Gruppen stammen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQX08JQK78RJC15W1Z",
+          "slug": "wrg12-unternehmensziele-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=unternehmensziele",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Möbelwerkstatt erwägt reparierbare Produkte. Beurteile die Entscheidung aus drei Perspektiven über zwei Zeiträume.",
+          "concept": "Höhere Anfangskosten können sich mit langfristigem Kundennutzen, Ressourcenschutz und Serviceerlösen vertragen.",
+          "sample_solution": "Die Fertigung ist zunächst teurer. Kunden sparen später Ersatzkäufe, die Umwelt profitiert bei längerer Nutzung. Die Werkstatt kann längerfristig Serviceerlöse erzielen, wenn Nachfrage und Teileversorgung ausreichen."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQHETJMZVNT16MMMR1",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQHETJMZVNT16MMMR1",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-organisation",
+      "title": "Organisation und Wertschöpfung",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=organisation",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQKBA18XKG3J78HX4R"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb1.1",
+          "topic_title": "Unternehmensaufbau und -ziele"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.1",
+          "topic_title": "Unternehmensaufbau und -ziele",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQRMMAV66EX4HFHZ6V",
+          "slug": "wrg12-organisation-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=organisation",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was zeigt ein Prozessplan?",
+          "concept": "Die Reihenfolge und Übergabe von Arbeitsschritten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Reihenfolge und Übergabe von Arbeitsschritten.",
+              "Nur die Weisungsbeziehungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQ258BZ8ECZC1H4WDQ",
+          "slug": "wrg12-organisation-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=organisation",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Betrieb möchte Reklamationen schneller lösen. Unterscheide Änderungen an Aufbau und Ablauf.",
+          "concept": "Aufbau: Zuständige Stelle benennen. Ablauf: Reklamation erfassen, prüfen und abschließen.",
+          "sample_solution": "Eine Servicestelle bekommt Entscheidungskompetenz für Standardfälle. Im Ablauf werden Fotos und Kaufbeleg einmal erfasst, die Technik prüft Sonderfälle und meldet das Ergebnis zurück. Eine Bearbeitungsfrist macht die Verbesserung messbar."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQAC48X9E9WG57D50X",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQAC48X9E9WG57D50X",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-beschaffung",
+      "title": "Beschaffung und Lieferketten",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=beschaffung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb1",
+          "topic_title": "BWL"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "BWL",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Markt und Produktion",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQ11T52PGG0418VVDA",
+          "slug": "wrg12-beschaffung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=beschaffung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Nachteil wächst typischerweise bei größerem Vorrat?",
+          "concept": "Kapitalbindung und Lagerbedarf.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kapitalbindung und Lagerbedarf.",
+              "Die Abhängigkeit von pünktlicher Anlieferung am selben Tag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQF4PQQ5QMK5N00476",
+          "slug": "wrg12-beschaffung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=beschaffung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Schuhmarke will Bestände senken und Überstunden beim Zulieferer vermeiden. Entscheide, wie sie bestellt.",
+          "concept": "Planbare Abrufe und ein kleiner Puffer können Lagerkosten und ungeplante Eilaufträge zugleich senken.",
+          "sample_solution": "Verlässliche rollierende Bedarfsdaten und realistische Fristen reduzieren Eilaufträge. Ein kleiner Puffer für stark nachgefragte Größen schützt vor Lieferausfällen. Stichproben und Beschwerdekanäle helfen, Arbeitszeitstandards zu prüfen."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQWT3YS5J7NWYWTWM4",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQWT3YS5J7NWYWTWM4",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-produktion",
+      "title": "Lean Production und flexible Fertigung",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=produktion",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQHETJMZVNT16MMMR1"
+        },
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQAC48X9E9WG57D50X"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb1.2",
+          "topic_title": "Markt und Produktion"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Markt und Produktion",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQAQSQ2JJKD5P08NHA",
+          "slug": "wrg12-produktion-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=produktion",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was entspricht Lean Production?",
+          "concept": "Unnötige Wartezeiten und Nacharbeit an ihrer Ursache verringern.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unnötige Wartezeiten und Nacharbeit an ihrer Ursache verringern.",
+              "Jeden Puffer entfernen, auch wenn regelmäßig Teile fehlen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQDNWQJW7CQ3G6PKDQ",
+          "slug": "wrg12-produktion-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=produktion",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Plane eine Betriebserkundung: Wie würdest du prüfen, ob eine digitale Fertigung Durchlaufzeit und Variantenflexibilität verbessert?",
+          "concept": "Warte- und Rüstzeiten, Fehlerquote und Variantenwechsel vor und nach Einführung vergleichen.",
+          "sample_solution": "Erfasse pro Ablauf Warte-, Rüst- und Bearbeitungszeiten bei vergleichbaren Aufträgen. Vergleiche Fehlerquote und Umrüstwege vor und nach Einführung und frage nach Schulungs- und Wartungskosten."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQYJRRFC8TNZ5HPM9T",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQYJRRFC8TNZ5HPM9T",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-break-even",
+      "title": "Break-even und maximaler Gewinn",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=break-even",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb1",
+          "topic_title": "BWL"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "BWL",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Markt und Produktion",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQATDK0GABKNPSYSGA",
+          "slug": "wrg12-break-even-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=break-even",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was passiert bei gleichem Preis, wenn die variablen Stückkosten steigen?",
+          "concept": "Die Gewinnschwelle steigt, solange der Stückbeitrag positiv bleibt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Gewinnschwelle steigt, solange der Stückbeitrag positiv bleibt.",
+              "Die Gewinnschwelle sinkt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQR77MRKM632TX7167",
+          "slug": "wrg12-break-even-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=break-even",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Betrieb kann höchstens 450 Stück verkaufen. Steigen bei 6 000 € Fixkosten und 35 € Preis die Stückkosten von 15 € auf 23 €, beurteile die Lage.",
+          "concept": "Der Stückbeitrag sinkt auf 12 €. Die Gewinnschwelle steigt auf 500 Stück und liegt über dem erreichbaren Absatz.",
+          "sample_solution": "Der neue Beitrag pro Stück ist 12 €, die neue Schwelle liegt bei 500 Stück. Bei der Absatzgrenze bleiben 600 € ungedeckt. Ein höherer Preis muss auch am Markt durchsetzbar sein."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQKK5AZ9NHE8JD2G56",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQKK5AZ9NHE8JD2G56",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-absatz-marktpotenzial",
+      "title": "Absatz und Kundengruppen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=absatz-marktpotenzial",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQKBA18XKG3J78HX4R"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb1",
+          "topic_title": "BWL"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "BWL",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Markt und Produktion",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQ3JMRT1QF1TGBV7M3",
+          "slug": "wrg12-absatz-marktpotenzial-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=absatz-marktpotenzial",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wodurch teilst du den eigenen Absatz für den Marktanteil?",
+          "concept": "Durch den tatsächlichen Absatz aller Anbieter im selben Markt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch den tatsächlichen Absatz aller Anbieter im selben Markt.",
+              "Durch die Gesamtzahl der Haushalte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQ590W98EWTJ3D2C6B",
+          "slug": "wrg12-absatz-marktpotenzial-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=absatz-marktpotenzial",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Betrieb verkauft nur online und will eine ältere Kundengruppe erreichen. Begründe zwei Änderungen und eine Erfolgsmessung.",
+          "concept": "Telefonische Buchung und klare Preisangaben erleichtern Zugang. Abschlussquote und Beschwerden zeigen die Wirkung.",
+          "sample_solution": "Eine telefonische Buchung senkt digitale Hürden, schriftliche Preisangaben klären Folgekosten. Vergleiche Abschlussquote und Beschwerden der Zielgruppe vor und nach dem Test."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQT4K08FPY8QH394E3",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQT4K08FPY8QH394E3",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-abc-portfolio",
+      "title": "ABC-Analyse und Marktportfolio",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=abc-portfolio",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQKK5AZ9NHE8JD2G56"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb1.2",
+          "topic_title": "Markt und Produktion"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Markt und Produktion",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQJ5D84X6H751K6F74",
+          "slug": "wrg12-abc-portfolio-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=abc-portfolio",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum können kleine Stückzahlen zur A-Gruppe gehören?",
+          "concept": "Ein hoher Stückpreis kann zu hohem Jahresverbrauchswert führen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein hoher Stückpreis kann zu hohem Jahresverbrauchswert führen.",
+              "Die ersten Artikel im Alphabet sind A-Artikel."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQDSTFATQENDPJFSXF",
+          "slug": "wrg12-abc-portfolio-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=abc-portfolio",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Produkt erreicht 10 % Marktanteil gegenüber 25 % des Marktführers in einem stark wachsenden Markt. Beurteile die Investition.",
+          "concept": "Relativer Anteil 0,4 bei hohem Wachstum: Question Mark. Prüfe Mittelbedarf und Chance auf eine rentable Position.",
+          "sample_solution": "Der relative Anteil ist 0,4. Als Question Mark braucht das Produkt einen Weg zu ausreichendem Anteil oder eine tragfähige Nische. Prüfe Investitionsbedarf, Differenzierung und Synergien vor der Entscheidung."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQNAVRG89D21QJKG5S",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQNAVRG89D21QJKG5S",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-jahresabschluss",
+      "title": "Bilanz, GuV und Liquidität",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=jahresabschluss",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQHETJMZVNT16MMMR1"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb1.3",
+          "topic_title": "Jahresabschluss und Bilanzanalyse"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.3",
+          "topic_title": "Jahresabschluss und Bilanzanalyse",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQXCCET87DMT4MK005",
+          "slug": "wrg12-jahresabschluss-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=jahresabschluss",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Größe kann trotz Jahresgewinn kurzfristig fehlen?",
+          "concept": "Frei verfügbare Zahlungsmittel.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Frei verfügbare Zahlungsmittel.",
+              "Der Jahresüberschuss selbst."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQ0DYDECZ0SRKTY0GC",
+          "slug": "wrg12-jahresabschluss-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=jahresabschluss",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Betrieb hat 50 000 € Zahlungsmittel, 150 000 € kurzfristige Forderungen, 400 000 € Umlaufvermögen und 250 000 € kurzfristige Schulden. Wie hoch sind die drei Liquiditätsgrade und was bleibt offen?",
+          "concept": "20 %, 80 % und 160 %. Hohe Bestände bringen nur dann Liquidität, wenn sie rechtzeitig verkauft werden.",
+          "sample_solution": "Die Grade I, II und III ergeben 20 %, 80 % und 160 %. Das Umlaufvermögen enthält Bestände, die kurzfristig nur mit Zeitbedarf oder Preisnachlass veräußert werden können."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQ7HNMQX2T3DJE6PBR",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQ7HNMQX2T3DJE6PBR",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-rentabilitaet",
+      "title": "Rentabilität und Unternehmensvergleich",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=rentabilitaet",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQYJRRFC8TNZ5HPM9T"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb1",
+          "topic_title": "BWL"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "BWL",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.3",
+          "topic_title": "Jahresabschluss und Bilanzanalyse",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQ5HA1V0QZN5B3MBHF",
+          "slug": "wrg12-rentabilitaet-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=rentabilitaet",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeuten 5 % Umsatzrentabilität?",
+          "concept": "Auf 100 € Umsatz entfallen 5 € Gewinn.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf 100 € Umsatz entfallen 5 € Gewinn.",
+              "Auf 100 € Eigenkapital entfallen 5 € Gewinn."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQ65K98K6FJZ5EVHPT",
+          "slug": "wrg12-rentabilitaet-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=rentabilitaet",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "A erzielt 8 % Umsatzrentabilität nach einem Anlagenverkauf, B 6 % ohne Sondereffekt. Bewerte die Aussage, A sei ertragsstärker.",
+          "concept": "Der höhere Wert kann durch einen Einmalgewinn entstehen. Bereinige Sondereffekte und vergleiche gleiche Kennzahlen.",
+          "sample_solution": "Der Vergleich zeigt höhere ausgewiesene Rentabilität für A. Für die operative Ertragskraft bereinige den Anlagenverkauf, prüfe vergleichbare Definitionen und betrachte mehrere Jahre derselben Branche."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQBZB8QQH4KH5JR6J7",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQBZB8QQH4KH5JR6J7",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-investition",
+      "title": "Investitionen statisch vergleichen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=investition",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQYJRRFC8TNZ5HPM9T"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb1",
+          "topic_title": "BWL"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "BWL",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.4",
+          "topic_title": "Investition und Finanzierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQ1ECE1PADF2RBCZHC",
+          "slug": "wrg12-investition-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=investition",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Wert gehört für die statische Amortisation in den Nenner?",
+          "concept": "Durchschnittlicher jährlicher Netto-Rückfluss.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durchschnittlicher jährlicher Netto-Rückfluss.",
+              "Der Preis pro hergestelltem Stück."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQ67CMABWJNNJVB0DF",
+          "slug": "wrg12-investition-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=investition",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "A amortisiert sich kurz, B hat höhere Jahresgewinne, aber unsichere Auslastung. Formuliere ein bedingtes Urteil.",
+          "concept": "Eine kurze Amortisation spricht für A bei knapper Liquidität. Der höhere Gewinn von B zählt bei gesichertem Absatz.",
+          "sample_solution": "Bei knapper Liquidität und unsicherer Nachfrage spricht eine kurze Kapitalbindung für A. Wenn die Auslastung von B abgesichert ist, kann der höhere Gewinn überwiegen. Prüfe die Differenz im ungünstigen Absatzfall."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQ3FDQQMZF7166RR84",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQ3FDQQMZF7166RR84",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-kapitalwert",
+      "title": "Kapitalwert und Investitionsrisiko",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=kapitalwert",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQBZB8QQH4KH5JR6J7"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb1.4",
+          "topic_title": "Investition und Finanzierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.4",
+          "topic_title": "Investition und Finanzierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQVTAKQCZWDVE510VM",
+          "slug": "wrg12-kapitalwert-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=kapitalwert",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet Kapitalwert 0 € im Modell?",
+          "concept": "Die Investition erreicht genau die verlangte Verzinsung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Investition erreicht genau die verlangte Verzinsung.",
+              "Es fließt überhaupt kein Geld zurück."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQ334T3N7JRKKQH28F",
+          "slug": "wrg12-kapitalwert-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=kapitalwert",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Anlage kostet 18 000 €. Sie liefert je 11 000 € am Ende zweier Jahre. Berechne den Kapitalwert bei 10 % und prüfe eine spätere Zahlung.",
+          "concept": "Der Kapitalwert beträgt rund 1 091 €. Wenn die erste Zahlung später kommt, sinkt er auf rund 182 €.",
+          "sample_solution": "10 000 € + 9 090,91 € − 18 000 € = 1 090,91 €. Wandert der erste Rückfluss ins zweite Jahr, fällt der Kapitalwert auf rund 181,82 €. Die Investition ist empfindlich gegenüber Verzögerung."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQ1VZGSQ9560E71C9X",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQ1VZGSQ9560E71C9X",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-finanzierung",
+      "title": "Eigen- und Fremdfinanzierung",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=finanzierung",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQBZB8QQH4KH5JR6J7"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb1",
+          "topic_title": "BWL"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "BWL",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.4",
+          "topic_title": "Investition und Finanzierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQF5YBJEHCMWVD21SA",
+          "slug": "wrg12-finanzierung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=finanzierung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was belastet die Liquidität eines laufenden Tilgungskredits?",
+          "concept": "Die Zinsen und die fällige Tilgung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Zinsen und die fällige Tilgung.",
+              "Nur der Zins, weil Tilgung kein Aufwand ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQD6SR0WG6H9GQPQ2Y",
+          "slug": "wrg12-finanzierung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=finanzierung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Betrieb mit hohen saisonalen Schwankungen will seine Kontrolle behalten. Schlage eine Finanzierung und eine Absicherung vor.",
+          "concept": "Einbehaltene Gewinne und ein kleiner saisonal passender Kredit schützen Kontrolle und Zahlungsfähigkeit.",
+          "sample_solution": "Ein kleinerer Kredit kombiniert mit einbehaltenen Gewinnen erhält die Eigentümerstruktur. Verhandle einen saisonal passenden Zahlungsplan und prüfe, ob die niedrigsten erwarteten Einnahmen die Raten und laufenden Zahlungen decken."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQF5Y45H2BCYRH330W",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQF5Y45H2BCYRH330W",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-leverage",
+      "title": "Leverage-Effekt und Verschuldungsrisiko",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=leverage",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQ1VZGSQ9560E71C9X"
+        },
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQ7HNMQX2T3DJE6PBR"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb1.4",
+          "topic_title": "Investition und Finanzierung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.4",
+          "topic_title": "Investition und Finanzierung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQQ4DV0ME63C5A3S5V",
+          "slug": "wrg12-leverage-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=leverage",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann ist der Hebel bei mehr Kredit im Schulmodell negativ?",
+          "concept": "Wenn die Gesamtkapitalrendite unter dem Kreditzins liegt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn die Gesamtkapitalrendite unter dem Kreditzins liegt.",
+              "Wenn ein Unternehmen Eigenkapital einsetzt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQZEGJ76XEB82KD27P",
+          "slug": "wrg12-leverage-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=leverage",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Die Gesamtkapitalrendite beträgt in einer Rezession 3 %, der Kreditzins 5 % und der Verschuldungsgrad 1. Berechne die Eigenkapitalrendite und nenne eine Absicherung.",
+          "concept": "Die Eigenkapitalrendite fällt auf 1 %. Eine Kreditreduktion oder Liquiditätsreserve mindert das Risiko.",
+          "sample_solution": "Die Eigenkapitalrendite beträgt 3 % + (3 % − 5 %) · 1 = 1 %. Weniger Kredit oder eine Reserve begrenzen Liquiditätsrisiken. Prüfe zusätzlich, wann in der Rezession Zahlungen fällig werden."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQQY9VDAC04YJPQX50",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQQY9VDAC04YJPQX50",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-strategie",
+      "title": "SWOT, Strategie und Management",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=strategie",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQKBA18XKG3J78HX4R"
+        },
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQKK5AZ9NHE8JD2G56"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb1.5",
+          "topic_title": "Unternehmensführung und Management"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb1.5",
+          "topic_title": "Unternehmensführung und Management",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQ5MDS0PADMF5TX7BT",
+          "slug": "wrg12-strategie-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=strategie",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist in der SWOT eine externe Chance?",
+          "concept": "Die Nachfrage nach Reparaturdiensten nimmt zu.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Nachfrage nach Reparaturdiensten nimmt zu.",
+              "Der Betrieb hat ein eigenes Servicenetz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQ877A3YBXK7RKEXG8",
+          "slug": "wrg12-strategie-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=strategie",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine regionale Lebensmittelmarke hat treue Kundschaft, aber einen teuren Versand. Wähle eine Strategie samt Kontrollgröße.",
+          "concept": "Regionale Abholung nutzt Kundenbindung und spart Versand. Prüfe Wiederkauf und Deckungsbeitrag je Standort.",
+          "sample_solution": "Ein Fokus auf regionale Abholung nutzt Bekanntheit und vermeidet hohe Versandkosten. Die Leitung könnte Wiederkaufsrate und Deckungsbeitrag pro Abholpunkt überwachen und schwache Standorte anpassen."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQ5ZK97JE4HVFFFBDK",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQ5ZK97JE4HVFFFBDK",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-magisches-viereck",
+      "title": "Magisches Viereck und Zielbeziehungen",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=magisches-viereck",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb2.1",
+          "topic_title": "Gesamtwirtschaftliche Lage und volkswirtschaftliche Ziele"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.1",
+          "topic_title": "Gesamtwirtschaftliche Lage und volkswirtschaftliche Ziele",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQHDAKCG2MSBX81YX4",
+          "slug": "wrg12-magisches-viereck-ziele",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=magisches-viereck",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche vier gesamtwirtschaftlichen Ziele nennt § 1 StabG im magischen Viereck?",
+          "concept": "Stetiges und angemessenes Wirtschaftswachstum, hoher Beschäftigungsstand, Preisniveaustabilität und außenwirtschaftliches Gleichgewicht.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stetiges und angemessenes Wirtschaftswachstum, hoher Beschäftigungsstand, Preisniveaustabilität und außenwirtschaftliches Gleichgewicht.",
+              "Wirtschaftswachstum, hoher Beschäftigungsstand, Einkommensgleichheit und Staatsverschuldung von null."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GDH0000000000000000J01"
+          ]
+        },
+        {
+          "id": "01M9GZ2JEQYDTKTQFY2SFEFMCG",
+          "slug": "wrg12-magisches-viereck-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=magisches-viereck",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Größe stützt ein Urteil über die Entwicklung der produzierten Gütermenge am besten?",
+          "concept": "Die Veränderung des realen BIP.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Veränderung des realen BIP.",
+              "Die Veränderung des nominalen BIP ohne Preisbereinigung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQE5X624W207MVYYS5",
+          "slug": "wrg12-magisches-viereck-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=magisches-viereck",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Regierung will die Nachfrage in einem Abschwung stützen. Erkläre eine mögliche Zielharmonie und einen Zielkonflikt.",
+          "concept": "Freie Kapazitäten ermöglichen mehr Wachstum und Beschäftigung. Engpässe können Preisstabilität gefährden.",
+          "sample_solution": "Freie Kapazitäten lassen mehr Aufträge in mehr Produktion und Beschäftigung übergehen. Falls der Impuls auf knappe Energie oder Fachkräfte trifft, kann er Preisstabilität belasten. Umfang und Kapazitäten entscheiden mit."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQWPM7SHNKPQ8RXH9T",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQWPM7SHNKPQ8RXH9T",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-konjunktur",
+      "title": "Konjunkturzyklus und Indikatoren",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=konjunktur",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQ5ZK97JE4HVFFFBDK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb2.1",
+          "topic_title": "Gesamtwirtschaftliche Lage und volkswirtschaftliche Ziele"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.1",
+          "topic_title": "Gesamtwirtschaftliche Lage und volkswirtschaftliche Ziele",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQ53KJW8M07SJ64PVK",
+          "slug": "wrg12-konjunktur-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=konjunktur",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Indikator gibt häufig einen frühen Hinweis auf eine Wende?",
+          "concept": "Die Auftragseingänge.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Auftragseingänge.",
+              "Die endgültige Jahresarbeitslosenquote."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQ8ZFHS4ZQ17MG6BYX",
+          "slug": "wrg12-konjunktur-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=konjunktur",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Die Produktion erholt sich, die Arbeitslosenquote steigt noch. Erkläre das Muster und entscheide, welche Daten du zusätzlich brauchst.",
+          "concept": "Arbeitslosigkeit kann der Erholung nachlaufen. Arbeitsstunden, Aufträge und Produktion helfen beim Abgleich.",
+          "sample_solution": "Die Quote kann der Erholung nachlaufen, weil Unternehmen Neueinstellungen verschieben. Auftragseingänge, Arbeitsstunden und bestätigte Produktionsdaten helfen zu prüfen, ob der Aufschwung breit getragen ist."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQS1FFFMETG36CAS4H",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQS1FFFMETG36CAS4H",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-bip-verwendung",
+      "title": "BIP in der Verwendungsrechnung",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=bip-verwendung",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQ5ZK97JE4HVFFFBDK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb2.2",
+          "topic_title": "Wachstum und Beschäftigung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.2",
+          "topic_title": "Wachstum und Beschäftigung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQJ3D6R16J6DQBHHX5",
+          "slug": "wrg12-bip-verwendung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=bip-verwendung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum werden Importe abgezogen?",
+          "concept": "Weil sie in Ausgaben stecken können, aber keine inländische Produktion sind.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil sie in Ausgaben stecken können, aber keine inländische Produktion sind.",
+              "Weil Exporte immer höher sind als Importe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQ3HXYJ5759ZY7XR7X",
+          "slug": "wrg12-bip-verwendung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=bip-verwendung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Zuschuss erhöht das Haushaltsbudget. Erkläre, weshalb ein Zuschuss von 10 Mrd. € das reale BIP nicht direkt um 10 Mrd. € hebt.",
+          "concept": "Der Transfer selbst ist kein Staatskonsum. Erst zusätzliche Nachfrage nach inländischer Produktion kann das BIP erhöhen.",
+          "sample_solution": "Die Zahlung ist zunächst ein Transfer. Haushalte können sparen, importieren oder inländische Güter kaufen. Nur zusätzliche inländische Produktion vergrößert das reale BIP, und die Reaktion hängt auch von freien Kapazitäten ab."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQFK1753DVPZ83NZDB",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQFK1753DVPZ83NZDB",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-bip-entstehung",
+      "title": "BIP in der Entstehungsrechnung",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=bip-entstehung",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQS1FFFMETG36CAS4H"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb2.2",
+          "topic_title": "Wachstum und Beschäftigung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb2.2",
+          "topic_title": "Wachstum und Beschäftigung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQZH88NT37PCN3C0MD",
+          "slug": "wrg12-bip-entstehung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=bip-entstehung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie vermeidest du Doppelzählungen?",
+          "concept": "Du ziehst Vorleistungen vom Produktionswert jeder Stufe ab.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Du ziehst Vorleistungen vom Produktionswert jeder Stufe ab.",
+              "Du addierst sämtliche Umsätze ohne Abzug."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQNRQWR92RFXXBF4R3",
+          "slug": "wrg12-bip-entstehung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=bip-entstehung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Land meldet höheres nominales BIP bei unveränderten Produktionsmengen. Erkläre, wie du reales Wachstum und Wohlstand untersuchst.",
+          "concept": "Preisbereinigte Reihen zeigen die Mengenentwicklung. Informationen zu Verteilung und Umwelt ergänzen die Wohlstandsmessung.",
+          "sample_solution": "Höhere Preise können das nominale BIP trotz unveränderter Mengen heben. Preisbereinigte Reihen prüfen die Mengenentwicklung. Zusätzlich helfen etwa Freizeit, Verteilung und Umweltindikatoren bei der Wohlstandsbewertung."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQGMKXPY88R88TMJ7C",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQGMKXPY88R88TMJ7C",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-arbeitsmarkt",
+      "title": "Arbeitsmarkt und Arten von Arbeitslosigkeit",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=arbeitsmarkt",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQ5ZK97JE4HVFFFBDK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb2.2",
+          "topic_title": "Wachstum und Beschäftigung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.2",
+          "topic_title": "Wachstum und Beschäftigung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQVXGMRY0WJC25EG5E",
+          "slug": "wrg12-arbeitsmarkt-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=arbeitsmarkt",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Maßnahme passt unmittelbar zu einer Qualifikationslücke?",
+          "concept": "Eine Weiterbildung für tatsächlich gesuchte Qualifikationen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Weiterbildung für tatsächlich gesuchte Qualifikationen.",
+              "Ein einmaliger breiter Nachfrageimpuls als einzige Maßnahme."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQAJZ7SMTH9RWH4M8B",
+          "slug": "wrg12-arbeitsmarkt-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=arbeitsmarkt",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Maschinenstandort verliert bei flächendeckendem Abschwung Aufträge; zugleich werden dauerhaft andere Fachkenntnisse benötigt. Entwickle ein Maßnahmenpaar.",
+          "concept": "Befristete Stabilisierung kann Nachfrage stützen. Gezielte Weiterbildung bearbeitet die Qualifikationslücke.",
+          "sample_solution": "Befristete Stabilisierung kann Nachfrage und Beschäftigung in der Flaute stützen. Berufsbezogene Weiterbildung bearbeitet die längerfristige Lücke. Prüfe getrennt, wie schnell Aufträge zurückkehren und welche Berufe dauerhaft gesucht werden."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQYSN5TFR8PX7DET44",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQYSN5TFR8PX7DET44",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-arbeitslosigkeit-vertiefung",
+      "title": "Arbeitslosigkeit im Zeit- und Strukturvergleich",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=arbeitslosigkeit-vertiefung",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQGMKXPY88R88TMJ7C"
+        },
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQWPM7SHNKPQ8RXH9T"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb2.2",
+          "topic_title": "Wachstum und Beschäftigung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb2.2",
+          "topic_title": "Wachstum und Beschäftigung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQ15K3RAE4WG86WCE6",
+          "slug": "wrg12-arbeitslosigkeit-vertiefung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=arbeitslosigkeit-vertiefung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ändert eine Saisonbereinigung?",
+          "concept": "Sie erleichtert den Vergleich aufeinanderfolgender Monate, indem typische Jahresmuster herausgerechnet werden.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie erleichtert den Vergleich aufeinanderfolgender Monate, indem typische Jahresmuster herausgerechnet werden.",
+              "Sie entfernt jede konjunkturelle Veränderung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQJJHR1JMS4NCMNNK3",
+          "slug": "wrg12-arbeitslosigkeit-vertiefung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=arbeitslosigkeit-vertiefung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Industrieregion hat seit Jahren viele offene Stellen und hohe Langzeitarbeitslosigkeit. Prüfe zwei konkurrierende Diagnosen.",
+          "concept": "Offene Stellen bei langer Arbeitslosigkeit sprechen für Fehlpassung. Vergleiche Berufe, Orte und Verlauf der Stellen.",
+          "sample_solution": "Fehlende Passung von Berufen, Orten oder Qualifikationen spricht für Strukturprobleme. Eine allgemeine Nachfrageschwäche würde gewöhnlich auch viele Stellenangebote senken. Für eine Diagnose vergleiche Berufsgruppen, Pendelwege und den Verlauf offener Stellen."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQ8HS7H4BEWEDEKAJD",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQ8HS7H4BEWEDEKAJD",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-wirtschaftspolitik",
+      "title": "Nachfrage- und angebotsorientierte Politik",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=wirtschaftspolitik",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQGMKXPY88R88TMJ7C"
+        },
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQS1FFFMETG36CAS4H"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb2.2",
+          "topic_title": "Wachstum und Beschäftigung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.2",
+          "topic_title": "Wachstum und Beschäftigung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQQHCV2C4SJNC0N9FC",
+          "slug": "wrg12-wirtschaftspolitik-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=wirtschaftspolitik",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann ist bei einem Nachfrageimpuls mehr reale Produktion besonders plausibel?",
+          "concept": "Wenn Betriebe freie Kapazitäten und Arbeitskräfte haben.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn Betriebe freie Kapazitäten und Arbeitskräfte haben.",
+              "Wenn sämtliche Betriebe am Angebotshöchststand arbeiten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQM5389EMDTYXP8NPQ",
+          "slug": "wrg12-wirtschaftspolitik-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=wirtschaftspolitik",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche bei Arbeitskräftemangel einen Konsumzuschuss und gezielte Weiterbildung. Berücksichtige Haushalt und Umwelt.",
+          "concept": "Ein Zuschuss kann bei Engpässen Preise und Importe erhöhen. Weiterbildung wirkt langsamer auf Produktionsmöglichkeiten.",
+          "sample_solution": "Der Zuschuss hebt kurzfristig Kaufkraft, kann bei Engpässen Preise und Importe steigern und kostet Haushaltsmittel. Weiterbildung wirkt später auf Engpässe. Wenn sie energiesparende Verfahren vermittelt, kann sie zugleich den Ressourcenverbrauch senken."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQRZRZP4CVF5K0Y61M",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQRZRZP4CVF5K0Y61M",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-modellgrenzen-klima",
+      "title": "Wirtschaftspolitische Modelle und Klimaschutz",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=modellgrenzen-klima",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQ8HS7H4BEWEDEKAJD"
+        },
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQWPM7SHNKPQ8RXH9T"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb2.2",
+          "topic_title": "Wachstum und Beschäftigung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb2.2",
+          "topic_title": "Wachstum und Beschäftigung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQ3N2C1F6CB2THHTH0",
+          "slug": "wrg12-modellgrenzen-klima-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=modellgrenzen-klima",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann ist der kurzfristige Lenkungseffekt eines höheren Gaspreises eher klein?",
+          "concept": "Wenn Haushalte kurzfristig keine Heizalternative haben.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn Haushalte kurzfristig keine Heizalternative haben.",
+              "Wenn alle Gebäude sofort günstig umrüstbar sind."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQQTK6DXH6W58XNNJ3",
+          "slug": "wrg12-modellgrenzen-klima-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=modellgrenzen-klima",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Entwirf eine Bewertung von CO₂-Preis und Rückverteilung für einkommensschwache Haushalte, Staat und Unternehmen.",
+          "concept": "Der CO₂-Preis lenkt über Kosten. Rückverteilung kann ungleich verteilte Belastungen mildern, ohne den Preis zu senken.",
+          "sample_solution": "Der Preis lenkt zu emissionsärmeren Alternativen, kann Haushalte mit wenig Einkommen und fehlender Alternative stark belasten. Eine pauschale Rückverteilung kann Verteilung verbessern und den Preisanreiz erhalten. Prüfe Auszahlungsverfahren, Budget, Investitionen und gemessene Emissionen über mehrere Jahre."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQ9N66J271X8AWG0D7",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQ9N66J271X8AWG0D7",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-tarifverhandlungen",
+      "title": "Tarifpolitik und Beschäftigung",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=tarifverhandlungen",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQGMKXPY88R88TMJ7C"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb2.3",
+          "topic_title": "Einkommen und soziale Sicherung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.3",
+          "topic_title": "Einkommen und soziale Sicherung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQ8Q2PYF05M85RFNKQ",
+          "slug": "wrg12-tarifverhandlungen-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=tarifverhandlungen",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum lässt sich aus einem höheren Nominallohn kein Beschäftigungsurteil direkt ableiten?",
+          "concept": "Nachfrage- und Kosteneffekte können gegeneinander wirken.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nachfrage- und Kosteneffekte können gegeneinander wirken.",
+              "Inflation und Produktivität spielen grundsätzlich keine Rolle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQ6SVN4EFGD9NXEE3R",
+          "slug": "wrg12-tarifverhandlungen-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=tarifverhandlungen",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Gewerkschaft will mit 4 % mehr Lohn einen Preisanstieg von 4 % ausgleichen. Warum lässt das noch kein eindeutiges Beschäftigungsurteil zu?",
+          "concept": "Die Kaufkraft bleibt bei gleicher Preis- und Lohnsteigerung konstant. Kosten- und Nachfrageeffekte hängen von Produktivität, Aufträgen und Preisweitergabe ab.",
+          "sample_solution": "Der Abschluss würde bei gleicher Lohn- und Preissteigerung die Kaufkraft rechnerisch erhalten. Höhere Stückkosten sind bei unveränderter Produktivität möglich. Zusätzliche Nachfrage oder bessere Personalbindung können das ausgleichen. Für ein Beschäftigungsurteil braucht man insbesondere die Auslastung und die Reaktion des Betriebs."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQ5E4AWB3PZ019HYP0",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQ5E4AWB3PZ019HYP0",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-lohnquote",
+      "title": "Lohnquote und Gewinnquote",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=lohnquote",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQ9N66J271X8AWG0D7"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb2.3",
+          "topic_title": "Einkommen und soziale Sicherung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb2.3",
+          "topic_title": "Einkommen und soziale Sicherung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQGWQS0GRNS3MNX439",
+          "slug": "wrg12-lohnquote-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=lohnquote",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum kann die Lohnquote trotz höherer Lohnsumme sinken?",
+          "concept": "Wenn das Volkseinkommen relativ schneller steigt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn das Volkseinkommen relativ schneller steigt.",
+              "Weil höhere Löhne immer weniger Arbeitnehmerentgelt bedeuten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQHGP67ZQG4EDRWZPT",
+          "slug": "wrg12-lohnquote-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=lohnquote",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Arbeitnehmerentgelt wächst um 3 %, Volkseinkommen um 5 %. Beurteile die Behauptung, Arbeitnehmer hätten deshalb absolut weniger erhalten.",
+          "concept": "Das Arbeitnehmerentgelt nimmt um 3 % zu. Die Lohnquote fällt, weil das Volkseinkommen schneller wächst.",
+          "sample_solution": "Bei schneller wachsendem Nenner sinkt die Quote, obwohl das Entgelt insgesamt um 3 % gestiegen ist. Pro Kopf und real kann sich die Lage anders entwickeln. Prüfe Beschäftigtenzahl und Preisniveau."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQHFM8C7KV1A9NVF5B",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQHFM8C7KV1A9NVF5B",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-sozialversicherung",
+      "title": "Sozialversicherung und Rentenfinanzierung",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=sozialversicherung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb2.3",
+          "topic_title": "Einkommen und soziale Sicherung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb2.3",
+          "topic_title": "Einkommen und soziale Sicherung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQ4MKZVFPDZMHXN7VX",
+          "slug": "wrg12-sozialversicherung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=sozialversicherung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was belastet ein reines Umlagesystem bei konstanten Beiträgen und Leistungen?",
+          "concept": "Weniger Beitragszahlende je Leistungsempfänger.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weniger Beitragszahlende je Leistungsempfänger.",
+              "Mehr Beitragszahlende bei gleicher Zahl der Renten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQQ0D40TY3ZKWXQ8KV",
+          "slug": "wrg12-sozialversicherung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=sozialversicherung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche höhere Beiträge, mehr Steuerzuschüsse und ergänzende Kapitaldeckung bei alternder Bevölkerung.",
+          "concept": "Beiträge belasten versicherte Einkommen, Steuern eine breitere Basis. Kapitaldeckung verlagert einen Teil der Finanzierung und birgt Anlagerisiken.",
+          "sample_solution": "Beiträge belasten versicherte Einkommen und Arbeitgeber stärker. Steuern verteilen die Last nach Steuerbasis und konkurrieren mit anderen Ausgaben. Kapitaldeckung kann Einnahmequellen streuen, braucht Anlaufzeit und trägt Risiken. Das Urteil hängt von Beschäftigung, Übergangskosten und Verteilung ab."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQDDTAG8HBDEAJYZ3G",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQDDTAG8HBDEAJYZ3G",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-soziale-gerechtigkeit",
+      "title": "Soziale Sicherung und Gerechtigkeit",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=soziale-gerechtigkeit",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQHFM8C7KV1A9NVF5B"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb2.3",
+          "topic_title": "Einkommen und soziale Sicherung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb2.3",
+          "topic_title": "Einkommen und soziale Sicherung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQDXYK5KJSF45XDJRV",
+          "slug": "wrg12-soziale-gerechtigkeit-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=soziale-gerechtigkeit",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Maßstab betrachtet vor allem die Verteilung der Lasten auf verschiedene Jahrgänge?",
+          "concept": "Generationengerechtigkeit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Generationengerechtigkeit.",
+              "Ausschließlich Leistungsgerechtigkeit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQW60HQ5QZFA55XFV7",
+          "slug": "wrg12-soziale-gerechtigkeit-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=soziale-gerechtigkeit",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche für zwei Generationen eine stärkere Steuerfinanzierung und ergänzende Kapitaldeckung.",
+          "concept": "Steuern können die Basis verbreitern. Kapitalaufbau kann die Übergangsgeneration neben laufenden Renten zusätzlich belasten.",
+          "sample_solution": "Steuerfinanzierung kann mehrere Einkommensquellen beteiligen; die Last hängt vom Steuermix ab. Aufbau von Kapital kann künftige Einnahmen stärken, die Übergangsgeneration muss eventuell doppelt finanzieren. Wäge heutige Belastung gegen künftige Stabilität ab."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQ2MV8K2XA7DSFK5XK",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQ2MV8K2XA7DSFK5XK",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-kaufhandlung",
+      "title": "Kaufvertrag, Übergabe und Eigentum",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=kaufhandlung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb3.1",
+          "topic_title": "Rechtstechnische Grundlagen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb3.1",
+          "topic_title": "Rechtstechnische Grundlagen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQ3ZFQYMCR05CKC9NR",
+          "slug": "wrg12-kaufhandlung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=kaufhandlung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bewirkt ein wirksamer Kaufvertrag für eine bewegliche Sache unmittelbar?",
+          "concept": "Er begründet Leistungspflichten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er begründet Leistungspflichten.",
+              "Er verschiebt ohne weitere Handlung den Besitz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQDX7V0Q66B6DTJ9NY",
+          "slug": "wrg12-kaufhandlung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=kaufhandlung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Person bezahlt online für ein konkretes gebrauchtes Buch. Der Verkäufer bleibt zunächst in Besitz. Erkläre in Gutachtenform, ob allein die Überweisung Eigentum verschafft.",
+          "concept": "Die Überweisung kann die Kaufpreisforderung erfüllen. Eigentum am Buch geht im Grundfall durch dingliche Einigung und Übergabe über.",
+          "sample_solution": "Fraglich ist, ob der Käufer durch die Überweisung Eigentum am Buch nach § 929 Satz 1 BGB erworben hat. Dazu braucht es im Regelfall dingliche Einigung und Übergabe. Beides ergibt sich aus der bloßen Zahlung nicht. Die Zahlung kann die Kaufpreisforderung erfüllen, überträgt für sich aber kein Eigentum am Buch."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQ6XJN17JX7BXVFHR6",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQ6XJN17JX7BXVFHR6",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-gutachtenstil",
+      "title": "Anspruch und Gutachtenstil",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=gutachtenstil",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQ2MV8K2XA7DSFK5XK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb3.1",
+          "topic_title": "Rechtstechnische Grundlagen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb3.1",
+          "topic_title": "Rechtstechnische Grundlagen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQ1TTG72Y6ZVZED9DC",
+          "slug": "wrg12-gutachtenstil-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=gutachtenstil",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Satz ist Subsumtion?",
+          "concept": "Noa nahm Kims Angebot an, indem sie dem Preis von 20 € zustimmte.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Noa nahm Kims Angebot an, indem sie dem Preis von 20 € zustimmte.",
+              "Zu prüfen ist ein Anspruch auf Zahlung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQY5R0A9Y24K7FDV46",
+          "slug": "wrg12-gutachtenstil-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=gutachtenstil",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Zwei Parteien haben sich über Preis und Sache geeinigt. Der Käufer hat noch nicht gezahlt. Formuliere eine kurze juristisch fundierte Zahlungsaufforderung und begründe sie.",
+          "concept": "Nenne den konkreten Kaufvertrag, den fälligen Kaufpreis und § 433 Abs. 2 BGB als Anspruchsgrundlage.",
+          "sample_solution": "Aus dem Kaufvertrag vom vereinbarten Datum steht mir nach § 433 Abs. 2 BGB der Kaufpreis zu. Sie haben meinem Angebot über die bezeichnete Sache zum vereinbarten Preis zugestimmt. Ich bitte um Zahlung des fälligen Betrags. Die Begründung verbindet die Annahme mit dem vertraglichen Anspruch und setzt Fälligkeit voraus."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQFCCVSDNE8SJTPH3F",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQFCCVSDNE8SJTPH3F",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-herausgabe",
+      "title": "Eigentum und Herausgabeanspruch",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=herausgabe",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQ6XJN17JX7BXVFHR6"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb3.2",
+          "topic_title": "Zivilrecht – Interessenausgleich bei gesetzlichen Schuldverhältnissen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb3.2",
+          "topic_title": "Zivilrecht – Interessenausgleich bei gesetzlichen Schuldverhältnissen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQ4Y71KT8CQXPK8P79",
+          "slug": "wrg12-herausgabe-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=herausgabe",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wer kann regelmäßig Herausgabe aus § 985 BGB verlangen?",
+          "concept": "Der Eigentümer vom Besitzer, soweit kein entgegenstehendes Recht zum Besitz besteht.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Eigentümer vom Besitzer, soweit kein entgegenstehendes Recht zum Besitz besteht.",
+              "Jeder frühere Besitzer vom Eigentümer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQVFZK3BY0XS923AX2",
+          "slug": "wrg12-herausgabe-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=herausgabe",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Formuliere nach Ablauf der Leihfrist eine juristisch begründete Aufforderung zur Herausgabe. Beurteile kurz den Interessenausgleich.",
+          "concept": "Eigentümerin kann nach § 985 BGB Herausgabe verlangen, wenn die Leihe abgelaufen ist und kein Besitzrecht besteht.",
+          "sample_solution": "Ich bin Eigentümerin des beschriebenen Projektors. Sie besitzen ihn noch, obwohl die vereinbarte Leihfrist abgelaufen ist. Daher fordere ich Sie gemäß § 985 BGB zur Herausgabe auf. Die vereinbarte Nutzung wurde bis zum Fristende über § 986 BGB geschützt."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQFJZXRYHJTJ2PHD1Y",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQFJZXRYHJTJ2PHD1Y",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-gutglaeubiger-erwerb",
+      "title": "Gutgläubiger Erwerb und Erlösherausgabe",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=gutglaeubiger-erwerb",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQFCCVSDNE8SJTPH3F"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb3.2",
+          "topic_title": "Zivilrecht – Interessenausgleich bei gesetzlichen Schuldverhältnissen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb3.2",
+          "topic_title": "Zivilrecht – Interessenausgleich bei gesetzlichen Schuldverhältnissen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQEF07R27QMH7N0453",
+          "slug": "wrg12-gutglaeubiger-erwerb-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=gutglaeubiger-erwerb",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Tatsache sperrt bei einem gewöhnlichen Fahrradverkauf den gutgläubigen Erwerb regelmäßig?",
+          "concept": "Das Fahrrad wurde dem Eigentümer gestohlen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Fahrrad wurde dem Eigentümer gestohlen.",
+              "Der Eigentümer hatte es zuvor freiwillig verliehen und der Entleiher verkauft es."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQFNACXSZFXRPJX6E3",
+          "slug": "wrg12-gutglaeubiger-erwerb-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=gutglaeubiger-erwerb",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein fast neues E-Bike kostet ein Zehntel des üblichen Preises, Nummer und Kaufbeleg fehlen. Die Besitzerin hatte es dem Verkäufer geliehen. Prüfe den Interessenausgleich.",
+          "concept": "Die Leihe ist freiwillig. Massive Warnzeichen sprechen gegen guten Glauben und für die Prüfung von § 985 BGB.",
+          "sample_solution": "Das Rad ist durch die freiwillige Leihe regelmäßig nicht abhandengekommen. Die massiven Warnzeichen sprechen für grob fahrlässige Unkenntnis, sofern die Käuferin ihnen nicht nachgeht. Scheitert der Eigentumserwerb, bleibt die Eigentümerin bei fehlendem Besitzrecht bei § 985 BGB. Guter Glaube schützt den Verkehr nur bei hinreichender Sorgfalt."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQMY4MJVG71Q4F8W28",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQMY4MJVG71Q4F8W28",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-delikt",
+      "title": "Schadensersatz nach § 823 Abs. 1 BGB",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=delikt",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQ6XJN17JX7BXVFHR6"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb3.2",
+          "topic_title": "Zivilrecht – Interessenausgleich bei gesetzlichen Schuldverhältnissen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "topic_code": "lb3.2",
+          "topic_title": "Zivilrecht – Interessenausgleich bei gesetzlichen Schuldverhältnissen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQ18DENHRB0D3XSZZ2",
+          "slug": "wrg12-delikt-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=delikt",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was kommt bei einer fahrlässig zerbrochenen fremden Kamera als verletztes Recht in Betracht?",
+          "concept": "Das Eigentum an der Kamera.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Eigentum an der Kamera.",
+              "Immer nur das allgemeine Vermögen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQ9WAPP0W7A84CH4A7",
+          "slug": "wrg12-delikt-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=delikt",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Jemand kippt trotz deutlicher Warnung Wasser auf den Laptop eines Mitschülers. Formuliere eine begründete Ersatzforderung. Prüfe den Einwand, das Gerät sei ohnehin alt.",
+          "concept": "Bei fahrlässiger Eigentumsverletzung kann § 823 Abs. 1 BGB den Ersatz des konkret verursachten Schadens begründen.",
+          "sample_solution": "Durch die vermeidbare Handlung wurde das Eigentum am Laptop verletzt. Ohne Rechtfertigung kommt bei fahrlässigem Verhalten Ersatz nach § 823 Abs. 1 BGB in Betracht. § 249 BGB zielt auf den Zustand ohne den Vorfall; Alter und Vorschäden können für den erforderlichen Betrag erheblich sein."
+        }
+      ]
+    },
+    {
+      "id": "01M9GZ2JEQQ3P8S1T5KQ3M6945",
+      "atom_uri": "urn:zam:atom:01M9GZ2JEQQ3P8S1T5KQ3M6945",
+      "namespace": "zam-academy-wirtschaft-recht-gymnasium-12",
+      "slug": "wrg12-gefaehrdungshaftung",
+      "title": "Gefährdungshaftung und Abwägung",
+      "domain": "wirtschaft-recht",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=gefaehrdungshaftung",
+      "prerequisites": [
+        {
+          "type": "soft",
+          "atom_id": "01M9GZ2JEQMY4MJVG71Q4F8W28"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "wirtschaft-recht-gymnasium-12",
+          "topic_code": "lb3.2",
+          "topic_title": "Zivilrecht – Interessenausgleich bei gesetzlichen Schuldverhältnissen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "wirtschaft-und-recht",
+          "track": "eA",
+          "topic_code": "lb3.2",
+          "topic_title": "Zivilrecht – Interessenausgleich bei gesetzlichen Schuldverhältnissen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9GZ2JEQB5DHKSBEWV3NCFSF",
+          "slug": "wrg12-gefaehrdungshaftung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=gefaehrdungshaftung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was muss für § 7 Abs. 1 StVG neben einem erfassten Schaden vorliegen?",
+          "concept": "Ein Zusammenhang mit dem Betrieb des Kraftfahrzeugs.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Zusammenhang mit dem Betrieb des Kraftfahrzeugs.",
+              "Immer nachgewiesener Vorsatz des Halters."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9GZ2JEQ5D98W5J4Y35Z45B2",
+          "slug": "wrg12-gefaehrdungshaftung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/wirtschaft-recht-gymnasium-12/#lesson=gefaehrdungshaftung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Person stolpert über einen seit Tagen abgestellten Pkw und schildert widersprüchliche Details zur Abstellposition. Erörtere, welche Sachverhaltsdetails für § 7 StVG bedeutsam wären.",
+          "concept": "Prüfe, ob die Abstellposition eine betriebsbezogene Gefahr begründet hat. Eine Sorgfaltspflichtverletzung ist separat zu prüfen.",
+          "sample_solution": "Zu klären sind insbesondere Haltereigenschaft sowie der konkrete Betriebszusammenhang. Eine verkehrsbezogene gefährliche Abstellposition spricht eher dafür, ein bloß räumlicher Kontakt auf einem abgeschlossenen Platz reicht für sich nicht. Prüfe zusätzlich, ob eine konkrete Sorgfaltspflichtverletzung einen Anspruch nach § 823 Abs. 1 BGB begründen kann."
+        }
+      ]
+    }
+  ]
+}

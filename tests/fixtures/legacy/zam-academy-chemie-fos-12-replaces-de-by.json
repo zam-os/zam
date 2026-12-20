@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "status": "proposal-only",
+  "approved": null,
+  "note": "In zam-os/zam gibt es auf Commit 215ee0dc470436bc38286b52fad5e5f8630db8d4 keine de-by-Zelle für Chemie an der Fachoberschule oder Berufsoberschule (geprüft am 2026-12-10). Die drei Gymnasium-12-Zellen zu chemischem Gleichgewicht, Säure-Base-Gleichgewichten und Elektrochemie berühren Themen, die auch Chemie 12 FOS in LB 3 und LB 4 lehrt. Ihre zwölf Karten sind aber vollständig in chemie-gymnasium-12/replaces-de-by.json zugeordnet (von Thomas am 2026-12-10 genehmigt): Gleichgewicht J01 und J03 sowie Elektrochemie J01 und J03 als Kategorie A mit Nachfolger im Gymnasium-12-Paket, die übrigen acht als Kategorie C (keep-active), davon die vier Säure-Base-Karten mit der Begründung, dass ihre Themen im LehrplanPLUS erst in Jahrgangsstufe 13 liegen. Eine zweite Zuordnung würde dieselben Lernhistorien zwei Paketen zuweisen. Deshalb hat diese Datei keine Zeilen, und cell.json erklärt weder replaces noch retired_items. Thomas hat am 2026-12-12 entschieden, dass die FOS-12-Zelle keine der acht noch aktiven Altkarten übernimmt; die Zuordnung bleibt ausschließlich im Gymnasium-12-Mapping.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [],
+  "rows": []
+}

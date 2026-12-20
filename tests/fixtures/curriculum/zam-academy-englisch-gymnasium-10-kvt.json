@@ -1,0 +1,3691 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:englisch-gymnasium-10",
+	"version": "2026.12.1",
+	"title": "Englisch 10 Gymnasium Bayern (1. und 2. Fremdsprache)",
+	"description": "Lernkarten zu Englisch 10 am bayerischen Gymnasium: Grammatikwiederholung, Schottland, African Americans in den USA, Jugendkultur und Musik, Texte und Medien, Literatur und Lernstrategien. Eine Karte pro Lektion plus zwei erhaltene Gesamtabrufe.",
+	"publisher": "ZAM Academy",
+	"sources": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/englisch",
+			"checked": "2026-12-04",
+			"label": "LehrplanPLUS Bayern · Englisch 10 Gymnasium"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01M90YTART5WCSGS0YJYEY53YV",
+			"atom_uri": "urn:zam:atom:01M90YTART5WCSGS0YJYEY53YV",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-podcast-scotland",
+			"title": "Notes from a Scotland podcast",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-podcast-scotland",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "talk",
+					"topic_title": "Listen, talk and mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTQVKG50NMPRM4TQCW",
+					"slug": "e10-podcast-scotland-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What do you note after the FIRST listening of a longer podcast?",
+					"concept": "The topic, the mood and the turning point.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The topic, the mood and the turning point.",
+							"Every number, name and place in full sentences."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-podcast-scotland"
+				},
+				{
+					"id": "01M90YTART5K611Q1X2BKAYV99",
+					"slug": "e10-podcast-scotland-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you take notes while listening to a longer podcast?",
+					"concept": "Keywords and symbols in two passes, not full sentences.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First pass: note the topic, mood and turning point as keywords. Second pass: add numbers, names and places. Use abbreviations such as b/c and symbols such as → for a result."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-podcast-scotland"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTWKDM0XM5QTKXVET8",
+			"atom_uri": "urn:zam:atom:01M90YTARTWKDM0XM5QTKXVET8",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-discussion",
+			"title": "Keep the conversation going",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-discussion",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTART5WCSGS0YJYEY53YV",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "talk",
+					"topic_title": "Listen, talk and mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTE9N8JN2JKJBT46YT",
+					"slug": "e10-discussion-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which phrase is a repair strategy when you did not understand something?",
+					"concept": "Sorry, could you say that again?",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sorry, could you say that again?",
+							"That is a good point."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-discussion"
+				},
+				{
+					"id": "01M90YTARTY02942GAMXSS7VYC",
+					"slug": "e10-discussion-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you keep a discussion going when you need time or did not understand?",
+					"concept": "Use speech fillers and repair strategies.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Use a filler such as well, let me think to gain time, and a repair strategy such as sorry, could you say that again? or what I mean is … to fix a misunderstanding. Respond to the other view before giving your own."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-discussion"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTFXGKDYG5VPDM6GD1",
+			"atom_uri": "urn:zam:atom:01M90YTARTFXGKDYG5VPDM6GD1",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-presentation",
+			"title": "Give a clear Referat",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-presentation",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTWKDM0XM5QTKXVET8",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "talk",
+					"topic_title": "Listen, talk and mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTVT3G7X4VPPBTY3DA",
+					"slug": "e10-presentation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which phrase is a signpost that moves to the next point?",
+					"concept": "Moving on, …",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Moving on, …",
+							"To sum up, …"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-presentation"
+				},
+				{
+					"id": "01M90YTARTFQ7GNNEVG63CWP7Y",
+					"slug": "e10-presentation-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you structure a clear Referat?",
+					"concept": "Intro with a guiding question, signposted body, closing question.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Open with the topic and a guiding question. Give two or three supported points linked by signposts (first, moving on, to sum up) and one media idea each. Close with a conclusion and prepare for follow-up questions."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-presentation"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTF3ZN70TQW56W65EA",
+			"atom_uri": "urn:zam:atom:01M90YTARTF3ZN70TQW56W65EA",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-oral-mediation",
+			"title": "Pass on a German podcast",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-oral-mediation",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTART5WCSGS0YJYEY53YV",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "talk",
+					"topic_title": "Listen, talk and mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTBJ45894ZTGFTZ178",
+					"slug": "e10-oral-mediation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Your English friend does not know the word clan. What is the best mediation?",
+					"concept": "A clan is a large Scottish family group with its own historic territory.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A clan is a large Scottish family group with its own historic territory.",
+							"A clan is a Scottish football team."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-oral-mediation"
+				},
+				{
+					"id": "01M90YTARTEFQSHZ60P65VM9JN",
+					"slug": "e10-oral-mediation-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you mediate a German podcast about Scotland for an English friend?",
+					"concept": "Select key points and paraphrase culture-specific terms.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Choose what the listener needs, give the sense in your own words, and explain terms such as clan (a family group), loch (lake) and ben (mountain). Adapt the tone to a friend."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-oral-mediation"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTWAMVKSM1FV07MEPF",
+			"atom_uri": "urn:zam:atom:01M90YTARTWAMVKSM1FV07MEPF",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-written-mediation",
+			"title": "Mediate a German article",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-written-mediation",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTF3ZN70TQW56W65EA",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "talk",
+					"topic_title": "Listen, talk and mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTR6Y5TPN2ASV9ZT2B",
+					"slug": "e10-written-mediation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How do you best render Hotel Mama for an English reader?",
+					"concept": "Hotel Mama: young adults living with their parents who still cook and clean for them.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Hotel Mama: young adults living with their parents who still cook and clean for them.",
+							"Hotel Mama: a cheap hotel for mothers."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-written-mediation"
+				},
+				{
+					"id": "01M90YTARTRRN3GFX78E4VVMN2",
+					"slug": "e10-written-mediation-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you render Hotel Mama and Spießer in an English mediation?",
+					"concept": "Paraphrase the culture-specific terms.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Hotel Mama: young adults living with their parents who still cook and clean for them. Spießer: a narrow-minded person who dislikes anything new. Select and reorder information for the reader."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-written-mediation"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTY3EVG3HDNE012FK1",
+			"atom_uri": "urn:zam:atom:01M90YTARTY3EVG3HDNE012FK1",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-tense-review",
+			"title": "Tense sequence revisited",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-tense-review",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTWAMVKSM1FV07MEPF",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "structures",
+					"topic_title": "Revise and sharpen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTART92KDTGRECNZN37A5",
+					"slug": "e10-tense-review-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence correctly uses the past perfect for an earlier past action?",
+					"concept": "When we arrived, the film had already started.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"When we arrived, the film had already started.",
+							"When we arrived, the film has already started."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-tense-review"
+				},
+				{
+					"id": "01M90YTARTAW7QRYVJ1Z4MQNWB",
+					"slug": "e10-tense-review-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you choose between simple past, present perfect and past perfect?",
+					"concept": "By time reference and signal words.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Simple past for a finished past event (in 1955). Present perfect for a link to now (since, already). Past perfect (had + 3rd form) for an earlier past (the film had started before we arrived)."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-tense-review"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTZWXWNX75A7EGGW0K",
+			"atom_uri": "urn:zam:atom:01M90YTARTZWXWNX75A7EGGW0K",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-future-review",
+			"title": "Future forms revisited",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-future-review",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTY3EVG3HDNE012FK1",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "structures",
+					"topic_title": "Revise and sharpen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTDFJQVWVM70MGAE2M",
+					"slug": "e10-future-review-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence uses the timetable-future correctly?",
+					"concept": "The train leaves at 21:30.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The train leaves at 21:30.",
+							"The train will leave at 21:30 every day."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-future-review"
+				},
+				{
+					"id": "01M90YTARTGT068A3JCTF7PTTM",
+					"slug": "e10-future-review-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you express a plan, a prediction and a timetable?",
+					"concept": "going to, will and simple present.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Going to for a plan or visible sign, will for a prediction or spontaneous decision, simple present for a timetable (the train leaves at 7:15), present progressive for an arrangement."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-future-review"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTDPYFXC6DE9HTMD54",
+			"atom_uri": "urn:zam:atom:01M90YTARTDPYFXC6DE9HTMD54",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-passive-review",
+			"title": "The passive revisited",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-passive-review",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTY3EVG3HDNE012FK1",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "structures",
+					"topic_title": "Revise and sharpen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTYEYHXZPA50PM1CP0",
+					"slug": "e10-passive-review-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence is a correct passive in the present perfect?",
+					"concept": "Millions of copies have been printed.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Millions of copies have been printed.",
+							"Millions of copies have printed."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-passive-review"
+				},
+				{
+					"id": "01M90YTARTFBPX9S03B0CKF40B",
+					"slug": "e10-passive-review-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you form the passive and when do you use it?",
+					"concept": "be + 3rd form, to foreground the action.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Use the right form of be + past participle (was signed, has been printed, is being repaired). The object becomes the subject; add by + agent only if the doer matters."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-passive-review"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTPMMPHE5M5ZZGDWE8",
+			"atom_uri": "urn:zam:atom:01M90YTARTPMMPHE5M5ZZGDWE8",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-conditionals-review",
+			"title": "Conditionals revisited",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-conditionals-review",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTY3EVG3HDNE012FK1",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "structures",
+					"topic_title": "Revise and sharpen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTART6CNXTT6TV44H85AR",
+					"slug": "e10-conditionals-review-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence is a correct type III conditional (unreal past)?",
+					"concept": "If she had studied, she would have passed.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"If she had studied, she would have passed.",
+							"If she studied, she would have passed."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-conditionals-review"
+				},
+				{
+					"id": "01M90YTARTZ3F4E84BGZ9J43DW",
+					"slug": "e10-conditionals-review-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you form type I, II and III conditionals?",
+					"concept": "if + present/will; if + past/would; if + past perfect/would have.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Type I: if it rains, we will stay. Type II: if I had money, I would travel. Type III: if she had studied, she would have passed. Never use will/would after if."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-conditionals-review"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTN4C74GZ9BHWP1CJC",
+			"atom_uri": "urn:zam:atom:01M90YTARTN4C74GZ9BHWP1CJC",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-reported-review",
+			"title": "Reported speech revisited",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-reported-review",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTY3EVG3HDNE012FK1",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "structures",
+					"topic_title": "Revise and sharpen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTMCR2KWTXNNVCEPFE",
+					"slug": "e10-reported-review-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Report: She said, 'I am tired today.'",
+					"concept": "She said that she was tired that day.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"She said that she was tired that day.",
+							"She said that she is tired today."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-reported-review"
+				},
+				{
+					"id": "01M90YTARTWCM00FFT09DT1C5V",
+					"slug": "e10-reported-review-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you report a statement, a question and a request?",
+					"concept": "Backshift, statement order, tell/ask + to.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Backshift the tense and shift pronouns and time words. Questions use if/whether or a wh-word with statement order. Requests use tell/ask + person + (not) to."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-reported-review"
+				}
+			]
+		},
+		{
+			"id": "01M90YTART1V4RCAP1YZC0W9FG",
+			"atom_uri": "urn:zam:atom:01M90YTART1V4RCAP1YZC0W9FG",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-adj-adv-review",
+			"title": "Adjective or adverb revisited",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-adj-adv-review",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTY3EVG3HDNE012FK1",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "structures",
+					"topic_title": "Revise and sharpen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTTYGMB1KC9XSGX829",
+					"slug": "e10-adj-adv-review-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence uses the adverb correctly?",
+					"concept": "She sings beautifully.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"She sings beautifully.",
+							"She sings beautiful."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-adj-adv-review"
+				},
+				{
+					"id": "01M90YTARTHMR25DSJMVZBBK47",
+					"slug": "e10-adj-adv-review-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you choose between an adjective and an adverb?",
+					"concept": "Adjective for nouns, adverb for verbs.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Adjectives describe nouns or states (a beautiful song, she looks happy). Adverbs describe verbs (she sings beautifully). Good becomes well; friendly and lovely are adjectives."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-adj-adv-review"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTDWZ65YVZJW3V5G1J",
+			"atom_uri": "urn:zam:atom:01M90YTARTDWZ65YVZJW3V5G1J",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-scotland-map",
+			"title": "Scotland on the map",
+			"domain": "englisch/scotland",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-scotland-map",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTART5WCSGS0YJYEY53YV",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "scotland",
+					"topic_title": "Scotland"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTGE08DC44GWH94R8X",
+					"slug": "e10-scotland-map-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which city is the capital of Scotland?",
+					"concept": "Edinburgh",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Edinburgh",
+							"Glasgow"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-scotland-map"
+				},
+				{
+					"id": "01M90YTARTDHK5VVBQAVCWWH8N",
+					"slug": "e10-scotland-map-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Where are Edinburgh, Glasgow and Ben Nevis?",
+					"concept": "Capital east, largest city west, highest peak north-west.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Edinburgh, the capital, is in the east at the Firth of Forth. Glasgow, the largest city, is in the west on the Clyde. Ben Nevis (1345 m) is in the north-west Highlands."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-scotland-map"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTEQ4JDWBECCDRGQ8W",
+			"atom_uri": "urn:zam:atom:01M90YTARTEQ4JDWBECCDRGQ8W",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-scotland-history",
+			"title": "From crowns to devolution",
+			"domain": "englisch/scotland",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-scotland-history",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTDWZ65YVZJW3V5G1J",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "scotland",
+					"topic_title": "Scotland"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTY5ASCVZMJEEEPEAD",
+					"slug": "e10-scotland-history-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What did the Act of Union of 1707 create?",
+					"concept": "The Kingdom of Great Britain with one parliament in Westminster.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The Kingdom of Great Britain with one parliament in Westminster.",
+							"An independent Scottish republic."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-scotland-history"
+				},
+				{
+					"id": "01M90YTARTRQQK35WPVFC0ENPK",
+					"slug": "e10-scotland-history-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What do 1603, 1707 and 1999 mark in Scottish history?",
+					"concept": "Union of Crowns, Act of Union, devolution.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "1603 united the crowns under James VI/I. The 1707 Act of Union created Great Britain with one parliament in Westminster. In 1999 the Scottish Parliament met again in Edinburgh (devolution)."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-scotland-history"
+				}
+			]
+		},
+		{
+			"id": "01M90YTART13G08G7VM9SNZJQB",
+			"atom_uri": "urn:zam:atom:01M90YTART13G08G7VM9SNZJQB",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-scotland-parliament",
+			"title": "How Scotland is governed",
+			"domain": "englisch/scotland",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-scotland-parliament",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTEQ4JDWBECCDRGQ8W",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "scotland",
+					"topic_title": "Scotland"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTM9JEJCE8JWGP5CNK",
+					"slug": "e10-scotland-parliament-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which matter is devolved to the Scottish Parliament?",
+					"concept": "Education",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Education",
+							"Defence"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-scotland-parliament"
+				},
+				{
+					"id": "01M90YTART6E37P041DVVJ87YY",
+					"slug": "e10-scotland-parliament-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Which powers are devolved to Holyrood and which are reserved?",
+					"concept": "Devolved: health/education; reserved: defence/foreign policy.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The Scottish Parliament (129 MSPs, First Minister) decides devolved matters such as health and education. Westminster keeps reserved matters such as defence and foreign policy."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-scotland-parliament"
+				}
+			]
+		},
+		{
+			"id": "01M90YTART4BKHWXVJKM2E15CJ",
+			"atom_uri": "urn:zam:atom:01M90YTART4BKHWXVJKM2E15CJ",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-scotland-society",
+			"title": "Beyond the stereotypes",
+			"domain": "englisch/scotland",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-scotland-society",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTART13G08G7VM9SNZJQB",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "scotland",
+					"topic_title": "Scotland"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTART8C7HN11GKZPZ45QF",
+					"slug": "e10-scotland-society-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does the Scottish word wee mean?",
+					"concept": "small",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"small",
+							"big"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-scotland-society"
+				},
+				{
+					"id": "01M90YTARTRB2TVT0AJR3AYM1Q",
+					"slug": "e10-scotland-society-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What do wee, bonnie and loch mean, and what is Gaelic?",
+					"concept": "small, pretty, lake; a Celtic minority language.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Wee means small, bonnie means pretty, a loch is a lake and a ben is a mountain. Gaelic is a Celtic minority language, not the same as Scottish English. Question stereotypes such as kilts everywhere."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-scotland-society"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTSY3T3WCCK1EHANZK",
+			"atom_uri": "urn:zam:atom:01M90YTARTSY3T3WCCK1EHANZK",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-slavery-civil-war",
+			"title": "Slavery and the Civil War",
+			"domain": "englisch/usa",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-slavery-civil-war",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTDWZ65YVZJW3V5G1J",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "usa",
+					"topic_title": "African Americans in the USA"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTBW3GGH6X71GSNM0S",
+					"slug": "e10-slavery-civil-war-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What did the Thirteenth Amendment of 1865 do?",
+					"concept": "It abolished slavery across the USA.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It abolished slavery across the USA.",
+							"It gave women the right to vote."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-slavery-civil-war"
+				},
+				{
+					"id": "01M90YTARTM1PFFEKJMER1Z80A",
+					"slug": "e10-slavery-civil-war-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What did the Emancipation Proclamation and the 13th Amendment do?",
+					"concept": "1863 freed Confederacy enslaved people; 1865 abolished slavery.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Lincoln issued the Emancipation Proclamation in 1863 during the Civil War (1861–1865). The Thirteenth Amendment of 1865 abolished slavery across the USA, but inequality continued."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-slavery-civil-war"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTRRXRH8R61N00GVGH",
+			"atom_uri": "urn:zam:atom:01M90YTARTRRXRH8R61N00GVGH",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-civil-rights",
+			"title": "The Civil Rights Movement",
+			"domain": "englisch/usa",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-civil-rights",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTSY3T3WCCK1EHANZK",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "usa",
+					"topic_title": "African Americans in the USA"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTGS5GD1XK96KF1MEW",
+					"slug": "e10-civil-rights-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which civil rights leader delivered the famous I Have a Dream speech at the March on Washington in 1963?",
+					"concept": "Martin Luther King Jr.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Martin Luther King Jr.",
+							"Abraham Lincoln"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-civil-rights",
+					"replaces": [
+						"01K8G8J0000000000000000J03"
+					]
+				},
+				{
+					"id": "01M90YTARTDNP8YK44SPK30Q1P",
+					"slug": "e10-civil-rights-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Who delivered I Have a Dream, and what did the 1964 Act do?",
+					"concept": "Martin Luther King Jr. in 1963; the Act banned segregation.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Martin Luther King Jr. delivered I Have a Dream at the 1963 March on Washington. Rosa Parks sparked the 1955 Montgomery Bus Boycott. The Civil Rights Act of 1964 banned segregation in public places."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-civil-rights"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTPNF1DCSP0MF38DWW",
+			"atom_uri": "urn:zam:atom:01M90YTARTPNF1DCSP0MF38DWW",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-king-malcolm",
+			"title": "King and Malcolm X",
+			"domain": "englisch/usa",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-king-malcolm",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTRRXRH8R61N00GVGH",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "usa",
+					"topic_title": "African Americans in the USA"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTJ62HQAFYBG3A537R",
+					"slug": "e10-king-malcolm-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What was Martin Luther King Jr.'s main approach?",
+					"concept": "Non-violent civil disobedience and integration.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Non-violent civil disobedience and integration.",
+							"Armed revolution."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-king-malcolm"
+				},
+				{
+					"id": "01M90YTART7R2WWBASJVH11CF1",
+					"slug": "e10-king-malcolm-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How did King and Malcolm X differ?",
+					"concept": "Non-violent integration versus self-defence and self-determination.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "King chose non-violent civil disobedience and integration, inspired by Gandhi. Malcolm X stressed Black pride, self-defence and self-determination. Both fought racism and for dignity."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-king-malcolm"
+				}
+			]
+		},
+		{
+			"id": "01M90YTART3BAQ928Y9W16XWMS",
+			"atom_uri": "urn:zam:atom:01M90YTART3BAQ928Y9W16XWMS",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-speech-analysis",
+			"title": "Analysing a great speech",
+			"domain": "englisch/usa",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-speech-analysis",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTRRXRH8R61N00GVGH",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "usa",
+					"topic_title": "African Americans in the USA"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTVNE878DKG3E7FYCX",
+					"slug": "e10-speech-analysis-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which rhetorical device is used when King begins successive sentences with the exact words I have a dream?",
+					"concept": "Anaphora (repetition at the beginning of clauses)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Anaphora (repetition at the beginning of clauses)",
+							"Alliteration (repetition of initial consonant sounds)"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-speech-analysis",
+					"replaces": [
+						"01K8GAB0000000000000000J01"
+					]
+				},
+				{
+					"id": "01M90YTARTVEQ3G1DX72MKV4P4",
+					"slug": "e10-speech-analysis-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you analyse a rhetorical device in a speech?",
+					"concept": "Quote, name the device, explain its effect.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Follow quote → device → effect. The anaphora I have a dream builds emotional intensity; a metaphor makes an idea concrete; ethos/pathos/logos are credibility/emotion/reason."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-speech-analysis"
+				},
+				{
+					"id": "01M90YTARTXRRKK9WEYB86PDTE",
+					"slug": "e10-speech-analysis-composite",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question_segments": [
+						{
+							"type": "text",
+							"text": "Systematise essential rhetorical devices and the methodology of analyzing a political speech in English: 1. Key Stylistic & Rhetorical Devices:   * Anaphora: Repetition of words at the start of consecutive lines/sentences to create rhythm and underscore core messages.   * Alliteration: Repetition of initial consonant sounds ('Peter Piper picked a peck...').   * Metaphor & Simile: Implicit comparison without 'like/as' ('The curtain of night') vs. explicit comparison with 'like/as' ('Brave as a lion').   * Antithesis: Juxtaposition of contrasting ideas in balanced phrases ('Ask not what your country can do for you — ask what you can do for your country' - JFK).   * Rhetorical Question: A question asked for effect without expecting an answer.   * Hyperbole: Deliberate exaggeration for emphasis.   * Tricolon (Rule of Three): A sequence of three parallel words/phrases ('Life, liberty, and the pursuit of happiness'), 2. Aristotle's Modes of Persuasion (The Rhetorical Triangle):   * Ethos: Appeal to the speaker's credibility, character, and moral authority.   * Pathos: Appeal to the audience's emotions, values, fears, and hopes.   * Logos: Appeal to logic, reason, hard evidence, and empirical facts, 3. Structured Speech Analysis Model: Introduction (Speaker, occasion, date, target audience, core thesis) "
+						},
+						{
+							"type": "math",
+							"tex": "\\rightarrow",
+							"speech": "führt zu"
+						},
+						{
+							"type": "text",
+							"text": " Body (Detailed analysis of line of argument, communicative strategies, tone, choice of words, rhetorical devices with specific line references and their intended effect on listeners) "
+						},
+						{
+							"type": "math",
+							"tex": "\\rightarrow",
+							"speech": "führt zu"
+						},
+						{
+							"type": "text",
+							"text": " Conclusion (Evaluation of overall effectiveness and historical impact)."
+						}
+					],
+					"concept": "Speech Analysis: Stylistic devices (Anaphora, Metaphor, Antithesis, Rhetorical Question, Tricolon); Modes of Persuasion (Ethos, Pathos, Logos); 3-part structured analysis model (Intro, Body with device-effect analysis, Conclusion).",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "1. Essential Rhetorical Devices and Their Strategic Function: - 1. Devices of Sound and Rhythm:   * Alliteration: Repetition of identical initial consonant sounds (« Let us go forth to lead the land we love » – JFK) "
+						},
+						{
+							"type": "math",
+							"tex": "\\implies"
+						},
+						{
+							"type": "text",
+							"text": " enhances memorability and aesthetic rhythm.   * Anaphora: The deliberate repetition of words at the beginning of consecutive clauses (« I have a dream... I have a dream... » – MLK) "
+						},
+						{
+							"type": "math",
+							"tex": "\\implies"
+						},
+						{
+							"type": "text",
+							"text": " creates emotional crescendo and reinforces core themes. - 2. Devices of Imagery:   * Metaphor: Direct comparison that attributes characteristics of one concept to another without like or as (« A beacon light of hope ») "
+						},
+						{
+							"type": "math",
+							"tex": "\\implies"
+						},
+						{
+							"type": "text",
+							"text": " creates vivid visual associations.   * Personification: Giving human attributes to abstract ideas or non-human objects (« America's democracy has stood the test of time »). - 3. Devices of Contrast and Structure:   * Antithesis: Contrasting opposing concepts within parallel grammatical structures (« We must learn to live together as brothers or perish together as fools » – MLK) "
+						},
+						{
+							"type": "math",
+							"tex": "\\implies"
+						},
+						{
+							"type": "text",
+							"text": " sharpens polar choices.   * Tricolon (Rule of Three): A series of three parallel items (« We cannot dedicate, we cannot consecrate, we cannot hallow this ground » – Lincoln) "
+						},
+						{
+							"type": "math",
+							"tex": "\\implies"
+						},
+						{
+							"type": "text",
+							"text": " creates a sense of completeness and rhetorical power.   * Rhetorical Question: Asking a question that requires no answer because the answer is self-evident "
+						},
+						{
+							"type": "math",
+							"tex": "\\implies"
+						},
+						{
+							"type": "text",
+							"text": " actively engages the audience's reasoning. 2. The Rhetorical Triangle (Aristotle's Modes of Persuasion): - 1. Ethos (Credibility):   * The speaker builds trustworthiness by highlighting shared values, personal integrity, humility, and expert authority. - 2. Pathos (Emotional Appeal):   * Inspires empathy, hope, pride, indignation, or urgency by using evocative language, personal anecdotes, and moral values. - 3. Logos (Logical Argumentation):   * Employs clear inductive/deductive reasoning, statistics, historical precedents, and factual evidence to convince through rational intellect. 3. Systematic Speech Analysis Methodology: - Introduction: State Speaker, Context/Occasion (e.g. Inaugural Address), Date, Target Audience, Main Thesis/Purpose. - Body (Line-by-Line Argument & Style):   * Never merely list devices! Follow the golden formula:   "
+						},
+						{
+							"type": "math",
+							"tex": "\\mathbf{\\text{Quotation (Line)} \\longrightarrow \\text{Naming of Device} \\longrightarrow \\text{Function \\& Psychological Effect on the Audience}}",
+							"block": true
+						},
+						{
+							"type": "text",
+							"text": " - Conclusion: Summarise whether the speaker achieved their goal and assess the speech's lasting rhetorical significance."
+						}
+					],
+					"materiality": "cosmetic",
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-speech-analysis",
+					"replaces": [
+						"01K8GAB0000000000000000J02"
+					]
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTMXHYDKQ646X8SC2D",
+			"atom_uri": "urn:zam:atom:01M90YTARTMXHYDKQ646X8SC2D",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-american-dream",
+			"title": "The American Dream",
+			"domain": "englisch/usa",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-american-dream",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTSY3T3WCCK1EHANZK",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "usa",
+					"topic_title": "African Americans in the USA"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTART7SXMGZ23V8HYFFF1",
+					"slug": "e10-american-dream-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which 1776 document declared that all men are created equal?",
+					"concept": "The Declaration of Independence",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The Declaration of Independence",
+							"The Bill of Rights"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-american-dream"
+				},
+				{
+					"id": "01M90YTART405D0NBJF6JDQJCP",
+					"slug": "e10-american-dream-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What is the American Dream and its two identity models?",
+					"concept": "Rags-to-riches ideal; melting pot versus salad bowl.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The American Dream promises success through hard work, rooted in the 1776 Declaration of Independence. Today it is debated. The melting pot blends cultures; the salad bowl keeps them distinct side by side."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-american-dream"
+				},
+				{
+					"id": "01M90YTART9GCDWTCK0DNDQ5BP",
+					"slug": "e10-american-dream-composite",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Analyse the key concepts shaping modern US society and politics: 1. The American Dream – Concept vs. Reality:   * Core ideals: Equal opportunities for all regardless of birth/origin; 'From rags to riches' through hard work; individualism and personal liberty; Manifest Destiny and westward expansion.   * Contemporary challenges: Growing income gap, student debt crisis, systemic social inequality, and debates on whether the dream is still attainable, 2. The Civil Rights Movement & Legacy:   * Jim Crow laws & segregation in the American South.   * Martin Luther King Jr.: Non-violent civil disobedience, Montgomery Bus Boycott (1955), March on Washington (1963), Civil Rights Act (1964), Voting Rights Act (1965).   * Contrast with Malcolm X and Black Nationalism; modern movements like Black Lives Matter, 3. The Concept of American Identity:   * Melting Pot: Traditional view that diverse ethnic cultures blend into one uniform American culture.   * Salad Bowl / Mosaic: Pluralistic view where distinct cultural and ethnic identities coexist while preserving their unique heritage, 4. The US Political System (Checks and Balances):   * Three branches: Legislative (Congress: Senate & House of Representatives), Executive (President & Cabinet), Judicial (Supreme Court).   * Mutual control mechanisms: Presidential veto, Congressional impeachment & budget approval, Supreme Court judicial review declaring laws unconstitutional.",
+					"concept": "US Studies: American Dream vs. Reality; Civil Rights (MLK non-violence vs. Malcolm X, Civil Rights Act 1964, BLM); Melting Pot vs. Salad Bowl; US Constitution & Checks and Balances across Legislative, Executive, Judicial branches.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "1. The American Dream: Origins and Contemporary Realities: - Foundational Philosophy: Rooted in the Declaration of Independence (1776): « We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness. » - Core Pillars:   * Meritocracy: Success is determined solely by individual talent, discipline, and hard work (« From rags to riches »).   * Frontier Spirit & Individualism: Belief in unlimited opportunities and self-reliance (Self-Made Man). - Modern Dilemma / American Nightmare:   * Economic mobility has stagnated; persistent wealth disparities, soaring costs of healthcare and higher education, and systemic racial inequality have led many to question the dream's viability in the 21st century. 2. The Civil Rights Struggle and Ongoing Debates: - Historical Background: Decades of institutionalised racial segregation and disenfranchisement under southern Jim Crow laws. - Approaches to Liberation:   * Martin Luther King Jr. (SCLC): Advised non-violent resistance (Civil Disobedience inspired by Gandhi), mass peaceful boycotts, and legal integration (« I have a dream that my four little children will one day live in a nation where they will not be judged by the color of their skin but by the content of their character »).   * Malcolm X (Nation of Islam / Black Power): Advocated Black self-determination, racial pride, and self-defence « by any means necessary ». - Legislative Milestones:   * Civil Rights Act (1964): Outlawed racial segregation in public facilities and employment.   * Voting Rights Act (1965): Prohibited discriminatory voting practices (literacy tests). - Modern Continuation: Addressing systemic police violence and judicial inequalities through grassroots movements like Black Lives Matter (BLM). 3. Cultural Integration: Melting Pot vs. Salad Bowl: - Melting Pot Model: Metaphor from Israel Zangwill's 1908 play; immigrants assimilate completely, shedding their original cultural traits to forge a unified national identity. - Salad Bowl / Cultural Mosaic Model: Modern multicultural paradigm; diverse ethnic, cultural, and linguistic groups retain their distinct traditions while enriching the shared national fabric. 4. The Constitutional System of Checks and Balances: - Designed by the Founding Fathers (1787) to prevent tyranny and the concentration of power: ```mermaid graph LR   L[Legislative: Congress] <-->|Veto / Override| E[Executive: President]   E <-->|Nominations / Judicial Review| J[Judicial: Supreme Court]   L <-->|Impeachment / Interpretation| J ```   * Legislative (Congress): Enacts federal laws, controls taxation/budget, ratifies treaties, can override presidential vetoes with a "
+						},
+						{
+							"type": "math",
+							"tex": "2/3"
+						},
+						{
+							"type": "text",
+							"text": " majority, and holds power of impeachment.   * Executive (President): Executes laws, acts as Commander-in-Chief, negotiates foreign treaties, appoints federal judges, and holds veto power over bills.   * Judicial (Supreme Court): Interprets the Constitution and can strike down acts of Congress or presidential executive orders as unconstitutional (Judicial Review)."
+						}
+					],
+					"materiality": "cosmetic",
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-american-dream",
+					"replaces": [
+						"01K8GAB0000000000000000J04"
+					]
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTKP11VSEDXXZ6NBY7",
+			"atom_uri": "urn:zam:atom:01M90YTARTKP11VSEDXXZ6NBY7",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-usa-today",
+			"title": "African Americans today",
+			"domain": "englisch/usa",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-usa-today",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTRRXRH8R61N00GVGH",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "usa",
+					"topic_title": "African Americans in the USA"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTYCS88WGGZX75CZV5",
+					"slug": "e10-usa-today-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Who was the first African American president of the USA, elected in 2008?",
+					"concept": "Barack Obama",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Barack Obama",
+							"Martin Luther King Jr."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-usa-today"
+				},
+				{
+					"id": "01M90YTARTBDAS1YV53JVTCHM5",
+					"slug": "e10-usa-today-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What marks the situation of African Americans today?",
+					"concept": "Obama 2008, Black Lives Matter 2013, progress and remaining inequality.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Barack Obama was elected the first African American president in 2008. Black Lives Matter, founded in 2013, protests racism and police violence. Historic progress coexists with ongoing inequality."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-usa-today"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTZQZGN5K7GNFG39FC",
+			"atom_uri": "urn:zam:atom:01M90YTARTZQZGN5K7GNFG39FC",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-youth-culture",
+			"title": "Youth culture then and now",
+			"domain": "englisch/youth-music",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-youth-culture",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTART4BKHWXVJKM2E15CJ",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "youth-music",
+					"topic_title": "Youth culture and music"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTJAF2Z49MCQKY7573",
+					"slug": "e10-youth-culture-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What most strongly shapes youth culture today?",
+					"concept": "Digital media and social networks.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Digital media and social networks.",
+							"Only traditional folk music."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-youth-culture"
+				},
+				{
+					"id": "01M90YTARTXE7P3GKNVMMJM9HM",
+					"slug": "e10-youth-culture-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How does youth culture change over time?",
+					"concept": "With history, society, technology and shifting values.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The 1950s had rock and roll, the 1960s hippies, the 1970s–80s punk; today digital media shape youth culture. Values and gender roles shift; each generation questions the previous one."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-youth-culture"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTEDPTG5HV60G2MS86",
+			"atom_uri": "urn:zam:atom:01M90YTARTEDPTG5HV60G2MS86",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-black-music",
+			"title": "Black Music and society",
+			"domain": "englisch/youth-music",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-black-music",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTRRXRH8R61N00GVGH",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "youth-music",
+					"topic_title": "Youth culture and music"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTG3M5CCARHNK65GDB",
+					"slug": "e10-black-music-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Where did hip-hop emerge in the 1970s?",
+					"concept": "The Bronx, New York.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The Bronx, New York.",
+							"New Orleans"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-black-music"
+				},
+				{
+					"id": "01M90YTARTEB0C11XHEW9PKVTX",
+					"slug": "e10-black-music-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How is Black Music rooted in African American history?",
+					"concept": "From work songs to blues, jazz, soul and hip-hop.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Black Music grows from work songs and spirituals: blues in the South, jazz in New Orleans, soul as a Civil Rights soundtrack, hip-hop in the 1970s Bronx. It carries social experience and protest."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-black-music"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTKF3WR1ZM311H0Q8S",
+			"atom_uri": "urn:zam:atom:01M90YTARTKF3WR1ZM311H0Q8S",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-punk-rock",
+			"title": "Punk Rock and rebellion",
+			"domain": "englisch/youth-music",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-punk-rock",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTEDPTG5HV60G2MS86",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "youth-music",
+					"topic_title": "Youth culture and music"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARTN1WPEA9QK4FX4FSK",
+					"slug": "e10-punk-rock-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does the punk DIY ethic mean?",
+					"concept": "Do it yourself: anyone can make music or media without the industry.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Do it yourself: anyone can make music or media without the industry.",
+							"Only professional studios can release music."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-punk-rock"
+				},
+				{
+					"id": "01M90YTARTGRX93EV9G9T0D569",
+					"slug": "e10-punk-rock-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What defines punk rock?",
+					"concept": "Mid-1970s rebellion, DIY ethic, raw fast sound.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Punk emerged in the mid-1970s in New York (Ramones) and London (Sex Pistols). It was fast, loud and short, rebellious, with a do-it-yourself ethic and provocative fashion."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-punk-rock"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARTYEAVRGKGWJKVA893",
+			"atom_uri": "urn:zam:atom:01M90YTARTYEAVRGKGWJKVA893",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-varieties-register",
+			"title": "Varieties and register",
+			"domain": "englisch/youth-music",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-varieties-register",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTART4BKHWXVJKM2E15CJ",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "youth-music",
+					"topic_title": "Youth culture and music"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARVMSZYCNSN45XA3SWF",
+					"slug": "e10-varieties-register-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence uses formal register?",
+					"concept": "I am writing to enquire about the course.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"I am writing to enquire about the course.",
+							"Hey, what is up with the course?"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-varieties-register"
+				},
+				{
+					"id": "01M90YTARVW1VYBX7MR7EK9WVK",
+					"slug": "e10-varieties-register-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do varieties and register differ?",
+					"concept": "Regional/social varieties are equal; register fits the situation.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Regional (British, Scottish) and social varieties (AAVE with its own grammar) are equal, not wrong. Register adapts: formal (I am writing to enquire), neutral, informal (Hey, what is up?)."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-varieties-register"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARVGPKWMFXQBPBHSCP0",
+			"atom_uri": "urn:zam:atom:01M90YTARVGPKWMFXQBPBHSCP0",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-news-check",
+			"title": "News, opinion or clickbait?",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-news-check",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTYEAVRGKGWJKVA893",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "texts-media",
+					"topic_title": "Texts, news and media"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARVFESCWC90JE36MPN6",
+					"slug": "e10-news-check-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which feature most clearly marks a serious news report?",
+					"concept": "It cites verifiable sources and separates fact from opinion.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It cites verifiable sources and separates fact from opinion.",
+							"It uses a sensational headline to get clicks."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-news-check"
+				},
+				{
+					"id": "01M90YTARVXCYT3R3B2VGFXJ9W",
+					"slug": "e10-news-check-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you tell serious news from clickbait?",
+					"concept": "Check source, date, evidence and fact/opinion separation.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A serious report cites verifiable sources and separates fact from opinion. A comment is labelled opinion. Clickbait uses a sensational headline without evidence. Ask who, when and what evidence."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-news-check"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARV0XXHFRS65738HGBK",
+			"atom_uri": "urn:zam:atom:01M90YTARV0XXHFRS65738HGBK",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-report-comment",
+			"title": "Report and comment",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-report-comment",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARVGPKWMFXQBPBHSCP0",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "texts-media",
+					"topic_title": "Texts, news and media"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARVEH1GSWXEBAXXTBEV",
+					"slug": "e10-report-comment-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which word in the comment reveals the writer's attitude?",
+					"concept": "unfortunately",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"unfortunately",
+							"Monday"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-report-comment"
+				},
+				{
+					"id": "01M90YTARVDG2XF66ZB566SDRT",
+					"slug": "e10-report-comment-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you find a writer’s attitude in a comment?",
+					"concept": "From evaluative word choice and selection.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Evaluative words such as unfortunately and clearly reveal attitude. Separate fact from opinion, summarise the report in your own words, and compare content and purpose of the two texts."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-report-comment"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARV8GPCHYZR71AB1Y0D",
+			"atom_uri": "urn:zam:atom:01M90YTARV8GPCHYZR71AB1Y0D",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-film-camera",
+			"title": "How film makes meaning",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-film-camera",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARV0XXHFRS65738HGBK",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "texts-media",
+					"topic_title": "Texts, news and media"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARV5N8BKMXSKRH5FH0Z",
+					"slug": "e10-film-camera-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does a close-up most often reveal?",
+					"concept": "A character's feelings in their face or a key detail.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A character's feelings in their face or a key detail.",
+							"The whole landscape around a character."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-film-camera"
+				},
+				{
+					"id": "01M90YTARV3983Z7QV367AFKRA",
+					"slug": "e10-film-camera-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do camera, editing and sound make meaning?",
+					"concept": "Close-up shows feeling, cut creates contrast, music carries mood.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A close-up reveals emotion or a detail; a long shot shows environment. Editing creates tempo, contrast or surprise. Sound and music carry the mood. Name the device and explain its effect."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-film-camera"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARV9RWK0BMXJJ13E9WA",
+			"atom_uri": "urn:zam:atom:01M90YTARV9RWK0BMXJJ13E9WA",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-media-risks",
+			"title": "Media: chances and risks",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-media-risks",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARVGPKWMFXQBPBHSCP0",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "texts-media",
+					"topic_title": "Texts, news and media"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARVNRWRYS2KQ72E8XFR",
+					"slug": "e10-media-risks-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What should you do before sharing a viral post?",
+					"concept": "Check the source, date and evidence, and cross-check reliable sources.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Check the source, date and evidence, and cross-check reliable sources.",
+							"Share it quickly because many people already did."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-media-risks"
+				},
+				{
+					"id": "01M90YTARVS0YEECJ0FVA13HKN",
+					"slug": "e10-media-risks-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you check a viral post before sharing?",
+					"concept": "Source, date, evidence and a cross-check.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Ask who published it, when, and what evidence is given. Cross-check reliable sources and a fact-checking site. Watch for emotional language, missing sources and invented experts."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-media-risks"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARVF4065J9MFJF6AYAK",
+			"atom_uri": "urn:zam:atom:01M90YTARVF4065J9MFJF6AYAK",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-argument-words",
+			"title": "Words that argue",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-argument-words",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARV0XXHFRS65738HGBK",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "texts-media",
+					"topic_title": "Texts, news and media"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARVDZ3KP7K8MH68BKEA",
+					"slug": "e10-argument-words-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which linking word shows a contrast?",
+					"concept": "however",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"however",
+							"moreover"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-argument-words"
+				},
+				{
+					"id": "01M90YTARV85GKBB575G59P7NJ",
+					"slug": "e10-argument-words-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Which linking words show addition, contrast and result?",
+					"concept": "moreover; however; therefore.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Moreover/furthermore add, however/nevertheless contrast, therefore/as a result show a result, for instance gives an example. Hedging (may, tend to) and formal register suit argumentative texts."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-argument-words"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARVD9T4PB6VJCTZSQXJ",
+			"atom_uri": "urn:zam:atom:01M90YTARVD9T4PB6VJCTZSQXJ",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-stellungnahme",
+			"title": "Write a Stellungnahme",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-stellungnahme",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARVF4065J9MFJF6AYAK",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "texts-media",
+					"topic_title": "Texts, news and media"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARVVHSC9H4TQE50798A",
+					"slug": "e10-stellungnahme-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What makes a Stellungnahme convincing?",
+					"concept": "A clear thesis, supported arguments and a conclusion.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A clear thesis, supported arguments and a conclusion.",
+							"Strong feelings without any evidence."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-stellungnahme"
+				},
+				{
+					"id": "01M90YTARVTTJAD8QNEWHZ31SY",
+					"slug": "e10-stellungnahme-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you structure a Stellungnahme?",
+					"concept": "Thesis, supported arguments with a counter-argument, conclusion.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Start with a clear thesis, give supported arguments and address a counter-argument, end with a conclusion or appeal. Use linking words, logical paragraphs and formal register; verify your facts."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-stellungnahme"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARVPN4M9C6J0AJC09F0",
+			"atom_uri": "urn:zam:atom:01M90YTARVPN4M9C6J0AJC09F0",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-creative-writing",
+			"title": "Create your own texts",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-creative-writing",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARVF4065J9MFJF6AYAK",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "texts-media",
+					"topic_title": "Texts, news and media"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARV6HM6KJ2KBXZGSEJJ",
+					"slug": "e10-creative-writing-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What changes when you retell a scene from another perspective?",
+					"concept": "The voice, knowledge and evaluation of the narrator change.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The voice, knowledge and evaluation of the narrator change.",
+							"Nothing; the text stays identical."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-creative-writing"
+				},
+				{
+					"id": "01M90YTARVEZ301QX9XD4BZHZ8",
+					"slug": "e10-creative-writing-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What changes when you retell a scene from another perspective?",
+					"concept": "Voice, knowledge and evaluation change.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Changing perspective changes the narrator’s voice, knowledge and evaluation. You can continue, rewrite or convert a text type, and choose a fitting medium. Use design means deliberately."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-creative-writing"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARVH8HZ1MF2SMZ40ZD4",
+			"atom_uri": "urn:zam:atom:01M90YTARVH8HZ1MF2SMZ40ZD4",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-film-review",
+			"title": "Write a film review",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-film-review",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARV8GPCHYZR71AB1Y0D",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "texts-media",
+					"topic_title": "Texts, news and media"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARVG6259YBD6BQ5W20H",
+					"slug": "e10-film-review-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What are the three parts of a film review?",
+					"concept": "A short summary, an analysis and a reasoned verdict.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A short summary, an analysis and a reasoned verdict.",
+							"A full plot spoiler, a cast list and a rating."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-film-review"
+				},
+				{
+					"id": "01M90YTARV1Q2M2R2TAHWP1BK3",
+					"slug": "e10-film-review-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What are the three parts of a film review?",
+					"concept": "Summary, analysis, reasoned verdict.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Give a short summary without spoilers, analyse devices (camera, editing, sound, acting), and end with a reasoned verdict and recommendation. Keep a readable, audience-aware register."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-film-review"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARVZ9SFJ612S5QZNPT1",
+			"atom_uri": "urn:zam:atom:01M90YTARVZ9SFJ612S5QZNPT1",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-novel",
+			"title": "Reading a whole novel",
+			"domain": "englisch/literature",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-novel",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARV0XXHFRS65738HGBK",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "literature",
+					"topic_title": "Stories, stage and screen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARV2JPKJCHYH91ANS2V",
+					"slug": "e10-novel-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What helps you keep track of a whole novel?",
+					"concept": "A reading plan with a journal noting characters, turning points and questions.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A reading plan with a journal noting characters, turning points and questions.",
+							"Reading the last chapter first to save time."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-novel"
+				},
+				{
+					"id": "01M90YTARVJFGQNP6FZ5DMC6F8",
+					"slug": "e10-novel-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you read a whole novel effectively?",
+					"concept": "A reading plan with a journal and analysis tools.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Divide the reading into sections and keep a journal of characters, turning points and questions. Analyse excerpts with narrative perspective, plot, theme and motif, and place the novel in its time."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-novel"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARV6KKMJASF77B6TGQT",
+			"atom_uri": "urn:zam:atom:01M90YTARV6KKMJASF77B6TGQT",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-short-forms",
+			"title": "Short story, fable, urban legend",
+			"domain": "englisch/literature",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-short-forms",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARVZ9SFJ612S5QZNPT1",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "literature",
+					"topic_title": "Stories, stage and screen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARV5P3JHRMPP0R4W8QB",
+					"slug": "e10-short-forms-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is the main purpose of a fable?",
+					"concept": "To teach a moral, often through animal characters.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"To teach a moral, often through animal characters.",
+							"To spread an unverified modern rumour."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-short-forms"
+				},
+				{
+					"id": "01M90YTARVJ42ZFKRZSNKNBVXE",
+					"slug": "e10-short-forms-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do short story, fable and urban legend differ?",
+					"concept": "Story deuten, fable teaches a moral, legend spreads unverified.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A short story has few characters, a turning point and often an open end. A fable teaches a moral, often with animals. An urban legend is a modern unverified story spread as true; check its source."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-short-forms"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARV569APZSMHYR8ZE05",
+			"atom_uri": "urn:zam:atom:01M90YTARV569APZSMHYR8ZE05",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-literary-tools",
+			"title": "Tools for interpretation",
+			"domain": "englisch/literature",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-literary-tools",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARVZ9SFJ612S5QZNPT1",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "literature",
+					"topic_title": "Stories, stage and screen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARVRYAVY5FAEKP3AYT4",
+					"slug": "e10-literary-tools-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is the difference between author and narrator?",
+					"concept": "The author is the real writer; the narrator is the voice inside the text.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The author is the real writer; the narrator is the voice inside the text.",
+							"They are always the same person."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-literary-tools"
+				},
+				{
+					"id": "01M90YTARVVHTY8JRGX012H8G8",
+					"slug": "e10-literary-tools-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What is the difference between author and narrator, theme and motif?",
+					"concept": "Author is real, narrator is the voice; theme is central, motif recurs.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The author is the real writer; the narrator is the voice in the text. The theme is the central idea; a motif is a recurring element supporting it. Plot is the event sequence with conflict."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-literary-tools"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARVWSRD70JMGEBYR8RZ",
+			"atom_uri": "urn:zam:atom:01M90YTARVWSRD70JMGEBYR8RZ",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-poem-song",
+			"title": "Poem and song",
+			"domain": "englisch/literature",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-poem-song",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARV569APZSMHYR8ZE05",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "literature",
+					"topic_title": "Stories, stage and screen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARVCYD1FAM4FM5B2PPP",
+					"slug": "e10-poem-song-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Her hope is a small stubborn bird is an example of …",
+					"concept": "a metaphor (comparison without like or as)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"a metaphor (comparison without like or as)",
+							"a simile (comparison with like or as)"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-poem-song"
+				},
+				{
+					"id": "01M90YTARVF63E4MXZ55SRWSQN",
+					"slug": "e10-poem-song-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do simile, metaphor and rhythm work in a poem?",
+					"concept": "Simile uses like/as, metaphor does not; rhythm builds mood.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A simile compares with like or as, a metaphor without. Rhyme, repetition and rhythm create emphasis and mood. State the spontaneous effect, then support it from the text."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-poem-song"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARVCKZAN33ERM8457V9",
+			"atom_uri": "urn:zam:atom:01M90YTARVCKZAN33ERM8457V9",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-drama",
+			"title": "A scene on stage",
+			"domain": "englisch/literature",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-drama",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARV569APZSMHYR8ZE05",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "literature",
+					"topic_title": "Stories, stage and screen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARVQ2MMNG9VRCBT2QDY",
+					"slug": "e10-drama-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What do stage directions describe?",
+					"concept": "Movement, tone and setting, showing how a character speaks or behaves.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Movement, tone and setting, showing how a character speaks or behaves.",
+							"Only the spoken dialogue."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-drama"
+				},
+				{
+					"id": "01M90YTARV46NMX7E0NVB0M400",
+					"slug": "e10-drama-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What do stage directions add to a drama scene?",
+					"concept": "Movement, tone and setting that carry meaning.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Stage directions describe movement, tone and setting, showing how a character speaks or behaves. The conflict drives the scene; watch for subtext and flesh out an assigned role."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-drama"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARVJ6DRJJBA10GD4E8Y",
+			"atom_uri": "urn:zam:atom:01M90YTARVJ6DRJJBA10GD4E8Y",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-phrasal-verbs",
+			"title": "Phrasal verbs and idioms",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-phrasal-verbs",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTY3EVG3HDNE012FK1",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARVMBGN166TM230NFKE",
+					"slug": "e10-phrasal-verbs-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence places the pronoun correctly in a separable phrasal verb?",
+					"concept": "He looked it up.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"He looked it up.",
+							"He looked up it."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-phrasal-verbs"
+				},
+				{
+					"id": "01M90YTARV97QQFX8TTT31YT5A",
+					"slug": "e10-phrasal-verbs-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do separable phrasal verbs take a pronoun?",
+					"concept": "Between verb and particle: look it up.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A phrasal verb (verb + particle) has a new meaning (give up = aufgeben). Separable verbs put a pronoun between verb and particle (look it up). Idioms are fixed images; learn them in context."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-phrasal-verbs"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARVJF71HPN5ZTEKP8S4",
+			"atom_uri": "urn:zam:atom:01M90YTARVJF71HPN5ZTEKP8S4",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-false-friends",
+			"title": "Beware of false friends",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-false-friends",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARVJ6DRJJBA10GD4E8Y",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARV8VAB85KH84XNC5R9",
+					"slug": "e10-false-friends-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does the English word actual mean?",
+					"concept": "tatsächlich (real, not current)",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"tatsächlich (real, not current)",
+							"aktuell (current)"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-false-friends"
+				},
+				{
+					"id": "01M90YTARV8SY2FDPHA3WE1S51",
+					"slug": "e10-false-friends-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What do actual, become and chef really mean?",
+					"concept": "tatsächlich, werden, Küchenchef.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Actual means tatsächlich (not aktuell/current), become means werden (not bekommen/get), chef means Küchenchef (not boss). Handy means praktisch; gift means Geschenk. Check meaning in context."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-false-friends"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARVQ9X6Q24K1Y58PBHZ",
+			"atom_uri": "urn:zam:atom:01M90YTARVQ9X6Q24K1Y58PBHZ",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-topic-words",
+			"title": "Words for history and values",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-topic-words",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTRRXRH8R61N00GVGH",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARV19NZNGXMTJ1YV82N",
+					"slug": "e10-topic-words-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which word means the unfair treatment of people based on group membership?",
+					"concept": "discrimination",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"discrimination",
+							"devolution"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-topic-words"
+				},
+				{
+					"id": "01M90YTARV9KMAZHARQX2PB9A7",
+					"slug": "e10-topic-words-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Which words belong to history, politics and values?",
+					"concept": "slavery/segregation; devolution/parliament; equality/justice.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "History: slavery, segregation, civil rights, amendment, boycott. Politics: devolution, parliament, vote, protest. Values: equality, justice, freedom, dignity, discrimination. Learn them in word families."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-topic-words"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARV7JXRVWJWV4CHFA4G",
+			"atom_uri": "urn:zam:atom:01M90YTARV7JXRVWJWV4CHFA4G",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-pronunciation",
+			"title": "Stress, pauses and melody",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-pronunciation",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTWKDM0XM5QTKXVET8",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARVBQYTVQ4VXFN45MSZ",
+					"slug": "e10-pronunciation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What intonation does a yes/no question usually have?",
+					"concept": "Rising at the end.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Rising at the end.",
+							"Falling at the end."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-pronunciation"
+				},
+				{
+					"id": "01M90YTARVYV6M61VXA6B4EH18",
+					"slug": "e10-pronunciation-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do stress, pauses and intonation shape speech?",
+					"concept": "Stress content words, pause by sense groups, rise/fall by type.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Stress content words for rhythm; pause after sense groups. Yes/no questions usually rise, statements and wh-questions fall. Stress can change meaning. Rehearse aloud with a partner or local voice."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-pronunciation"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARVHTXF5FGC6PJK7ZPB",
+			"atom_uri": "urn:zam:atom:01M90YTARVHTXF5FGC6PJK7ZPB",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-learning-plan",
+			"title": "Plan your own learning",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-learning-plan",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARTY3EVG3HDNE012FK1",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARVBVBQ7H6C4F5ZDYQK",
+					"slug": "e10-learning-plan-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What three things belong in an error log?",
+					"concept": "The mistake, the correction and the rule behind it.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The mistake, the correction and the rule behind it.",
+							"Only the corrected sentence."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-learning-plan"
+				},
+				{
+					"id": "01M90YTARVVA48PBADNAGW6GHT",
+					"slug": "e10-learning-plan-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What belongs in an error log and a learning plan?",
+					"concept": "Mistake, correction, rule; weekly goals with self-test.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "An error log records the mistake, the correction and the rule. Self-evaluation finds strengths and weaknesses. A four-week plan sets small goals, a strategy per week and a self-test."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-learning-plan"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARVKDNH6NB2W3KQA6ZY",
+			"atom_uri": "urn:zam:atom:01M90YTARVKDNH6NB2W3KQA6ZY",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-word-inference",
+			"title": "Work out new words",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-word-inference",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARVJ6DRJJBA10GD4E8Y",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARVAHZPBPMBC2Z97JGT",
+					"slug": "e10-word-inference-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does the prefix un- in unpredictable mean?",
+					"concept": "not",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"not",
+							"again"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-word-inference"
+				},
+				{
+					"id": "01M90YTARV5XCG8SMMX781039M",
+					"slug": "e10-word-inference-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you work out an unknown word?",
+					"concept": "Word formation, context and a monolingual dictionary.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Use prefixes (un-, re-), suffixes (-able, -tion) and roots, plus context and world knowledge. Check key words in a monolingual dictionary to stay in English and keep the reading flow."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-word-inference"
+				}
+			]
+		},
+		{
+			"id": "01M90YTARVRZ9VM7GTCWRPV4BS",
+			"atom_uri": "urn:zam:atom:01M90YTARVRZ9VM7GTCWRPV4BS",
+			"namespace": "zam-academy-englisch-gymnasium-10",
+			"slug": "e10-source-check",
+			"title": "Check your sources",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 15.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-source-check",
+			"prerequisites": [
+				{
+					"atom_id": "01M90YTARVGPKWMFXQBPBHSCP0",
+					"type": "soft",
+					"rationale": "Baut auf der früheren Lektion auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-10",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 10,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M90YTARVXEFHSYB8YV9ZB45H",
+					"slug": "e10-source-check-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does lateral reading mean?",
+					"concept": "Leaving the page to check what other reliable sources say about it.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Leaving the page to check what other reliable sources say about it.",
+							"Reading the page from top to bottom carefully."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-source-check"
+				},
+				{
+					"id": "01M90YTARV1B7CR1BKM2DSCSB5",
+					"slug": "e10-source-check-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you check a source critically?",
+					"concept": "who, when, evidence and lateral reading.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Ask who publishes it, when it was updated and what evidence it cites. Read laterally: check what other reliable sources say. Compare independent sources, use a fact-check, and note the source."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-10/#lesson=e10-source-check"
+				}
+			]
+		}
+	]
+}

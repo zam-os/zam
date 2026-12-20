@@ -8,8 +8,8 @@ import {
   type Database,
   enrolBundledCell,
   findBundledCellsForScope,
-  listBundledCells,
   kvtItemPlainTexts,
+  listBundledCells,
   openDatabase,
   plainProjection,
 } from "../../src/kernel/index.js";
@@ -36,23 +36,17 @@ const BAYERN_GYMNASIUM_SUBJECTS = new Set([
 ]);
 
 const ENROL_SMOKE_CELLS = [
-  "de-by:gymnasium-9-mathematik-quadratische-funktionen-pythagoras-trigonometrie",
-  "de-by:gymnasium-10-mathematik-trigonometrie-sinus-kosinussatz-bogenmass",
-  "de-by:gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen",
-  "de-by:gymnasium-11-mathematik-kurvendiskussion-extremwertprobleme-wendepunkte",
-  "de-by:gymnasium-12-mathematik-e-funktion-kettenregel-produktregel",
-  "de-by:gymnasium-13-mathematik-gebrochen-rationale-funktionen-asymptoten-uneigentliche-integrale",
-  "de-by:gymnasium-5-natur-technik-mikroskop-experiment-oop",
+  "de-by:gymnasium-9-geographie-disparitaeten-hdi-demographie-megastaedte",
 ];
 
 describe("Gymnasium Bayern Full Curriculum (Klassen 5–13) Integrity & Quality Audit", () => {
-  it("verifies global uniqueness and schema compliance across all 138 Gymnasium Bayern cells (Grades 5-13)", () => {
+  it("verifies global uniqueness and schema compliance across all 6 remaining Gymnasium Bayern cells (Grades 5-13)", () => {
     const allCells = listBundledCells();
     const byGymCells = allCells.filter((c) =>
       c.tile_id.startsWith("de-by:gymnasium-"),
     );
 
-    expect(byGymCells.length).toBe(138);
+    expect(byGymCells.length).toBe(6);
 
     const allAtomIds = new Set<string>();
     const allItemIds = new Set<string>();
@@ -98,30 +92,36 @@ describe("Gymnasium Bayern Full Curriculum (Klassen 5–13) Integrity & Quality 
             expect(item.fast_check?.correct_index).toBe(0);
           } else if (item.tier === "tier2_synthesis") {
             if (item.sample_solution) {
-              expect(plainText(item.sample_solution).length).toBeGreaterThan(50);
+              expect(plainText(item.sample_solution).length).toBeGreaterThan(
+                50,
+              );
             } else {
-              expect(kvtItemPlainTexts(item).concept.length).toBeGreaterThan(20);
+              expect(kvtItemPlainTexts(item).concept.length).toBeGreaterThan(
+                20,
+              );
             }
           }
         }
       }
     }
 
-    expect(gradeCellCounts[5]).toBe(9);
-    expect(gradeCellCounts[6]).toBe(9);
-    expect(gradeCellCounts[7]).toBe(13);
-    expect(gradeCellCounts[8]).toBe(16);
-    expect(gradeCellCounts[9]).toBe(15);
-    expect(gradeCellCounts[10]).toBe(18);
-    expect(gradeCellCounts[11]).toBe(21);
-    expect(gradeCellCounts[12]).toBe(19);
-    expect(gradeCellCounts[13]).toBe(18);
+    // From 0.71.0 a school cell retires once a ZAM Academy course covers its
+    // grade and subject; Grades 5 and 10–13 have none left.
+    expect(gradeCellCounts[5]).toBeUndefined();
+    expect(gradeCellCounts[6]).toBe(1);
+    expect(gradeCellCounts[7]).toBe(1);
+    expect(gradeCellCounts[8]).toBe(3);
+    expect(gradeCellCounts[9]).toBe(1);
+    expect(gradeCellCounts[10]).toBeUndefined();
+    expect(gradeCellCounts[11]).toBeUndefined();
+    expect(gradeCellCounts[12]).toBeUndefined();
+    expect(gradeCellCounts[13]).toBeUndefined();
 
     expect(allAtomIds.size).toBe(
       byGymCells.reduce((acc, c) => acc + c.atoms.length, 0),
     );
-    expect(allAtomIds.size).toBeGreaterThanOrEqual(280);
-    expect(allItemIds.size).toBeGreaterThanOrEqual(560);
+    expect(allAtomIds.size).toBe(18);
+    expect(allItemIds.size).toBe(32);
   });
 
   it("finds Wirtschaft and NuT cells under official LehrplanPLUS subject slugs", () => {
@@ -163,7 +163,7 @@ describe("Gymnasium Bayern Full Curriculum (Klassen 5–13) Integrity & Quality 
       rmSync(tempDir, { recursive: true, force: true });
     });
 
-    it("installs previously short-id STEM cells and a Wirtschaft cell", async () => {
+    it("installs the remaining Grade 9 Geography school cell", async () => {
       const userId = "01K4TESTUSERGYMINTEG000001";
       for (const cellId of ENROL_SMOKE_CELLS) {
         const cell = listBundledCells().find((c) => c.tile_id === cellId);

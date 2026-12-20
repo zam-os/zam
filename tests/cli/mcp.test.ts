@@ -116,9 +116,9 @@ describe("MCP stdio server tests", () => {
     expect(client.getInstructions()).toContain('view: "graph"');
   });
 
-  it("lists all 49 tools with correct annotations", async () => {
+  it("lists all 52 tools with correct annotations", async () => {
     const response = await client.listTools();
-    expect(response.tools).toHaveLength(49);
+    expect(response.tools).toHaveLength(52);
 
     const toolNames = response.tools.map((t) => t.name).sort();
     const expectedNames = [
@@ -126,6 +126,9 @@ describe("MCP stdio server tests", () => {
       "zam_progress_stats",
       "zam_session_start",
       "zam_session_end",
+      "zam_work_plan",
+      "zam_work_hand_over",
+      "zam_work_close",
       "zam_observation_close",
       "zam_get_reviews",
       "zam_admit_review",
@@ -887,7 +890,9 @@ describe("MCP stdio server tests", () => {
       const timeout = setTimeout(
         () =>
           reject(new Error("Timed out waiting for MCP initialize response")),
-        5_000,
+        // Source-CLI startup loads the bundled cells through tsx. Allow for
+        // shared CI CPU contention within Vitest's 30-second test budget.
+        20_000,
       );
       child.stdout.once("data", () => {
         clearTimeout(timeout);

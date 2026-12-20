@@ -18,12 +18,12 @@ Current truth only — the *why* behind it lives in [../adr/](../adr/)
 
 - [Agent and Library Trust Model](agent-trust-model.md) — Agents and library content are untrusted, so every ZAM tool must be safe to auto-approve; files, network, the agent surface and keys each have one rule that enforces this.
 - [Kernel and CLI Architecture](kernel-architecture.md) — ZAM is split into an AI-agnostic learning kernel and a thin CLI orchestration layer; all learning logic lives in the kernel, all LLM/HTTP code in the CLI.
-- [Learning Content](learning-content.md) — The Learning Content page opens on Lern-Karten, three lists of tokens and cards, and Quellen shows one workspace, folder, or curriculum at a time.
+- [Learning Content](learning-content.md) — The Learning Content page opens on Lern-Karten, three lists of tokens and cards with ZAM Academy and private-provider browsing, and Quellen shows one workspace or folder at a time.
 - [Local AI Runtimes](local-ai-runtimes.md) — Local text and image generation is offered only on accelerated hardware - Foundry Local for text, Ollama for images - because CPU generation is too slow to review with; embeddings are the exception and run on any machine.
 - [MCP Transport and Surfaces](mcp-surfaces.md) — zam mcp is the preferred agent transport, and the Agent Plugins package ships it with ZAM's portable skill for compatible clients.
-- [Standalone Mobile Libraries](mobile-standalone-libraries.md) — ZAM Mobile runs standalone libraries, per-learner Flash or answer review, and cell-first curriculum flows on Android and iOS; pairing remains an optional multi-device upgrade.
+- [Standalone Mobile Libraries](mobile-standalone-libraries.md) — ZAM Mobile runs standalone libraries, per-learner Flash or answer review, and index-backed ZAM Academy browsing on Android and iOS; pairing remains an optional multi-device upgrade.
 - [Observer Privacy Model and Policy Enforcement](observer-privacy-model.md) — The machine-local screen observation switch, two-layer consent and the ObserverPolicy contract for screen capture, and how shell observation is redacted and retained.
-- [Hands-Free Voice Mode](voice-mode.md) — Voice review shares one controller across device and cloud speech tiers, while learner-specific modes and simple-by-default settings keep advanced routing out of everyday use.
+- [Hands-Free Voice Mode](voice-mode.md) — Voice review shares one controller across device and cloud speech tiers, while Free mode on Desktop hides voice and mode switchers until With AI is enabled.
 
 ## data-model
 
@@ -37,3 +37,4 @@ Current truth only — the *why* behind it lives in [../adr/](../adr/)
 - [Local Card File Import](local-card-file-import.md) — ZAM imports basic, Cloze, image-occlusion, image, and audio cards from local APKG files, plus text cards from CSV and TSV, through a deterministic preview and atomic model-free commit.
 - [Learning Cards from Photos and Files](material-import.md) — A model reads a learner's photos, PDF or typed notes itself and proposes cards; the learner decides each one as Yes, No or Bonus in one review list, and only a source link and file fingerprints are kept. An import can start at a place on the knowledge atlas.
 - [Curated Open-Content Library](open-content-library.md) — ZAM exposes a Studio-first catalog of reviewed open-licensed decks whose pinned artifacts are downloaded, integrity-checked, previewed, and imported through the normal safe card-import contract.
+- [Guided Work](guided-work.md) — In guided work the agent and the learner split a real task into at most nine subtasks with an owner; the learner takes the hardest ones and does them by hand, each ends with a colleague's review, and cards are recorded only at the end.

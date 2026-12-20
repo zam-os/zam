@@ -1,0 +1,3565 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:englisch-gymnasium-9",
+	"version": "2026.11.1",
+	"title": "Englisch 9 Gymnasium (1. Fremdsprache) · ZAM Academy",
+	"description": "English as a first foreign language in Bavarian Gymnasium Grade 9: relative and participle clauses, tenses and future forms, -ing forms, emphasis and reported speech, Australia, the Commonwealth and New Zealand, school systems and applications, media and consumption, short stories, plays, poems and film, and study strategies.",
+	"publisher": "ZAM Academy",
+	"sources": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/englisch/1-fremdsprache",
+			"label": "LehrplanPLUS Bayern · Englisch 9 (1. Fremdsprache)",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://peo.gov.au/understand-our-parliament/how-parliament-works/system-of-government/",
+			"label": "System of government - Parliamentary Education Office",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://peo.gov.au/understand-our-parliament/history-of-parliament/federation/",
+			"label": "Federation - Parliamentary Education Office",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://parksaustralia.gov.au/uluru/",
+			"label": "Uluṟu-Kata Tjuṯa National Park | Parks Australia",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://thecommonwealth.org/about-us",
+			"label": "About us | Commonwealth",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://healingfoundation.org.au/",
+			"label": "Home | The Healing Foundation",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://www.niaa.gov.au/",
+			"label": "Home page | NIAA",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://www.waitangi.org.nz/",
+			"label": "Waitangi Treaty Grounds | Visit, Learn, Educate | Waitangi",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://www.tetaurawhiri.govt.nz/",
+			"label": "Te Taura Whiri i te Reo Māori - Te Taura Whiri i te Reo Māori",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://www.mein-bildungsweg.de/",
+			"label": "Mein Bildungsweg",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://www.gov.uk/national-curriculum",
+			"label": "The national curriculum: Overview - GOV.UK",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://www.gov.uk/what-different-qualification-levels-mean",
+			"label": "What qualification levels mean: Overview - GOV.UK",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://www.usa.gov/education",
+			"label": "Education | USAGov",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417",
+			"label": "Working Holiday visa (subclass 417)",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://nationalcareers.service.gov.uk/careers-advice/cv-sections",
+			"label": "How to write a CV | Get careers information and advice",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://www.un.org/sustainabledevelopment/sustainable-consumption-production/",
+			"label": "Sustainable consumption and production",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://www.asa.org.uk/",
+			"label": "Home - ASA | CAP",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://saferinternet.org.uk/",
+			"label": "Homepage - UK Safer Internet Centre",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://www.abs.gov.au/",
+			"label": "Australian Bureau of Statistics",
+			"checked": "2026-11-30"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01M8PS2HWV6HDRMV89WVYJ58Q7",
+			"atom_uri": "urn:zam:atom:01M8PS2HWV6HDRMV89WVYJ58Q7",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-podcast",
+			"title": "Notes from Perth",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-podcast",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "talk",
+					"topic_title": "Listen, talk and mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HWSHMS15D431BCEYPS7",
+					"slug": "e9-podcast-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What do you note after the first listening of a longer interview?",
+					"concept": "The topic and the turning point.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The topic and the turning point.",
+							"Every number and every name."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-podcast"
+				},
+				{
+					"id": "01M8PS2HWT6ZB99CHM2DHNF199",
+					"slug": "e9-podcast-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you take notes quickly while listening?",
+					"concept": "Write keywords, abbreviations and symbols, not full sentences.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Write only keywords, for example ‘lab → water samples’. Use abbreviations such as b/c for because and symbols such as → for a result or + for an advantage. Add numbers, days and places during the second listening."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-podcast"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HWYRE3FMQR93FB6050H",
+			"atom_uri": "urn:zam:atom:01M8PS2HWYRE3FMQR93FB6050H",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-discussion",
+			"title": "Can I just come in here?",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-discussion",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "talk",
+					"topic_title": "Listen, talk and mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HWWWFJ25C29SEVXVQFD",
+					"slug": "e9-discussion-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Someone is still speaking. Which phrase asks politely for a turn to speak?",
+					"concept": "Can I just come in here?",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Can I just come in here?",
+							"Going back to what you said …"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-discussion"
+				},
+				{
+					"id": "01M8PS2HWXB47S8FW6N90HSXBP",
+					"slug": "e9-discussion-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you defend your position in a discussion?",
+					"concept": "Give your opinion, a reason and an example.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Opinion: In my view, phones should stay in our bags during lessons. Reason: because notifications distract us. Example: Last week, three phones buzzed during our test."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-discussion"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HX1TFMWQQ0P398QXKRA",
+			"atom_uri": "urn:zam:atom:01M8PS2HX1TFMWQQ0P398QXKRA",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-video-application",
+			"title": "Apply on video",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-video-application",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "talk",
+					"topic_title": "Listen, talk and mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HWZYKFTGPJKXFKAG5W8",
+					"slug": "e9-video-application-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence makes an experience in a video application concrete?",
+					"concept": "Last summer I helped at our town’s bike repair café.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Last summer I helped at our town’s bike repair café.",
+							"I am a very good person."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-video-application"
+				},
+				{
+					"id": "01M8PS2HX0BE161G9Q73TCPKE2",
+					"slug": "e9-video-application-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What are the parts of a short video application?",
+					"concept": "Name and aim, an experience with an example, a strength with evidence and a polite closing.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Hi, I’m … and I’d like to … (name and aim). Last summer I … (experience with time and place). I’m reliable: I’ve … (strength with evidence). Thank you for watching. I’d be happy to tell you more in an interview. (closing)"
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-video-application"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HX43AGSE6M6HC6BEPH8",
+			"atom_uri": "urn:zam:atom:01M8PS2HX43AGSE6M6HC6BEPH8",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-survey-talk",
+			"title": "Present your survey",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-survey-talk",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "talk",
+					"topic_title": "Listen, talk and mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HX2XABVA3NKTNXPY8YF",
+					"slug": "e9-survey-talk-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "11 of 25 pupils chose video apps. Which description is correct?",
+					"concept": "Almost half of the class chose video apps.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Almost half of the class chose video apps.",
+							"Most of the class chose video apps."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-survey-talk"
+				},
+				{
+					"id": "01M8PS2HX3ZPAAB60BB7PF8KSP",
+					"slug": "e9-survey-talk-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you show that an interpretation of survey results is only a guess?",
+					"concept": "Use a careful word such as may or might.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Finding: Eleven pupils chose video apps. Interpretation: This may be because many of them also use these apps for music. May or might shows that it is a guess and not a result of the survey."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-survey-talk"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HX7Y8QG8RF2PZ1DCEVJ",
+			"atom_uri": "urn:zam:atom:01M8PS2HX7Y8QG8RF2PZ1DCEVJ",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-oral-mediation",
+			"title": "Explain the house rules",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-oral-mediation",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "talk",
+					"topic_title": "Listen, talk and mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HX5QGA1P4Y0DCVJHJNS",
+					"slug": "e9-oral-mediation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "In mediation, what do you do with a detail that your listener does not need?",
+					"concept": "Leave it out.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Leave it out.",
+							"Translate it word for word."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-oral-mediation"
+				},
+				{
+					"id": "01M8PS2HX696PQVAQM4A99WVZS",
+					"slug": "e9-oral-mediation-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you pass on a German obligation and a German permission in English?",
+					"concept": "Use have to for the obligation and be allowed to for the permission.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "‘Gib bis 16 Uhr Bescheid’ becomes ‘You have to tell the family by 4 pm.’ ‘Am Wochenende kannst du bis 23 Uhr ausgehen’ becomes ‘At weekends you’re allowed to go out until 11 pm.’"
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-oral-mediation"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HXA9CWNV0D1WYCWHT5A",
+			"atom_uri": "urn:zam:atom:01M8PS2HXA9CWNV0D1WYCWHT5A",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-non-defining",
+			"title": "Extra facts between commas",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-non-defining",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "structures",
+					"topic_title": "Shape your sentences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HX8Y0TZ2C3NDMKSG689",
+					"slug": "e9-non-defining-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence contains a non-defining relative clause?",
+					"concept": "Uluru, which lies in the Northern Territory, is sacred to the Anangu people.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Uluru, which lies in the Northern Territory, is sacred to the Anangu people.",
+							"The rangers who work in the park explain the rules."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-non-defining"
+				},
+				{
+					"id": "01M8PS2HX9JX2KKCN0XE80B1NX",
+					"slug": "e9-non-defining-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Why is ‘Uluru, that lies in the Northern Territory, …’ wrong?",
+					"concept": "The clause adds information about Uluru. Use which as the subject of lies.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Uluru is already identified. Commas set off the clause that adds information. Which is the subject of lies in this sentence: Uluru, which lies in the Northern Territory, …"
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-non-defining"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HXDG9H102VEN5TMS6VB",
+			"atom_uri": "urn:zam:atom:01M8PS2HXDG9H102VEN5TMS6VB",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-comment-clauses",
+			"title": "…, which surprised everyone",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-comment-clauses",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HXA9CWNV0D1WYCWHT5A",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Extra facts between commas."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "structures",
+					"topic_title": "Shape your sentences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HXBQ15Q9JCAKG8R4D4D",
+					"slug": "e9-comment-clauses-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence comments on the whole previous clause correctly?",
+					"concept": "It started to rain, which nobody minded.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It started to rain, which nobody minded.",
+							"It started to rain, what nobody minded."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-comment-clauses"
+				},
+				{
+					"id": "01M8PS2HXC3AVB92RYJCGHH4F2",
+					"slug": "e9-comment-clauses-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "In ‘The singer lost her voice, which was a disaster’, what does which refer to?",
+					"concept": "To the whole clause before it: that the singer lost her voice.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A comment clause starts with a comma and which and refers to the whole previous clause: it was a disaster that the singer lost her voice. German uses was here; English uses which."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-comment-clauses"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HXGX2931KA2QC9AXPSW",
+			"atom_uri": "urn:zam:atom:01M8PS2HXGX2931KA2QC9AXPSW",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-would-used-to",
+			"title": "We used to, we would",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-would-used-to",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "structures",
+					"topic_title": "Shape your sentences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HXEWYX36A4EPD1YP6QP",
+					"slug": "e9-would-used-to-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence describes a past state correctly?",
+					"concept": "My grandma used to have a big garden.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"My grandma used to have a big garden.",
+							"My grandma would have a big garden."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-would-used-to"
+				},
+				{
+					"id": "01M8PS2HXFJXPZFQDY1ARDZEXG",
+					"slug": "e9-would-used-to-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do used to and would differ when you describe a past habit or state?",
+					"concept": "Used to can describe past habits and states. Would can describe repeated past actions in a story.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Every Sunday she would pick lemons describes a repeated action. You could also say she used to pick lemons. For a state such as having a big garden at the time, say My grandma used to have a big garden."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-would-used-to"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HXK2DG8XVS0KDH1KJW4",
+			"atom_uri": "urn:zam:atom:01M8PS2HXK2DG8XVS0KDH1KJW4",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-tense-overview",
+			"title": "Tense and aspect at a glance",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-tense-overview",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "structures",
+					"topic_title": "Shape your sentences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HXHKZGWZAPES7GB6JYA",
+					"slug": "e9-tense-overview-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence shows that the team collected the samples before Jade arrived?",
+					"concept": "When Jade arrived, the team had already collected the samples.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"When Jade arrived, the team had already collected the samples.",
+							"When Jade arrived, the team has already collected the samples."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-tense-overview"
+				},
+				{
+					"id": "01M8PS2HXJGAC4N9FDF4TCSW14",
+					"slug": "e9-tense-overview-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What does the present perfect connect?",
+					"concept": "A past action or state with the present.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "I’ve lived here since 2020: I started living here in 2020, and I still live here. Since and for often signal this link between past and present."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-tense-overview"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HXPD8DRB9RK82HKX0N1",
+			"atom_uri": "urn:zam:atom:01M8PS2HXPD8DRB9RK82HKX0N1",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-future-forms",
+			"title": "Four ways into the future",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-future-forms",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HXK2DG8XVS0KDH1KJW4",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Tense and aspect at a glance."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "structures",
+					"topic_title": "Shape your sentences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HXMW6A555W973FRQCES",
+					"slug": "e9-future-forms-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence describes a fixed arrangement with a time?",
+					"concept": "Mum is driving me to the airport at five.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Mum is driving me to the airport at five.",
+							"I’ll send you lots of photos."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-future-forms"
+				},
+				{
+					"id": "01M8PS2HXNN9BWS7MHQYG35BME",
+					"slug": "e9-future-forms-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Which future form do you use for a timetable?",
+					"concept": "The simple present.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "My flight leaves at 7:15 tomorrow morning. The museum opens at 10 am. Timetables and fixed programmes use the simple present even when they refer to the future."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-future-forms"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HXSHTM0SH29DTN5XSFV",
+			"atom_uri": "urn:zam:atom:01M8PS2HXSHTM0SH29DTN5XSFV",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-participle-clauses",
+			"title": "Seeing the waves, we stopped",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-participle-clauses",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "structures",
+					"topic_title": "Shape your sentences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HXQB03DGCKH60A7TYT2",
+					"slug": "e9-participle-clauses-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence shortens ‘After he had watched the surfers, he wanted to try it’?",
+					"concept": "Having watched the surfers, he wanted to try it.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Having watched the surfers, he wanted to try it.",
+							"Watched the surfers, he wanted to try it."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-participle-clauses"
+				},
+				{
+					"id": "01M8PS2HXRR6WZ6SYHZFR1QMA9",
+					"slug": "e9-participle-clauses-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Which participle shortens a clause with passive meaning, as in ‘Because we were warned by the lifeguards, …’?",
+					"concept": "The past participle: Warned by the lifeguards, …",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "We were warned, so the meaning is passive and you use the past participle (3rd form): Warned by the lifeguards, we stayed between the flags. An active action at the same time uses -ing: Arriving at the beach, we saw huge waves."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-participle-clauses"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HXWZHM3NQ5ZFH920T83",
+			"atom_uri": "urn:zam:atom:01M8PS2HXWZHM3NQ5ZFH920T83",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-participle-relative",
+			"title": "The children living in the Outback",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-participle-relative",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HXA9CWNV0D1WYCWHT5A",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Extra facts between commas."
+				},
+				{
+					"atom_id": "01M8PS2HXSHTM0SH29DTN5XSFV",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Seeing the waves, we stopped."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "structures",
+					"topic_title": "Shape your sentences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HXTEY483B5X1RBCCY7P",
+					"slug": "e9-participle-relative-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which phrase shortens ‘the lessons which are given by teachers’?",
+					"concept": "the lessons given by teachers",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"the lessons given by teachers",
+							"the lessons giving by teachers"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-participle-relative"
+				},
+				{
+					"id": "01M8PS2HXVXZNJMBA9K3NK6H5C",
+					"slug": "e9-participle-relative-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you shorten ‘children who live on cattle stations’?",
+					"concept": "children living on cattle stations",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The children live there themselves, so the meaning is active and you use the -ing participle. The relative pronoun and the finite verb disappear: children who live … → children living …"
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-participle-relative"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HXZ2J75PA47XQEJKC1G",
+			"atom_uri": "urn:zam:atom:01M8PS2HXZ2J75PA47XQEJKC1G",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-ing-forms",
+			"title": "One -ing, different jobs",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-ing-forms",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HXSHTM0SH29DTN5XSFV",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Seeing the waves, we stopped."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "structures",
+					"topic_title": "Shape your sentences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HXXWCZ1NK7FAS1S2MAR",
+					"slug": "e9-ing-forms-check",
+					"replaces": [
+						"01K8G9J0000000000000000J01"
+					],
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was bedeutet ‘He stopped smoking.’ im Unterschied zu ‘He stopped to smoke.’?",
+					"concept": "Er hörte mit dem Rauchen auf.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Er hörte mit dem Rauchen auf.",
+							"Er hielt an, um zu rauchen."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-ing-forms"
+				},
+				{
+					"id": "01M8PS2HXYX2XKMDDYQ6ZSPJEY",
+					"slug": "e9-ing-forms-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What is the difference between ‘try to open the window’ and ‘try opening the window’?",
+					"concept": "Try to open: make an effort to open it. Try opening: open it as an experiment.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Try to open the window means that it is difficult and you make an effort. Try opening the window means that you open it to see whether it helps, for example whether the room gets cooler."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-ing-forms"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HY2J7DECXWB6XADP4N8",
+			"atom_uri": "urn:zam:atom:01M8PS2HY2J7DECXWB6XADP4N8",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-emphasis",
+			"title": "I do help!",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-emphasis",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "structures",
+					"topic_title": "Shape your sentences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HY0NP7JG0NQPQ7R18EY",
+					"slug": "e9-emphasis-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Someone says you never help. Which answer contradicts with emphasis and is correct?",
+					"concept": "But I do help!",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"But I do help!",
+							"But I do helps!"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-emphasis"
+				},
+				{
+					"id": "01M8PS2HY1ZGD3ZM7W3D24WBA7",
+					"slug": "e9-emphasis-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you stress that it was your sister, and not you, who did the dishes?",
+					"concept": "It was my sister who did the dishes.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A cleft sentence with It was … who … puts one person in the centre: It was my sister who did the dishes (and not me). For things you can use that: It was the cake that disappeared."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-emphasis"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HY5XYDFK4ZY636NJWZA",
+			"atom_uri": "urn:zam:atom:01M8PS2HY5XYDFK4ZY636NJWZA",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-reported-statements",
+			"title": "She said she had started",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-reported-statements",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HXK2DG8XVS0KDH1KJW4",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Tense and aspect at a glance."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "structures",
+					"topic_title": "Shape your sentences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HY39HGBM8HPZ9GKSJWB",
+					"slug": "e9-reported-statements-check",
+					"replaces": [
+						"01K8G8J0000000000000000J01"
+					],
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie gibst du ‘Peter said: “I bought a new car yesterday.”’ in der indirekten Rede wieder?",
+					"concept": "Peter said that he had bought a new car the day before.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Peter said that he had bought a new car the day before.",
+							"Peter said that he has bought a new car yesterday."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-reported-statements"
+				},
+				{
+					"id": "01M8PS2HY47K1K87ZPT0ZD0MW8",
+					"slug": "e9-reported-statements-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What can tomorrow become in reported speech if you report the statement several days later?",
+					"concept": "The next day.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "‘Tomorrow I will go out on the boat.’ → She said that she would go out on the boat the next day (or the following day). The day is counted from when she first spoke."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-reported-statements"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HY8ADY1Z870PRAH90WP",
+			"atom_uri": "urn:zam:atom:01M8PS2HY8ADY1Z870PRAH90WP",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-reported-questions",
+			"title": "He asked where I had come from",
+			"domain": "englisch/structures",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-reported-questions",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HY5XYDFK4ZY636NJWZA",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from She said she had started."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "structures",
+					"topic_title": "Shape your sentences"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HY6XR25XT1SNH22C2ZZ",
+					"slug": "e9-reported-questions-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "‘Where do you live?’ she asked. Which report is correct?",
+					"concept": "She asked me where I lived.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"She asked me where I lived.",
+							"She asked me where did I live."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-reported-questions"
+				},
+				{
+					"id": "01M8PS2HY7T5P9SMBAYRJY1GE6",
+					"slug": "e9-reported-questions-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you report the lifeguard’s order ‘Don’t swim here.’?",
+					"concept": "The lifeguard told us not to swim there.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Requests and orders use tell or ask + person + (not) to + base form. Here also becomes there: The lifeguard told us not to swim there."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-reported-questions"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HYBE713KK1TJQMRG3CB",
+			"atom_uri": "urn:zam:atom:01M8PS2HYBE713KK1TJQMRG3CB",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-australia-map",
+			"title": "Australia on the map",
+			"domain": "englisch/down-under",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-australia-map",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "down-under",
+					"topic_title": "Down Under and Aotearoa"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HY93GWQP5MPW3ZN0JJG",
+					"slug": "e9-australia-map-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Where is Uluru?",
+					"concept": "In the dry centre of Australia, in the Northern Territory.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"In the dry centre of Australia, in the Northern Territory.",
+							"Off the coast of Queensland."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-australia-map"
+				},
+				{
+					"id": "01M8PS2HYANJXXT4RMC8KH0Q1M",
+					"slug": "e9-australia-map-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Where is Australia’s capital, Canberra?",
+					"concept": "Inland in the south-east, between Sydney and Melbourne.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Canberra lies in the Australian Capital Territory, inland in the south-east of the country, between Sydney and Melbourne. It was planned as a new capital city."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-australia-map"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HYEA7YT2PPN929J30FQ",
+			"atom_uri": "urn:zam:atom:01M8PS2HYEA7YT2PPN929J30FQ",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-australia-history",
+			"title": "From the First Fleet to Federation",
+			"domain": "englisch/down-under",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-australia-history",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HYBE713KK1TJQMRG3CB",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Australia on the map."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "down-under",
+					"topic_title": "Down Under and Aotearoa"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HYCN3PGYKJH7NS3VEB5",
+					"slug": "e9-australia-history-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What happened in Australia in 1901?",
+					"concept": "Six colonies united as the Commonwealth of Australia.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Six colonies united as the Commonwealth of Australia.",
+							"The First Fleet arrived at Sydney Cove."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-australia-history"
+				},
+				{
+					"id": "01M8PS2HYDD1TN1RF5XF3KG5MS",
+					"slug": "e9-australia-history-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What happened at Sydney Cove on 26 January 1788?",
+					"concept": "The First Fleet arrived, and the colony of New South Wales began.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The First Fleet brought convicts, soldiers and settlers from Britain to Sydney Cove, and the colony of New South Wales began. For Aboriginal peoples, this was the start of the loss of land and lives."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-australia-history"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HYHHVJ3F17HCVEECWPK",
+			"atom_uri": "urn:zam:atom:01M8PS2HYHHVJ3F17HCVEECWPK",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-australia-government",
+			"title": "Who governs Australia?",
+			"domain": "englisch/down-under",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-australia-government",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HYEA7YT2PPN929J30FQ",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from From the First Fleet to Federation."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "down-under",
+					"topic_title": "Down Under and Aotearoa"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HYFY06RSCY8NBHWYR0A",
+					"slug": "e9-australia-government-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Who represents the King in Australia?",
+					"concept": "The Governor-General.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The Governor-General.",
+							"The Prime Minister."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-australia-government"
+				},
+				{
+					"id": "01M8PS2HYGW44WB892F9ADGFG9",
+					"slug": "e9-australia-government-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What did Australians decide in the 1999 referendum on becoming a republic?",
+					"concept": "They rejected it, so the King remains head of state.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "In 1999 a majority voted against making Australia a republic. Australia therefore remains a constitutional monarchy with the King as head of state, represented by the Governor-General."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-australia-government"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HYMTXNQVS7DJJ0MZNY7",
+			"atom_uri": "urn:zam:atom:01M8PS2HYMTXNQVS7DJJ0MZNY7",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-commonwealth",
+			"title": "From Empire to Commonwealth",
+			"domain": "englisch/down-under",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-commonwealth",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HYHHVJ3F17HCVEECWPK",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Who governs Australia?."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "down-under",
+					"topic_title": "Down Under and Aotearoa"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HYJ9QAZ95KV813H4GF3",
+					"slug": "e9-commonwealth-check",
+					"replaces": [
+						"01K8G9J0000000000000000J03"
+					],
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is the Commonwealth of Nations today?",
+					"concept": "A voluntary association of independent countries that cooperate.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A voluntary association of independent countries that cooperate.",
+							"A military alliance under British command."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-commonwealth"
+				},
+				{
+					"id": "01M8PS2HYKZG2Q6715N02KXHHP",
+					"slug": "e9-commonwealth-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What does the name ‘Commonwealth of Australia’ refer to?",
+					"concept": "The Australian federation: it is the official name of the country.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Since Federation in 1901, the official name of Australia has been the Commonwealth of Australia. It is not the same as the Commonwealth of Nations, the international association in which Australia is a member."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-commonwealth"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HYQKZR7ACX50J66KS1J",
+			"atom_uri": "urn:zam:atom:01M8PS2HYQKZR7ACX50J66KS1J",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-first-australians",
+			"title": "First Nations rights",
+			"domain": "englisch/down-under",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-first-australians",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HYEA7YT2PPN929J30FQ",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from From the First Fleet to Federation."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "down-under",
+					"topic_title": "Down Under and Aotearoa"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HYNN74S8D6N53QH13HQ",
+					"slug": "e9-first-australians-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What did the High Court reject in the Mabo case in 1992?",
+					"concept": "The claim that the land had belonged to no one before 1788.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The claim that the land had belonged to no one before 1788.",
+							"The right of First Nations Peoples to vote."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-first-australians"
+				},
+				{
+					"id": "01M8PS2HYPGVG2QGB1E9T088H2",
+					"slug": "e9-first-australians-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Who are the Stolen Generations?",
+					"concept": "Aboriginal and Torres Strait Islander children who were taken from their families under government policies.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "From the late 19th century until the 1970s, authorities took many Aboriginal and Torres Strait Islander children away from their families. On 13 February 2008, Prime Minister Kevin Rudd apologised to the Stolen Generations in Parliament."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-first-australians"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HYTA3EG6KSCND23RQ4E",
+			"atom_uri": "urn:zam:atom:01M8PS2HYTA3EG6KSCND23RQ4E",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-new-zealand",
+			"title": "Kia ora, Aotearoa",
+			"domain": "englisch/down-under",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-new-zealand",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HYMTXNQVS7DJJ0MZNY7",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from From Empire to Commonwealth."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "down-under",
+					"topic_title": "Down Under and Aotearoa"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HYRR1TKPW5PDFCNFJJG",
+					"slug": "e9-new-zealand-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Since when has te reo Māori been an official language of New Zealand?",
+					"concept": "Since 1987.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Since 1987.",
+							"Since 1840."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-new-zealand"
+				},
+				{
+					"id": "01M8PS2HYS4K8Y8CA4904SZX24",
+					"slug": "e9-new-zealand-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What is the Treaty of Waitangi?",
+					"concept": "The 1840 agreement between the British Crown and Māori leaders.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Representatives of the British Crown and Māori leaders first signed Te Tiriti o Waitangi on 6 February 1840. More Māori leaders signed it over the following months. The English and Māori texts differ in important ways."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-new-zealand"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HYXH7ZGMT0F674QP4H7",
+			"atom_uri": "urn:zam:atom:01M8PS2HYXH7ZGMT0F674QP4H7",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-school-chart",
+			"title": "Explain the Bavarian school system",
+			"domain": "englisch/school-work",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-school-chart",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "school-work",
+					"topic_title": "School, work and you"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HYVRJDH6BHNV2PFA1N9",
+					"slug": "e9-school-chart-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How do you explain the Abitur to an Australian e-pal?",
+					"concept": "It’s the qualification at the end of the Gymnasium that lets you go to university.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It’s the qualification at the end of the Gymnasium that lets you go to university.",
+							"It’s the German word for a primary school."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-school-chart"
+				},
+				{
+					"id": "01M8PS2HYWXC65AQB0XHTBX87Q",
+					"slug": "e9-school-chart-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you deal with a German term like Gymnasium when you mediate?",
+					"concept": "Explain it instead of just translating it.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Gymnasium could be misunderstood as a sports hall. Explain it: a secondary school that goes up to Year 13 and leads to the Abitur. A comparison can help: The Abitur is similar to A levels in England."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-school-chart"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HZ0D5PZVNMXNN16561S",
+			"atom_uri": "urn:zam:atom:01M8PS2HZ0D5PZVNMXNN16561S",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-uk-schools",
+			"title": "School in England",
+			"domain": "englisch/school-work",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-uk-schools",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HYXH7ZGMT0F674QP4H7",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Explain the Bavarian school system."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "school-work",
+					"topic_title": "School, work and you"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HYY7CREGRY8V0XQ8BK3",
+					"slug": "e9-uk-schools-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "When do pupils in England usually take their GCSEs?",
+					"concept": "At the end of Year 11, at about 16.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"At the end of Year 11, at about 16.",
+							"At the end of Year 13, at about 18."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-uk-schools"
+				},
+				{
+					"id": "01M8PS2HYZC2WJQQC837CXY9QK",
+					"slug": "e9-uk-schools-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What is a comprehensive school in England?",
+					"concept": "A state secondary school that admits pupils of different academic abilities.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A comprehensive school admits pupils of different academic abilities. In some areas there are also grammar schools, which select pupils by academic ability."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-uk-schools"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HZ3Q3BQVJC1JBJN56E6",
+			"atom_uri": "urn:zam:atom:01M8PS2HZ3Q3BQVJC1JBJN56E6",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-us-schools",
+			"title": "High school in the USA",
+			"domain": "englisch/school-work",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-us-schools",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HZ0D5PZVNMXNN16561S",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from School in England."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "school-work",
+					"topic_title": "School, work and you"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HZ1H5S6XC7BXQKKR3Y5",
+					"slug": "e9-us-schools-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "A US high school student is a sophomore. Which grade is the student in?",
+					"concept": "Tenth grade.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Tenth grade.",
+							"Ninth grade."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-us-schools"
+				},
+				{
+					"id": "01M8PS2HZ2BY8ESR4EXNK8MGXC",
+					"slug": "e9-us-schools-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What is a public school in the USA?",
+					"concept": "A publicly funded school that does not charge tuition.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "US public schools receive public funding and do not charge tuition. Many of them are run by local school districts. In England, by contrast, some old private schools are traditionally called public schools."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-us-schools"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HZ6C5KC96R08QH3ST0B",
+			"atom_uri": "urn:zam:atom:01M8PS2HZ6C5KC96R08QH3ST0B",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-world-of-work",
+			"title": "Placements, holiday jobs, a year abroad",
+			"domain": "englisch/school-work",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-world-of-work",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "school-work",
+					"topic_title": "School, work and you"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HZ41R4H4M3T6QHX1594",
+					"slug": "e9-world-of-work-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which word do Americans usually use for a Praktikum?",
+					"concept": "internship",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"internship",
+							"apprenticeship"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-world-of-work"
+				},
+				{
+					"id": "01M8PS2HZ5ES71BKH26BZH2FJB",
+					"slug": "e9-world-of-work-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What are soft skills?",
+					"concept": "Personal and social skills such as reliability, teamwork and communication.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Employers expect hard skills (knowledge for the job) and soft skills. You show soft skills with examples: I’m reliable; I’ve never missed a shift at the school café."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-world-of-work"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HZ9VZR6GT9QETZSRH6C",
+			"atom_uri": "urn:zam:atom:01M8PS2HZ9VZR6GT9QETZSRH6C",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-application",
+			"title": "CV and covering letter",
+			"domain": "englisch/school-work",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-application",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HX1TFMWQQ0P398QXKRA",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Apply on video."
+				},
+				{
+					"atom_id": "01M8PS2HZ6C5KC96R08QH3ST0B",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Placements, holiday jobs, a year abroad."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "school-work",
+					"topic_title": "School, work and you"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HZ7A4E83MWTDF7J6XDB",
+					"slug": "e9-application-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "You don’t know the name of the person you are writing to. How do you begin and end a British formal letter?",
+					"concept": "Dear Sir or Madam … Yours faithfully",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Dear Sir or Madam … Yours faithfully",
+							"Dear Sir or Madam … Yours sincerely"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-application"
+				},
+				{
+					"id": "01M8PS2HZ8JMKF5YF3A07ZM56A",
+					"slug": "e9-application-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "In what order do you list education and experience in an English CV?",
+					"concept": "Newest entry first.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "An English CV uses reverse chronological order: the most recent school, job or activity comes first. A photo and the date of birth are usually not included in the UK and the USA."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-application"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HZCEZ02PPGWCQWV1BTA",
+			"atom_uri": "urn:zam:atom:01M8PS2HZCEZ02PPGWCQWV1BTA",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-job-interview",
+			"title": "In the interview",
+			"domain": "englisch/school-work",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-job-interview",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HZ9VZR6GT9QETZSRH6C",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from CV and covering letter."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "school-work",
+					"topic_title": "School, work and you"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HZABBHPF32AAZ53NCWN",
+					"slug": "e9-job-interview-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "The interviewer asks about your weaknesses. Which answer is best?",
+					"concept": "I’m sometimes shy on the phone, so I practise calls with friends.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"I’m sometimes shy on the phone, so I practise calls with friends.",
+							"I don’t have any weaknesses."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-job-interview"
+				},
+				{
+					"id": "01M8PS2HZB448KYPYHZMSCRQZT",
+					"slug": "e9-job-interview-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What do you say in an interview if you did not understand a question?",
+					"concept": "Sorry, could you repeat the question, please?",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Asking politely is better than guessing. Sorry, could you repeat the question, please? shows that you want to give a good answer."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-job-interview"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HZFWK5R43175G3JYH2Z",
+			"atom_uri": "urn:zam:atom:01M8PS2HZFWK5R43175G3JYH2Z",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-consumer-choices",
+			"title": "Buy less, choose well?",
+			"domain": "englisch/media",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-consumer-choices",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "media",
+					"topic_title": "Buy, watch, argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HZDKGPTQP5B11S7V7N8",
+					"slug": "e9-consumer-choices-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is an impulse buy?",
+					"concept": "Something you buy suddenly without planning it.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Something you buy suddenly without planning it.",
+							"Something you swap with a friend."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-consumer-choices"
+				},
+				{
+					"id": "01M8PS2HZENEHRV4YRZ3EENBEE",
+					"slug": "e9-consumer-choices-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What does fast fashion mean?",
+					"concept": "Cheap clothes that are produced quickly and often worn only for a short time.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Fast fashion is cheap clothing made quickly to follow trends. Producing it uses a lot of water and energy. Alternatives are buying less, buying second-hand, swapping and repairing."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-consumer-choices"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HZJF31PD2T8KYGSA8BK",
+			"atom_uri": "urn:zam:atom:01M8PS2HZJF31PD2T8KYGSA8BK",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-commercials",
+			"title": "How adverts persuade",
+			"domain": "englisch/media",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-commercials",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "media",
+					"topic_title": "Buy, watch, argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HZGB985HPWQCP40633T",
+					"slug": "e9-commercials-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which advertising technique is ‘Everyone’s talking about it’?",
+					"concept": "The bandwagon effect.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The bandwagon effect.",
+							"Celebrity endorsement."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-commercials"
+				},
+				{
+					"id": "01M8PS2HZH8MAKJKM6S0NR3E7V",
+					"slug": "e9-commercials-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What is celebrity endorsement?",
+					"concept": "A famous person recommends a product so that their image passes on to it.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "In the WaveUp advert, a famous surfer says that he drinks WaveUp before every competition. Viewers who admire the surfer are meant to transfer this admiration to the drink."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-commercials"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HZNMNSYKD21PX9C4P4T",
+			"atom_uri": "urn:zam:atom:01M8PS2HZNMNSYKD21PX9C4P4T",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-media-risks",
+			"title": "Check it before you share it",
+			"domain": "englisch/media",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-media-risks",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "media",
+					"topic_title": "Buy, watch, argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HZKVVT2QHADXB727FDA",
+					"slug": "e9-media-risks-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is a good first step before you share a surprising post?",
+					"concept": "Find out who published it and check other sources.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Find out who published it and check other sources.",
+							"Share it quickly before it is deleted."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-media-risks"
+				},
+				{
+					"id": "01M8PS2HZM6KJSNF5QYQAT439Q",
+					"slug": "e9-media-risks-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What is lateral reading?",
+					"concept": "Checking a source by opening new tabs and reading what other sources say about it.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Open a new tab to look up the author, the website or the claim. Look for independent evidence. If you cannot verify the claim, leave it unverified and avoid sharing it as fact."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-media-risks"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HZRTET9475Z2SDC2Y2K",
+			"atom_uri": "urn:zam:atom:01M8PS2HZRTET9475Z2SDC2Y2K",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-letter-to-editor",
+			"title": "Write a letter to the editor",
+			"domain": "englisch/media",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-letter-to-editor",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HWYRE3FMQR93FB6050H",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Can I just come in here?."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "media",
+					"topic_title": "Buy, watch, argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HZPA9H2XMRMVYAFNRY2",
+					"slug": "e9-letter-to-editor-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence states the reason for writing a letter to the editor?",
+					"concept": "I am writing in response to your article of 12 May.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"I am writing in response to your article of 12 May.",
+							"Therefore, I suggest a compromise."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-letter-to-editor"
+				},
+				{
+					"id": "01M8PS2HZQC5SG27H8ZQT6GY7X",
+					"slug": "e9-letter-to-editor-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Why does a counter-argument make a letter to the editor more convincing?",
+					"concept": "You show the other side and then weaken it.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Some people argue that a later start would mean longer afternoons. However, this could be solved with shorter breaks. By naming and answering a counter-argument, you show that you have thought about both sides."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-letter-to-editor"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HZVYN4AFE9S1SS7XEPA",
+			"atom_uri": "urn:zam:atom:01M8PS2HZVYN4AFE9S1SS7XEPA",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-report-comment",
+			"title": "Report or comment?",
+			"domain": "englisch/media",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-report-comment",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HZNMNSYKD21PX9C4P4T",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Check it before you share it."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "media",
+					"topic_title": "Buy, watch, argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HZSBAP6660J5N0RKHDS",
+					"slug": "e9-report-comment-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence expresses the writer’s own opinion?",
+					"concept": "What a short-sighted decision!",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"What a short-sighted decision!",
+							"The council voted 7 to 4 to close the pool."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-report-comment"
+				},
+				{
+					"id": "01M8PS2HZTQSHR5WPT0935WPTV",
+					"slug": "e9-report-comment-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do opinions appear in a news report?",
+					"concept": "The report tells readers whose opinion it is, using a quote or a paraphrase.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A reporter can quote a spokesperson who called the closure ‘a sad day’. The report could also say that the swimming club was disappointed, according to its spokesperson. Both versions make clear whose view is being reported."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-report-comment"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2HZYAPEM91TJ5D2XENGC",
+			"atom_uri": "urn:zam:atom:01M8PS2HZYAPEM91TJ5D2XENGC",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-short-story",
+			"title": "The medal: an open ending",
+			"domain": "englisch/literature",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-short-story",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "literature",
+					"topic_title": "Stories, stage and screen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HZWA3GST14HXQH1RRMV",
+					"slug": "e9-short-story-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is typical of the ending of a short story?",
+					"concept": "It is often open, leaving readers to imagine what might happen next.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It is often open, leaving readers to imagine what might happen next.",
+							"It always explains what happens to every character."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-short-story"
+				},
+				{
+					"id": "01M8PS2HZXPSVSH91SWA3W8VAE",
+					"slug": "e9-short-story-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What is the turning point of a story?",
+					"concept": "The moment when something changes for the main character.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "In ‘The Medal’, the turning point comes when Sam hears his brother crying and takes a pencil instead of staying angry. From then on, the story moves towards forgiveness, but the ending stays open."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-short-story"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2J01FVDF5JYG00VD31ZP",
+			"atom_uri": "urn:zam:atom:01M8PS2J01FVDF5JYG00VD31ZP",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-short-play",
+			"title": "The last bus: a scene on stage",
+			"domain": "englisch/literature",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-short-play",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HZYAPEM91TJ5D2XENGC",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from The medal: an open ending."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "literature",
+					"topic_title": "Stories, stage and screen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2HZZR8VAMKRRG6EN0X3G",
+					"slug": "e9-short-play-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What do stage directions in a play tell the actors?",
+					"concept": "How to speak or act.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"How to speak or act.",
+							"What the audience should say."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-short-play"
+				},
+				{
+					"id": "01M8PS2J00KPKPNQ3SK6YVVT0S",
+					"slug": "e9-short-play-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What can a pause before an answer show on stage?",
+					"concept": "That the character is hesitating or hurt.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "In ‘The Last Bus’, there is a pause after Maya asks, ‘Like you waited for me at the party?’ The pause shows that the question hurts and that the real conflict has come out."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-short-play"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2J04K1RK9V8PXJQFH1WA",
+			"atom_uri": "urn:zam:atom:01M8PS2J04K1RK9V8PXJQFH1WA",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-poem-song",
+			"title": "Lines that rhyme",
+			"domain": "englisch/literature",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-poem-song",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "literature",
+					"topic_title": "Stories, stage and screen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2J02PYP5EJ33Z8KJ8B1X",
+					"slug": "e9-poem-song-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "‘The clock ticks like a nervous heart.’ Which device is this?",
+					"concept": "A simile.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A simile.",
+							"A metaphor."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-poem-song"
+				},
+				{
+					"id": "01M8PS2J036JNF0NEAFXA96G79",
+					"slug": "e9-poem-song-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What is the difference between a simile and a metaphor?",
+					"concept": "A simile compares with like or as; a metaphor says that one thing is another.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Simile: The clock ticks like a nervous heart. Metaphor: The rails are silver lines of light. Both create a picture in the reader’s mind."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-poem-song"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2J07TCXT2ZXQ5A1838FA",
+			"atom_uri": "urn:zam:atom:01M8PS2J07TCXT2ZXQ5A1838FA",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-film-character",
+			"title": "How a film shows a character",
+			"domain": "englisch/literature",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-film-character",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HZYAPEM91TJ5D2XENGC",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from The medal: an open ending."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "literature",
+					"topic_title": "Stories, stage and screen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2J05SNTNAFDNHW33D1FG",
+					"slug": "e9-film-character-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What can a close-up of a character’s face show?",
+					"concept": "Their expression and emotions.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Their expression and emotions.",
+							"The whole setting of a scene."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-film-character"
+				},
+				{
+					"id": "01M8PS2J065BBJBGMW68G0BRVG",
+					"slug": "e9-film-character-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What is indirect characterisation in a film?",
+					"concept": "We learn what a character is like from looks, actions, speech and other characters’ reactions.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Nobody says that Ava is talented. We learn it indirectly when another girl picks up her drawing and says, ‘Wow, did you draw this?’"
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-film-character"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2J0A2GM6KZNPFA1YM9Q4",
+			"atom_uri": "urn:zam:atom:01M8PS2J0A2GM6KZNPFA1YM9Q4",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-aus-nz-english",
+			"title": "Arvo, servo and chilly bin",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-aus-nz-english",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HYBE713KK1TJQMRG3CB",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Australia on the map."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2J08AQHMEQX0VBFPV90A",
+					"slug": "e9-aus-nz-english-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "An Australian friend says, ‘Bring your thongs.’ What should you bring?",
+					"concept": "Flip-flops.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Flip-flops.",
+							"Sunglasses."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-aus-nz-english"
+				},
+				{
+					"id": "01M8PS2J09N072F1KWDWE1EFS3",
+					"slug": "e9-aus-nz-english-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What do Australians mean by ‘this arvo’?",
+					"concept": "This afternoon.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Australian English likes short forms that end in -o or -ie: arvo (afternoon), servo (petrol station), brekkie (breakfast), sunnies (sunglasses)."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-aus-nz-english"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2J0DGXG4G6QAEH339BPA",
+			"atom_uri": "urn:zam:atom:01M8PS2J0DGXG4G6QAEH339BPA",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-conversational-phrases",
+			"title": "So do I. Me neither.",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-conversational-phrases",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2J0B7QXBGNK23WFA01SN",
+					"slug": "e9-conversational-phrases-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "‘I don’t like horror films.’ You agree. What do you say?",
+					"concept": "Neither do I.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Neither do I.",
+							"So do I."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-conversational-phrases"
+				},
+				{
+					"id": "01M8PS2J0C3BBR1KVA4SC2Q7SN",
+					"slug": "e9-conversational-phrases-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Someone says, ‘I’m tired.’ How do you say that you are tired too?",
+					"concept": "So am I.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "So + auxiliary + I agrees with a positive statement. The auxiliary comes from the statement: I’m tired → So am I. I can swim → So can I. I love it → So do I."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-conversational-phrases"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2J0GRWVCH5WH5FR66DXX",
+			"atom_uri": "urn:zam:atom:01M8PS2J0GRWVCH5WH5FR66DXX",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-argument-words",
+			"title": "Words that build an argument",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-argument-words",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HZRTET9475Z2SDC2Y2K",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Write a letter to the editor."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2J0EJRNP1M8HBS5473E6",
+					"slug": "e9-argument-words-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which linking word introduces a result?",
+					"concept": "Therefore",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Therefore",
+							"Moreover"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-argument-words"
+				},
+				{
+					"id": "01M8PS2J0F9KA8N9N007GPX87D",
+					"slug": "e9-argument-words-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "What does moreover do in an argument?",
+					"concept": "It adds another point in the same direction.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Firstly, fresh air helps pupils concentrate. Moreover, outdoor lessons are good for our health. Moreover, furthermore and in addition add arguments; however and on the other hand introduce a contrast."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-argument-words"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2J0KXTV5G7AQKP24B78X",
+			"atom_uri": "urn:zam:atom:01M8PS2J0KXTV5G7AQKP24B78X",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-sentence-linking",
+			"title": "Linking sentences in English and German",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-sentence-linking",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HXSHTM0SH29DTN5XSFV",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Seeing the waves, we stopped."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2J0HNE2M0VEZN0KHP4YR",
+					"slug": "e9-sentence-linking-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which is the correct English version of ‚weil ich müde war‘?",
+					"concept": "because I was tired",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"because I was tired",
+							"because I tired was"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-sentence-linking"
+				},
+				{
+					"id": "01M8PS2J0JPMP1DHA7QJWWY73A",
+					"slug": "e9-sentence-linking-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Do you put a comma before that in ‘She said that she was tired’?",
+					"concept": "There is no comma between said and the that-clause.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "In English, the that-clause directly follows said: She said that she was tired. In German, a comma separates the dass-clause: Sie sagte, dass sie müde war."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-sentence-linking"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2J0PQ58BZJGTKDDVPFZP",
+			"atom_uri": "urn:zam:atom:01M8PS2J0PQ58BZJGTKDDVPFZP",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-lingua-franca",
+			"title": "English as a lingua franca",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-lingua-franca",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2J0MN78MFWQRF1F67S18",
+					"slug": "e9-lingua-franca-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is a lingua franca?",
+					"concept": "A language that speakers of different first languages use to communicate.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A language that speakers of different first languages use to communicate.",
+							"A language that only native speakers use."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-lingua-franca"
+				},
+				{
+					"id": "01M8PS2J0NJASD9HAX65SHW35K",
+					"slug": "e9-lingua-franca-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you make yourself clear to an international audience?",
+					"concept": "Speak slowly, use short sentences and avoid idioms and slang.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Not everyone knows ‘That’s a piece of cake’; ‘That’s very easy’ is clear for everyone. Key words on a slide and a checking question such as ‘Is that clear?’ also help."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-lingua-franca"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2J0SNV1J8ZEZK433DMK8",
+			"atom_uri": "urn:zam:atom:01M8PS2J0SNV1J8ZEZK433DMK8",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-intonation",
+			"title": "Melody, rhythm and stress",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-intonation",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2J0QYA0N8GQE93WG7B53",
+					"slug": "e9-intonation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How does your voice usually move at the end of a yes/no question such as ‘Do you live here?’",
+					"concept": "It rises.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It rises.",
+							"It falls."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-intonation"
+				},
+				{
+					"id": "01M8PS2J0RQBM5CVE9SJKBSJQE",
+					"slug": "e9-intonation-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How do you usually say function words such as to, and or can in a sentence?",
+					"concept": "In a weak, unstressed form.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Content words carry the stress, and function words are weak: I want to /tə/ go. Can /kən/ you help me? This creates the typical rhythm of English."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-intonation"
+				}
+			]
+		},
+		{
+			"id": "01M8PS2J0WZCKYHB7B7X13VMDX",
+			"atom_uri": "urn:zam:atom:01M8PS2J0WZCKYHB7B7X13VMDX",
+			"namespace": "zam-academy-englisch-gymnasium-9",
+			"slug": "e9-learning-plan",
+			"title": "Your learning plan",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-learning-plan",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PS2HWV6HDRMV89WVYJ58Q7",
+					"type": "soft",
+					"rationale": "Reuses examples or concepts from Notes from Perth."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-gymnasium-9",
+					"topic_code": "language-methods",
+					"topic_title": "Make language work"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PS2J0TJGWGYC8TTZETVK4G",
+					"slug": "e9-learning-plan-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is the most useful entry in an error log?",
+					"concept": "The mistake, the correction and a rule.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The mistake, the correction and a rule.",
+							"Only the number of mistakes."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-learning-plan"
+				},
+				{
+					"id": "01M8PS2J0V3QJ6SGDWXPAJVPV3",
+					"slug": "e9-learning-plan-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How can word formation help you understand unemployment?",
+					"concept": "un- means not, employ is the verb, and -ment makes a noun.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "unemployment = un- (not) + employ (give someone paid work) + -ment (noun): the state of not having a paid job. Knowing the word family employ, employer, employee, employment helps."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-learning-plan"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-13",
+  "source": "Thomas approved the proposed mapping in the Codex chat for zam-os/zam-academy PR #343 on 2026-12-13: “Freigabe für die Altkarten-Zuordnungen erteilt.”",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "neighbouring_grade_review": "B12 already owns the evolution and behaviour mappings. B11 owns the photosynthetic oxygen item. This inventory assigns successors only for items that those packages kept active.",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-biologie-evolutionsbiologie-synthetische-theorie-artbildung-hominisation-kvt.json",
+      "tile_id": "de-by:gymnasium-13-biologie-evolutionsbiologie-synthetische-theorie-artbildung-hominisation",
+      "version": "2026.08.1",
+      "sha256": "2d3f3f06c0dde9f3d77448b3a276b557cf5e9d8e3f4696744a767bac9c67674f",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-13-biologie-evolutionsbiologie-synthetische-theorie-artbildung-hominisation-kvt.json"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-biologie-verhaltensbiologie-oekologie-altruismus-biodiversitaet-kvt.json",
+      "tile_id": "de-by:gymnasium-13-biologie-verhaltensbiologie-oekologie-altruismus-biodiversitaet",
+      "version": "2026.08.1",
+      "sha256": "ff01e4ddb9648967f9518e503afdc81dd342c44ea66cbe9d6eb26b118f798d54",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-13-biologie-verhaltensbiologie-oekologie-altruismus-biodiversitaet-kvt.json"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-11-biologie-neurobiologie-aktionspotential-synapsen-signaltransduktion-kvt.json",
+      "tile_id": "de-by:gymnasium-11-biologie-neurobiologie-aktionspotential-synapsen-signaltransduktion",
+      "version": "2026.08.1",
+      "sha256": "89e4b1243afb2ccbdab7adfee67e852663dfce04624fd494a4aacc769fb0a3bd",
+      "source_commit": "ea825d1c1147fcc5f37de5817c2d6a7c05e2f7ed",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-11-biologie-neurobiologie-aktionspotential-synapsen-signaltransduktion-kvt.json"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-11-biologie-stoffwechselphysiologie-fotosynthese-zellatmung-atp-kvt.json",
+      "tile_id": "de-by:gymnasium-11-biologie-stoffwechselphysiologie-fotosynthese-zellatmung-atp",
+      "version": "2026.08.1",
+      "sha256": "931c182bab9fa7651877e5d835b33a57a122ae9e1ceaaf5dcbe931a7189058c9",
+      "source_commit": "ea825d1c1147fcc5f37de5817c2d6a7c05e2f7ed",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-11-biologie-stoffwechselphysiologie-fotosynthese-zellatmung-atp-kvt.json"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-13-biologie-evolutionsbiologie-synthetische-theorie-artbildung-hominisation",
+      "de_by_id": "01K8GDD0000000000000000J01",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "B12 already transfers this disruptive selection item. B13 does not assess that selection mechanism."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-biologie-evolutionsbiologie-synthetische-theorie-artbildung-hominisation",
+      "de_by_id": "01K8GDD0000000000000000J02",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "This synthesis concerns evolutionary factors, selection and speciation in B12. No B13 retrieval covers the whole prompt."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-biologie-evolutionsbiologie-synthetische-theorie-artbildung-hominisation",
+      "de_by_id": "01K8GDD0000000000000000J03",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The early bipedalism retrieval already has a successor in the approved B12 mapping."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-biologie-evolutionsbiologie-synthetische-theorie-artbildung-hominisation",
+      "de_by_id": "01K8GDD0000000000000000J04",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The original combines a fossil sequence and anatomical evidence. Human evolution belongs to B12."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-biologie-verhaltensbiologie-oekologie-altruismus-biodiversitaet",
+      "de_by_id": "01K8GDE0000000000000000J01",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The approved B12 mapping already assigns the Hamilton rule item to behavioural ecology."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-biologie-verhaltensbiologie-oekologie-altruismus-biodiversitaet",
+      "de_by_id": "01K8GDE0000000000000000J02",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "This multi-part task on relatedness and cooperation belongs to B12 and has no whole-task match here."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-biologie-verhaltensbiologie-oekologie-altruismus-biodiversitaet",
+      "de_by_id": "01K8GDE0000000000000000J03",
+      "category": "A",
+      "academy_slug": "b13-vielfalt-kern",
+      "action": "replace",
+      "reason": "Both questions retrieve precisely the three levels of biodiversity, including variation within species."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-biologie-verhaltensbiologie-oekologie-altruismus-biodiversitaet",
+      "de_by_id": "01K8GDE0000000000000000J04",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The whole synthesis includes multiple drivers and conservation strategies. No one successor preserves this full scope."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-biologie-neurobiologie-aktionspotential-synapsen-signaltransduktion",
+      "de_by_id": "01K8GBG0000000000000000J01",
+      "category": "A",
+      "academy_slug": "b13-impuls-kern",
+      "action": "replace",
+      "reason": "Both retrieve the rapid depolarization through opening of voltage-gated sodium channels and inward sodium flux."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-biologie-neurobiologie-aktionspotential-synapsen-signaltransduktion",
+      "de_by_id": "01K8GBG0000000000000000J02",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Resting potential, phases and conduction are now separate retrievals. No single card covers them all."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-biologie-neurobiologie-aktionspotential-synapsen-signaltransduktion",
+      "de_by_id": "01K8GBG0000000000000000J03",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Inhibition can shunt a depolarizing input without hyperpolarization. The original framing is too narrow for a transfer."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-biologie-neurobiologie-aktionspotential-synapsen-signaltransduktion",
+      "de_by_id": "01K8GBG0000000000000000J04",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Multiple presynaptic and postsynaptic steps and specific substances form a combined task with no intact successor."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-biologie-stoffwechselphysiologie-fotosynthese-zellatmung-atp",
+      "de_by_id": "01K8GBH0000000000000000J01",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The original water as oxygen source item already has an approved replacement in B11."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-biologie-stoffwechselphysiologie-fotosynthese-zellatmung-atp",
+      "de_by_id": "01K8GBH0000000000000000J02",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Photosystems and carbon fixation are assessed separately here. The original complete synthesis is not preserved."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-biologie-stoffwechselphysiologie-fotosynthese-zellatmung-atp",
+      "de_by_id": "01K8GBH0000000000000000J03",
+      "category": "A",
+      "academy_slug": "b13-atmung-kern",
+      "action": "replace",
+      "reason": "Both ask specifically for molecular oxygen as the final electron acceptor at mitochondrial complex IV."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-biologie-stoffwechselphysiologie-fotosynthese-zellatmung-atp",
+      "de_by_id": "01K8GBH0000000000000000J04",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The original multi-step glucose breakdown and its ATP accounting span several new lessons. No single retrieval is equivalent."
+    }
+  ]
+}

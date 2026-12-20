@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-06",
+  "source": "Thomas approved the single A transfer (J03 disulfide bridge → c11g-disulfidbruecke) in the Claude Code session for PR #290 on 2026-12-06: „Ja, freigeben“ (answer to „Gibst du die eine Kartenübernahme (Disulfidbrücke J03) frei?“). The seven C rows stay keep-active.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+  "note": "The Grade 11 carbohydrate cell de-by:gymnasium-11-chemie-naturstoffe-kohlenhydrate-glukose-staerke is already mapped in full by chemie-gymnasium-10 (J01 and J03 approved as A, J02 and J04 keep-active) and is therefore not mapped a second time here.",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-11-chemie-aminosaeuren-proteine-peptidbindung-enzyme-kvt.json",
+      "tile_id": "de-by:gymnasium-11-chemie-aminosaeuren-proteine-peptidbindung-enzyme",
+      "version": "2026.08.1",
+      "sha256": "db534d017230fb313ff0162071b61619ed74c3b8e31a4fed5e0ba9aa43021dd7"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-11-chemie-kunststoffe-polymerisation-polykondensation-duroplaste-kvt.json",
+      "tile_id": "de-by:gymnasium-11-chemie-kunststoffe-polymerisation-polykondensation-duroplaste",
+      "version": "2026.08.1",
+      "sha256": "8936ff02d4ea08c8505c86d11ddc31ccdd514dce933e86b81c40e7f264664f66"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-11-chemie-aminosaeuren-proteine-peptidbindung-enzyme",
+      "de_by_id": "01K8GB80000000000000000J01",
+      "de_by_question": "In welcher Form liegen Alpha-Aminosäuren im festen Kristall und in wässriger Lösung am isoelektrischen Punkt (IEP) vor?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Zwitterion and isoelectric point are not part of the Chemie 11 LehrplanPLUS (LB 2 names the general structure, peptide bond and essential amino acids only). No Chemie 11 card asks this retrieval."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-chemie-aminosaeuren-proteine-peptidbindung-enzyme",
+      "de_by_id": "01K8GB80000000000000000J02",
+      "de_by_question": "Analysiere die chemische Struktur von Aminosäuren, das Zwitterion und die Peptidbindung: 1. Struktur der 20 proteinogenen Alpha-Aminosäuren:   * Zentrales Alpha-C-Atom trägt eine Aminogruppe (N H zwei), eine Carboxygruppe (C O O H), ein H-Atom und einen spezifischen Seitenketten-Rest (R).   * Mit Ausnahme von Glycin (R gleich minus H) sind alle Aminosäuren chiral und liegen in Proteinen ausschließlich in der L-Konfiguration vor, 2. Säure-Base-Verhalten & Isoelektrischer Punkt (IEP):   * Intramolekularer Protonenübergang von der sauren C O O H- zur basischen N H zwei-Gruppe daraus folgt Zwitterion (H drei N plus, C H mit Rest R, C O O minus).   * Ampholyt:     - Im stark Sauren (pH kleiner als I E P): Kationische Form (H drei N plus, C H mit Rest R, C O O H, Nettoladung plus 1).     - Am isoelektrischen Punkt (pH gleich I E P): Zwitterion (Nettoladung 0, minimale Löslichkeit, keine Wanderung im elektrischen Feld / Gelelektrophorese).     - Im stark Basischen (pH größer als I E P): Anionische Form (H zwei N, C H mit Rest R, C O O minus, Nettoladung minus 1), 3. Die Peptidbindung (Amidbindung):   * Kondensation zweier Aminosäuren unter Wasseraustritt (minus H zwei O):     R eins C O O H plus H zwei N R zwei reagiert zu R eins C O N H R zwei plus H zwei O   * Mesomerie & Planarität: Das freie Elektronenpaar am Stickstoff ist in das Carbonylsystem delokalisiert (C N-Doppelbindungscharakter ca. 40 Prozent) daraus folgt Die Amidgruppe C O N H-Bindung ist starr, planar und bei Raumtemperatur nicht frei drehbar (trans-Konfiguration).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The multi-part synthesis covers the 20 proteinogenic amino acids, ampholyte behaviour, the isoelectric point and the mesomerism of the peptide bond; most of it is beyond Chemie 11 and no single successor carries the whole prompt."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-chemie-aminosaeuren-proteine-peptidbindung-enzyme",
+      "de_by_id": "01K8GB80000000000000000J03",
+      "de_by_question": "Welche kovalente chemische Bindung stabilisiert neben nicht-kovalenten Wechselwirkungen die Tertiärstruktur von Proteinen zwischen zwei Cystein-Resten?",
+      "category": "A",
+      "academy_slug": "c11g-disulfidbruecke",
+      "action": "replace",
+      "reason": "Both retrieve the disulfide bridge as the covalent bond between two cysteine residues that stabilises the spatial structure of proteins."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-chemie-aminosaeuren-proteine-peptidbindung-enzyme",
+      "de_by_id": "01K8GB80000000000000000J04",
+      "de_by_question": "Analysiere die 4 Strukturebenen von Proteinen, die Denaturierung und die Enzymkinetik: 1. Die 4 Strukturebenen von Proteinen:   * Primärstruktur: Lineare Aminosäuresequenz, verknüpft über kovalente Peptidbindungen (genetisch determiniert).   * Sekundärstruktur: Lokale Faltungsmuster des Peptidrückgrats durch Wasserstoffbrücken zwischen C doppelt gebunden an O und N H (Alpha-Helix und Beta-Faltblatt).   * Tertiärstruktur: Vollständige dreidimensionale Raumfaltung der gesamten Polypeptidkette; stabilisiert durch Wechselwirkungen der Seitenketten R:     - Disulfidbrücken (kovalent zwischen 2 Cysteinen),     - Ionenbindungen (Salzbrücken) zwischen C O O minus (Asp/Glu) und N H drei plus (Lys/Arg),     - Wasserstoffbrücken polarer Reste,     - Hydrophobe Wechselwirkungen / Van-der-Waals-Kräfte unpolarer Reste im Inneren.   * Quartärstruktur: Zusammenlagerung mehrerer Polypeptidketten (Untereinheiten) zu einem Proteinkomplex (z. B. Hämoglobin: Tetramer aus 2 Alpha und 2 Beta-Ketten mit Häm-Gruppe), 2. Denaturierung:   * Verlust der Tertiär- und Sekundärstruktur (und damit der biologischen Funktion) durch Hitze, extreme pH-Werte, Schwermetalle oder Alkohol, ohne Spaltung der Primärstruktur/Peptidbindung, 3. Enzymkinetik nach Michaelis-Menten:   * Enzym (E) + Substrat (S) im Gleichgewicht mit Enzym-Substrat-Komplex (Enzym-Substrat-Komplex E S) führt zu Enzym (E) + Produkt (P).   * Michaelis-Menten-Konstante K m: Substratkonzentration Konzentration von S, bei der die Reaktionsgeschwindigkeit exakt die Hälfte der Maximalgeschwindigkeit beträgt (v gleich ein halb v max). Niedriges K m, daraus folgt hohe Enzym-Substrat-Affinität.   * Hemmtypen:     - Kompetitive Hemmung: Inhibitor konkurriert mit Substrat um das aktive Zentrum (K m steigt, v max bleibt erreichbar).     - Allosterische / nicht-kompetitive Hemmung: Inhibitor bindet an zweites regulatorisches Zentrum daraus folgt Konformationsänderung (v max sinkt).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The synthesis asks four structure levels, denaturation and Michaelis–Menten kinetics. Chemie 11 teaches denaturation and inhibition qualitatively but no Michaelis–Menten constant, so the history is not split."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-chemie-kunststoffe-polymerisation-polykondensation-duroplaste",
+      "de_by_id": "01K8GB90000000000000000J01",
+      "de_by_question": "Welches Merkmal unterscheidet eine Polykondensation (z. B. Herstellung von PET oder Nylon) fundamental von einer Kettenpolymerisation (z. B. Polyethylen)?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Polymerisation versus polycondensation (plastics) is not part of the Chemie 11 LehrplanPLUS; no Chemie 11 card covers it."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-chemie-kunststoffe-polymerisation-polykondensation-duroplaste",
+      "de_by_id": "01K8GB90000000000000000J02",
+      "de_by_question": "Analysiere die drei fundamentalen Reaktionstypen zur Kunststoffherstellung: 1. Kettenpolymerisation (Radikalische Polymerisation):   * Monomere: Ungesättigte Verbindungen mit C doppelt gebunden an C-Doppelbindung (z. B. Ethen, Propen, Styrol, Vinylchlorid).   * Mechanismus:     - Start: Radikalbildner (z. B. Dibenzoylperoxid) zerfällt thermisch in Starterradikale R Radikal, die die Doppelbindung angreifen.     - Wachstum: Radikalkette lagert in Sekundenbruchteilen hunderte Monomere an: R, Klammer auf C H zwei C H X Klammer zu n, Radikal.     - Abbruch: Rekombination zweier Makroradikale oder Disproportionierung.   * Produkt: Keine Nebenprodukte (n mal M reagiert zum Polymer M n), 2. Polykondensation (Stufenwachstum):   * Monomere: Mindestens bifunktionelle Monomere (z. B. Dicarbonsäuren + Diole / Diamine).   * Produkte: Makromolekül unter ständiger Abspaltung von niedermolekularen Molekülen (Wasser H zwei O oder H C l):     - Polyester (z. B. PET): Terephthalsäure + Ethan-1,2-diol führt zu Polyethylenterephthalat + H zwei O.     - Polyamide (z. B. Nylon-6,6): Adipinsäure + Hexan-1,6-diamin führt zu Polyamid-6,6 + H zwei O, 3. Polyaddition:   * Monomere: Diisocyanate (O doppelt gebunden an C doppelt gebunden an N, R, N doppelt gebunden an C doppelt gebunden an O) + Diole (H O, R Strich, O H).   * Mechanismus: Intramolekulare Protonenübertragung der O H-Gruppe auf das Stickstoffatom der Isocyanatgruppe daraus folgt Bildung von Urethangruppen (Urethangruppe N H C O O) ohne Abspaltung von Nebenprodukten (z. B. Polyurethane PUR für Schaumstoffe/Matratzen).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Reaction types of plastics production (radical polymerisation, polycondensation, polyaddition) are not part of the Chemie 11 LehrplanPLUS."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-chemie-kunststoffe-polymerisation-polykondensation-duroplaste",
+      "de_by_id": "01K8GB90000000000000000J03",
+      "de_by_question": "Welche Werkstoffklasse von Kunststoffen lässt sich durch Erwärmen wiederholt verflüssigen, thermoplastisch verformen und vollständig werkstofflich recyceln?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Thermoplastics and their recycling are not part of the Chemie 11 LehrplanPLUS; no Chemie 11 card covers it."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-chemie-kunststoffe-polymerisation-polykondensation-duroplaste",
+      "de_by_id": "01K8GB90000000000000000J04",
+      "de_by_question": "Analysiere Struktur-Eigenschafts-Beziehungen der drei großen Kunststoffklassen und Recyclingstrategien: 1. Die drei Kunststoffklassen im Vergleich:   * 1. Thermoplaste:     - Molekulare Struktur: Lineare oder wenig verzweigte Makromoleküle, zusammengehalten durch reversible zwischenmolekulare Kräfte (Van-der-Waals-Kräfte, Dipol-Kräfte, Wasserstoffbrücken).     - Thermisches Verhalten: Bei Erwärmung lösen sich die zwischenmolekularen Kräfte daraus folgt erweicht, schmilzt reversibel, verformbar (z. B. PE, PP, PET, PVC).   * 2. Duroplaste (Duromere):     - Molekulare Struktur: Durch kovalente Atombindungen dreidimensional engmaschig vernetzte Riesenmoleküle.     - Thermisches Verhalten: Bleiben bei Erwärmung hart und formstabil bis zur thermischen Zersetzung (Verkohlung); nicht schmelzbar, unlöslich (z. B. Bakelit, Melaminharze, Epoxidharzkleber).   * 3. Elastomere:     - Molekulare Struktur: Durch kovalente Bindungen weitmaschig vernetzte Makromoleküle (z. B. vulkanisierter Kautschuk mit Schwefelbrücken).     - Mechanisches Verhalten: Gummielastisch (unter Zugbelastung entknäueln sich die Ketten; nach Entlastung federn sie durch Entropie-Elastizität in die Knäuelform zurück); nicht schmelzbar, 2. Recyclingverfahren für Kunststoffe:   * Werkstoffliches Recycling (Mechanisch): Sortenreine Zerkleinerung, Aufschmelzen und Regranulierung von Thermoplasten (z. B. PET-Flaschenkreislauf).   * Rohstoffliches Recycling (Chemisch): Pyrolyse oder Solvolyse / Hydrolyse zur Rückgewinnung von Monomeren oder Synthesegas.   * Thermisches Recycling (Energetische Verwertung): Verbrennung in Müllverbrennungsanlagen / Zementwerken zur Strom- und Wärmeerzeugung (Nutzung des hohen Heizwerts).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Structure–property relations of plastic classes and recycling are not part of the Chemie 11 LehrplanPLUS."
+    }
+  ]
+}

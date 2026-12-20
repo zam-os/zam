@@ -1,0 +1,80 @@
+{
+	"schema": 1,
+	"status": "approved",
+	"approved": "2026-12-05",
+	"source_repository": "https://github.com/zam-os/zam",
+	"source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+	"source": "Thomas (@Josefczak) hat die Kartenübernahme im Copilot-Chat zum Pull Request #270 am 2026-12-05 mit genau diesen Worten genehmigt: „Freigabe für Kartenübernahme erteilt.“ Die J03-Übertragung über franzoesisch-2fs-gymnasium-9 bleibt eine bereits genehmigte C-Entscheidung und wird hier nicht erneut verschoben.",
+	"sources": [
+		{
+			"file": "tests/fixtures/de-by-gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze-kvt.json",
+			"tile_id": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+			"sha256": "05c52885b0486b2d87e6ceb679591bffe3d96511a5d65ef14375cf15a9f19fd2"
+		},
+		{
+			"file": "tests/fixtures/de-by-gymnasium-10-franzoesisch-francophonie-passif-gerondif-kvt.json",
+			"tile_id": "de-by:gymnasium-10-franzoesisch-francophonie-passif-gerondif",
+			"sha256": "a70cc872f01a884275c8717260c28f40249f363cf6a25e87d09a69658169974a"
+		}
+	],
+	"rows": [
+		{
+			"de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+			"de_by_id": "01K8G9M0000000000000000J01",
+			"category": "A",
+			"academy_slug": "fr10-subjonctif-formes-check",
+			"action": "replace",
+			"reason": "Gleicher atomarer Abruf: Welcher Auslöser verlangt den subjonctif? Der neue Karteikartenschnellcheck fragt in derselben Aufgabenstruktur. Thomas hat diese Übertragung am 2026-12-05 genehmigt."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+			"de_by_id": "01K8G9M0000000000000000J02",
+			"category": "B",
+			"academy_slug": "fr10-subjonctif-formes-system",
+			"action": "replace",
+			"reason": "Die ganze bisherige Mehrteilaufgabe zu Bildung, Auslösern und unregelmäßigen Formen bleibt als eine einzige dedizierte Nachfolgerkarte erhalten; die Historie wird nicht auf mehrere Subjonctif-Karten verteilt. Thomas hat diese Übertragung am 2026-12-05 genehmigt."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+			"de_by_id": "01K8G9M0000000000000000J03",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Die genehmigte Abbildung von Französisch 2. Fremdsprache 9 überträgt diese si-Satz-Typ-II-Historie bereits auf f9-si-types-check. Eine Historie darf nicht ein zweites Mal verschoben werden."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+			"de_by_id": "01K8G9M0000000000000000J04",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Der alte Sammelabruf verbindet conditionnel présent/passé und alle drei si-Satz-Typen. Keine neue Karte bewahrt die vollständige Aufgabe und die 2FS-9-Abbildung hat sie bereits ausdrücklich aktiv belassen."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-10-franzoesisch-francophonie-passif-gerondif",
+			"de_by_id": "01K8GAD0000000000000000J01",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Der atomare Abruf zum gérondif ist im aktuellen F10-Fachlehrplan nicht mehr ausdrücklich ausgewiesen. Die Grammatikwiederholung bietet keinen identischen Nachfolger."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-10-franzoesisch-francophonie-passif-gerondif",
+			"de_by_id": "01K8GAD0000000000000000J02",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Der alte Sammelabruf verbindet Passiv, gérondif und zusammengesetzte Relativpronomen. F10 verlangt nur das Passiv ausdrücklich; keine einzelne neue Karte erhält die ganze Frage, Antwort und Musterlösung."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-10-franzoesisch-francophonie-passif-gerondif",
+			"de_by_id": "01K8GAD0000000000000000J03",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Die Karte zu Québec nennt eine veraltete Schwerpunktszuordnung. Der aktuelle F10-Plan nennt ausdrücklich ein Land des Maghreb, nicht Québec; es gibt keinen identischen neuen atomaren Abruf."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-10-franzoesisch-francophonie-passif-gerondif",
+			"de_by_id": "01K8GAD0000000000000000J04",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "Die große Francophonie-Karte umfasst Québec, Maghreb und Westafrika in einer einzigen Aufgabe. Die neue Maghreb-Lektion würde nur einen Teil ersetzen; ein Aufteilen der Historie ist unzulässig."
+		}
+	]
+}

@@ -33,7 +33,7 @@ Status: `Draft` → `Proposed` → `Accepted` → `Implemented` (or `Partially i
 | [2026-06-25c](2026-06-25c-flexible-zam-workspaces-and-skill-wiring.md) | Flexible ZAM Workspaces and Skill Wiring | Proposed |
 | [2026-06-27](2026-06-27-recall-session-llm-pipeline.md) | Recall-Session LLM Pipeline (Prompt Cache & Prefetch) | Proposed |
 | [2026-06-30](2026-06-30-learning-content-studio.md) | Learning Content Studio | Implemented |
-| [2026-07-02](2026-07-02-lehrplanplus-import-wizard.md) | LehrplanPLUS Curriculum Import Wizard | Partially implemented |
+| [2026-07-02](2026-07-02-lehrplanplus-import-wizard.md) | LehrplanPLUS Curriculum Import Wizard | Superseded by 2026-11-22 |
 | [2026-07-03](2026-07-03-rag-semantic-token-search.md) | RAG / Semantic Token Search on a Self-Hosted, No-License-Cost Store | Partially implemented |
 | [2026-07-04](2026-07-04-hierarchical-domain-ontology-and-token-identity.md) | Hierarchical Domain Ontology and Composite Token Identity | Draft |
 | [2026-07-04](2026-07-04-human-friendly-titles-and-prefixed-domains.md) | Human-friendly Titles and Prefixed Domains for the Knowledge Graph | Implemented |
@@ -56,7 +56,7 @@ Status: `Draft` → `Proposed` → `Accepted` → `Implemented` (or `Partially i
 | [2026-07-18c](2026-07-18c-okf-import-handoff.md) | OKF Import Handoff — Chat Delivery and the Focused-Article State | Implemented |
 | [2026-07-21](2026-07-21-android-companion-tauri-shell.md) | Android Companion: Tauri 2 Shell with Kernel-in-WebView | Accepted — offline-sync product goal superseded by 2026-07-23 |
 | [2026-07-23](2026-07-23-online-only-server-db-and-mobile-gating.md) | Online-Only Server Database, Mobile Gating, and Cloud Config in the DB | Accepted |
-| [2026-07-24](2026-07-24-first-run-onboarding.md) | First-Run Onboarding: Personas, Goal-Driven Import, Cloud LLM Connect, and Agent Choice | Accepted — §3 superseded by 2026-10-14 |
+| [2026-07-24](2026-07-24-first-run-onboarding.md) | First-Run Onboarding: Personas, Goal-Driven Import, Cloud LLM Connect, and Agent Choice | Accepted — §3 superseded by 2026-10-14; §5 and §7 amended by 2026-10-12 |
 | [2026-07-25](2026-07-25-shared-curated-learning-content.md) | Shared Curated Learning Content — Create Once, Improve Continuously, Serve Many | Accepted; clarified |
 | [2026-07-26](2026-07-26-ipados-companion-target.md) | iPadOS Companion: Second Mobile Target on the Existing Tauri Shell | Accepted — installs on hardware; pairing not yet proven on a device |
 | [2026-07-26b](2026-07-26b-central-curriculum-content-service.md) | Central Curriculum Content Service: Content Only, Pulled Forward | Accepted |
@@ -73,7 +73,7 @@ Status: `Draft` → `Proposed` → `Accepted` → `Implemented` (or `Partially i
 | [2026-08-09](2026-08-09-free-offline-learning-and-anki-interoperability.md) | Free Offline Learning and Anki Interoperability | Accepted |
 | [2026-08-09b](2026-08-09b-agent-plugin-package.md) | Portable Agent Plugin Package | Implemented |
 | [2026-08-09c](2026-08-09c-on-device-ai-preference.md) | On-Device AI Across Capabilities: One Preference, Honest Tiers | Accepted |
-| [2026-08-14](2026-08-14-central-learning-atoms-and-identity.md) | Five-Object Learning Model and Reactive Scheduling | Accepted — finalised for field-test architecture |
+| [2026-08-14](2026-08-14-central-learning-atoms-and-identity.md) | Five-Object Learning Model and Reactive Scheduling | Accepted — finalised for field-test architecture; Decision 10 fallback superseded by 2026-11-22 |
 | [2026-08-14b](2026-08-14b-published-atom-identity-and-alignment.md) | Published Atom Identity and Alignment Semantics | Accepted — staged pilot and publication boundaries |
 | [2026-09-04](2026-09-04-team-library-postgres-entra-pilot.md) | Team Learning Library on Managed PostgreSQL: Entra Identity, Per-Learner Roles, and a ZAM-Only Server | Proposed |
 | [2026-09-08](2026-09-08-answer-points-and-score-based-rating.md) | Answer Points and Score-Based Rating | Implemented |
@@ -86,8 +86,14 @@ Status: `Draft` → `Proposed` → `Accepted` → `Implemented` (or `Partially i
 | [2026-10-08](2026-10-08-skill-learner-observation.md) | Observation Without Content: Skill-Learner Evidence Replaces the In-House Screen Observer | Proposed |
 | [2026-10-08b](2026-10-08b-corporate-deployment-baseline.md) | Corporate Deployment Baseline: Agents and Shared Content Are Untrusted | Proposed |
 | [2026-10-10](2026-10-10-learning-content-sources.md) | Learning Content: Cards and Sources | Implemented |
+| [2026-10-12](2026-10-12-learning-without-ai-and-parked-free-trial.md) | Learning Without AI as a Chosen Path, and a Free Trial Path Parked Until a Model Qualifies | Partially implemented — Part A shipped in #483; Part B parked |
 | [2026-10-13](2026-10-13-knowledge-atlas.md) | Knowledge Atlas: A Zoomable Map of What You Know | Proposed |
 | [2026-10-14](2026-10-14-topic-import-and-source-provenance.md) | Topic Import, and Where a Unit's Knowledge Comes From | Proposed |
 | [2026-10-14b](2026-10-14b-card-formulas-images-and-spoken-text.md) | Card Text Beyond Plain Strings: Formulas, Images and Spoken Text | Partially implemented — built; owner checks, the math font and SVG rasterising open |
-| [2026-10-19](2026-10-19-zam-academy-cells.md) | ZAM Academy: Cells from academy.zam-os.org, One-Click Enrolment, Links Back to the Lesson | Implemented — PR #419; manual app checks open |
+| [2026-10-19](2026-10-19-zam-academy-cells.md) | ZAM Academy: Cells from academy.zam-os.org, One-Click Enrolment, Links Back to the Lesson | Implemented — PR #419; Decisions 4–5 amended by 2026-11-22 |
 | [2026-10-21](2026-10-21-socratic-scaffolded-hints.md) | Socratic Scaffolded Hints in Recall: Preserving Retrieval Before the Reveal | Proposed |
+| [2026-11-15](2026-11-15-guided-work-subtasks-and-review.md) | Guided Work: Subtasks with an Owner, Evidence from the Result, and a Colleague's Review | Accepted |
+| [2026-11-21](2026-11-21-diagnosed-foundation-gaps.md) | Diagnosed Foundation Gaps: The Evaluator Names a Missing Prerequisite, the Learner Pulls It Forward | Accepted — Decision 7 implemented in #495 |
+| [2026-11-22](2026-11-22-academy-index-browser-and-wizard-removal.md) | ZAM Academy Index Browser and Removal of the Curriculum Wizard | Implemented — PR #496 |
+| [2026-11-25](2026-11-25-private-academy-providers.md) | Private Academy Providers: Packages Behind a Login, Enrolled Like the ZAM Academy | Implemented — PR #500; live check run, lesson sign-in and „Fehler melden“ open |
+| [2026-12-03](2026-12-03-learning-paths-and-shared-knowledge.md) | Learning Paths from Onboarded Packages, Shared Knowledge Elements and Curriculum Versions | Proposed |

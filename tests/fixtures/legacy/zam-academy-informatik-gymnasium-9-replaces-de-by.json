@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-11-29",
+  "source": "Thomas, Claude-Code-Desktop-Chat zum Paket Informatik 9 Gymnasium am 2026-11-29: Auf die Frage „Gibst du den Mapping-Vorschlag (2 A, 0 B, 6 C) in #239 frei?“ antwortete er „Freigeben“. Die Freigabe umfasst den Vorschlag unverändert, einschließlich der Grade-8-Zelle und G8 J01 als Kategorie A.",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "9befcb949a97ebdf9fc95c3cfa8a3befabc31244",
+  "neighbouring_grade_review": "Geprüft wurden alle de-by-Zellen zu Informatik am Gymnasium in zam-os/zam (gleicher Commit). Die Zelle de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung beruft sich auf einen Fachlehrplan „gymnasium/8/informatik“, den es nicht gibt (die Adresse leitet auf die Startseite von LehrplanPLUS um; laut Fachprofil Informatik gibt es Informatik in 6 und 7 in Natur und Technik, in 9 und 10 im NTG und in 11 für alle). Ihre Themen Tabellenschema, Primärschlüssel und SQL-Abfragen stehen heute in Informatik 9 LB 2, deshalb bildet dieses Paket sie ab; Thomas hat das mit der Freigabe vom 2026-11-29 bestätigt. de-by:gymnasium-9-informatik-oop-klassen-vererbung-algorithmen gehört zur eigenen Jahrgangsstufe. de-by:gymnasium-7-informatik-objektorientierung-hypertext-datenstrukturen ist bereits in nt-gymnasium-7 abgebildet, de-by:gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume bleibt einem späteren Paket Informatik 10 vorbehalten.",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-8-informatik-relationale-datenbanken-sql-modellierung-kvt.json",
+      "tile_id": "de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung",
+      "version": "2026.08.1",
+      "sha256": "ba9b3dcbc89987759ccb0aa8b80d3b4842acdc841245f1acfc5185436461c61c",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-8-informatik-relationale-datenbanken-sql-modellierung-kvt.json"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-9-informatik-oop-klassen-vererbung-algorithmen-kvt.json",
+      "tile_id": "de-by:gymnasium-9-informatik-oop-klassen-vererbung-algorithmen",
+      "version": "2026.08.1",
+      "sha256": "7ca7d6c5f1c82d816fbfd6f6e4e1eb1be81e79a1dfccdfe46fac601336ed8443",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-9-informatik-oop-klassen-vererbung-algorithmen-kvt.json"
+    }
+  ],
+  "summary": {
+    "A": 2,
+    "B": 0,
+    "C": 6
+  },
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung",
+      "de_by_id": "01K8G8G0000000000000000J01",
+      "de_by_question": "Welche Eigenschaft muss ein Primärschlüssel (Primary Key) in einer relationalen Datenbanktabelle zwingend erfüllen?",
+      "category": "A",
+      "academy_slug": "inf9-datenmodell-primaerschluessel",
+      "action": "replace",
+      "reason": "Gleicher atomarer Abruf: die bestimmende Eigenschaft eines Primärschlüssels, ein in jedem Datensatz eindeutiger Wert. Die alte Antwort ergänzt „niemals NULL“; NULL-Werte gehören nicht zu den Inhalten von Informatik 9, deshalb fragt der Nachfolger nur nach der Eindeutigkeit. Thomas hat die Zeile mit der Freigabe vom 2026-11-29 als Kategorie A bestätigt."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung",
+      "de_by_id": "01K8G8G0000000000000000J02",
+      "de_by_question": "(Frage nur als Segmente gespeichert)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mehrteilige Synthese zum relationalen Modell mit Fremdschlüsseln und 1:n-Beziehungen. Fremdschlüssel und Beziehungen stehen erst im Fachlehrplan Informatik 10 (LB 1: „Primär- und Fremdschlüssel“, „Beziehung, Kardinalität“); keine Karte dieses Pakets bewahrt die ganze Frage."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung",
+      "de_by_id": "01K8G8G0000000000000000J03",
+      "de_by_question": "Mit welcher SQL-Klausel werden die Ergebniszeilen nach einer Bedingung gefiltert (z. B. `Note < 4` oder `Ort = 'Muenchen'`)?",
+      "category": "A",
+      "academy_slug": "inf9-sql-abfrage-where",
+      "action": "replace",
+      "reason": "Gleicher atomarer Abruf: Mit welcher SQL-Klausel werden die Ergebniszeilen nach einer Bedingung ausgewählt? Antwort WHERE. Der Nachfolger nennt als Beispiel Ort = 'Au' statt Note < 4."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung",
+      "de_by_id": "01K8G8G0000000000000000J04",
+      "de_by_question": "Analysiere den Aufbau einer SQL-Abfrage über mehrere verknüpfte Tabellen: 1. Die Grundstruktur der SELECT-Anweisung:   * `SELECT`: Projektion (Auswahl der anzuz…",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Synthese zu ORDER BY, INNER JOIN, Aggregatfunktionen sowie GROUP BY und HAVING. Informatik 9 verlangt nur select, from, where und die Verknüpfung von Bedingungen; die übrigen Teile gehören in spätere Jahrgangsstufen."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-informatik-oop-klassen-vererbung-algorithmen",
+      "de_by_id": "01K8G9G0000000000000000J01",
+      "de_by_question": "Was beschreibt in der objektorientierten Programmierung das Prinzip der Datenkapselung (Information Hiding)?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Fragt nach Datenkapselung mit private-Attributen. Der Fachlehrplan Informatik 9 nennt nur Standardmethoden zum Geben und Setzen von Attributwerten; die „Grundidee der Datenkapselung“ steht in Informatik 10 (LB 2). Kein Nachfolger in diesem Paket."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-informatik-oop-klassen-vererbung-algorithmen",
+      "de_by_id": "01K8G9G0000000000000000J02",
+      "de_by_question": "Systematisiere die Säulen der objektorientierten Programmierung (OOP): 1. Klasse vs. Objekt (Instanz):   * Klasse: Abstrakter Bauplan / Schablone mit Attributen…",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Verbund aus Klasse und Objekt, Kapselung mit private, public und protected, Vererbung und Polymorphie. Kapselung und Sichtbarkeiten gehen über Informatik 9 hinaus, und keine einzelne Karte bewahrt Frage, Antwort und Musterlösung vollständig."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-informatik-oop-klassen-vererbung-algorithmen",
+      "de_by_id": "01K8G9G0000000000000000J03",
+      "de_by_question": "Welche zwingende Voraussetzung muss ein Datenfeld (Array / Liste) erfüllen, damit der hocheffiziente Algorithmus der binären Suche (Intervallhalbierung) angewen…",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Binäre Suche auf sortierten Feldern ist weder im Fachlehrplan Informatik 9 noch in Informatik 10 enthalten; Felder (Arrays) kommen in Informatik 9 nicht vor."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-informatik-oop-klassen-vererbung-algorithmen",
+      "de_by_id": "01K8G9G0000000000000000J04",
+      "de_by_question": "(Frage nur als Segmente gespeichert)",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Vergleich von linearer und binärer Suche, Bubblesort und Laufzeitkomplexität; diese Inhalte stehen nicht im Fachlehrplan Informatik 9."
+    }
+  ]
+}

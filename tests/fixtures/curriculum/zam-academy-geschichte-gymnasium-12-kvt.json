@@ -1,0 +1,2270 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:geschichte-gymnasium-12",
+  "version": "2026.12.0",
+  "title": "Geschichte 12 Gymnasium (ZAM Academy)",
+  "description": "Deutsche Demokratiegeschichte von der bürgerlichen Gesellschaft bis zur wiedervereinigten Bundesrepublik. Mit Quellenwerkstätten für gA und eA.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/geschichte-gymnasium-12/",
+      "label": "Geschichte 12 Gymnasium (ZAM Academy)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/geschichte/grundlegend",
+      "label": "ISB · LehrplanPLUS Geschichte 12 (gA)",
+      "checked": "2026-12-11"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/geschichte/erhoeht",
+      "label": "ISB · LehrplanPLUS Geschichte 12 (eA)",
+      "checked": "2026-12-11"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9JYKJ62YYHZCJP44Y36SYEQ",
+      "atom_uri": "urn:zam:atom:01M9JYKJ62YYHZCJP44Y36SYEQ",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-vormaerz",
+      "title": "Vormärz: Rückzug und politische Öffentlichkeit",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=vormaerz",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb1.1",
+          "topic_title": "Die Herausbildung einer bürgerlichen Gesellschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb1.1",
+          "topic_title": "Die deutsche Revolution von 1848/49 und ihre Bedeutung für die Herausbildung einer bürgerlichen Gesellschaft",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.1",
+          "topic_title": "Die Herausbildung einer bürgerlichen Gesellschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ64RMTP8PDPE7NZ0FGT",
+          "slug": "g12-vormaerz-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=vormaerz",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche politische Funktion hatte das Hambacher Fest 1832?",
+          "concept": "Es machte Forderungen nach Freiheit, politischer Beteiligung und nationaler Einheit öffentlich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es machte Forderungen nach Freiheit, politischer Beteiligung und nationaler Einheit öffentlich.",
+              "Es setzte die erste gesamtdeutsche Reichsverfassung in Kraft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ642GQXPYQZN30T4R49",
+          "slug": "g12-vormaerz-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=vormaerz",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Warum wirkten Restauration und bürgerliches Engagement gleichzeitig?",
+          "concept": "Repression verteuerte offene Kritik, während Vereine, Feste und Presse neue Gelegenheiten zum Zusammenschluss eröffneten.",
+          "sample_solution": "Zensur konnte einzelne Menschen ins Privatleben drängen. Politisch Engagierte fanden dennoch Räume zur Vernetzung, sichtbar etwa beim Hambacher Fest."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63KW1R5Z03CB2GSZ41",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63KW1R5Z03CB2GSZ41",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-paulskirche",
+      "title": "Die Paulskirche und das Ringen um eine Verfassung",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=paulskirche",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ62YYHZCJP44Y36SYEQ",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb1.1",
+          "topic_title": "Die Herausbildung einer bürgerlichen Gesellschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb1.1",
+          "topic_title": "Die deutsche Revolution von 1848/49 und ihre Bedeutung für die Herausbildung einer bürgerlichen Gesellschaft",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.1",
+          "topic_title": "Die Herausbildung einer bürgerlichen Gesellschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ643HFK296B70P7B09T",
+          "slug": "g12-paulskirche-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=paulskirche",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie lautet der erste Satz von § 137 Abs. 1 der Frankfurter Reichsverfassung von 1849?",
+          "concept": "Vor dem Gesetze gilt kein Unterschied der Stände.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vor dem Gesetze gilt kein Unterschied der Stände.",
+              "Der Adel erhält eine eigene Gerichtsbarkeit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ64328YJEE7XJTNE5T5",
+          "slug": "g12-paulskirche-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=paulskirche",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Warum kann die Paulskirche trotz ihrer Niederlage demokratiegeschichtlich bedeutend sein?",
+          "concept": "Ihre parlamentarische Praxis und ihr Grundrechtsentwurf blieben Bezugspunkte späterer Demokratieentwicklung.",
+          "sample_solution": "Der König lehnte die Krone ab und die Verfassung wurde nicht durchgesetzt. Beratungen und Grundrechtskatalog zeigten dennoch, wie nationale Einheit und individuelle Rechte verfassungsrechtlich verbunden werden konnten."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63KEG85JG40PYP42DA",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63KEG85JG40PYP42DA",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-franzoesische-revolution",
+      "title": "1789: Rechte, Teilhabe und Radikalisierung",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=franzoesische-revolution",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb1.1",
+          "topic_title": "Die Herausbildung einer bürgerlichen Gesellschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.1",
+          "topic_title": "Die Herausbildung einer bürgerlichen Gesellschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ64K2PH5SCKDQ2SH3MB",
+          "slug": "g12-franzoesische-revolution-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=franzoesische-revolution",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woraus leitete die französische Menschenrechtserklärung von 1789 gleiche Rechte ab?",
+          "concept": "Aus dem Menschsein, unabhängig vom ererbten Stand.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus dem Menschsein, unabhängig vom ererbten Stand.",
+              "Aus dem Besitz eines erblichen Standesprivilegs."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ641RY08H0R8RAHN6SF",
+          "slug": "g12-franzoesische-revolution-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=franzoesische-revolution",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie lässt sich 1791 die Spannung zwischen Rechtsgleichheit und Beteiligung erkennen?",
+          "concept": "Der Gleichheitsanspruch stand neben einem nach Geschlecht und Steuerleistung begrenzten Wahlrecht.",
+          "sample_solution": "Die Rechte sollten nicht vom Stand abhängen. Politisch aktiv wählen konnten 1791 aber nur Männer, die bestimmte Voraussetzungen erfüllten."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63924TKHMNAADT41GZ",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63924TKHMNAADT41GZ",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-reformen-und-europa",
+      "title": "Reform von oben und Revolution in Europa",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=reformen-und-europa",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ63KEG85JG40PYP42DA",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9JYKJ63KW1R5Z03CB2GSZ41",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb1.1",
+          "topic_title": "Die Herausbildung einer bürgerlichen Gesellschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.1",
+          "topic_title": "Die Herausbildung einer bürgerlichen Gesellschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ64SKT2EPKM44BPZAFJ",
+          "slug": "g12-reformen-und-europa-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=reformen-und-europa",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was kennzeichnet die preußischen Reformen nach der Niederlage 1806 als Reformen von oben?",
+          "concept": "Die monarchische Staatsführung leitete sie ein.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die monarchische Staatsführung leitete sie ein.",
+              "Eine gewählte republikanische Nationalversammlung leitete sie ein."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ6497DCPK3CST3WWSA2",
+          "slug": "g12-reformen-und-europa-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=reformen-und-europa",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Warum war 1848 Freiheit in Frankreich und Posen mit verschiedenen Zielen verbunden?",
+          "concept": "In Frankreich änderte sich die Staatsform, in Posen ging es auch um polnische nationale Selbstbestimmung.",
+          "sample_solution": "In Frankreich stürzte die Julimonarchie und es entstand eine Republik. In Posen gerieten polnische Selbstbestimmung und preußische Territorialherrschaft in Konflikt."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ635XEJYZVWYM445EAD",
+      "atom_uri": "urn:zam:atom:01M9JYKJ635XEJYZVWYM445EAD",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-kaiserreich-und-reichstag",
+      "title": "Wer hatte Macht im Kaiserreich?",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=kaiserreich-und-reichstag",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ63KW1R5Z03CB2GSZ41",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb1.2",
+          "topic_title": "Modernisierung im Kaiserreich und in der Weimarer Republik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb1.2",
+          "topic_title": "Prozesse gesellschaftlicher und politischer Modernisierung im Deutschen Kaiserreich und in der Weimarer Republik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Prozesse gesellschaftlicher und politischer Modernisierung im Deutschen Kaiserreich und in der Weimarer Republik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ64R8C8D53Q6NAMDPR4",
+          "slug": "g12-kaiserreich-und-reichstag-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=kaiserreich-und-reichstag",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Von wem wurde der Reichskanzler im Kaiserreich ernannt?",
+          "concept": "Vom Kaiser.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vom Kaiser.",
+              "Vom direkt gewählten Reichstag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ64YQ117ESD2K0SFBW3",
+          "slug": "g12-kaiserreich-und-reichstag-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=kaiserreich-und-reichstag",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie konnten Wähler im Kaiserreich Einfluss nehmen, obwohl der Kanzler nicht vom Reichstag gewählt wurde?",
+          "concept": "Der gewählte Reichstag wirkte an der Gesetzgebung mit.",
+          "sample_solution": "Parteien konnten Gesetze mitgestalten und Interessen öffentlich vertreten. Die Regierungsbildung blieb bis zur Parlamentarisierung 1918 der direkten Entscheidung des gewählten Parlaments entzogen."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ635NW29V4HMW7XDPBS",
+      "atom_uri": "urn:zam:atom:01M9JYKJ635NW29V4HMW7XDPBS",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-soziale-frage",
+      "title": "Industrialisierung und soziale Sicherung",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=soziale-frage",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ635XEJYZVWYM445EAD",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb1.2",
+          "topic_title": "Modernisierung im Kaiserreich und in der Weimarer Republik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb1.2",
+          "topic_title": "Prozesse gesellschaftlicher und politischer Modernisierung im Deutschen Kaiserreich und in der Weimarer Republik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Prozesse gesellschaftlicher und politischer Modernisierung im Deutschen Kaiserreich und in der Weimarer Republik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ64C2VPBQ2CEE375A0R",
+          "slug": "g12-soziale-frage-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=soziale-frage",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches zusätzliche soziale Risiko versicherte die Weimarer Republik 1927?",
+          "concept": "Arbeitslosigkeit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Arbeitslosigkeit.",
+              "Erstmals Arbeitsunfälle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ64CB9C4CW5MQYNKVPR",
+          "slug": "g12-soziale-frage-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=soziale-frage",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Weshalb kann eine Arbeitslosenversicherung zuerst stabilisieren und später politischen Streit verschärfen?",
+          "concept": "Schutz stärkt Sicherheit, während eine schwere Krise Einnahmen senkt, Ausgaben steigert und Verteilungskonflikte auslöst.",
+          "sample_solution": "1927 erweiterte die Versicherung den Schutz. In der Weltwirtschaftskrise belasteten geringere Beiträge und mehr Leistungsberechtigte die Finanzierung und verschärften den Koalitionskonflikt."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ631A9HFB9NPJSXYWS1",
+      "atom_uri": "urn:zam:atom:01M9JYKJ631A9HFB9NPJSXYWS1",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-novemberrevolution",
+      "title": "Novemberrevolution: Wer gestaltet die Republik?",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=novemberrevolution",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ635XEJYZVWYM445EAD",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb1.2",
+          "topic_title": "Modernisierung im Kaiserreich und in der Weimarer Republik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb1.2",
+          "topic_title": "Prozesse gesellschaftlicher und politischer Modernisierung im Deutschen Kaiserreich und in der Weimarer Republik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Prozesse gesellschaftlicher und politischer Modernisierung im Deutschen Kaiserreich und in der Weimarer Republik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ64Y747JKV5SWK0KJ0W",
+          "slug": "g12-novemberrevolution-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=novemberrevolution",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wofür sprach sich die Mehrheit des Reichsrätekongresses 1918 aus?",
+          "concept": "Für die Wahl einer Nationalversammlung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Für die Wahl einer Nationalversammlung.",
+              "Für die Rückkehr zur konstitutionellen Monarchie."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ64FTW7J2GRZW9R7A14",
+          "slug": "g12-novemberrevolution-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=novemberrevolution",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Warum lässt sich Eberts Zusammenarbeit mit der Heeresleitung unterschiedlich beurteilen?",
+          "concept": "Sie bot der Regierung kurzfristig Rückhalt, erhielt aber langfristig Einfluss alter militärischer Eliten.",
+          "sample_solution": "Die Regierung musste in der unmittelbaren Krisenlage handlungsfähig bleiben. Der Rückgriff auf die alte Führung erschwerte den Aufbau demokratischer Kontrolle über das Militär."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63EBQJSQ633NDREK6G",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63EBQJSQ633NDREK6G",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-weimarer-verfassung",
+      "title": "Weimars Verfassung: Rechte und Machtverteilung",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=weimarer-verfassung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ631A9HFB9NPJSXYWS1",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb1.2",
+          "topic_title": "Modernisierung im Kaiserreich und in der Weimarer Republik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb1.2",
+          "topic_title": "Prozesse gesellschaftlicher und politischer Modernisierung im Deutschen Kaiserreich und in der Weimarer Republik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Prozesse gesellschaftlicher und politischer Modernisierung im Deutschen Kaiserreich und in der Weimarer Republik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ64H3P0Z43KVA6SBYT7",
+          "slug": "g12-weimarer-verfassung-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=weimarer-verfassung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche drei Artikel der Weimarer Reichsverfassung regelten Notmaßnahmen, Reichstagsauflösung und Kanzlerernennung?",
+          "concept": "Art. 48 regelte Notmaßnahmen, Art. 25 die Auflösung und Art. 53 die Ernennung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Art. 48 regelte Notmaßnahmen, Art. 25 die Auflösung und Art. 53 die Ernennung.",
+              "Art. 25 regelte Notmaßnahmen, Art. 53 die Auflösung und Art. 48 die Ernennung."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GCH0000000000000000J01"
+          ]
+        },
+        {
+          "id": "01M9JYKJ64B3ZMV8FKYXD1EM87",
+          "slug": "g12-weimarer-verfassung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=weimarer-verfassung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Was änderte sich mit der Weimarer Verfassung für Frauen und für die Stellung des Parlaments?",
+          "concept": "Frauen konnten wählen und kandidieren. Die Regierung war parlamentarisch verantwortlich.",
+          "sample_solution": "Frauen erhielten aktive und passive Wahlrechte. Der Reichstag konnte der Regierung das Vertrauen entziehen, obwohl auch der direkt gewählte Reichspräsident erhebliche Befugnisse hatte."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63SHG3KRXGWDSBM09P",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63SHG3KRXGWDSBM09P",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-rollen-und-massenkultur",
+      "title": "Frauenbewegung, Stadt und Massenkultur",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=rollen-und-massenkultur",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ63EBQJSQ633NDREK6G",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb1.2",
+          "topic_title": "Modernisierung im Kaiserreich und in der Weimarer Republik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb1.2",
+          "topic_title": "Prozesse gesellschaftlicher und politischer Modernisierung im Deutschen Kaiserreich und in der Weimarer Republik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Prozesse gesellschaftlicher und politischer Modernisierung im Deutschen Kaiserreich und in der Weimarer Republik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ64X1NVTDCZ8KYZCD79",
+          "slug": "g12-rollen-und-massenkultur-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=rollen-und-massenkultur",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was belegt ein Weimarer Zeitschriftenbild der „Neuen Frau“ unmittelbar?",
+          "concept": "Welche Rollenbilder öffentlich dargestellt oder beworben wurden.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Welche Rollenbilder öffentlich dargestellt oder beworben wurden.",
+              "Wie viele Frauen tatsächlich finanziell unabhängig waren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ64XNEWZ52C2Y7XTMQ6",
+          "slug": "g12-rollen-und-massenkultur-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=rollen-und-massenkultur",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie würdest du prüfen, ob kulturelle Sichtbarkeit in den 1920er-Jahren tatsächlich breitere Teilhabe bedeutete?",
+          "concept": "Ich vergleiche mediale Darstellungen mit Daten oder Selbstzeugnissen zu realen Beteiligungsmöglichkeiten.",
+          "sample_solution": "Ein Filmplakat zeigt ein Rollenbild. Wahlrecht, Erwerbsdaten und Briefe helfen, rechtliche und berufliche Teilhabe sowie unterschiedliche Alltagserfahrungen zu prüfen."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63GAK2B0RXHSY69ZX4",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63GAK2B0RXHSY69ZX4",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-moderne-als-deutung",
+      "title": "Moderne: Fortschritt, Konflikt und Gegenbewegung",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=moderne-als-deutung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ635NW29V4HMW7XDPBS",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9JYKJ63SHG3KRXGWDSBM09P",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb1.2",
+          "topic_title": "Modernisierung im Kaiserreich und in der Weimarer Republik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Prozesse gesellschaftlicher und politischer Modernisierung im Deutschen Kaiserreich und in der Weimarer Republik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ643BRQ7VP4DGXCS2ST",
+          "slug": "g12-moderne-als-deutung-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=moderne-als-deutung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Worauf lenkt Webers Begriff Rationalisierung den Blick?",
+          "concept": "Auf berechenbare Regeln und Verfahren in Arbeit und Herrschaft.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf berechenbare Regeln und Verfahren in Arbeit und Herrschaft.",
+              "Auf eine zwangsläufige Angleichung von Eigentum und Einkommen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ64Y4G5GRB5H11M33CT",
+          "slug": "g12-moderne-als-deutung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=moderne-als-deutung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie können ein Fabrikreglement und ein Wahlgesetz die These ungleichen Modernisierungstempos prüfen?",
+          "concept": "Das Reglement zeigt betriebliche Organisation, das Gesetz formale politische Mitbestimmung.",
+          "sample_solution": "Berechenbare industrielle Arbeit kann bei begrenzter Regierungsmitbestimmung entstehen. Erst der Vergleich der Dimensionen zeigt, ob wirtschaftlicher Wandel und politische Öffnung parallel verliefen."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63D08HEWEZFNA9RW11",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63D08HEWEZFNA9RW11",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-gleichberechtigung-und-antisemitismus",
+      "title": "Jüdische Teilhabe und Antisemitismus",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=gleichberechtigung-und-antisemitismus",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ635XEJYZVWYM445EAD",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb1.2",
+          "topic_title": "Modernisierung im Kaiserreich und in der Weimarer Republik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb1.2",
+          "topic_title": "Prozesse gesellschaftlicher und politischer Modernisierung im Deutschen Kaiserreich und in der Weimarer Republik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.2",
+          "topic_title": "Prozesse gesellschaftlicher und politischer Modernisierung im Deutschen Kaiserreich und in der Weimarer Republik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ64ZEFETJ6TCADNC6AX",
+          "slug": "g12-gleichberechtigung-und-antisemitismus-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=gleichberechtigung-und-antisemitismus",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was war ein Ziel des Central-Vereins deutscher Staatsbürger jüdischen Glaubens?",
+          "concept": "Rechtsgleichheit und Zugehörigkeit jüdischer Bürger öffentlich zu verteidigen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Rechtsgleichheit und Zugehörigkeit jüdischer Bürger öffentlich zu verteidigen.",
+              "Staatsbürgerliche Rechte erneut an einen ererbten Stand zu binden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ650015QRSNHD58QQDA",
+          "slug": "g12-gleichberechtigung-und-antisemitismus-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=gleichberechtigung-und-antisemitismus",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Warum widerlegt Antisemitismus im Kaiserreich den rechtlichen Anspruch auf Gleichheit nicht, zeigt aber dessen Grenzen?",
+          "concept": "Rechtsgleichheit und gesellschaftliche Praxis betreffen verschiedene Ebenen.",
+          "sample_solution": "Das Gesetz öffnete staatsbürgerliche Rechte unabhängig vom Bekenntnis. Antisemitische Parteien und Vereine griffen die tatsächliche gesellschaftliche Zugehörigkeit dennoch an."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63C6EGF43FSDWY0PBA",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63C6EGF43FSDWY0PBA",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-haskala-und-emanzipation",
+      "title": "Jüdische Aufklärung und Emanzipation in Europa",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=haskala-und-emanzipation",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ63D08HEWEZFNA9RW11",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb1.3",
+          "topic_title": "Jüdisches Leben zwischen Emanzipation und Ausgrenzung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.3",
+          "topic_title": "Vertiefungsmodul: Jüdisches Leben zwischen Emanzipation und Ausgrenzung von der Zeit der Aufklärung bis ins 20. Jh.",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ65T4VZPPEW44VEGSKN",
+          "slug": "g12-haskala-und-emanzipation-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=haskala-und-emanzipation",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was begrenzte die bayerische Matrikel von 1813?",
+          "concept": "Die Zahl der zugelassenen jüdischen Haushalte in den Orten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Zahl der zugelassenen jüdischen Haushalte in den Orten.",
+              "Die Zahl der Abgeordneten des französischen Nationalparlaments."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ65H0E2PDPEW1AN4VQR",
+          "slug": "g12-haskala-und-emanzipation-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=haskala-und-emanzipation",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie ergänzt Mendelssohns „Jerusalem“ einen Vergleich jüdischer Emanzipation in Frankreich und Bayern?",
+          "concept": "Die Schrift zeigt ein jüdisches Argument zur Gewissensfreiheit neben staatlichen Rechtsregeln.",
+          "sample_solution": "Gesetze zeigen Zugangsbedingungen und Rechte. Mendelssohns Schrift zeigt, dass jüdische Autoren selbst über Freiheit und die Grenzen von Zwang argumentierten."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ630X3KNXMZC5PW9KWD",
+      "atom_uri": "urn:zam:atom:01M9JYKJ630X3KNXMZC5PW9KWD",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-juedische-biografien",
+      "title": "Jüdische Selbstentwürfe und Beiträge zur Moderne",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=juedische-biografien",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ63C6EGF43FSDWY0PBA",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb1.3",
+          "topic_title": "Jüdisches Leben zwischen Emanzipation und Ausgrenzung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb1.3",
+          "topic_title": "Vertiefungsmodul: Jüdisches Leben zwischen Emanzipation und Ausgrenzung von der Zeit der Aufklärung bis ins 20. Jh.",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ65EPGH3790VBP91XJ9",
+          "slug": "g12-juedische-biografien-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=juedische-biografien",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Arbeitsfeld gestaltete Alice Salomon maßgeblich mit?",
+          "concept": "Die Ausbildung und Professionalisierung sozialer Arbeit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Ausbildung und Professionalisierung sozialer Arbeit.",
+              "Die Organisation von Reichstagswahlen als staatliche Wahlleiterin."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ6516RNS4K4T5GP208X",
+          "slug": "g12-juedische-biografien-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=juedische-biografien",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie unterscheidest du bei einer Biografie jüdische Selbstdeutung von Fremdzuschreibung?",
+          "concept": "Selbstzeugnisse weisen auf die eigene Sicht, Äußerungen Außenstehender auf deren Zuschreibungen.",
+          "sample_solution": "Ein Brief der Person kann zeigen, wie sie Zugehörigkeit verstand. Ein antisemitischer Zeitungsangriff dokumentiert die Sicht des Angreifers und sollte als solche eingeordnet werden."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63V4NSKSZ4BGRVY6GY",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63V4NSKSZ4BGRVY6GY",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-krise-weimars",
+      "title": "Warum zerbrach die Weimarer Demokratie?",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=krise-weimars",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ63EBQJSQ633NDREK6G",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9JYKJ635NW29V4HMW7XDPBS",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.1",
+          "topic_title": "Scheitern Weimars, NS-Diktatur und Völkermord"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.1",
+          "topic_title": "Scheitern der Weimarer Republik – NS-Diktatur und Völkermord",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.1",
+          "topic_title": "Scheitern der Weimarer Republik – NS-Diktatur und Völkermord",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ650F8JJE5S271SBE4B",
+          "slug": "g12-krise-weimars-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=krise-weimars",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wer ernannte Hitler am 30. Januar 1933 zum Reichskanzler?",
+          "concept": "Reichspräsident Paul von Hindenburg.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Reichspräsident Paul von Hindenburg.",
+              "Eine absolute Mehrheit der NSDAP im Reichstag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ65BX2PPFN853AKKE3G",
+          "slug": "g12-krise-weimars-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=krise-weimars",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Warum erklärt die Weltwirtschaftskrise Hitlers Ernennung nur teilweise?",
+          "concept": "Sie verschärfte Polarisierung und Druck. Für die Ernennung waren Präsidialpolitik und Entscheidungen konservativer Akteure entscheidend.",
+          "sample_solution": "Massenarbeitslosigkeit begünstigte Radikalisierung. Hindenburg ernannte Hitler im Rahmen eines Bündniskalküls konservativer Eliten, das aus der Krise allein nicht folgte."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ638ZW219WE0QVW8RN9",
+      "atom_uri": "urn:zam:atom:01M9JYKJ638ZW219WE0QVW8RN9",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-ns-herrschaft",
+      "title": "Wie die NS-Diktatur Herrschaft durchsetzte",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=ns-herrschaft",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ63V4NSKSZ4BGRVY6GY",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.1",
+          "topic_title": "Scheitern Weimars, NS-Diktatur und Völkermord"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.1",
+          "topic_title": "Scheitern der Weimarer Republik – NS-Diktatur und Völkermord",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.1",
+          "topic_title": "Scheitern der Weimarer Republik – NS-Diktatur und Völkermord",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ65QAQ7A4DFCAQ6K05M",
+          "slug": "g12-ns-herrschaft-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=ns-herrschaft",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum brauchte das Ermächtigungsgesetz eine Zweidrittelmehrheit und welche Fraktion im Saal stimmte dagegen?",
+          "concept": "Es erlaubte Abweichungen von der Verfassung. Die anwesenden SPD-Abgeordneten stimmten dagegen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es erlaubte Abweichungen von der Verfassung. Die anwesenden SPD-Abgeordneten stimmten dagegen.",
+              "Es änderte das einfache Haushaltsgesetz. Die anwesenden Abgeordneten des Zentrums stimmten dagegen."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GCH0000000000000000J03"
+          ]
+        },
+        {
+          "id": "01M9JYKJ654853ZHB5N44T5FZK",
+          "slug": "g12-ns-herrschaft-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=ns-herrschaft",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie unterschieden sich Reichstagsbrandverordnung und Ermächtigungsgesetz in ihrer Wirkung?",
+          "concept": "Die Verordnung setzte zentrale Grundrechte außer Kraft, das Gesetz verlegte Gesetzgebung zur Regierung.",
+          "sample_solution": "Die Verordnung erleichterte Verfolgung durch die Einschränkung von Rechten. Das Gesetz erlaubte der Reichsregierung, am Parlament vorbei und von der Verfassung abweichend Gesetze zu erlassen."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ631T37QV1YH50KXMYK",
+      "atom_uri": "urn:zam:atom:01M9JYKJ631T37QV1YH50KXMYK",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-shoa",
+      "title": "Shoa: Entrechtung, Verfolgung und Völkermord",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=shoa",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ638ZW219WE0QVW8RN9",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.1",
+          "topic_title": "Scheitern Weimars, NS-Diktatur und Völkermord"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.1",
+          "topic_title": "Scheitern der Weimarer Republik – NS-Diktatur und Völkermord",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.1",
+          "topic_title": "Scheitern der Weimarer Republik – NS-Diktatur und Völkermord",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ65E3V4PMRXRZ3NYC8M",
+          "slug": "g12-shoa-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=shoa",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Funktion hatten die Nürnberger Gesetze für die antisemitische Verfolgung?",
+          "concept": "Sie verankerten rassistische Entrechtung im staatlichen Recht.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie verankerten rassistische Entrechtung im staatlichen Recht.",
+              "Sie regelten die strafrechtliche Aufarbeitung der NS-Verbrechen nach 1945."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ65KMK5JS46726R89DK",
+          "slug": "g12-shoa-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=shoa",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie unterscheidest du Sichtbarkeit und Beteiligung bei einem lokalen Pogrom?",
+          "concept": "Sichtbare Zerstörung belegt Wahrnehmbarkeit. Beteiligung braucht Belege für konkrete Handlungen oder Verantwortung.",
+          "sample_solution": "Ein Foto zeigt, wo Schäden öffentlich sichtbar waren. Akten oder Aussagen über konkrete Personen können bei der Frage helfen, wer etwa Übergriffe beging oder geraubtes Eigentum erwarb."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63DADH27868S9BKV97",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63DADH27868S9BKV97",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-weitere-verfolgte",
+      "title": "Verfolgte Gruppen und ihre Handlungsspielräume",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=weitere-verfolgte",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ638ZW219WE0QVW8RN9",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.1",
+          "topic_title": "Scheitern Weimars, NS-Diktatur und Völkermord"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.1",
+          "topic_title": "Scheitern der Weimarer Republik – NS-Diktatur und Völkermord",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.1",
+          "topic_title": "Scheitern der Weimarer Republik – NS-Diktatur und Völkermord",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ657Z8PG25QVDEZA92H",
+          "slug": "g12-weitere-verfolgte-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=weitere-verfolgte",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bezeichnet die NS-Tarnsprache „Euthanasie“ im Kontext der Krankenmorde?",
+          "concept": "Den organisierten Mord an Patientinnen und Patienten, darunter Menschen mit Behinderung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den organisierten Mord an Patientinnen und Patienten, darunter Menschen mit Behinderung.",
+              "Den freiwilligen Ausbau medizinischer Behandlungen für alle Patientinnen und Patienten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ65APCEWKQ50Q448NHR",
+          "slug": "g12-weitere-verfolgte-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=weitere-verfolgte",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Warum müssen bei einem Vergleich der Verfolgung von Sinti und Roma und Menschen mit Behinderung Kriterien genannt werden?",
+          "concept": "Gemeinsame Gewaltmittel und unterschiedliche Verfolgungsziele lassen sich so zugleich erkennen.",
+          "sample_solution": "In beiden Fällen waren Verwaltung und Zwang beteiligt. Sinti und Roma waren Ziel eines rassistisch begründeten Völkermords. Behinderte und psychisch erkrankte Menschen waren unter anderem von Krankenmord und Zwangssterilisation betroffen."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63XHDNDYP3PDGMY3SC",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63XHDNDYP3PDGMY3SC",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-widerstand-im-ns",
+      "title": "Widerstand in der NS-Diktatur",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=widerstand-im-ns",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ638ZW219WE0QVW8RN9",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.1",
+          "topic_title": "Scheitern Weimars, NS-Diktatur und Völkermord"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.1",
+          "topic_title": "Scheitern der Weimarer Republik – NS-Diktatur und Völkermord",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ65G6CNPFK49Q9ASJJD",
+          "slug": "g12-widerstand-im-ns-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=widerstand-im-ns",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Mittel nutzte die Weiße Rose, um zu Widerstand aufzurufen?",
+          "concept": "Flugblätter.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Flugblätter.",
+              "Die Leitung einer zugelassenen Oppositionsfraktion."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ6514MQX90WQWGAT96A",
+          "slug": "g12-widerstand-im-ns-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=widerstand-im-ns",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Weshalb sagt der Erfolg eines Umsturzversuchs allein wenig über die Bedeutung von Widerstand aus?",
+          "concept": "Widerstand kann Verfolgten helfen, Informationen verbreiten oder Alternativen vorbereiten und ist nach Handlungsspielraum zu bewerten.",
+          "sample_solution": "Die Weiße Rose machte durch Flugblätter Opposition sichtbar. Andere halfen unmittelbar Verfolgten. Ein Regimewechsel ist nur einer von mehreren möglichen Maßstäben."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63N0X5E809BJF83TCM",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63N0X5E809BJF83TCM",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-krieg-und-ideologie",
+      "title": "Weltkrieg, totaler Krieg und Vernichtungskrieg",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=krieg-und-ideologie",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ631T37QV1YH50KXMYK",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.1",
+          "topic_title": "Scheitern Weimars, NS-Diktatur und Völkermord"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.1",
+          "topic_title": "Scheitern der Weimarer Republik – NS-Diktatur und Völkermord",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ65K4E5XF04PN5FEWVZ",
+          "slug": "g12-krieg-und-ideologie-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=krieg-und-ideologie",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Frage stellt der Begriff totaler Krieg vor allem?",
+          "concept": "Wie umfassend Wirtschaft und Gesellschaft für den Krieg mobilisiert wurden.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wie umfassend Wirtschaft und Gesellschaft für den Krieg mobilisiert wurden.",
+              "Wie viele Staatsgrenzen auf einer Landkarte eine gemeinsame Farbe haben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ655A686SY5ZV3RDPZ9",
+          "slug": "g12-krieg-und-ideologie-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=krieg-und-ideologie",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie kann derselbe Krieg sowohl totaler Krieg als auch Vernichtungskrieg sein?",
+          "concept": "Totalisierung beschreibt umfassende Mobilisierung. Vernichtungskrieg beschreibt ideologische Ziele und Gewaltpraxis.",
+          "sample_solution": "Der NS-Staat ordnete Betriebe und Arbeit dem Krieg unter. Im besetzten Osten richtete sich Gewalt aus rassistischen und ideologischen Gründen gegen Zivilisten und Gefangene."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63DC75YZYV80FMRN1C",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63DC75YZYV80FMRN1C",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-zwei-staaten",
+      "title": "1949: Gründung, Verfassung und Wirklichkeit",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=zwei-staaten",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ638ZW219WE0QVW8RN9",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.2",
+          "topic_title": "Bundesrepublik Deutschland und Deutsche Demokratische Republik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.2",
+          "topic_title": "Die Bundesrepublik Deutschland und die Deutsche Demokratische Republik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.2",
+          "topic_title": "Die Bundesrepublik Deutschland und die Deutsche Demokratische Republik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ65V41TV32HRJ6CE7M5",
+          "slug": "g12-zwei-staaten-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=zwei-staaten",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Merkmal zeigt die Vorherrschaft der SED im DDR-Wahlsystem?",
+          "concept": "Einheitslisten begrenzten die Möglichkeit, zwischen politischen Alternativen zu wählen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einheitslisten begrenzten die Möglichkeit, zwischen politischen Alternativen zu wählen.",
+              "Freie Opposition konnte die Regierung in einem offenen Wahlwettbewerb ablösen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ65D377VNKP1MCR6WWM",
+          "slug": "g12-zwei-staaten-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=zwei-staaten",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Warum ist die Existenz einer Verfassung kein ausreichender Beleg für eine Demokratie?",
+          "concept": "Machtwechsel und Grundrechte müssen auch praktisch möglich und kontrollierbar sein.",
+          "sample_solution": "In der Bundesrepublik gab es konkurrierende Parteien und unabhängige Kontrolle. Die DDR-Verfassung enthielt Rechte, während die SED politische Entscheidungen beherrschte und Opposition verfolgt wurde."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ639CM9AE93TF5FVZP7",
+      "atom_uri": "urn:zam:atom:01M9JYKJ639CM9AE93TF5FVZP7",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-wirtschaftssysteme",
+      "title": "Soziale Marktwirtschaft und Planwirtschaft",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=wirtschaftssysteme",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ63DC75YZYV80FMRN1C",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.2",
+          "topic_title": "Bundesrepublik Deutschland und Deutsche Demokratische Republik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.2",
+          "topic_title": "Die Bundesrepublik Deutschland und die Deutsche Demokratische Republik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.2",
+          "topic_title": "Die Bundesrepublik Deutschland und die Deutsche Demokratische Republik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ65XWJGJ43BY1T51XND",
+          "slug": "g12-wirtschaftssysteme-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=wirtschaftssysteme",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was löste die Streiks vor dem Aufstand vom 17. Juni 1953 aus?",
+          "concept": "Die Erhöhung von Arbeitsnormen in der DDR.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Erhöhung von Arbeitsnormen in der DDR.",
+              "Eine freie Volkskammerwahl mit konkurrierenden Parteien."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ65C521DS5CT7JTJSNC",
+          "slug": "g12-wirtschaftssysteme-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=wirtschaftssysteme",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie kannst du die Akzeptanz eines Wirtschaftssystems jenseits der Produktionszahlen untersuchen?",
+          "concept": "Durch Quellen zu Versorgung, Sicherheit, Erwartungen und politischem Verhalten unterschiedlicher Gruppen.",
+          "sample_solution": "Subventionierte Mieten und Arbeitsplatzsicherheit konnten Zustimmung fördern, während Versorgungsprobleme und fehlende Rechte Unzufriedenheit verstärkten. Briefe und Eingaben ergänzen statistische Befunde."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63BXYS3A0JRMP4WW7S",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63BXYS3A0JRMP4WW7S",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-friedliche-revolution",
+      "title": "Bürgerrechtsbewegung und Friedliche Revolution",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=friedliche-revolution",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ63DC75YZYV80FMRN1C",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9JYKJ639CM9AE93TF5FVZP7",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.2",
+          "topic_title": "Bundesrepublik Deutschland und Deutsche Demokratische Republik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.2",
+          "topic_title": "Die Bundesrepublik Deutschland und die Deutsche Demokratische Republik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.2",
+          "topic_title": "Die Bundesrepublik Deutschland und die Deutsche Demokratische Republik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ65S665RW1QPF63EXMG",
+          "slug": "g12-friedliche-revolution-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=friedliche-revolution",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Schritt gab der Volkskammer 1990 ein freies demokratisches Mandat?",
+          "concept": "Die freie Volkskammerwahl im März 1990.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die freie Volkskammerwahl im März 1990.",
+              "Die Grenzöffnung im November 1989."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ65TJKDAFYW179RNWV6",
+          "slug": "g12-friedliche-revolution-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=friedliche-revolution",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Warum folgte aus der Grenzöffnung noch keine staatliche Einheit?",
+          "concept": "Die DDR bestand weiter, bis Wahl, innerdeutsche Vereinbarungen und internationale Verhandlungen die Einheit ermöglichten.",
+          "sample_solution": "Die Grenzöffnungen änderten die Reisemöglichkeiten. Die freie Wahl, die Verträge und der beschlossene Beitritt führten erst im Oktober 1990 zur Einheit."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63B3DNDR01KF86DN81",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63B3DNDR01KF86DN81",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-protest-in-ost-und-west",
+      "title": "Friedensprotest in Ost und West",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=protest-in-ost-und-west",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ63DC75YZYV80FMRN1C",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.2",
+          "topic_title": "Bundesrepublik Deutschland und Deutsche Demokratische Republik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.2",
+          "topic_title": "Die Bundesrepublik Deutschland und die Deutsche Demokratische Republik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ653VMB4828MDZHX27W",
+          "slug": "g12-protest-in-ost-und-west-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=protest-in-ost-und-west",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bot unabhängigen DDR-Friedensgruppen einen begrenzten Freiraum?",
+          "concept": "Kirchliche Räume.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kirchliche Räume.",
+              "Eine frei gewählte starke Oppositionsfraktion in der Volkskammer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ656P8371WB3TH9ZJ34",
+          "slug": "g12-protest-in-ost-und-west-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=protest-in-ost-und-west",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Was zeigt der Vergleich des Bonner Friedensprotests mit „Schwerter zu Pflugscharen“?",
+          "concept": "Ähnliche Anliegen konnten unter sehr verschiedenen Bedingungen öffentlicher Beteiligung verfolgt werden.",
+          "sample_solution": "Der Bonner Protest konnte als Großkundgebung öffentlich stattfinden. DDR-Initiativen nutzten kirchliche Räume und mussten mit staatlicher Überwachung und Sanktionen rechnen."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63NQ8A6874DYSJ4FJ6",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63NQ8A6874DYSJ4FJ6",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-verfassungswege-1990",
+      "title": "Die Verfassungsfrage der deutschen Einheit",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=verfassungswege-1990",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ63BXYS3A0JRMP4WW7S",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.2",
+          "topic_title": "Bundesrepublik Deutschland und Deutsche Demokratische Republik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.2",
+          "topic_title": "Die Bundesrepublik Deutschland und die Deutsche Demokratische Republik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ653AVR2H11XTREW75P",
+          "slug": "g12-verfassungswege-1990-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=verfassungswege-1990",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Alternative zum Beitritt wurde 1990 diskutiert?",
+          "concept": "Eine neue gesamtdeutsche Verfassung nach Art. 146 des Grundgesetzes.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine neue gesamtdeutsche Verfassung nach Art. 146 des Grundgesetzes.",
+              "Die Wiederherstellung der Weimarer Reichsverfassung durch die vier Mächte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ65SJ4PFYDD2MB5G7MF",
+          "slug": "g12-verfassungswege-1990-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=verfassungswege-1990",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Welcher Zielkonflikt zeigt sich im Vergleich von Beitritt und neuer Verfassung 1990?",
+          "concept": "Schnelle institutionelle Einheit stand gegen mehr Zeit und Raum für gemeinsame Verfassungsgebung.",
+          "sample_solution": "Die frei gewählte Volkskammer unterstützte den raschen Beitritt. Ein neuer Text hätte die Möglichkeit breiter gemeinsamer Beratung eröffnet, aber einen aufwendigeren Prozess verlangt."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63STQ3H14ZM5FZ6RE4",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63STQ3H14ZM5FZ6RE4",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-umbruch-nach-1990",
+      "title": "Einheit im Alltag: Arbeit, Eigentum und Aufarbeitung",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=umbruch-nach-1990",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ63BXYS3A0JRMP4WW7S",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.3",
+          "topic_title": "Die Bundesrepublik Deutschland seit 1990"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.3",
+          "topic_title": "Die Bundesrepublik Deutschland zwischen 1990 und 2009",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.3",
+          "topic_title": "Die Bundesrepublik Deutschland zwischen 1990 und 2013",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ65PN8JPN0Y3SHQ9SJP",
+          "slug": "g12-umbruch-nach-1990-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=umbruch-nach-1990",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Aufgabe hatte die Treuhandanstalt im wirtschaftlichen Umbau?",
+          "concept": "Sie privatisierte, sanierte oder schloss volkseigene Betriebe.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie privatisierte, sanierte oder schloss volkseigene Betriebe.",
+              "Sie ermöglichte Betroffenen die persönliche Einsicht in Stasi-Unterlagen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ65WK22VJGWTPKFQ8A2",
+          "slug": "g12-umbruch-nach-1990-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=umbruch-nach-1990",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Warum sind Arbeitsmarktstatistik und persönliches Interview zur Einheit gemeinsam aussagekräftiger?",
+          "concept": "Die Statistik zeigt Veränderungen in einer Bevölkerungsgruppe, das Interview die Erfahrung und Deutung einer Person.",
+          "sample_solution": "So kann eine Statistik regionale Arbeitsplatzverluste belegen. Ein Interview macht sichtbar, wie eine Entlassung einen Lebenslauf veränderte, ohne für alle Familien zu sprechen."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63A7RB3DF6PSK9MXFB",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63A7RB3DF6PSK9MXFB",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-reformen-und-demokratie",
+      "title": "Arbeitsmarktreform, Terrorismus und Rechtsstaat",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=reformen-und-demokratie",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ63STQ3H14ZM5FZ6RE4",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.3",
+          "topic_title": "Die Bundesrepublik Deutschland seit 1990"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.3",
+          "topic_title": "Die Bundesrepublik Deutschland zwischen 1990 und 2009",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.3",
+          "topic_title": "Die Bundesrepublik Deutschland zwischen 1990 und 2013",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ6502Y8ZJTYVQQDK6ME",
+          "slug": "g12-reformen-und-demokratie-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=reformen-und-demokratie",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Auf welches innenpolitische Problem zielte die Agenda 2010 unter anderem?",
+          "concept": "Auf hohe Arbeitslosigkeit und den Reformbedarf sozialer Sicherung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf hohe Arbeitslosigkeit und den Reformbedarf sozialer Sicherung.",
+              "Auf die erstmalige Einführung von Grundrechten in der Bundesrepublik."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ65PSJEGTQ5RW11D8K1",
+          "slug": "g12-reformen-und-demokratie-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=reformen-und-demokratie",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Warum ist der Rückgang der Arbeitslosigkeit kein ausreichendes Urteil über eine Reform?",
+          "concept": "Andere Ursachen können mitwirken und Verteilung sowie soziale Sicherheit sind zusätzliche Kriterien.",
+          "sample_solution": "Konjunktur und andere Maßnahmen beeinflussen Beschäftigung. Ob eine Reform ihr Ziel erreicht und welche Gruppen profitieren oder Belastungen tragen, muss gesondert geprüft werden."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ63FW71R61VDRBB5JD9",
+      "atom_uri": "urn:zam:atom:01M9JYKJ63FW71R61VDRBB5JD9",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-kosovo-und-aussenpolitik",
+      "title": "Kosovo 1999 und Deutschlands außenpolitische Rolle",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=kosovo-und-aussenpolitik",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ63BXYS3A0JRMP4WW7S",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.3",
+          "topic_title": "Die Bundesrepublik Deutschland seit 1990"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "gA",
+          "topic_code": "lb2.3",
+          "topic_title": "Die Bundesrepublik Deutschland zwischen 1990 und 2009",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.3",
+          "topic_title": "Die Bundesrepublik Deutschland zwischen 1990 und 2013",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ65P42H4GJSPC9WRTAP",
+          "slug": "g12-kosovo-und-aussenpolitik-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=kosovo-und-aussenpolitik",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Grundlage erhielt KFOR im Juni 1999?",
+          "concept": "Die Resolution 1244 des UN-Sicherheitsrats.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Resolution 1244 des UN-Sicherheitsrats.",
+              "Die Resolution 1386 zum späteren ISAF-Einsatz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ656CHQM24NMPKYVW4W",
+          "slug": "g12-kosovo-und-aussenpolitik-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=kosovo-und-aussenpolitik",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Warum muss die deutsche Beteiligung an NATO-Luftangriffen vom deutschen KFOR-Einsatz unterschieden werden?",
+          "concept": "Sie hatten unterschiedliche Aufträge und unterschiedliche internationale Grundlagen.",
+          "sample_solution": "Für die Luftangriffe gab es kein ausdrückliches UN-Mandat. Resolution 1244 autorisierte die spätere internationale Präsenz. Nationale Beteiligungsentscheidungen waren davon gesondert zu betrachten."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ647JJBCEE7FRZ3XCPF",
+      "atom_uri": "urn:zam:atom:01M9JYKJ647JJBCEE7FRZ3XCPF",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-atomausstieg-und-isaf",
+      "title": "Politische Kurswechsel: Atomausstieg und ISAF",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=atomausstieg-und-isaf",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ63FW71R61VDRBB5JD9",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.3",
+          "topic_title": "Die Bundesrepublik Deutschland seit 1990"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.3",
+          "topic_title": "Die Bundesrepublik Deutschland zwischen 1990 und 2013",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ65NNY98459K3J0FTAD",
+          "slug": "g12-atomausstieg-und-isaf-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=atomausstieg-und-isaf",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Ereignis beschleunigte 2011 den deutschen Atomausstieg?",
+          "concept": "Die Reaktorkatastrophe von Fukushima.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Reaktorkatastrophe von Fukushima.",
+              "Die Verabschiedung der UN-Resolution zur ISAF."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ659B3Z27X4G7V5Z65K",
+          "slug": "g12-atomausstieg-und-isaf-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=atomausstieg-und-isaf",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Warum belegt die UN-Autorisierung der ISAF noch nicht den Erfolg des Einsatzes?",
+          "concept": "Ein Mandat legt einen Auftrag fest. Erfolg braucht Belege über Zielerreichung und Folgen.",
+          "sample_solution": "Resolution 1386 autorisierte zunächst Unterstützung der Sicherheit in Kabul und Umgebung. Für die Beurteilung braucht man Berichte aus der Region und konkrete Kriterien für Sicherheit und Wirkung."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ64X27WX9A7SP9YQASG",
+      "atom_uri": "urn:zam:atom:01M9JYKJ64X27WX9A7SP9YQASG",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-erinnerungsbilder",
+      "title": "Welche Geschichte erzählten die beiden deutschen Staaten?",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=erinnerungsbilder",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ63KW1R5Z03CB2GSZ41",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9JYKJ631A9HFB9NPJSXYWS1",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9JYKJ63DC75YZYV80FMRN1C",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.4",
+          "topic_title": "Deutsche Demokratiegeschichte in der öffentlichen Erinnerung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.4",
+          "topic_title": "Vertiefungsmodul: Deutsche Demokratiegeschichte in der öffentlichen Erinnerung der Bundesrepublik Deutschland und der DDR",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ65QZW3NWE8KTJ5671M",
+          "slug": "g12-erinnerungsbilder-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=erinnerungsbilder",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist ein Erinnerungsort in der Geschichtswissenschaft?",
+          "concept": "Ein symbolischer Bezugspunkt des kollektiven Gedächtnisses, etwa ein Gebäude, eine Person oder ein Datum.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein symbolischer Bezugspunkt des kollektiven Gedächtnisses, etwa ein Gebäude, eine Person oder ein Datum.",
+              "Ein ausschließlich geografisch abgrenzbarer Ort mit amtlicher Gedenktafel."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ65AYNF40828V66S6RZ",
+          "slug": "g12-erinnerungsbilder-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=erinnerungsbilder",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Wie konnte öffentlicher Bezug auf den NS-Widerstand verschiedene Staatsbilder stützen?",
+          "concept": "Die Auswahl bestimmter Gruppen hob unterschiedliche politische Traditionen hervor.",
+          "sample_solution": "Die DDR stellte kommunistischen Widerstand in ihr antifaschistisches Gründungsnarrativ. Die Bundesrepublik ehrte später verstärkt die Beteiligten des 20. Juli. Beides zeigt, welche Tradition jeweils sichtbar werden sollte."
+        }
+      ]
+    },
+    {
+      "id": "01M9JYKJ64C02M7AMMFF7TVBJD",
+      "atom_uri": "urn:zam:atom:01M9JYKJ64C02M7AMMFF7TVBJD",
+      "namespace": "zam-academy-geschichte-gymnasium-12",
+      "slug": "g12-feier-und-gedenktage",
+      "title": "Feiertage und Gedenktage als politische Entscheidungen",
+      "domain": "geschichte",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=feier-und-gedenktage",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JYKJ64X27WX9A7SP9YQASG",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M9JYKJ63BXYS3A0JRMP4WW7S",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-12",
+          "topic_code": "lb2.4",
+          "topic_title": "Deutsche Demokratiegeschichte in der öffentlichen Erinnerung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geschichte",
+          "track": "eA",
+          "topic_code": "lb2.4",
+          "topic_title": "Vertiefungsmodul: Deutsche Demokratiegeschichte in der öffentlichen Erinnerung der Bundesrepublik Deutschland und der DDR",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JYKJ65ENZAW9DNFSBNPA52",
+          "slug": "g12-feier-und-gedenktage-wissen",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=feier-und-gedenktage",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woran erinnert der 17. Juni in der deutschen Demokratiegeschichte?",
+          "concept": "An den niedergeschlagenen Aufstand in der DDR 1953.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An den niedergeschlagenen Aufstand in der DDR 1953.",
+              "An den gesetzlichen Vollzug der deutschen Einheit im Jahr 1990."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JYKJ65VZXX9KF6GM70GTZH",
+          "slug": "g12-feier-und-gedenktage-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-12/#lesson=feier-und-gedenktage",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 4,
+          "question": "Was zeigt der Wechsel vom 17. Juni zum 3. Oktober als Feiertag der Einheit?",
+          "concept": "Der Schwerpunkt verschob sich von Aufstand und offener deutscher Frage auf die vollzogene staatliche Einheit.",
+          "sample_solution": "Die alte Bundesrepublik erinnerte am 17. Juni an den Aufstand in der DDR. Seit 1990 markiert der 3. Oktober den Beitritt und damit eine neue politische Wirklichkeit."
+        }
+      ]
+    }
+  ]
+}

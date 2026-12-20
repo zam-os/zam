@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "status": "proposal-only",
+  "approved": null,
+  "source_repository": "zam-os/zam",
+  "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+  "note": "The ZAM inventory at this commit contains no legacy de-by Mittelschule Informatik cells for grades 7, 8 or 9. The inventory covers the Mittelschule and contains no proposed Grade 8 history transfers.",
+  "sources": [],
+  "rows": []
+}

@@ -96,6 +96,8 @@ export interface MobileReviewSummary {
 }
 
 export interface MobileReviewRatingResult {
+  /** The rating booked, also when a choice derived it. */
+  rating: Rating;
   nextDueAt: string;
   blockedPrerequisites: string[];
   summary?: MobileReviewSummary;
@@ -246,6 +248,8 @@ export class MobileReviewSession {
       userId,
       maxNew: options.tokenIds ? 0 : options.maxNew,
       timeZone: this.timeZone(),
+      // The session walks this list and shows its position in it.
+      onePerAtom: true,
       ...(options.tokenIds ? { tokenIds: options.tokenIds } : {}),
     });
     if (queue.items.length === 0) return false;
@@ -494,6 +498,7 @@ export class MobileReviewSession {
     snapshot.attemptId = null;
 
     const response: MobileReviewRatingResult = {
+      rating,
       nextDueAt: result.evaluation?.nextDueAt ?? item.dueAt,
       blockedPrerequisites:
         result.blocked?.prerequisites.map((entry) => entry.slug) ?? [],

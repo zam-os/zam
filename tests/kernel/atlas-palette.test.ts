@@ -41,7 +41,10 @@ describe("hue", () => {
     expect(hueKeyForDomain("mathematik/geometrie/dreiecke")).toBe("mathematik");
     expect(hueKeyForDomain("schule/chemie/stoffe")).toBe("chemie");
     expect(hueKeyForDomain("bwr/bilanz")).toBe("wirtschaft-recht");
+    expect(hueKeyForDomain("pug/lb3")).toBe("politik-und-gesellschaft");
     expect(hueKeyForDomain("nut/ernaehrung")).toBe("biologie");
+    expect(hueKeyForDomain("nt/lb1")).toBe("biologie");
+    expect(hueKeyForDomain("gpg/lb1")).toBe("geschichte");
     expect(hueKeyForDomain(" Physik/Mechanik ")).toBe("physik");
     expect(hueKeyForDomain("")).toBe("");
   });

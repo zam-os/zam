@@ -16,6 +16,7 @@ import {
   getBundledCellEnrolment,
   getBundledCellsWithStatus,
   getBundledCellTile,
+  hasNonAcademyCurriculumCells,
   isBundledCellInstalled,
   listBundledCells,
   needsGenericCurriculumImport,
@@ -53,6 +54,14 @@ describe("Bundled learning cells (Phase 1)", () => {
     expect(rsOptik.gradeLabel).toBe("Realschule Klasse 7/8 (Bayern)");
     expect(rsOptik.publisher).toBe("ZAM Curriculum Working Group");
     expect(rsOptik.atomCount).toBe(4);
+    expect(hasNonAcademyCurriculumCells(cells)).toBe(true);
+    expect(hasNonAcademyCurriculumCells([])).toBe(false);
+    expect(
+      hasNonAcademyCurriculumCells([
+        { id: "zam-academy:mathematik-8" },
+        { id: "zam-academy:physik-8" },
+      ]),
+    ).toBe(false);
   });
 
   it("retrieves individual bundled cells and full KVT tiles", () => {
@@ -279,25 +288,23 @@ describe("Bundled learning cells (Phase 1)", () => {
           "zam-academy:datennetze",
         ]),
       );
-      expect(ids({ grade: 7, subject: "it" })).toContain(
-        "de-by:realschule-7-informatik-informationsdarstellung-dateisystem",
+      expect(ids({ grade: 8, subject: "it" })).toContain(
+        "zam-academy:informatik-realschule-8",
       );
       expect(
         ids({ grade: 7, subject: "bwl-rechnungswesen", track: "wpfg2-3" }),
-      ).toContain("de-by:realschule-7-bwr-bestandskonten-buchungssatz-eroeffnung");
+      ).toContain("zam-academy:bwr-realschule-7");
       expect(
         ids({ grade: 7, subject: "bwl-rechnungswesen", track: "wpfg1" }),
-      ).not.toContain(
-        "de-by:realschule-7-bwr-bestandskonten-buchungssatz-eroeffnung",
-      );
+      ).not.toContain("zam-academy:bwr-realschule-7");
       expect(
         ids({ grade: 10, subject: "wirtschaft-und-recht", track: "wpfg2-3" }),
       ).toContain(
         "de-by:realschule-10-wirtschaft-recht-strafrecht-arbeitsrecht-sozialstaat",
       );
-      expect(ids({ grade: 9, subject: "franzoesisch", track: "wpfg2-3" })).toContain(
-        "de-by:realschule-9-franzoesisch-imparfait-futur-objektpronomen",
-      );
+      expect(
+        ids({ grade: 9, subject: "franzoesisch", track: "wpfg2-3" }),
+      ).toContain("zam-academy:franzoesisch-realschule-9");
       expect(
         needsGenericCurriculumImport({
           provider: "lehrplanplus-bayern",
@@ -306,6 +313,56 @@ describe("Bundled learning cells (Phase 1)", () => {
           subject: "it",
         }),
       ).toBe(false);
+    });
+
+    it("keeps single Realschule groups distinct while matching a shared II/III curriculum", () => {
+      const cells = (subject: string, grade: number, track: string) =>
+        findBundledCellsForScope({
+          provider: "lehrplanplus-bayern",
+          schoolType: "realschule",
+          subject,
+          grade,
+          track,
+        }).map((cell) => cell.id);
+      // BayRSO Anlage 1: BwR is taught in II (7-10) and IIIa (7-8 only).
+      const bwr = "zam-academy:bwr-realschule-7";
+      for (const track of ["II", "wpfg2", "IIIa", "wpfg3a", "III", "wpfg3"])
+        expect(cells("bwr", 7, track)).toContain(bwr);
+      for (const track of ["IIIb", "wpfg3b", "I", "wpfg1"])
+        expect(cells("bwr", 7, track)).not.toContain(bwr);
+      const bwr8 =
+        "de-by:realschule-8-bwr-erfolgskonten-guv-werkstoffe-rabatte";
+      expect(cells("bwr", 8, "IIIa")).toContain(bwr8);
+      expect(cells("bwr", 8, "IIIb")).not.toContain(bwr8);
+      expect(cells("bwr", 9, "II")).toContain("zam-academy:bwr-realschule-9");
+      for (const track of ["IIIa", "wpfg3a", "IIIb", "I"])
+        expect(cells("bwr", 9, track)).not.toContain(
+          "zam-academy:bwr-realschule-9",
+        );
+      const french = "zam-academy:franzoesisch-realschule-9";
+      expect(cells("franzoesisch", 9, "IIIa")).toContain(french);
+      expect(cells("franzoesisch", 9, "wpfg3a")).toContain(french);
+      for (const track of ["II", "wpfg2", "IIIb", "wpfg3b"])
+        expect(cells("franzoesisch", 9, track)).not.toContain(french);
+      const french10 = "zam-academy:franzoesisch-realschule-10";
+      expect(cells("franzoesisch", 10, "IIIa")).toContain(french10);
+      expect(cells("franzoesisch", 10, "wpfg3a")).toContain(french10);
+      expect(cells("franzoesisch", 9, "IIIa")).not.toContain(french10);
+      for (const track of ["II", "wpfg2", "IIIb", "wpfg3b"])
+        expect(cells("franzoesisch", 10, track)).not.toContain(french10);
+      for (const track of [
+        "II",
+        "wpfg2",
+        "III",
+        "wpfg3",
+        "IIIa",
+        "wpfg3a",
+        "IIIb",
+        "wpfg3b",
+        "II_III",
+        "wpfg2-3",
+      ])
+        expect(cells("physik", 8, track)).toContain("de-by:realschule-optik");
     });
 
     it("keeps the generic importer for a position no cell covers", () => {
@@ -338,9 +395,14 @@ describe("Bundled learning cells (Phase 1)", () => {
       });
       const cellIds = cells.map((cell) => cell.id);
       expect(cellIds).toContain("de-by:gymnasium-8-optik");
-      expect(cellIds.every((id) => id.startsWith("de-by:gymnasium-8-"))).toBe(
-        true,
-      );
+      expect(cellIds).toContain("zam-academy:physik-gymnasium-8");
+      expect(
+        cellIds.every(
+          (id) =>
+            id.startsWith("de-by:gymnasium-8-") ||
+            id === "zam-academy:physik-gymnasium-8",
+        ),
+      ).toBe(true);
     });
 
     it("ignores a provider it does not publish for", () => {

@@ -6,26 +6,27 @@ import {
   type Database,
   enrolBundledCell,
   findBundledCellsForScope,
-  getBundledCell,
   getBundledCellEnrolment,
-  getBundledCellsWithStatus,
-  getBundledCellTile,
   isBundledCellInstalled,
-  listBundledCells,
   openDatabase,
 } from "../../src/kernel/index.js";
 
-const RS6_CELL_IDS = [
-  "de-by:realschule-6-mathematik-brueche-dezimalbrueche",
-  "de-by:realschule-6-mathematik-flaechen-raum-volumen",
-  "de-by:realschule-6-biologie-saeugetiere-wirbeltiere-hunde-katzen",
-  "de-by:realschule-6-biologie-voegel-fische-amphibien-reptilien",
-  "de-by:realschule-6-informatik-textverarbeitung-praesentation",
-  "de-by:realschule-6-geschichte-urgeschichte-antike",
-  "de-by:realschule-6-geographie-deutschland-bayern-raum",
-  "de-by:realschule-6-englisch-grammatik-grundlagen",
-  "de-by:realschule-6-deutsch-wortarten-satzglieder-rechtschreibung",
-  "de-by:realschule-6-deutsch-texte-bericht-vorgangsbeschreibung",
+// The Informatik cell of this grade moved to the ZAM Academy cell
+// zam-academy:informatik-realschule-8 (zam-os/zam-academy#62, #63), which binds
+// the IT-Anfangsunterricht (modules 1.1–1.9) to Jahrgangsstufen 6, 7 and 8. See
+// tests/kernel/zam-academy-informatik-realschule-8-cell.test.ts.
+// The two Mathematik 6 school cells moved to zam-academy:mathematik-realschule-6
+// and are archived in tests/fixtures/legacy/.
+// The two Biologie 6 school cells moved to zam-academy:biologie-realschule-6
+// and are archived in tests/fixtures/legacy/.
+const ACADEMY_RS6_IDS = [
+  "zam-academy:biologie-realschule-6",
+  "zam-academy:deutsch-realschule-6",
+  "zam-academy:englisch-realschule-6",
+  "zam-academy:geographie-realschule-6",
+  "zam-academy:geschichte-realschule-6",
+  "zam-academy:informatik-realschule-8",
+  "zam-academy:mathematik-realschule-6",
 ];
 
 describe("Realschule Bayern 6 Curriculum Cells (Einführungs- und Orientierungsstufe)", () => {
@@ -44,30 +45,14 @@ describe("Realschule Bayern 6 Curriculum Cells (Einführungs- und Orientierungss
     rmSync(tempDir, { recursive: true, force: true });
   });
 
-  it("lists all bundled cells including all 10 Realschule 6 cells", () => {
-    const cells = listBundledCells();
-    expect(cells.length).toBeGreaterThanOrEqual(100);
-
-    for (const cellId of RS6_CELL_IDS) {
-      const cell = cells.find((c) => c.id === cellId);
-      expect(
-        cell,
-        `Cell ${cellId} should be present in bundled cells`,
-      ).toBeDefined();
-      expect(cell?.gradeLabel).toContain("Realschule");
-      expect(cell?.atomCount).toBeGreaterThanOrEqual(2);
-      expect(cell?.inScopeAtomIds.length).toBe(cell?.atomCount);
-    }
-  });
-
   it("finds all Grade 6 Realschule cells using findBundledCellsForScope", () => {
     const rs6Cells = findBundledCellsForScope({
       provider: "lehrplanplus-bayern",
       schoolType: "realschule",
       grade: 6,
     });
-    expect(rs6Cells.length).toBeGreaterThanOrEqual(10);
-    for (const cellId of RS6_CELL_IDS) {
+    expect(rs6Cells.length).toBeGreaterThanOrEqual(ACADEMY_RS6_IDS.length);
+    for (const cellId of ACADEMY_RS6_IDS) {
       expect(
         rs6Cells.some((c) => c.id === cellId),
         `findBundledCellsForScope should include ${cellId}`,
@@ -75,63 +60,38 @@ describe("Realschule Bayern 6 Curriculum Cells (Einführungs- und Orientierungss
     }
   });
 
-  it("installs and enrols cleanly into Mathematik 6 Brüche und Dezimalbrüche", async () => {
+  it("installs and enrols cleanly into Englisch 6 Grammatik Grundlagen", async () => {
     const userId = "01K4TESTUSER000000000000001";
-    const cellId = "de-by:realschule-6-mathematik-brueche-dezimalbrueche";
+    const cellId = "zam-academy:englisch-realschule-6";
 
     expect(await isBundledCellInstalled(db, cellId)).toBe(false);
 
     const res = await enrolBundledCell(db, userId, cellId);
     expect(res.success).toBe(true);
     expect(res.installed).toBe(true);
-    expect(res.cardsCreated).toBe(8); // 4 atoms * 2 practice items
+    expect(res.cardsCreated).toBe(126);
     expect(res.alreadyEnrolled).toBe(false);
 
     expect(await isBundledCellInstalled(db, cellId)).toBe(true);
     const enrolment = await getBundledCellEnrolment(db, userId, cellId);
     expect(enrolment.installed).toBe(true);
     expect(enrolment.enrolled).toBe(true);
-    expect(enrolment.cardCount).toBe(8);
+    expect(enrolment.cardCount).toBe(126);
   });
 
   it("installs and enrols cleanly into Deutsch 6 Berichte und Vorgangsbeschreibung", async () => {
     const userId = "01K4TESTUSER000000000000004";
-    const cellId =
-      "de-by:realschule-6-deutsch-texte-bericht-vorgangsbeschreibung";
+    const cellId = "zam-academy:deutsch-realschule-6";
 
     const res = await enrolBundledCell(db, userId, cellId);
     expect(res.success).toBe(true);
-    expect(res.cardsCreated).toBe(4); // 2 atoms * 2 items
+    expect(res.cardsCreated).toBe(100);
 
     const reportAtoms = (await db
       .prepare(
-        "SELECT a.id, a.title, a.slug FROM learning_atoms a WHERE a.slug = 'unfallbericht-sachbericht-w-fragen-praeteritum-stil'",
+        "SELECT a.id, a.title, a.slug FROM learning_atoms a WHERE a.slug = 'd6-ereignisbericht'",
       )
       .all()) as Array<{ id: string; title: string; slug: string }>;
     expect(reportAtoms.length).toBe(1);
-  });
-
-  it("supports simultaneous enrolment in ALL 10 Grade 6 Realschule cells without conflict", async () => {
-    const userId = "01K4TESTUSERALLRS6000000001";
-
-    let totalCardsCreated = 0;
-    for (const cellId of RS6_CELL_IDS) {
-      const res = await enrolBundledCell(db, userId, cellId);
-      expect(res.success).toBe(true);
-      expect(res.installed).toBe(true);
-      totalCardsCreated += res.cardsCreated;
-    }
-
-    // 9 cells * 8 + 1 cell * 4 = 72 + 4 = 76 cards
-    expect(totalCardsCreated).toBe(76);
-
-    const statuses = await getBundledCellsWithStatus(db, userId);
-    const rs6Statuses = statuses.filter((s) => RS6_CELL_IDS.includes(s.id));
-    expect(rs6Statuses.length).toBe(10);
-    for (const status of rs6Statuses) {
-      expect(status.installed).toBe(true);
-      expect(status.enrolled).toBe(true);
-      expect(status.cardCount).toBeGreaterThanOrEqual(4);
-    }
   });
 });

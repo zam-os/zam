@@ -1,22 +1,12 @@
-import { mkdtempSync, rmSync } from "node:fs";
-import { tmpdir } from "node:os";
+import { existsSync } from "node:fs";
 import { join } from "node:path";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import {
-  type CardText,
-  type Database,
-  enrolBundledCell,
-  listBundledCells,
-  openDatabase,
-  plainProjection,
-} from "../../src/kernel/index.js";
-
-/** A sample solution's plain text, whether stored as text or segments. */
-const plainText = (value: string | CardText | undefined): string =>
-  typeof value === "string" ? value : value ? plainProjection(value) : "";
+import { describe, expect, it } from "vitest";
+import { listBundledCells } from "../../src/kernel/index.js";
 
 describe("Gymnasium Klasse 10 Bayern LehrplanPLUS Cells", () => {
-  const gym10Cells = [
+  // From 0.71.0 every Grade 10 subject has a ZAM Academy course, so all its
+  // school cells moved to tests/fixtures/legacy/.
+  const retiredGym10Cells = [
     "de-by:gymnasium-10-mathematik-trigonometrie-sinus-kosinussatz-bogenmass",
     "de-by:gymnasium-10-mathematik-exponential-logarithmus-wachstum",
     "de-by:gymnasium-10-mathematik-ganzrationale-funktionen-ableitung-differentialrechnung",
@@ -37,63 +27,39 @@ describe("Gymnasium Klasse 10 Bayern LehrplanPLUS Cells", () => {
     "de-by:gymnasium-10-wirtschaft-recht-bgb-vertragsrecht-unternehmen",
   ];
 
-  it("all 18 Gymnasium 10 cells are bundled and retrievable", () => {
-    const allCells = listBundledCells();
-    const cellIds = allCells.map((c) => c.tile_id);
-
-    for (const expectedId of gym10Cells) {
-      expect(cellIds).toContain(expectedId);
-      const cell = allCells.find((c) => c.tile_id === expectedId);
-      expect(cell).toBeDefined();
-      expect(cell?.atoms.length).toBeGreaterThanOrEqual(2);
-      expect(cell?.gradeLabel).toContain("Gymnasium Klasse 10 (Bayern)");
-
-      // Verify every atom has practice items and valid curriculum mappings
-      for (const atom of cell!.atoms) {
-        expect(atom.practice_items.length).toBe(2);
-        expect(atom.curricula).toBeDefined();
-        const curr = atom.curricula?.find(
-          (c) => c.provider === "lehrplanplus-bayern",
-        );
-        expect(curr).toBeDefined();
-        expect(curr?.school_type).toBe("gymnasium");
-        expect(curr?.grade).toBe(10);
-        expect(curr?.exam_relevant).toBe(true);
-
-        const [tier1, tier2] = atom.practice_items;
-        expect(tier1.tier).toBe("tier1_fast");
-        expect(tier1.fast_check?.type).toBe("binary_choice");
-        expect(tier1.fast_check?.options.length).toBe(2);
-        expect(tier2.tier).toBe("tier2_synthesis");
-        expect(plainText(tier2.sample_solution).length).toBeGreaterThan(50);
-      }
+  it("keeps every retired Gymnasium 10 school cell out of the bundle", () => {
+    const cellIds = listBundledCells().map((c) => c.tile_id);
+    expect(retiredGym10Cells).toHaveLength(18);
+    for (const retiredId of retiredGym10Cells) {
+      expect(cellIds).not.toContain(retiredId);
+      const file = `de-by-${retiredId.slice("de-by:".length)}-kvt.json`;
+      expect(
+        existsSync(join(__dirname, "../fixtures/legacy", file)),
+        file,
+      ).toBe(true);
     }
+    expect(cellIds.some((id) => id.startsWith("de-by:gymnasium-10-"))).toBe(
+      false,
+    );
   });
 
-  describe("enrolment", () => {
-    let tempDir: string;
-    let db: Database;
-
-    beforeEach(async () => {
-      tempDir = mkdtempSync(join(tmpdir(), "zam-gym10-test-"));
-      db = await openDatabase({ dbPath: join(tempDir, "test.db") });
-    });
-
-    afterEach(async () => {
-      await db.close();
-      rmSync(tempDir, { recursive: true, force: true });
-    });
-
-    it("installs and enrols a Klasse 10 STEM cell that previously had 25-character ids", async () => {
-      const cellId =
-        "de-by:gymnasium-10-mathematik-trigonometrie-sinus-kosinussatz-bogenmass";
-      const res = await enrolBundledCell(
-        db,
-        "01K4TESTUSERGYM1000000001",
-        cellId,
-      );
-      expect(res.success).toBe(true);
-      expect(res.cardsCreated).toBeGreaterThan(0);
-    });
+  it("offers a ZAM Academy course for every retired Grade 10 subject", () => {
+    const cellIds = new Set(listBundledCells().map((c) => c.tile_id));
+    for (const app of [
+      "biologie",
+      "chemie",
+      "deutsch",
+      "englisch",
+      "franzoesisch",
+      "geographie",
+      "geschichte",
+      "informatik",
+      "latein",
+      "mathematik",
+      "physik",
+      "wirtschaft-recht",
+    ]) {
+      expect(cellIds, app).toContain(`zam-academy:${app}-gymnasium-10`);
+    }
   });
 });

@@ -1,0 +1,523 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:geographie-mittelschule-10",
+  "version": "2026.12.0",
+  "title": "Geographie 10 Mittelschule (ZAM Academy)",
+  "description": "GPG M10, Lernbereich Lebensraum Erde: Indien und Delhi, Stadtwachstum, Stadthitze, Wirkungsnetze und ein eigenes Länder- oder Raumporträt.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/gpg/mittlere-reife-klasse",
+      "label": "ISB · LehrplanPLUS GPG M10",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.esa.int/ESA_Multimedia/Images/2022/04/Heatwave_across_India",
+      "label": "ESA · Heatwave across India (29. April 2022)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://data.worldbank.org/indicator/SP.URB.TOTL?locations=IN",
+      "label": "Weltbank · Stadtbevölkerung in Indien",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.cambridge.org/core/books/climate-change-2022-impacts-adaptation-and-vulnerability/cities-settlements-and-key-infrastructure/F7F2254031F93B477EE4DD14277713C0",
+      "label": "IPCC · Risiken und Anpassung in Städten (Kapitel 6)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://ddma.delhi.gov.in/sites/default/files/ddma/generic_multiple_files/hap_delhi_21.4.25_3.pdf",
+      "label": "Delhi Disaster Management Authority · Heat Action Plan 2025",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://dmcentralnorth.delhi.gov.in/delhi-heat-action-plan/",
+      "label": "Distrikt Central North (Delhi) · Mitteilungen zum Hitzeschutz",
+      "checked": "2026-12-05"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M938FJ1Q146NMBBQYX3P8CT3",
+      "atom_uri": "urn:zam:atom:01M938FJ1Q146NMBBQYX3P8CT3",
+      "namespace": "zam-academy-geographie-mittelschule-10",
+      "slug": "geo-m10-indien-karte",
+      "title": "Indien und Delhi auf der Karte",
+      "domain": "gpg/mittelschule-10/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-indien-karte",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-mittelschule-10",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M938FJ1Q3GYS5NE80GVV4AAW",
+          "slug": "geo-m10-indien-karte-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Lage hat Delhi innerhalb Indiens?",
+          "concept": "Delhi liegt in Nordindien im Binnenland.",
+          "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-indien-karte",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Delhi liegt in Nordindien im Binnenland.",
+              "Delhi liegt in Südindien an der Küste."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M938FJ1QBYCJASC1YYGCSZJM",
+          "slug": "geo-m10-indien-karte-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum braucht eine Untersuchung zu schattenlosen Haltestellen eine Stadtteilkarte?",
+          "concept": "Eine Stadtteilkarte zeigt einzelne Haltestellen und Straßen.",
+          "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-indien-karte",
+          "sample_solution": "Eine Übersichtskarte zeigt Delhi in Indien. Erst eine Stadtteilkarte zeigt einzelne Haltestellen, Straßen und mögliche Standorte für Schattendächer."
+        }
+      ]
+    },
+    {
+      "id": "01M938FJ1Q4GHTX1SKAKXKC0WB",
+      "atom_uri": "urn:zam:atom:01M938FJ1Q4GHTX1SKAKXKC0WB",
+      "namespace": "zam-academy-geographie-mittelschule-10",
+      "slug": "geo-m10-quellen-pruefen",
+      "title": "Belege zur Hitzewelle prüfen",
+      "domain": "gpg/mittelschule-10/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-quellen-pruefen",
+      "prerequisites": [
+        {
+          "atom_id": "01M938FJ1Q146NMBBQYX3P8CT3",
+          "type": "soft",
+          "rationale": "Die Kartenanalyse knüpft an die räumliche Orientierung an."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-mittelschule-10",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M938FJ1Q5F4RR6CEGVKAE0A2",
+          "slug": "geo-m10-quellen-pruefen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Temperatur zeigt eine Satellitenkarte der Landoberflächentemperatur?",
+          "concept": "Die Temperatur der sichtbaren Landoberfläche",
+          "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-quellen-pruefen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Temperatur der sichtbaren Landoberfläche",
+              "Die Lufttemperatur in zwei Metern Höhe"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M938FJ1Q9G4HZSQ4952G1HXG",
+          "slug": "geo-m10-quellen-pruefen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum belegt eine Temperaturkarte für einen einzelnen Hitzetag keinen Klimatrend?",
+          "concept": "Ein Trend braucht vergleichbare Messungen über viele Jahre.",
+          "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-quellen-pruefen",
+          "sample_solution": "Die Karte ist eine Momentaufnahme. Um eine Veränderung des Klimas zu beurteilen, vergleiche gleichartige Beobachtungen über viele Jahre."
+        }
+      ]
+    },
+    {
+      "id": "01M938FJ1Q18WW58ZR98G133BC",
+      "atom_uri": "urn:zam:atom:01M938FJ1Q18WW58ZR98G133BC",
+      "namespace": "zam-academy-geographie-mittelschule-10",
+      "slug": "geo-m10-stadtwachstum",
+      "title": "Bevölkerung und Stadtwachstum vergleichen",
+      "domain": "gpg/mittelschule-10/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-stadtwachstum",
+      "prerequisites": [
+        {
+          "atom_id": "01M938FJ1Q4GHTX1SKAKXKC0WB",
+          "type": "soft",
+          "rationale": "Der Vergleich von Bevölkerungsdaten braucht passende Bezugsgrößen und Quellen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-mittelschule-10",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M938FJ1QD8HD4C7VRNQX7FDF",
+          "slug": "geo-m10-stadtwachstum-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worauf beziehst du den Anteil der Stadtbevölkerung eines Landes?",
+          "concept": "Auf die gesamte Bevölkerung des Landes",
+          "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-stadtwachstum",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf die gesamte Bevölkerung des Landes",
+              "Auf die Fläche aller Städte des Landes"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M938FJ1QKVWCADZJ45770X7Q",
+          "slug": "geo-m10-stadtwachstum-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kann die Stadtbevölkerung wachsen, während ihr Anteil an der Gesamtbevölkerung gleich bleibt?",
+          "concept": "Beide Bevölkerungszahlen wachsen im selben Verhältnis.",
+          "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-stadtwachstum",
+          "sample_solution": "Wenn etwa die Stadtbevölkerung und die Gesamtbevölkerung jeweils um die Hälfte wachsen, bleibt der Quotient und damit der Stadtanteil gleich."
+        }
+      ]
+    },
+    {
+      "id": "01M938FJ1QJ3H3Y81KNZAQNQGH",
+      "atom_uri": "urn:zam:atom:01M938FJ1QJ3H3Y81KNZAQNQGH",
+      "namespace": "zam-academy-geographie-mittelschule-10",
+      "slug": "geo-m10-hitzerisiko",
+      "title": "Warum trifft Hitze Menschen unterschiedlich?",
+      "domain": "gpg/mittelschule-10/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-hitzerisiko",
+      "prerequisites": [
+        {
+          "atom_id": "01M938FJ1Q18WW58ZR98G133BC",
+          "type": "soft",
+          "rationale": "Stadtwachstum verändert, wo und wie viele Menschen der Hitze ausgesetzt sein können."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-mittelschule-10",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M938FJ1QEYZZ2334KZFDGBC0",
+          "slug": "geo-m10-hitzerisiko-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet Exposition bei einer Hitzewelle?",
+          "concept": "Menschen sind der Hitze ausgesetzt.",
+          "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-hitzerisiko",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Menschen sind der Hitze ausgesetzt.",
+              "Menschen reagieren wegen einer Vorerkrankung empfindlicher auf Hitze."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M938FJ1QPWG5338K9H7PEGYT",
+          "slug": "geo-m10-hitzerisiko-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum können zwei Menschen bei gleicher Lufttemperatur unterschiedlich gefährdet sein?",
+          "concept": "Exposition und Verwundbarkeit können verschieden sein.",
+          "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-hitzerisiko",
+          "sample_solution": "Wer lange in der Sonne arbeitet, ist stärker exponiert. Wer gesundheitlich empfindlicher ist oder sich nicht abkühlen kann, ist verwundbarer."
+        }
+      ]
+    },
+    {
+      "id": "01M938FJ1Q5RYJPT0GJPMVADSJ",
+      "atom_uri": "urn:zam:atom:01M938FJ1Q5RYJPT0GJPMVADSJ",
+      "namespace": "zam-academy-geographie-mittelschule-10",
+      "slug": "geo-m10-wirkungsnetz",
+      "title": "Ein Wirkungsnetz zur Stadthitze bauen",
+      "domain": "gpg/mittelschule-10/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-wirkungsnetz",
+      "prerequisites": [
+        {
+          "atom_id": "01M938FJ1QJ3H3Y81KNZAQNQGH",
+          "type": "soft",
+          "rationale": "Das Netz erklärt Ursachen und Verstärkung der zuvor beschriebenen Hitzebelastung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-mittelschule-10",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M938FJ1QM301PK2N395T2E7R",
+          "slug": "geo-m10-wirkungsnetz-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woran erkennst du eine Rückkopplung in einem Wirkungsnetz?",
+          "concept": "Ein Wirkungsweg führt zur Ausgangsgröße zurück.",
+          "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-wirkungsnetz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Wirkungsweg führt zur Ausgangsgröße zurück.",
+              "Zwei verschiedene Pfeile haben nur denselben Ausgangspunkt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M938FJ1QWK587XGJHGVDRVRB",
+          "slug": "geo-m10-wirkungsnetz-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie kann die Nutzung von Klimaanlagen die Stadthitze vor Ort verstärken?",
+          "concept": "Geräte geben draußen Wärme ab, während höhere Außentemperaturen den Kühlbedarf steigern können.",
+          "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-wirkungsnetz",
+          "sample_solution": "Mehr Außenhitze kann mehr Kühlung auslösen. Klimaanlagen geben die transportierte Wärme und Betriebswärme draußen ab. Wo sich die Wärme staut, kann der Kühlbedarf weiter steigen."
+        }
+      ]
+    },
+    {
+      "id": "01M938FJ1QR5BKJTJHKX4S3T37",
+      "atom_uri": "urn:zam:atom:01M938FJ1QR5BKJTJHKX4S3T37",
+      "namespace": "zam-academy-geographie-mittelschule-10",
+      "slug": "geo-m10-hitzeschutz",
+      "title": "Hitzeschutz für ein Quartier abwägen",
+      "domain": "gpg/mittelschule-10/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-hitzeschutz",
+      "prerequisites": [
+        {
+          "atom_id": "01M938FJ1QJ3H3Y81KNZAQNQGH",
+          "type": "soft",
+          "rationale": "Maßnahmen setzen an Exposition oder Verwundbarkeit an."
+        },
+        {
+          "atom_id": "01M938FJ1Q5RYJPT0GJPMVADSJ",
+          "type": "soft",
+          "rationale": "Der Wirkungsweg zeigt, wo eine Maßnahme eingreift."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-mittelschule-10",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M938FJ1Q64AFCS4GAA8W4HFG",
+          "slug": "geo-m10-hitzeschutz-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie wirkt ein helles Dach bei Sonneneinstrahlung?",
+          "concept": "Es reflektiert mehr Sonnenstrahlung und nimmt tendenziell weniger Wärme auf.",
+          "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-hitzeschutz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es reflektiert mehr Sonnenstrahlung und nimmt tendenziell weniger Wärme auf.",
+              "Es speichert mehr Sonnenenergie als ein vergleichbares dunkles Dach."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M938FJ1QRAMC41009HK3WPZA",
+          "slug": "geo-m10-hitzeschutz-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum sollten Schattendächer an Haltestellen und helle Dächer auf Wohnhäusern getrennt beurteilt werden?",
+          "concept": "Sie schützen unterschiedliche Gruppen an unterschiedlichen Orten.",
+          "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-hitzeschutz",
+          "sample_solution": "Schattendächer mindern direkte Sonne am Warteplatz. Helle Dächer können heiße Innenräume entlasten. Die Orte und betroffenen Personen unterscheiden sich."
+        }
+      ]
+    },
+    {
+      "id": "01M938FJ1QKF0D5GHAT5Z0S37R",
+      "atom_uri": "urn:zam:atom:01M938FJ1QKF0D5GHAT5Z0S37R",
+      "namespace": "zam-academy-geographie-mittelschule-10",
+      "slug": "geo-m10-laenderportraet",
+      "title": "Dein Länder- oder Raumporträt erstellen",
+      "domain": "gpg/mittelschule-10/lb1",
+      "reduction": "formal",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-laenderportraet",
+      "prerequisites": [
+        {
+          "atom_id": "01M938FJ1Q146NMBBQYX3P8CT3",
+          "type": "soft",
+          "rationale": "Die Lage beantwortet den räumlichen Teil der Leitfrage."
+        },
+        {
+          "atom_id": "01M938FJ1Q4GHTX1SKAKXKC0WB",
+          "type": "soft",
+          "rationale": "Datierte Quellen stützen das Porträt."
+        },
+        {
+          "atom_id": "01M938FJ1Q18WW58ZR98G133BC",
+          "type": "soft",
+          "rationale": "Bevölkerungsdaten helfen, Stadtentwicklung einzuordnen."
+        },
+        {
+          "atom_id": "01M938FJ1Q5RYJPT0GJPMVADSJ",
+          "type": "soft",
+          "rationale": "Das Wirkungsnetz erklärt die Zusammenhänge."
+        },
+        {
+          "atom_id": "01M938FJ1QR5BKJTJHKX4S3T37",
+          "type": "soft",
+          "rationale": "Die Abwägung verbindet das Urteil mit einer Zielgruppe."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-mittelschule-10",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 10,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M938FJ1QR8K5ZMFBBW9Y6R3A",
+          "slug": "geo-m10-laenderportraet-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was gibt eine räumliche Leitfrage für ein Länderporträt vor?",
+          "concept": "Welcher Raum und welcher Zusammenhang untersucht werden",
+          "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-laenderportraet",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Welcher Raum und welcher Zusammenhang untersucht werden",
+              "Wie viele Einwohner das Land hat"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M938FJ1Q5TV3M53E3Q7GBET8",
+          "slug": "geo-m10-laenderportraet-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum genügt ein amtlicher Hitzeschutzplan nicht als Beleg für die tatsächliche Wirkung?",
+          "concept": "Der Plan belegt vorgesehene Maßnahmen. Wirkung braucht weitere Belege.",
+          "source_link": "https://academy.zam-os.org/geographie-mittelschule-10/#lesson=geo-m10-laenderportraet",
+          "sample_solution": "Ein Plan sagt, was geplant ist. Ob eine Trinkstelle erreichbar ist und genutzt wird, kannst du zum Beispiel durch Ortsbegehung und Beobachtung überprüfen."
+        }
+      ]
+    }
+  ]
+}

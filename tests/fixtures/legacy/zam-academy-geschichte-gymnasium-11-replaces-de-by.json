@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "status": "proposal-only",
+  "approved": null,
+  "note": "Kein in zam-os/zam vorhandener de-by-Bestand entspricht dem aktuellen Gymnasium-Geschichte-11-Lehrplan (Erinnern und Migration in Bayern). Die ältere nach Grade 11 benannte Zelle wurde vollständig in geschichte-gymnasium-8/replaces-de-by.json dem heutigen Grade-8-Scope zugeordnet. Im PR ist ausdrücklich an Thomas gestellt, ob diese vier C/keep-active-Zeilen ausschließlich dort bleiben sollen. Die Grade-12-Zelle zu Weimar/NS/Shoa und die Grade-13-Zelle zur Nachkriegszeit wurden ebenfalls betrachtet; sie enthalten breitere politische, verfassungs- und Ereignisabfragen ohne gleichwertigen vollständigen Nachfolger. Auch ihre eventuelle Aufnahme als C/keep-active verlangt Thomas' Entscheidung. Bis dahin werden keine Karten eingereiht, übertragen oder stillgelegt.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [],
+  "rows": []
+}

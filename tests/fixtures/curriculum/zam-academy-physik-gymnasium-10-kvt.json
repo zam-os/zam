@@ -1,0 +1,2353 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:physik-gymnasium-10",
+  "version": "2026.12.2",
+  "title": "Physik 10 Gymnasium (ZAM Academy)",
+  "description": "Wiederhole Elektromagnetismus, Impuls, Bewegungen und Kernphysik aus dem bayerischen LehrplanPLUS. Im Profilbereich des NTG geht es um Halbleiter und Wirbelströme. Jede Karte führt zur passenden Academy-Lektion.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-04T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/physik-gymnasium-10/",
+      "checked": "2026-12-04",
+      "label": "ZAM Academy · Physik 10 Gymnasium"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/physik",
+      "checked": "2026-12-04",
+      "label": "LehrplanPLUS · Physik 10 Gymnasium, LB 1–5"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9146BT0QRWDEWPRPZ7NBR34",
+      "atom_uri": "urn:zam:atom:01M9146BT0QRWDEWPRPZ7NBR34",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-magnetfelder",
+      "title": "Magnetfelder lesen und zeichnen",
+      "domain": "physik/elektromagnetismus",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=magnetfelder",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Elektromagnetismus"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb1",
+          "topic_title": "Elektromagnetismus"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BT6WS6EN19XDADXVEM6",
+          "slug": "ph10-feldrichtung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=magnetfelder",
+          "question": "Was zeigt die Nordspitze eines kleinen Kompasses an?",
+          "materiality": "material",
+          "concept": "Die lokale Richtung des Magnetfelds.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Die lokale Richtung des Magnetfelds."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Das Feldlinienbild der ganzen Umgebung."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BT6BJKTBZ9WP8RJ4KJ9",
+          "slug": "ph10-spulenpol",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=magnetfelder",
+          "question": "Wie findest du mit der rechten Faust den Nordpol einer stromdurchflossenen Spule?",
+          "materiality": "material",
+          "concept": "Finger in technische Stromrichtung krümmen. Der Daumen zeigt zum Nordpol.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Finger in technische Stromrichtung krümmen. Der Daumen zeigt zum Nordpol."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Daumen in technische Stromrichtung halten. Die Finger zeigen zum Nordpol."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BT7P0TMFC842CBJ6AGD",
+          "slug": "ph10-erdmagnetfeld",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=magnetfelder",
+          "question": "Warum zeigt die Kompass-Nordspitze an vielen Orten ungefähr nach geografisch Norden?",
+          "materiality": "material",
+          "concept": "Sie folgt dort der horizontalen Komponente des Erdmagnetfelds.",
+          "sample_solution": "Das Feld tritt in der Nähe des geografischen Nordpols in die Erde ein. Dort liegt magnetisch eine Südpolregion. Die Nordspitze richtet sich an der lokalen horizontalen Feldkomponente aus."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT0H5VABFEAQ0G4ZD8V",
+      "atom_uri": "urn:zam:atom:01M9146BT0H5VABFEAQ0G4ZD8V",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-elektromotor",
+      "title": "Vom Strom zur Drehung",
+      "domain": "physik/elektromagnetismus",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=elektromotor",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT0QRWDEWPRPZ7NBR34"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Elektromagnetismus"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb1",
+          "topic_title": "Elektromagnetismus"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BT75EN9VEET94TWNZVH",
+          "slug": "ph10-kraft-richtung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=elektromotor",
+          "question": "Welche drei Richtungen verknüpft die Drei-Finger-Regel am stromführenden Leiter?",
+          "materiality": "material",
+          "concept": "Technischen Strom, Magnetfeld und Kraft.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Technischen Strom, Magnetfeld und Kraft."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Kraft, Drehzahl und elektrische Leistung."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BT7NE0HBPSACQ35Y8MW",
+          "slug": "ph10-kommutator",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=elektromotor",
+          "question": "Welche Funktion hat der Kommutator im einfachen Gleichstrommotor?",
+          "materiality": "material",
+          "concept": "Er kehrt den Strom in der Spule jede halbe Umdrehung um.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Er kehrt den Strom in der Spule jede halbe Umdrehung um."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Er hält die Stromrichtung in der Spule während jeder Umdrehung unverändert."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BT8YBWM34AW8YPEYV00",
+          "slug": "ph10-motor-hebelarm",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=elektromotor",
+          "question": "Warum kann eine stromdurchflossene Motorspule eine Totlage haben?",
+          "materiality": "material",
+          "concept": "Die Wirkungslinien der Leiterkräfte gehen in dieser Stellung durch die Drehachse.",
+          "sample_solution": "Die Kräfte können auch bei Strom vorhanden sein. In der Totlage fehlt ihnen der Hebelarm zur Drehachse, deshalb erzeugen sie in dieser Stellung kein Drehmoment."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT1C9YNT3MRP7J5A1GG",
+      "atom_uri": "urn:zam:atom:01M9146BT1C9YNT3MRP7J5A1GG",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-induktion",
+      "title": "Induktion mit Magnet und Spule",
+      "domain": "physik/elektromagnetismus",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=induktion",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT0QRWDEWPRPZ7NBR34"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Elektromagnetismus"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb1",
+          "topic_title": "Elektromagnetismus"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BT8GBFGQ12SJZEP8JWR",
+          "slug": "ph10-fluss-aenderung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=induktion",
+          "question": "Wann entsteht eine Induktionsspannung an einer Spule?",
+          "materiality": "material",
+          "concept": "Wenn sich der magnetische Fluss durch ihre Windungen ändert.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Wenn sich der magnetische Fluss durch ihre Windungen ändert."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Wenn der magnetische Fluss möglichst groß und konstant ist."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BT87P5A36JQYAH2NJB7",
+          "slug": "ph10-lenzsche-regel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=induktion",
+          "question": "Was besagt die Lenzsche Regel über die Richtung des induzierten Stroms?",
+          "materiality": "material",
+          "concept": "Seine magnetische Wirkung wirkt der verursachenden Flussänderung entgegen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Seine magnetische Wirkung wirkt der verursachenden Flussänderung entgegen."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Seine magnetische Wirkung verstärkt die verursachende Flussänderung."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BT85MKZSQTPWF712PH0",
+          "slug": "ph10-induktion-tempo",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=induktion",
+          "question": "Du bewegst denselben Magneten schneller auf dieselbe Spule zu. Wie ändert sich bei gleichem Weg der Spitzenbetrag der Spannung und warum?",
+          "materiality": "material",
+          "concept": "Er nimmt zu, weil sich der magnetische Fluss pro Zeit stärker ändert.",
+          "sample_solution": "Bei gleicher Geometrie erfolgt die Flussänderung in kürzerer Zeit. Der Spitzenbetrag steigt, die Polung bleibt bei unveränderter Bewegungsrichtung gleich."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT1HPSM1X50X20J3TQR",
+      "atom_uri": "urn:zam:atom:01M9146BT1HPSM1X50X20J3TQR",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-generator",
+      "title": "Vom Drehen zur Wechselspannung",
+      "domain": "physik/elektromagnetismus",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=generator",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT0H5VABFEAQ0G4ZD8V"
+        },
+        {
+          "atom_id": "01M9146BT1C9YNT3MRP7J5A1GG"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Elektromagnetismus"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb1",
+          "topic_title": "Elektromagnetismus"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BT9BYDBAQYWG7YHZARP",
+          "slug": "ph10-generator-energie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=generator",
+          "question": "Welche Energieumwandlung leistet ein Generator?",
+          "materiality": "material",
+          "concept": "Mechanische Energie in elektrische Energie.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Mechanische Energie in elektrische Energie."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Elektrische Energie in mechanische Energie."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BT9KBGJEVYRD3FGZ58H",
+          "slug": "ph10-generator-nullstelle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=generator",
+          "question": "Wann ist bei einer gleichförmig drehenden Modellspule die Spannung betragsmäßig am größten?",
+          "materiality": "material",
+          "concept": "Beim Nulldurchgang des magnetischen Flusses.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Beim Nulldurchgang des magnetischen Flusses."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Am Maximum oder Minimum des magnetischen Flusses."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BT9M6Y7E87RW2KWG7BB",
+          "slug": "ph10-generator-last",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=generator",
+          "question": "Warum lässt sich ein belasteter Handgenerator schwerer drehen?",
+          "materiality": "material",
+          "concept": "Der induzierte Strom erzeugt ein Feld, das der verursachenden Drehung entgegenwirkt.",
+          "sample_solution": "Die Drehung ändert den Fluss. Bei angeschlossener Last fließt ein Strom und dessen Feld bremst nach der Lenzschen Regel. Die Hand muss mehr mechanische Arbeit leisten."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT1QGSKFE3CRZVR6EGB",
+      "atom_uri": "urn:zam:atom:01M9146BT1QGSKFE3CRZVR6EGB",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-transformator",
+      "title": "Spannung und Stromstärke übersetzen",
+      "domain": "physik/elektromagnetismus",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=transformator",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT1C9YNT3MRP7J5A1GG"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Elektromagnetismus"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb1",
+          "topic_title": "Elektromagnetismus"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTA0HW1VDG0N5DQ427Y",
+          "slug": "ph10-trafo-spannung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=transformator",
+          "question": "Wie hängt beim idealen Transformator das Spannungsverhältnis vom Windungszahlverhältnis ab?",
+          "materiality": "material",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "\\frac{U_2}{U_1}=\\frac{N_2}{N_1}",
+              "speech": "Sekundärspannung durch Primärspannung gleich Sekundärwindungszahl durch Primärwindungszahl"
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "\\frac{U_2}{U_1}=\\frac{N_2}{N_1}",
+                  "speech": "Sekundärspannung durch Primärspannung gleich Sekundärwindungszahl durch Primärwindungszahl"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "\\frac{U_2}{U_1}=\\frac{N_1}{N_2}",
+                  "speech": "Sekundärspannung durch Primärspannung gleich Primärwindungszahl durch Sekundärwindungszahl"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTA41XT6M495PP31J9K",
+          "slug": "ph10-trafo-strom",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=transformator",
+          "question": "Wie ändert sich beim idealen Transformator die Stromstärke bei doppelter Spannung und gleicher übertragener Leistung?",
+          "materiality": "material",
+          "concept": "Sie halbiert sich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Sie halbiert sich."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Sie verdoppelt sich."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTA9MW3ED82P0TDV998",
+          "slug": "ph10-trafo-gleichstrom",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=transformator",
+          "question": "Warum liefert ein Transformator an stationärem Gleichstrom keine dauerhafte Sekundärspannung?",
+          "materiality": "material",
+          "concept": "Der von der Primärspule erzeugte magnetische Fluss ändert sich nicht.",
+          "sample_solution": "Beim Einschalten kann kurz eine Flussänderung auftreten. Nach dem Einschwingen bleibt der Fluss konstant; die Sekundärspannung bleibt dann null."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT12G2Z7PRMC0CY6790",
+      "atom_uri": "urn:zam:atom:01M9146BT12G2Z7PRMC0CY6790",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-elektrifizierung",
+      "title": "Wie Elektrifizierung den Alltag veränderte",
+      "domain": "physik/elektromagnetismus",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=elektrifizierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT1HPSM1X50X20J3TQR"
+        },
+        {
+          "atom_id": "01M9146BT1QGSKFE3CRZVR6EGB"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Elektromagnetismus"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb1",
+          "topic_title": "Elektromagnetismus"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTAQXXF8CQ69DFHHGX5",
+          "slug": "ph10-netz-verluste",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=elektrifizierung",
+          "question": "Was ermöglicht eine hohe Leitungsspannung bei gleicher übertragener Leistung?",
+          "materiality": "material",
+          "concept": "Eine kleinere Stromstärke und damit geringere Verluste in der Leitung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Eine kleinere Stromstärke und damit geringere Verluste in der Leitung."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Eine größere Stromstärke und damit mehr Leistung bei unverändertem Verlust."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTB0JDW7ZE3D4B1EMK3",
+          "slug": "ph10-motor-fabrik",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=elektrifizierung",
+          "question": "Welche Änderung erleichterte der Elektromotor in Fabriken?",
+          "materiality": "material",
+          "concept": "Maschinen konnten eigene Antriebe erhalten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Maschinen konnten eigene Antriebe erhalten."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Jede Maschine musste mit einer mechanischen Welle zum Kraftwerk verbunden bleiben."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTBA1CRHJVTEPP2N8GZ",
+          "slug": "ph10-elektrifizierung-faktoren",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=elektrifizierung",
+          "question": "Nenne neben der verfügbaren Technik zwei Faktoren, die beeinflussen, wer von einem neuen Stromnetz profitiert.",
+          "materiality": "material",
+          "concept": "Zum Beispiel Netzanschlusskosten und räumliche Verteilung der Leitungen.",
+          "sample_solution": "Der Ausbau hängt unter anderem von Finanzierung und erwarteter Nachfrage ab. Hohe Anschlusskosten können Haushalte ausschließen, selbst wenn eine Leitung in ihrer Nähe liegt."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT2X8XQ4EVWR2V28W9H",
+      "atom_uri": "urn:zam:atom:01M9146BT2X8XQ4EVWR2V28W9H",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-impuls-vektoren",
+      "title": "Impuls in zwei Richtungen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=impuls-vektoren",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Impulserhaltung in der Mechanik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb2",
+          "topic_title": "Impulserhaltung in der Mechanik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTBBX1DZ8XSN6ER5JDG",
+          "slug": "ph10-impuls-vektor",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=impuls-vektoren",
+          "question": "Wie berechnest du den Impuls eines Körpers aus Masse und Geschwindigkeit?",
+          "materiality": "material",
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "\\vec{p}=m\\cdot\\vec{v}",
+              "speech": "Impulsvektor gleich Masse mal Geschwindigkeitsvektor"
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "\\vec{p}=m\\cdot\\vec{v}",
+                  "speech": "Impulsvektor gleich Masse mal Geschwindigkeitsvektor"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "\\vec{p}=\\frac{\\vec{v}}{m}",
+                  "speech": "Impulsvektor gleich Geschwindigkeitsvektor durch Masse"
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTCBDG66SM2BKR16NPB",
+          "slug": "ph10-impuls-komponenten",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=impuls-vektoren",
+          "question": "Wie addierst du zwei Impulse in einer Ebene?",
+          "materiality": "material",
+          "concept": "Addiere die x-Komponenten und die y-Komponenten getrennt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Addiere die x-Komponenten und die y-Komponenten getrennt."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Addiere die Beträge und verwende die Richtung des größeren Impulses."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTCN5BZTWHDACKPR5NR",
+          "slug": "ph10-impuls-betrag",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=impuls-vektoren",
+          "question": "Zwei Impulse stehen senkrecht aufeinander. Ihre Beträge sind 3 und 4 Kilogramm Meter pro Sekunde. Was ist der Betrag der Summe?",
+          "materiality": "material",
+          "concept": "5 Kilogramm Meter pro Sekunde.",
+          "sample_solution": "Die Beträge sind die Katheten eines rechtwinkligen Dreiecks. Ihre Quadrate ergeben zusammen 25. Die Wurzel ist 5."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT2DW7HGRHGY8TNWNQ6",
+      "atom_uri": "urn:zam:atom:01M9146BT2DW7HGRHGY8TNWNQ6",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-impuls-stoss",
+      "title": "Stöße mit Impuls und Energie berechnen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=impuls-stoss",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT2X8XQ4EVWR2V28W9H"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Impulserhaltung in der Mechanik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb2",
+          "topic_title": "Impulserhaltung in der Mechanik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTCQEFWD750ZSRR0GVB",
+          "slug": "ph10-stoss-elastisch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=impuls-stoss",
+          "question": "Welche zusätzliche Größe bleibt beim vollkommen elastischen Stoß neben dem Gesamtimpuls erhalten?",
+          "materiality": "material",
+          "concept": "Die gesamte kinetische Energie der Stoßpartner.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Die gesamte kinetische Energie der Stoßpartner."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Die Geschwindigkeit jedes einzelnen Körpers."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTCRD62S6ZXSQ7QT7KD",
+          "slug": "ph10-stoss-gemeinsam",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=impuls-stoss",
+          "question": "Was gilt für die Geschwindigkeiten nach einem vollkommen unelastischen Stoß?",
+          "materiality": "material",
+          "concept": "Beide Körper haben dieselbe gemeinsame Geschwindigkeit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Beide Körper haben dieselbe gemeinsame Geschwindigkeit."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Die beiden Körper tauschen immer ihre Geschwindigkeiten."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTDRDVGYPC3W22W7MVB",
+          "slug": "ph10-stoss-energie",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=impuls-stoss",
+          "question": "Warum kann bei einem Stoß die kinetische Energie sinken und der Gesamtimpuls gleich bleiben?",
+          "materiality": "material",
+          "concept": "Innere Kräfte ändern die Einzelimpulse entgegengesetzt. Bewegungsenergie geht etwa in Wärme oder Verformung über.",
+          "sample_solution": "Ohne äußeren Kraftstoß bleibt der Gesamtimpuls erhalten. Die Gesamtenergie bleibt ebenfalls erhalten, aber ein Teil davon liegt danach als innere Energie oder Schall statt als Bewegungsenergie vor."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT2GTZ4G2R079S74BCV",
+      "atom_uri": "urn:zam:atom:01M9146BT2GTZ4G2R079S74BCV",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-wechselwirkung",
+      "title": "Kräftepaar oder Kräftegleichgewicht?",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=wechselwirkung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT2X8XQ4EVWR2V28W9H"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Impulserhaltung in der Mechanik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb2",
+          "topic_title": "Impulserhaltung in der Mechanik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTDT9HPY4EX3TPHBFTD",
+          "slug": "ph10-kraftpaar-koerper",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=wechselwirkung",
+          "question": "Woran unterscheidest du ein Wechselwirkungspaar von zwei sich ausgleichenden Kräften?",
+          "materiality": "material",
+          "concept": "Das Wechselwirkungspaar greift an zwei verschiedenen Körpern an.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Das Wechselwirkungspaar greift an zwei verschiedenen Körpern an."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Das Wechselwirkungspaar muss an demselben Körper angreifen."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTDE4TMS62BVJ2S7M40",
+          "slug": "ph10-kraftpaar-betrag",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=wechselwirkung",
+          "question": "Eine Person stößt eine viel schwerere Person auf Rollbrettern ab. Welche erfährt die größere horizontale Kontaktkraft?",
+          "materiality": "material",
+          "concept": "Die Beträge der Kontaktkräfte sind gleich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Die Beträge der Kontaktkräfte sind gleich."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Die schwerere Person erfährt zwangsläufig die kleinere Kontaktkraft."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTDASENQG2YM5K492MA",
+          "slug": "ph10-kraftpaar-impuls",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=wechselwirkung",
+          "question": "Zwei Rollbretter stoßen sich ab. Warum ändert sich ihr Gesamtimpuls im reibungsfreien Modell nicht?",
+          "materiality": "material",
+          "concept": "Die inneren Kraftstöße sind gleichzeitig, gleich groß und entgegengesetzt.",
+          "sample_solution": "Während der gleichen Kontaktzeit wirken gleich große, entgegengesetzte Kräfte. Die Impulsänderungen heben sich in der Systembilanz auf."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT3DCYH57EHHTR6AJ51",
+      "atom_uri": "urn:zam:atom:01M9146BT3DCYH57EHHTR6AJ51",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-bewegungsdiagramme",
+      "title": "Zeit, Ort und Geschwindigkeit im Diagramm",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=bewegungsdiagramme",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Bewegungen und ihre Modellierung in der Physik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb3",
+          "topic_title": "Bewegungen und ihre Modellierung in der Physik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTEMW0PCSX1PZD3FGK0",
+          "slug": "ph10-vt-flaeche",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=bewegungsdiagramme",
+          "question": "Welche physikalische Bedeutung hat die vorzeichenbehaftete Fläche zwischen Geschwindigkeits-Zeit-Graph und Zeitachse?",
+          "materiality": "material",
+          "concept": "Sie gibt die Ortsänderung an.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Sie gibt die Ortsänderung an."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Sie gibt die mittlere Beschleunigung an."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTEJTWWFBJ8RYYMMN1A",
+          "slug": "ph10-xt-steigung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=bewegungsdiagramme",
+          "question": "Welche Größe erkennst du an der Steigung im Zeit-Ort-Diagramm?",
+          "materiality": "material",
+          "concept": "Die Geschwindigkeit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Die Geschwindigkeit."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Die Beschleunigung."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTEAFTYDY8GHMNZ6020",
+          "slug": "ph10-bewegung-richtungswechsel",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=bewegungsdiagramme",
+          "question": "Die Flächen im Zeit-Geschwindigkeit-Diagramm betragen zuerst plus drei Meter und danach minus zwei Meter. Wie unterscheiden sich Strecke und Ortsänderung?",
+          "materiality": "material",
+          "concept": "Die Strecke beträgt fünf Meter. Die Ortsänderung beträgt plus einen Meter.",
+          "sample_solution": "Für die Strecke addierst du beide Beträge. Für die Ortsänderung zählt das Vorzeichen jeder Teilfläche."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT34DK6NSHBGEMSMRR8",
+      "atom_uri": "urn:zam:atom:01M9146BT34DK6NSHBGEMSMRR8",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-beschleunigung-freier-fall",
+      "title": "Beschleunigung und freier Fall",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=beschleunigung-freier-fall",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT3DCYH57EHHTR6AJ51"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Bewegungen und ihre Modellierung in der Physik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb3",
+          "topic_title": "Bewegungen und ihre Modellierung in der Physik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTFCTN6DFGDZ8RXB7KG",
+          "slug": "ph10-fall-weg",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=beschleunigung-freier-fall",
+          "question": "Wie hängt der Fallweg im Modell aus der Ruhe von der Fallzeit ab?",
+          "materiality": "material",
+          "concept": "Er wächst mit dem Quadrat der Fallzeit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Er wächst mit dem Quadrat der Fallzeit."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Er wächst proportional zur Fallzeit."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTFMPC8T92K2GYTCNQ8",
+          "slug": "ph10-fall-beschleunigung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=beschleunigung-freier-fall",
+          "question": "Vergleiche die Fallbeschleunigung zweier Körper mit verschiedener Masse im Vakuum nahe der Erdoberfläche.",
+          "materiality": "material",
+          "concept": "Beide haben dieselbe Fallbeschleunigung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Beide haben dieselbe Fallbeschleunigung."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Der schwerere Körper hat dort die größere Fallbeschleunigung."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTF4PKX4APS365AC2FP",
+          "slug": "ph10-beschleunigt-tempo",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=beschleunigung-freier-fall",
+          "question": "Ein Wagen startet aus der Ruhe und fährt vier Sekunden mit konstanter Beschleunigung. Sein Endtempo beträgt sechs Meter pro Sekunde. Welchen Weg hat er zurückgelegt?",
+          "materiality": "material",
+          "concept": "Zwölf Meter.",
+          "sample_solution": "Das Zeit-Geschwindigkeit-Diagramm bildet ein Dreieck. Seine Fläche ist vier Sekunden mal sechs Meter pro Sekunde mal ein Halb."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT3AVDRDTT2E6WB71X2",
+      "atom_uri": "urn:zam:atom:01M9146BT3AVDRDTT2E6WB71X2",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-waagrechter-wurf",
+      "title": "Den waagrechten Wurf zerlegen",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=waagrechter-wurf",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT34DK6NSHBGEMSMRR8"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Bewegungen und ihre Modellierung in der Physik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb3",
+          "topic_title": "Bewegungen und ihre Modellierung in der Physik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTGR6THRBATXJ6V34NP",
+          "slug": "ph10-wurf-fallzeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=waagrechter-wurf",
+          "question": "Wovon hängt beim idealen waagrechten Wurf die Fallzeit bei gegebenem Ortsfaktor ab?",
+          "materiality": "material",
+          "concept": "Von der Abwurfhöhe.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Von der Abwurfhöhe."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Vom waagrechten Anfangstempo."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTGZ20XH6H1YZDARG6J",
+          "slug": "ph10-wurf-geschwindigkeit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=waagrechter-wurf",
+          "question": "Welche Geschwindigkeitskomponente bleibt beim waagrechten Wurf im Modell ohne Luftwiderstand konstant?",
+          "materiality": "material",
+          "concept": "Die horizontale Komponente.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Die horizontale Komponente."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Die vertikale Komponente."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTG655B20FP89J3CM45",
+          "slug": "ph10-wurf-doppeltes-tempo",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=waagrechter-wurf",
+          "question": "Wie ändert sich die Reichweite eines waagrecht geworfenen Balls, wenn sein Starttempo bei gleichbleibender Höhe doppelt so groß ist?",
+          "materiality": "material",
+          "concept": "Die Reichweite verdoppelt sich.",
+          "sample_solution": "In beiden Fällen ist die Fallzeit gleich. Die Reichweite ist das Produkt aus Starttempo und Fallzeit. Deshalb verdoppelt sie sich."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT3D8VR3JZRES592757",
+      "atom_uri": "urn:zam:atom:01M9146BT3D8VR3JZRES592757",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-anhalteweg",
+      "title": "Anhalteweg und Sicherheit im Verkehr",
+      "domain": "physik/mechanik",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=anhalteweg",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT3DCYH57EHHTR6AJ51"
+        },
+        {
+          "atom_id": "01M9146BT34DK6NSHBGEMSMRR8"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb3",
+          "topic_title": "Bewegungen und ihre Modellierung in der Physik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb3",
+          "topic_title": "Bewegungen und ihre Modellierung in der Physik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTGV2D715JNV9RE10XD",
+          "slug": "ph10-anhalteweg-summe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=anhalteweg",
+          "question": "Aus welchen zwei Abschnitten setzt sich der Anhalteweg zusammen?",
+          "materiality": "material",
+          "concept": "Reaktionsweg und Bremsweg.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Reaktionsweg und Bremsweg."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Reaktionsdauer und Bremsdauer."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTHZAJSVDQ51PZQCQFC",
+          "slug": "ph10-bremsweg-tempo",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=anhalteweg",
+          "question": "Wie ändert sich der Bremsweg bei doppeltem Tempo und gleichem konstantem Verzögerungsbetrag?",
+          "materiality": "material",
+          "concept": "Er vervierfacht sich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Er vervierfacht sich."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Er verdoppelt sich."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTHHBH34DYSEJHAEAX9",
+          "slug": "ph10-anhalten-verzoegerung",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=anhalteweg",
+          "question": "Warum kann ein Fahrzeug bei gleicher Reaktionszeit und gleichem Tempo auf glatter Fahrbahn einen größeren Anhalteweg haben?",
+          "materiality": "material",
+          "concept": "Die verringerte mögliche Verzögerung verlängert den Bremsweg.",
+          "sample_solution": "Der Reaktionsweg bleibt bei gleichem Tempo und gleicher Reaktionszeit gleich. Bei kleinerer Verzögerung dauert das Bremsen länger und der Bremsweg wird größer."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT4V3PHE592VRRHMSVW",
+      "atom_uri": "urn:zam:atom:01M9146BT4V3PHE592VRRHMSVW",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-strahlungsarten",
+      "title": "Radioaktivität entdecken und nachweisen",
+      "domain": "physik/kernphysik",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=strahlungsarten",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTHR27EMP0GNF882X7V",
+          "slug": "ph10-alpha-teilchen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=strahlungsarten",
+          "question": "Woraus besteht Alphastrahlung?",
+          "materiality": "material",
+          "concept": "Aus Helium-4-Kernen mit zwei Protonen und zwei Neutronen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Aus Helium-4-Kernen mit zwei Protonen und zwei Neutronen."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Aus Elektronen, die beim Kernzerfall entstehen."
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GA50000000000000000J01"
+          ]
+        },
+        {
+          "id": "01M9146BTJX6W7VCHE66RHCAR1",
+          "slug": "ph10-gamma-photon",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=strahlungsarten",
+          "question": "Woraus besteht Gammastrahlung aus einem angeregten Atomkern?",
+          "materiality": "material",
+          "concept": "Aus energiereichen Photonen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Aus energiereichen Photonen."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Aus neutralen Kernbausteinen."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTJH3PRX3KQG9S5SRY6",
+          "slug": "ph10-zaehlrate-hintergrund",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=strahlungsarten",
+          "question": "Warum misst du die Hintergrundzählrate, bevor du den Effekt einer Abschirmung vergleichst?",
+          "materiality": "material",
+          "concept": "Der Zähler registriert auch ohne die Quelle Impulse.",
+          "sample_solution": "Ziehe vom Messwert bei gleicher Geometrie die Hintergrundzählrate ab. Vergleiche dann die Nettozählraten bei gleicher Messdauer und berücksichtige die Streuung."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT4HQQSX4W2JERT7A7X",
+      "atom_uri": "urn:zam:atom:01M9146BT4HQQSX4W2JERT7A7X",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-zerfallsgleichungen",
+      "title": "Zerfallsgleichungen und Quarks",
+      "domain": "physik/kernphysik",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=zerfallsgleichungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT4V3PHE592VRRHMSVW"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTJ0J6NP9CW73354XAE",
+          "slug": "ph10-alpha-bilanz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=zerfallsgleichungen",
+          "question": "Wie ändern sich Massenzahl und Ordnungszahl des Kerns beim Alphazerfall?",
+          "materiality": "material",
+          "concept": "Die Massenzahl sinkt um vier und die Ordnungszahl um zwei.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Die Massenzahl sinkt um vier und die Ordnungszahl um zwei."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Die Massenzahl sinkt um zwei und die Ordnungszahl um vier."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTJYSEWNYNPTQNJJFNV",
+          "slug": "ph10-beta-bilanz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=zerfallsgleichungen",
+          "question": "Wie ändert sich der Kern beim Beta-Minus-Zerfall?",
+          "materiality": "material",
+          "concept": "Ein Neutron wird zum Proton. Nukleonenzahl bleibt gleich.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Ein Neutron wird zum Proton. Nukleonenzahl bleibt gleich."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Ein Proton wird zum Neutron. Nukleonenzahl steigt."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTK85AGAWWV37T4NKBE",
+          "slug": "ph10-beta-quarks",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=zerfallsgleichungen",
+          "question": "Wie erklärt das Quarkmodell den Übergang vom Neutron zum Proton beim Beta-Minus-Zerfall?",
+          "materiality": "material",
+          "concept": "Ein Down-Quark wird zu einem Up-Quark.",
+          "sample_solution": "Das Neutron hat ein Up- und zwei Down-Quarks. Das Proton hat zwei Up- und ein Down-Quark. Bei der Umwandlung entstehen außerdem ein Elektron und ein Elektron-Antineutrino."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT41SEG8AA8MV20GSQQ",
+      "atom_uri": "urn:zam:atom:01M9146BT41SEG8AA8MV20GSQQ",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-masse-energie",
+      "title": "Massendifferenz und freigesetzte Energie",
+      "domain": "physik/kernphysik",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=masse-energie",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT4HQQSX4W2JERT7A7X"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTKNT22DRKBPFM0QTM0",
+          "slug": "ph10-massendefekt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=masse-energie",
+          "question": "Warum hat ein gebundener Atomkern weniger Ruhemasse als seine freien Nukleonen zusammen?",
+          "materiality": "material",
+          "concept": "Bei der Bindung wird Energie abgegeben. Der gebundene Zustand besitzt entsprechend weniger Ruheenergie und Ruhemasse.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Bei der Bindung wird Energie abgegeben. Der gebundene Zustand besitzt entsprechend weniger Ruheenergie und Ruhemasse."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Bei der Bindung werden Protonen und Neutronen aus dem Atomkern entfernt."
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GA50000000000000000J03"
+          ]
+        },
+        {
+          "id": "01M9146BTKRMNRJPMZBEV544BP",
+          "slug": "ph10-reaktionsenergie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=masse-energie",
+          "question": "Welche Massendifferenz brauchst du für die bei einem Kernprozess frei werdende Energie?",
+          "materiality": "material",
+          "concept": "Die Summe der Ruhemassen der Ausgangsteilchen minus die Summe der Ruhemassen der Produkte.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Die Summe der Ruhemassen der Ausgangsteilchen minus die Summe der Ruhemassen der Produkte."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Nur die Masse des schwersten Produkts minus die Masse des leichtesten Produkts."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTK67Y6GM75C8H6HV74",
+          "slug": "ph10-reaktionsenergie-mev",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=masse-energie",
+          "question": "Die Produktsumme eines Kernprozesses ist um 0,004 atomare Masseneinheiten kleiner. Eine atomare Masseneinheit entspricht etwa 931,5 Megaelektronenvolt Ruheenergie. Wie viel Energie wird frei?",
+          "materiality": "material",
+          "concept": "Ungefähr 3,73 Megaelektronenvolt.",
+          "sample_solution": "Multipliziere 0,004 mit 931,5. Die frei werdende Energie kann zum Beispiel als kinetische Energie der Produkte erscheinen."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT4VH7FJ2JVY07208HZ",
+      "atom_uri": "urn:zam:atom:01M9146BT4VH7FJ2JVY07208HZ",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-halbwertszeit",
+      "title": "Halbwertszeit ablesen und berechnen",
+      "domain": "physik/kernphysik",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=halbwertszeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT4V3PHE592VRRHMSVW"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTM0VDHQ3MEYPSC8N3V",
+          "slug": "ph10-halbwertszeit-rest",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=halbwertszeit",
+          "question": "Welcher Anteil der ursprünglichen Kerne bleibt im Mittel nach drei Halbwertszeiten?",
+          "materiality": "material",
+          "concept": "Ein Achtel.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Ein Achtel."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Ein Drittel."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTM149FHDFPYDWEF2X0",
+          "slug": "ph10-halbwertszeit-ablesen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=halbwertszeit",
+          "question": "Wie liest du die Halbwertszeit aus einer Zerfallskurve ohne Hintergrund ab?",
+          "materiality": "material",
+          "concept": "Als Zeitabstand zwischen einem Wert und seinem halben Folgewert.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Als Zeitabstand zwischen einem Wert und seinem halben Folgewert."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Als Zeitabstand zwischen dem höchsten Wert und dem ersten Messwert bei null."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTMVR6P7AQPS3M9SRK6",
+          "slug": "ph10-halbwertszeit-hintergrund",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=halbwertszeit",
+          "question": "Ein Zähler liefert zuerst 170, nach sechs Minuten 90 Impulse pro Minute. Sein Hintergrund beträgt 10 Impulse pro Minute. Warum passt eine Halbwertszeit von sechs Minuten?",
+          "materiality": "material",
+          "concept": "Die Nettoraten 160 und 80 Impulse pro Minute stehen im Verhältnis zwei zu eins.",
+          "sample_solution": "Der konstante Hintergrund wird bei beiden Messungen abgezogen. Erst die korrigierte Rate ist im Modell proportional zur Anzahl der noch nicht zerfallenen Kerne."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT56D9RY8GYNCK42EMH",
+      "atom_uri": "urn:zam:atom:01M9146BT56D9RY8GYNCK42EMH",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-kernreaktor",
+      "title": "Vom Kernprozess zur elektrischen Energie",
+      "domain": "physik/kernphysik",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=kernreaktor",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT41SEG8AA8MV20GSQQ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTNAHE9ZPPT2XRZGD7W",
+          "slug": "ph10-reaktor-stationaer",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=kernreaktor",
+          "question": "Was bedeutet stationäre Kettenreaktion im einfachen Modell eines Leistungsreaktors?",
+          "materiality": "material",
+          "concept": "Im Mittel folgt aus einer Spaltung eine weitere Spaltung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Im Mittel folgt aus einer Spaltung eine weitere Spaltung."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Nach jeder Spaltung müssen alle frei werdenden Neutronen weitere Spaltungen auslösen."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTN5HX9W1178ENVJKJA",
+          "slug": "ph10-reaktor-kuehlung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=kernreaktor",
+          "question": "Wieso braucht der abgeschaltete Reaktor zunächst weiter Wärmeabfuhr?",
+          "materiality": "material",
+          "concept": "Der Zerfall instabiler Spaltprodukte gibt weiter Wärme ab.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Der Zerfall instabiler Spaltprodukte gibt weiter Wärme ab."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Der abgeschaltete Generator erhitzt den Brennstoff."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTN50VJMDGE45028DQE",
+          "slug": "ph10-reaktor-energiekette",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=kernreaktor",
+          "question": "Beschreibe die Energieumwandlungen von einer Spaltung bis zur Abgabe elektrischer Energie im einfachen Kraftwerksmodell.",
+          "materiality": "material",
+          "concept": "Spaltung erwärmt den Brennstoff. Dampf treibt die Turbine an und der Generator wandelt die Drehbewegung in elektrische Energie um.",
+          "sample_solution": "Spaltprodukte geben Bewegungsenergie im Brennstoff ab. Die abgeführte Wärme ermöglicht den Dampfantrieb einer Turbine. Deren mechanische Energie treibt den Generator; Abwärme geht unter anderem im Kondensator an die Umgebung."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT5S4N9W14PBXMM6VT7",
+      "atom_uri": "urn:zam:atom:01M9146BT5S4N9W14PBXMM6VT7",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-strahlenschutz-urteil",
+      "title": "Strahlenwirkung beurteilen",
+      "domain": "physik/kernphysik",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=strahlenschutz-urteil",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT4V3PHE592VRRHMSVW"
+        },
+        {
+          "atom_id": "01M9146BT4VH7FJ2JVY07208HZ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTNFHRAMDPN9WGP4D5Z",
+          "slug": "ph10-aktivitaet-einheit",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=strahlenschutz-urteil",
+          "question": "Was bedeutet eine Aktivität von einem Becquerel?",
+          "materiality": "material",
+          "concept": "Im Mittel ein Zerfall pro Sekunde.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Im Mittel ein Zerfall pro Sekunde."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Die Strahlung gibt ein Joule pro Sekunde an den Körper ab."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTPZM9BNR2ZRAHTVVN8",
+          "slug": "ph10-alpha-aufnahme",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=strahlenschutz-urteil",
+          "question": "Warum ist Alphastrahlung auch bei geringer äußerer Reichweite für aufgenommenen Stoff relevant?",
+          "materiality": "material",
+          "concept": "Der Stoff kann im Körper in unmittelbarer Nähe von Gewebe zerfallen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Der Stoff kann im Körper in unmittelbarer Nähe von Gewebe zerfallen."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Ein Alphastrahler verliert im Körper grundsätzlich seine Aktivität."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTPGM7DW8WDXH74XB0W",
+          "slug": "ph10-aktivitaet-risiko",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=strahlenschutz-urteil",
+          "question": "Warum reichen gleiche Aktivitätswerte zweier Quellen nicht für dieselbe Aussage zur biologischen Wirkung?",
+          "materiality": "material",
+          "concept": "Die Strahlungsart, Energieabgabe und der Expositionsweg können sich unterscheiden.",
+          "sample_solution": "Die Aktivität zählt Zerfälle pro Zeit. Für die Wirkung ist entscheidend, welche Energie wo im Körper abgegeben wird. Dafür braucht man unter anderem Strahlungsart und Expositionsweg."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT5913F37J54KG9GW78",
+      "atom_uri": "urn:zam:atom:01M9146BT5913F37J54KG9GW78",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-diode-kennlinie",
+      "title": "Diode und Kennlinie",
+      "domain": "physik/elektronik",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=diode-kennlinie",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb5.1",
+          "topic_title": "Halbleiterbauelemente in Experimenten",
+          "track": "NTG"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb5.1",
+          "topic_title": "Halbleiterbauelemente in Experimenten",
+          "track": "NTG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTP5QZ65R8AR2EFWNWM",
+          "slug": "ph10-diode-p-n",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=diode-kennlinie",
+          "question": "Welche Polung bringt eine p-n-Diode in Durchlassrichtung?",
+          "materiality": "material",
+          "concept": "Der p-Anschluss liegt auf höherem Potenzial als der n-Anschluss.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Der p-Anschluss liegt auf höherem Potenzial als der n-Anschluss."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Der n-Anschluss liegt auf höherem Potenzial als der p-Anschluss."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTQNW8JMNDNAGK8P221",
+          "slug": "ph10-diode-ohmsch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=diode-kennlinie",
+          "question": "Worin unterscheidet sich die Modell-Kennlinie einer Diode von der eines ohmschen Widerstands?",
+          "materiality": "material",
+          "concept": "Sie ist gekrümmt und richtungsabhängig.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Sie ist gekrümmt und richtungsabhängig."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Sie ist als Gerade durch den Ursprung symmetrisch."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTQ59B31S9EPZ5R9VT9",
+          "slug": "ph10-diode-messung",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=diode-kennlinie",
+          "question": "Wie schließt du die Messgeräte an, um Spannung und Strom an einer Diode zu erfassen?",
+          "materiality": "material",
+          "concept": "Das Voltmeter parallel zur Diode, das Amperemeter in Reihe.",
+          "sample_solution": "Das Voltmeter misst den Spannungsunterschied zwischen den Anschlüssen. Das Amperemeter misst denselben Strom, der durch die Diode fließt. Ein Vorwiderstand begrenzt den Strom."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT6YZA8RPW3EF4NA90M",
+      "atom_uri": "urn:zam:atom:01M9146BT6YZA8RPW3EF4NA90M",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-transistor",
+      "title": "Transistor als Schalter und Verstärker",
+      "domain": "physik/elektronik",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=transistor",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT5913F37J54KG9GW78"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb5.1",
+          "topic_title": "Halbleiterbauelemente in Experimenten",
+          "track": "NTG"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb5.1",
+          "topic_title": "Halbleiterbauelemente in Experimenten",
+          "track": "NTG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTQKZA2W772859CEG12",
+          "slug": "ph10-transistor-sperre",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=transistor",
+          "question": "Welcher Strom steuert im einfachen NPN-Modell den Kollektorstrom?",
+          "materiality": "material",
+          "concept": "Der Basisstrom.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Der Basisstrom."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Der Strom der Last speist direkt den Steueranschluss."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTQ7KSC0WJ9EEN4QABF",
+          "slug": "ph10-transistor-saettigung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=transistor",
+          "question": "Was begrenzt den Kollektorstrom bei Sättigung hauptsächlich?",
+          "materiality": "material",
+          "concept": "Die Versorgung und die Last im Kollektorkreis.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Die Versorgung und die Last im Kollektorkreis."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Allein der Wert der Stromverstärkung im aktiven Bereich."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTRMM78YGSZ5AT6A9P8",
+          "slug": "ph10-transistor-verstaerken",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=transistor",
+          "question": "Warum ist die tiefe Sättigung ein ungeeigneter Arbeitspunkt für einen Verstärker?",
+          "materiality": "material",
+          "concept": "Zusätzlicher Basisstrom vergrößert den bereits lastbegrenzten Kollektorstrom kaum.",
+          "sample_solution": "Für eine Verstärkung um den Arbeitspunkt muss der Ausgangsstrom auf kleine Eingangsänderungen in beide Richtungen reagieren. In Sättigung ist seine Zunahme durch die Last begrenzt."
+        }
+      ]
+    },
+    {
+      "id": "01M9146BT6NPF0QKQBHQPZDJFR",
+      "atom_uri": "urn:zam:atom:01M9146BT6NPF0QKQBHQPZDJFR",
+      "namespace": "zam-academy-physik-gymnasium-10",
+      "slug": "ph10-wirbelstrom-projekt",
+      "title": "Wahlprojekt: Eine Wirbelstrombremse untersuchen",
+      "domain": "physik/elektronik",
+      "reduction": "classical",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=wirbelstrom-projekt",
+      "prerequisites": [
+        {
+          "atom_id": "01M9146BT1C9YNT3MRP7J5A1GG"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-gymnasium-10",
+          "topic_code": "lb5.2",
+          "topic_title": "Vertiefung prozessbezogener Kompetenzen",
+          "track": "NTG"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "physik",
+          "exam_relevant": false,
+          "topic_code": "lb5.2",
+          "topic_title": "Vertiefung prozessbezogener Kompetenzen",
+          "track": "NTG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9146BTREQAD033CYZBAMVFS",
+          "slug": "ph10-wirbelstrom-lenz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=wirbelstrom-projekt",
+          "question": "Welche Wirkung haben induzierte Wirbelströme auf eine leitfähige Scheibe, die sich durch ein örtlich begrenztes Magnetfeld bewegt?",
+          "materiality": "material",
+          "concept": "Sie bremsen die verursachende Bewegung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Sie bremsen die verursachende Bewegung."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Sie vergrößern bei gleicher Anordnung das Tempo ohne Energiezufuhr."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTRT3QKHYBDYWYDMSK8",
+          "slug": "ph10-wirbelstrom-schlitz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=wirbelstrom-projekt",
+          "question": "Warum kann ein Schlitz die Wirbelstrombremse schwächen?",
+          "materiality": "material",
+          "concept": "Er unterbricht einen Teil der möglichen Stromschleifen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "text",
+                  "text": "Er unterbricht einen Teil der möglichen Stromschleifen."
+                }
+              ],
+              [
+                {
+                  "type": "text",
+                  "text": "Er verstärkt automatisch den Permanentmagneten."
+                }
+              ]
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9146BTS7F78QKCJVPSQKC2X",
+          "slug": "ph10-wirbelstrom-kontrolle",
+          "language": "de",
+          "tier": "tier2_deep",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-gymnasium-10/#lesson=wirbelstrom-projekt",
+          "question": "Wozu dient der Vergleich mit einer Messung ohne Magnet bei demselben Bremsversuch?",
+          "materiality": "material",
+          "concept": "Er zeigt die Abbremsung durch andere Ursachen wie die Lagerreibung.",
+          "sample_solution": "Die Messung ohne Magnet dient als Kontrolle. Vergleiche bei demselben Aufbau und Anfangstempo, um eine zusätzliche magnetische Bremsung von der Grundbremsung zu unterscheiden."
+        }
+      ]
+    }
+  ]
+}

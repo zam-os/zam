@@ -1,0 +1,2798 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:englisch-fos-11",
+	"version": "2026.12.1",
+	"title": "Englisch 11 Fachoberschule Bayern (alle Ausbildungsrichtungen)",
+	"description": "39 Lernlektionen und 78 Karten zu Englisch 11 an der Fachoberschule: Hören und Lesen, Sprechen und Diskussion, Schreiben und Sprachmittlung, Wortschatz, Grammatik und Aussprache, interkulturelle Begegnungen, Text- und Medienarbeit, Lernmethoden und Recherche sowie die Themengebiete der Jahrgangsstufe.",
+	"publisher": "ZAM Academy",
+	"sources": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/englisch",
+			"checked": "2026-12-08",
+			"label": "LehrplanPLUS Bayern · Englisch 11 Fachoberschule"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01M9ARCRG0RGQQNAERXEVM3ZER",
+			"atom_uri": "urn:zam:atom:01M9ARCRG0RGQQNAERXEVM3ZER",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-listening-accents",
+			"title": "Follow speakers with different accents",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-listening-accents",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRG1SDQZGWPG7ZEN02BP",
+					"slug": "efos11-listening-accents-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does Sophie recommend when a word is missing?",
+					"concept": "Write the key words, mark the gap and ask at the break.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Write the key words, mark the gap and ask at the break.",
+							"Guess the word from its first sound only."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-listening-accents"
+				},
+				{
+					"id": "01M9ARCRG2M9JSX3DWJ5T6BE12",
+					"slug": "efos11-listening-accents-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "You are new on a worksite and you do not understand one word in the safety briefing. Explain in three steps what you do.",
+					"concept": "Erst Thema und Haltung, dann Signalwörter, dann Details. Fehlendes Wort markieren statt erraten.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First I write down the key words of the briefing: machine, blue box, safety, gloves. Second I mark the gap where I did not understand and keep working on the task I can still do. Third I ask at the break: could you repeat that last part? That way the briefing does not stop and I keep my place."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-listening-accents"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRG32MEECTHE3NXKHCCD",
+			"atom_uri": "urn:zam:atom:01M9ARCRG32MEECTHE3NXKHCCD",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-listening-gist-detail",
+			"title": "Get the gist, then the details",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-listening-gist-detail",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRG0RGQQNAERXEVM3ZER",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRG44JRERVVNMEX5KD2C",
+					"slug": "efos11-listening-gist-detail-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does the school train its students for?",
+					"concept": "For everyday situations they have to handle on their own abroad.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"For everyday situations they have to handle on their own abroad.",
+							"For long vocabulary lists before the final exam."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-listening-gist-detail"
+				},
+				{
+					"id": "01M9ARCRG52QS1ZZ95ZBCC2601",
+					"slug": "efos11-listening-gist-detail-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "You are preparing a short news summary for your class. Write what you put into the first sentence and what comes later.",
+					"concept": "Erst Thema und Wendepunkt, dann Namen, Zahlen und Beispiele. Zwei Durchgänge schützen deine Aufmerksamkeit.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First sentence: an exchange project in our region now runs in both directions and prepares students for real situations. Second: the teacher explains that the students train situations with the drama group. Third: the surprise, a student who found the speed of replies harder than the language. Details about numbers come last if they matter."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-listening-gist-detail"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRG6GH5KBTRZV42T875T",
+			"atom_uri": "urn:zam:atom:01M9ARCRG6GH5KBTRZV42T875T",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-listening-attitude",
+			"title": "Hear attitudes and moods",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-listening-attitude",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRG32MEECTHE3NXKHCCD",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRG702795XBFQPTSM089",
+					"slug": "efos11-listening-attitude-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What creates the irony in the clip?",
+					"concept": "The singer stays completely serious while the drummer reacts with raised eyebrows.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The singer stays completely serious while the drummer reacts with raised eyebrows.",
+							"The music becomes loud and angry."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-listening-attitude"
+				},
+				{
+					"id": "01M9ARCRG8MVKNQ3GRWN6Z7J4N",
+					"slug": "efos11-listening-attitude-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "You are analysing an unknown music video for your English class. Write the three questions you ask before you interpret it.",
+					"concept": "Stimmung liegt zwischen Stimme, Text und Bild. Erst einzeln notieren, dann im Kontrast deuten.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First I ask what the words say and where the voice changes. Second I ask what the camera does in the shot where the key line falls, and whether the cut changes the meaning. Third I ask what the sounds do, for example music stopping or a room tone. Only after that do I write my interpretation of the mood."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-listening-attitude"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRG9EB1Z65R2G0X4MFGR",
+			"atom_uri": "urn:zam:atom:01M9ARCRG9EB1Z65R2G0X4MFGR",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-reading-report",
+			"title": "Read a report and find what matters",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-reading-report",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRG6GH5KBTRZV42T875T",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRGAVGY045JER33H7Y91",
+					"slug": "efos11-reading-report-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is the main claim of the report?",
+					"concept": "The distance is not the problem, the comfort of the route is.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The distance is not the problem, the comfort of the route is.",
+							"Students spend much more time in class than planned."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-reading-report"
+				},
+				{
+					"id": "01M9ARCRGB42HMYH8AM9S73Y15",
+					"slug": "efos11-reading-report-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "You receive a short report on screen time at your school. Write the three questions you ask before you summarise it.",
+					"concept": "Erst die Kernaussage, dann die Belege. Jede Zahl gehört zu genau einer Aussage.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First I ask what the report claims in one sentence. Second I ask which figures support that claim and which are only background. Third I ask how certain the authors are, looking at words like suggests or proves. Then I write the summary with claim, evidence and recommendation."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-reading-report"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRGCVZRHBX04K91516TR",
+			"atom_uri": "urn:zam:atom:01M9ARCRGCVZRHBX04K91516TR",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-reading-short-story",
+			"title": "Read a short story closely",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-reading-short-story",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRG9EB1Z65R2G0X4MFGR",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRGDENFAY5GM2BEGJ6P8",
+					"slug": "efos11-reading-short-story-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does the foreman teach Leila?",
+					"concept": "That a question is a tool, not a sign of weakness.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"That a question is a tool, not a sign of weakness.",
+							"That new workers should stay quiet until they are asked something."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-reading-short-story"
+				},
+				{
+					"id": "01M9ARCRGE8N0HZNGQBD2JV9FT",
+					"slug": "efos11-reading-short-story-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "A short story is used in your exam. Write down how you find the key scene in three steps.",
+					"concept": "Deutung = Stelle im Text + sprachliches Mittel + Wirkung. Die Perspektive färbt jedes Detail.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First I read for the plot and mark where something changes. Second I read again and note the sentences around that place, especially changes in tense and in sentence length. Third I check whose point of view it is, because the perspective decides whether the short answer sounds cold or caring."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-reading-short-story"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRGFZRAEAFJT2QARA4CM",
+			"atom_uri": "urn:zam:atom:01M9ARCRGFZRAEAFJT2QARA4CM",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-speaking-situations",
+			"title": "Handle everyday situations abroad",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-speaking-situations",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRGCVZRHBX04K91516TR",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRGG7SH8BERM9A0AMNWW",
+					"slug": "efos11-speaking-situations-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does Sam do when the confirmation cannot be shown?",
+					"concept": "He gives the name on the booking and checks the details with the staff.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"He gives the name on the booking and checks the details with the staff.",
+							"He asks the staff to read the confirmation from his phone."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-speaking-situations"
+				},
+				{
+					"id": "01M9ARCRGHJ99TRSVW7NTTDV18",
+					"slug": "efos11-speaking-situations-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Prepare for an exam task: you need something to eat and you do not know the word for it. Explain your situation and ask for help.",
+					"concept": "Anrede, Anliegen, Prüfen, Nachfragen. Höflichkeit im Register, Klarheit im Inhalt.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Good evening. I am looking for something to eat and I do not know the word for it in English. It is warm, it is served in a bowl and it comes with bread. Could you tell me what it is called and whether the kitchen still serves it in the evening? Thank you for your help."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-speaking-situations"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRGJD5NYX4XBZS58WEBN",
+			"atom_uri": "urn:zam:atom:01M9ARCRGJD5NYX4XBZS58WEBN",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-speaking-repair",
+			"title": "Keep talking: paraphrase and repair",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-speaking-repair",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRGFZRAEAFJT2QARA4CM",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRGK6YKT3QN6QXY6KE76",
+					"slug": "efos11-speaking-repair-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does the list suggest you do if the word is still missing?",
+					"concept": "Give a description first and then ask for the English word.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Give a description first and then ask for the English word.",
+							"Apologise again and try the same word louder."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-speaking-repair"
+				},
+				{
+					"id": "01M9ARCRGMT5H0P19SPS274VFB",
+					"slug": "efos11-speaking-repair-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Prepare a spoken answer for your exam: describe a tool you have used without naming it.",
+					"concept": "Umschreiben statt verstummen: Funktion, Zweck, Gegenstück. Danach einmal nach dem Wort fragen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "It is something you hold in your hand and it has a long handle. You put it on a wheel and you turn it, and the wheel goes around and around. It is used when something is too tight and you cannot open it by hand. It is heavy, it is metal, and you can hear a click when it works. Sorry, what is this called in English? It is used for bolts, I think."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-speaking-repair"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRGNCF0FCJ2W38F6EVS7",
+			"atom_uri": "urn:zam:atom:01M9ARCRGNCF0FCJ2W38F6EVS7",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-speaking-discussion",
+			"title": "Take part in a discussion",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-speaking-discussion",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRGJD5NYX4XBZS58WEBN",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRGP2VBQXH2W7KNFAJNN",
+					"slug": "efos11-speaking-discussion-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does the group agree on at the end of the discussion?",
+					"concept": "The solution has to include rules, not only personal courage.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The solution has to include rules, not only personal courage.",
+							"Every unpaid practice should be banned, because Lea demands it."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-speaking-discussion"
+				},
+				{
+					"id": "01M9ARCRGQ12VKNCY18B6FK0NP",
+					"slug": "efos11-speaking-discussion-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Run a three-minute discussion on a new topic: introduce your position, react to two contributions of other speakers and close with a summary of the result.",
+					"concept": "Beitrag = Position + Grund + Folge. Am Ende fasst eine Person das Ergebnis der Diskussion zusammen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First I state my position and one reason. Then I react to a colleague by agreeing with one point and disagreeing with another, using phrases such as in my view or I partly agree. At the end I summarise what the group has agreed on and what is still open."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-speaking-discussion"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRGR7VSDZARNBXAQZE6H",
+			"atom_uri": "urn:zam:atom:01M9ARCRGR7VSDZARNBXAQZE6H",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-writing-discussion",
+			"title": "Write a structured discussion",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-writing-discussion",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRGNCF0FCJ2W38F6EVS7",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRGS37Y96KTB9CY668Q8",
+					"slug": "efos11-writing-discussion-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does the source text leave open?",
+					"concept": "It leaves open who pays the allowance and what happens if a company names no mentor.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It leaves open who pays the allowance and what happens if a company names no mentor.",
+							"It leaves open whether placements should exist at all."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-writing-discussion"
+				},
+				{
+					"id": "01M9ARCRGT9G3QXB4TE08K8993",
+					"slug": "efos11-writing-discussion-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write the middle part of a structured discussion: present both positions fairly and then defend your own view on a new question about internships.",
+					"concept": "Diskussion = Einleitung + beide Seiten + eigene Position mit Beleg + Schlussfolgerung.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Position A sees the costs of unpaid work as a reason to change the rules. Position B sees a placement without a clear plan as useless. In my view both sides are right, but the costs decide the case, because a student cannot pay for the learning. A compromise would be a named mentor, a written plan and a small allowance."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-writing-discussion"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRGVJBJ7JR65DWGC6G06",
+			"atom_uri": "urn:zam:atom:01M9ARCRGVJBJ7JR65DWGC6G06",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-writing-cartoon",
+			"title": "Describe and analyse a cartoon",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-writing-cartoon",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRGR7VSDZARNBXAQZE6H",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRGW3TQN8V3JE12A3WEE",
+					"slug": "efos11-writing-cartoon-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is the main message of the cartoon?",
+					"concept": "Tourism leaves damage in mountain villages while visitors treat nature as something to buy.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Tourism leaves damage in mountain villages while visitors treat nature as something to buy.",
+							"Tour buses are too large for the narrow mountain roads."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-writing-cartoon"
+				},
+				{
+					"id": "01M9ARCRGX4GP62HY9TG4XFNNM",
+					"slug": "efos11-writing-cartoon-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Use the cartoon as evidence in a short argument for a class discussion about responsible tourism.",
+					"concept": "Karikatur: beschreiben, deuten, beziehen. Nur Sichtbares beschreiben, die Hauptaussage argumentativ nutzen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The cartoon shows who carries the costs of tourism. A bus full of visitors passes a village that receives little from their money. If the question is how tourism should be organised, then rules about visitor numbers, quiet hours and local income are more useful than a general call for more tourism."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-writing-cartoon"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRGYPGX9HK4K71ZPMC1H",
+			"atom_uri": "urn:zam:atom:01M9ARCRGYPGX9HK4K71ZPMC1H",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-writing-motivation",
+			"title": "Write a letter of motivation",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-writing-motivation",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRGVJBJ7JR65DWGC6G06",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRGZRGERZ4QQ2EC5TXM9",
+					"slug": "efos11-writing-motivation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does the example opening show?",
+					"concept": "It links the advertisement to a concrete experience that fits the job.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It links the advertisement to a concrete experience that fits the job.",
+							"It praises the agency in general terms."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-writing-motivation"
+				},
+				{
+					"id": "01M9ARCRH09K83ZJMQYMV9801W",
+					"slug": "efos11-writing-motivation-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Rewrite the opening for a different advertisement and keep the conventions of a letter of motivation.",
+					"concept": "Motivationsschreiben = Bezug zur Stelle + Stärke mit Beispiel + Zusage. Der Firmenname ersetzt keine Information.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Dear hiring team, the advertisement for a workplace in a bakery appeals to me because the job combines early shifts with a real product. In my family I have baked bread every Saturday for three years, and I know how to plan that work in good time."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-writing-motivation"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRH1605KNQBGTKF0XJA7",
+			"atom_uri": "urn:zam:atom:01M9ARCRH1605KNQBGTKF0XJA7",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-writing-email",
+			"title": "Write emails that fit the purpose",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-writing-email",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRGYPGX9HK4K71ZPMC1H",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRH20N93NED22ATB8HAT",
+					"slug": "efos11-writing-email-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What makes Mail B a professional email?",
+					"concept": "It names the subject, the request and the deadline in a neutral tone.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It names the subject, the request and the deadline in a neutral tone.",
+							"It uses a friendly greeting to make the tone personal."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-writing-email"
+				},
+				{
+					"id": "01M9ARCRH3RB6QS2S2EVGH9DZB",
+					"slug": "efos11-writing-email-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a short private email that invites a friend to a trip and refers to the photos you mentioned.",
+					"concept": "Betreff kündigt an, Anrede passt zum Register, Schluss nennt dich vollständig. Privat darf locker, beruflich bleibt neutral.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Hi Mia, I am back from the lake and I have photos of the whole group. Are you free on Sunday afternoon, or shall we meet next week? I can bring the photos to the station, then we can choose one together. Greetings, Jonas."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-writing-email"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRH44YF7P9JSZBSTRAAQ",
+			"atom_uri": "urn:zam:atom:01M9ARCRH44YF7P9JSZBSTRAAQ",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-mediation-speaking",
+			"title": "Mediate in a conversation",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-mediation-speaking",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRH1605KNQBGTKF0XJA7",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRH5DW8VJG04G8X27Q8R",
+					"slug": "efos11-mediation-speaking-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does the helper do before answering the receptionist?",
+					"concept": "She asks a question in English about the need of the guest for a quiet room.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"She asks a question in English about the need of the guest for a quiet room.",
+							"She translates every sentence of the conversation word by word."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-mediation-speaking"
+				},
+				{
+					"id": "01M9ARCRH6Z0Y3A0ZE973TEXXT",
+					"slug": "efos11-mediation-speaking-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Plane ein Sprachmittlungsgespräch an einer Hotelrezeption für eine neue Situation: Der Gast braucht eine klare Terminangabe, die Rezeption muss den Ablauf erklären. Halte fest, welche Information du zuerst sicherst, welche Formulierung du wählst und wie du prüfst, ob alles angekommen ist.",
+					"concept": "Sprachmitteln: Rolle klären, Information auswählen, in eigene Worte fassen, nachfragen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Zuerst sichere ich die Terminangabe, weil beide Seiten sie für die Buchung brauchen; den Ablauf kläre ich danach, da er für die Rechnung keine Rolle spielt. Für den englischen Begriff checkout verwende ich den Ausdruck return the key, der im Alltag der Rezeption vorkommt. Am Ende frage ich den Gast, ob Termin und Ablauf klar sind, und lasse mir den Termin auf Deutsch wiederholen, wenn ein Satz unklar bleibt."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-mediation-speaking"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRH79K4PQJ6ZEJFR89ER",
+			"atom_uri": "urn:zam:atom:01M9ARCRH79K4PQJ6ZEJFR89ER",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-mediation-text",
+			"title": "Mediate a text into German",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-mediation-text",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRH44YF7P9JSZBSTRAAQ",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRH84YWZRWQ9PV8WYJ6Z",
+					"slug": "efos11-mediation-text-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is the main message of the company description?",
+					"concept": "The workshop wants bicycles to be repaired and to last long instead of being replaced.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The workshop wants bicycles to be repaired and to last long instead of being replaced.",
+							"The company wants to sell as many new bicycles as possible."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-mediation-text"
+				},
+				{
+					"id": "01M9ARCRH9R55MHYS1884G2A53",
+					"slug": "efos11-mediation-text-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Übertrage denselben Text für ein anderes Publikum: Eine Schülergruppe soll daraus eine Idee für den Englishclub gewinnen. Halte fest, was du auswählst, welchen Registerton du nutzt und welchen Fachbegriff du erklärst.",
+					"concept": "Textmediation: Hauptaussagen markieren, umschreiben statt übersetzen, Fachbegriffe erklären, Register der Zielgruppe wählen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Für die Schülergruppe wähle ich die Idee, dass alte Rahmen repariert und wieder benutzt werden, weil Nachhaltigkeit hier praktisch statt theoretisch auftaucht. Der Ton ist locker und kurz, damit die Idee in einer Minute vorstellbar bleibt. Den Begriff Solaranlage erkläre ich mit einem Satz: eine Anlage, die aus Sonnenlicht Strom für die Werkstatt macht. Der Umweltbezug bleibt erhalten, die Angaben zur Lieferkette lasse ich weg."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-mediation-text"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRHA1G5WTP7D7F6M640G",
+			"atom_uri": "urn:zam:atom:01M9ARCRHA1G5WTP7D7F6M640G",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-vocabulary-precision",
+			"title": "Choose the word that fits",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-vocabulary-precision",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRH79K4PQJ6ZEJFR89ER",
+					"type": "soft",
+					"rationale": "Baut auf der letzten Lektion der vorherigen Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRHBJPM3N3EJRZXRGTDG",
+					"slug": "efos11-vocabulary-precision-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is the difference between look at and watch in the text?",
+					"concept": "Look at means a quick check, watch means following something over a longer time.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Look at means a quick check, watch means following something over a longer time.",
+							"Both words mean exactly the same thing in every context."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-vocabulary-precision"
+				},
+				{
+					"id": "01M9ARCRHCGFYMJV69QB2XRY5K",
+					"slug": "efos11-vocabulary-precision-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write an email to a supervisor at an internship and explain which words you use for your tasks and your motivation, and which false friend you avoided.",
+					"concept": "Wortwahl ist Absicht: gleiche Grundbedeutung, anderer Fokus. Prüfe immer Dauer, Rolle der Person, Register und typische Fehlvorstellung.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "I am writing to apply for the internship because I would like to work with a team and gain practical experience. In the last months I have learned to attend to details, so I will be able to follow the process closely and report on it. I will not write consequent, although the German word konsequent looks similar: consequent means following as a result, while consistent is the word for a steady approach in a formal situation."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-vocabulary-precision"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRHD0E7BWWNXJRTHD280",
+			"atom_uri": "urn:zam:atom:01M9ARCRHD0E7BWWNXJRTHD280",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-vocabulary-topics",
+			"title": "Grow your topic vocabulary",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-vocabulary-topics",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRHA1G5WTP7D7F6M640G",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRHE29T0FQM05VJGE9FH",
+					"slug": "efos11-vocabulary-topics-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What makes a word net useful for a topic?",
+					"concept": "It links the core word to its family, its collocations and your own sentence.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It links the core word to its family, its collocations and your own sentence.",
+							"It saves time because you only have to learn one word per topic."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-vocabulary-topics"
+				},
+				{
+					"id": "01M9ARCRHFX5DXTT64FWGAEGM6",
+					"slug": "efos11-vocabulary-topics-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a short paragraph about your plans for work or free time next year, use at least four words from a word net with one collocation, and add one sentence about why the topic fits your experience.",
+					"concept": "Themenwortschatz wächst über Wortfamilie, feste Wendung und eigenen Satz. Jedes neue Wort kommt mit Beispiel, Aussprache und Auswahlregel in dein Netz.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Next year I want to start an apprenticeship in the field of care work. The topic word training matters to me because I would like to work with a team and to be responsible for my own tasks. In my free time I volunteer at the sports club, where I take care of the equipment together with two other students."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-vocabulary-topics"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRHGXGDTMTPPQH4MGKTA",
+			"atom_uri": "urn:zam:atom:01M9ARCRHGXGDTMTPPQH4MGKTA",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-grammar-aspect",
+			"title": "Tense and aspect in context",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-grammar-aspect",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRHD0E7BWWNXJRTHD280",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRHHCP4FX63NK16QW8Z9",
+					"slug": "efos11-grammar-aspect-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which tense reports the result of a completed action up to now?",
+					"concept": "The present perfect, for example we have learned that a plan is worth nothing without a deadline.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The present perfect, for example we have learned that a plan is worth nothing without a deadline.",
+							"The simple past, because it also points to the present."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-grammar-aspect"
+				},
+				{
+					"id": "01M9ARCRHJT4J19ZJBP9YHV014",
+					"slug": "efos11-grammar-aspect-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a short report about an event of the past week at school or at work, using the simple past, the past progressive and the present perfect, and mark the intention of each form.",
+					"concept": "Die Form folgt der Absicht: Zustand, laufende Handlung, Ergebnis oder Plan. Abgeschlossene Handlungen im Bericht stehen im simple past, das perfect verbindet ein Ereignis mit einem Bezugspunkt.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "On Monday our group was preparing the presentation while the teacher checked the slides. By Tuesday we had finished the first draft, and the projector worked. Now the slides are ready, and the group has learned to work with a fixed deadline. Simple past marks the finished actions, past progressive marks what was going on, and present perfect marks the result up to now."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-grammar-aspect"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRHKSFY23H6VGEMM42MJ",
+			"atom_uri": "urn:zam:atom:01M9ARCRHKSFY23H6VGEMM42MJ",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-grammar-conditionals",
+			"title": "Conditions and consequences",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-grammar-conditionals",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRHGXGDTMTPPQH4MGKTA",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRHM9MPM0N8A5RGERRAJ",
+					"slug": "efos11-grammar-conditionals-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does unless mean in a conditional sentence?",
+					"concept": "It means if not, for example unless you book your flight in advance.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It means if not, for example unless you book your flight in advance.",
+							"It means if and it introduces a real condition."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-grammar-conditionals"
+				},
+				{
+					"id": "01M9ARCRHNWAZ1FQBGAVB11MZJ",
+					"slug": "efos11-grammar-conditionals-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write an email to the coordinator of an internship: explain what you would do if you were offered the placement and how you would proceed if the schedule changed.",
+					"concept": "Die Form folgt der Realität: present für reale Fälle, past für Hypothesen, past perfect für verpasste Gelegenheiten; unless heißt wenn nicht. Prüfe immer, ob die Folge logisch aus der Bedingung folgt.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "If I were offered the placement, I would start with the safety briefing and ask for the contact details of my mentor. If the schedule changed, I would ask for a new plan in writing. Provided that the company accepts part-time work during the examination period, I can combine both."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-grammar-conditionals"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRHPFSJ0M0R2M7F41CJ4",
+			"atom_uri": "urn:zam:atom:01M9ARCRHPFSJ0M0R2M7F41CJ4",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-grammar-passive",
+			"title": "Describe processes with the passive",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-grammar-passive",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRHKSFY23H6VGEMM42MJ",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRHQVXTFSZ03GV17C8QY",
+					"slug": "efos11-grammar-passive-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does the passive voice put at the centre of a process report?",
+					"concept": "The action and its result, not the person who acts.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The action and its result, not the person who acts.",
+							"The person who acts, because the by-phrase comes first."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-grammar-passive"
+				},
+				{
+					"id": "01M9ARCRHRQ1ZTBNECTPW6WP0M",
+					"slug": "efos11-grammar-passive-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Present a process from your school or your internship in a short passive paragraph and name the agent once, only where the information really needs it.",
+					"concept": "Im Passiv steht der Vorgang im Mittelpunkt, das Agens nur in der by-Phrase. Nutze das Passiv für Prozesse und allgemein gültige Fakten.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Every Friday the tables are cleared after lunch. The leftovers are weighed and recorded. Next week the results will be discussed with the class, and a new plan will be tested. The waste is reduced by the canteen team together with the students."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-grammar-passive"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRHS2KJA5RFFEPZN5EQK",
+			"atom_uri": "urn:zam:atom:01M9ARCRHS2KJA5RFFEPZN5EQK",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-grammar-linking",
+			"title": "Connect ideas and mark emphasis",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-grammar-linking",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRHPFSJ0M0R2M7F41CJ4",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRHTDZET2B5K8XEF8P1R",
+					"slug": "efos11-grammar-linking-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which connector introduces a contrast between two ideas?",
+					"concept": "However, although or on the other hand.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"However, although or on the other hand.",
+							"Because, since it explains the reason for the first idea."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-grammar-linking"
+				},
+				{
+					"id": "01M9ARCRHVBP66YG8J6AEZQJY3",
+					"slug": "efos11-grammar-linking-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a paragraph that argues for one change in your school, use at least four different connectors with different functions and put one element in the front of a sentence for emphasis.",
+					"concept": "Konnektoren zeigen die Logik: Grund, Folge, Gegensatz, Einschränkung. Für die Hervorhebung stellst du das wichtige Element an den Satzanfang; das Satzende trägt die neue Information.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Although our school has many computers, lessons still use paper worksheets almost every day. Because the devices are rarely shared, a few students get less practice with digital documents. Furthermore, teachers lose time when every file has to be printed. Therefore, we suggest that the school provides a small set of shared devices for the first weeks of term."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-grammar-linking"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRHWFKARKS4AA8V18D60",
+			"atom_uri": "urn:zam:atom:01M9ARCRHWFKARKS4AA8V18D60",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-intonation-presenting",
+			"title": "Intonation for presenting",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-intonation-presenting",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRHS2KJA5RFFEPZN5EQK",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRHXECWM86AX5YQD7ZT2",
+					"slug": "efos11-intonation-presenting-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Where should the stress fall in a presentation sentence?",
+					"concept": "On the content words, not on the grammatical words.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"On the content words, not on the grammatical words.",
+							"On every long word, because long words are always stressed."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-intonation-presenting"
+				},
+				{
+					"id": "01M9ARCRHYM6HQSSBV0GHH4W4E",
+					"slug": "efos11-intonation-presenting-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Prepare a spoken introduction of three sentences for a topic from your school project or your internship, mark the stressed content words, use one contrast with a falling tone and write down how the stress steers the meaning.",
+					"concept": "Betonung setzt den Fokus, Pausen gliedern, der fallende Ton schließt einen Gedanken. Übertrage das Muster auf neue Formulierungen, statt abzulesen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "My notes say: Today I want to talk about the SHARING of devices in our school. BUT there is one problem: only a few students get access to them. So that is the plan for the next term."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-intonation-presenting"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRHZYY51TP77A8FKW6MZ",
+			"atom_uri": "urn:zam:atom:01M9ARCRHZYY51TP77A8FKW6MZ",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-intonation-irony",
+			"title": "Read irony and emotion",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-intonation-irony",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRHWFKARKS4AA8V18D60",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRJ045MKGXV1Y1R0AZ9J",
+					"slug": "efos11-intonation-irony-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How can you recognise irony in writing?",
+					"concept": "The literal words contradict the situation or the tone shows the opposite.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The literal words contradict the situation or the tone shows the opposite.",
+							"The sentence always contains a question mark."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-intonation-irony"
+				},
+				{
+					"id": "01M9ARCRJ1TFCYK5T1ZT9W1V61",
+					"slug": "efos11-intonation-irony-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Reply in the group chat to two of the utterances and add one sentence for each reply in which you explain how you read the intention.",
+					"concept": "Ironie liegt im Widerspruch zwischen Wortlaut und Situation. Achte auf Inhalt, Ton und Register, und antworte auf die Absicht, nicht auf die wörtliche Form.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "To the printer comment I write: I can bring the forms on paper, so at least we do not lose the deadline. That is helpful and keeps the tone polite. To the timetable comment I write: One free period is still one period. I take the joke seriously without making fun of the writer."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-intonation-irony"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRJ20WSAWPBXFNKYQMD1",
+			"atom_uri": "urn:zam:atom:01M9ARCRJ20WSAWPBXFNKYQMD1",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-culture-openness",
+			"title": "Stay open in unfamiliar situations",
+			"domain": "englisch/intercultural",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-culture-openness",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRHZYY51TP77A8FKW6MZ",
+					"type": "soft",
+					"rationale": "Baut auf der letzten Lektion der vorherigen Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "intercultural",
+					"topic_title": "Meet other cultures"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRJ3K9BDW3300EG3RAQ4",
+					"slug": "efos11-culture-openness-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What helped the writer most during the internship?",
+					"concept": "Asking a practical question and adjusting to new habits.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Asking a practical question and adjusting to new habits.",
+							"Keeping strictly to the rules of the first day."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-culture-openness"
+				},
+				{
+					"id": "01M9ARCRJ4N77D0HCNZJNZ7HHK",
+					"slug": "efos11-culture-openness-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Prepare and deliver a two-minute talk for a partner school: how you would handle your first week in an unfamiliar workplace abroad.",
+					"concept": "Erwartung benennen, offen nachfragen, eigenes Verhalten anpassen: Offenheit ist eine Frage, kein Urteil über eine Kultur.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "If I work abroad again, I will write down three expectations before I arrive and mark them as assumptions. In the first days I will ask one clear question about what people expect from me, and I will adapt my behaviour, not my respect. I will also notice what my own culture takes for granted, because that is usually where misunderstandings start. I am not trying to become someone else; I want to be a good guest in a routine that is not mine."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-culture-openness"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRJ5N5BGAP3AKNGN09CG",
+			"atom_uri": "urn:zam:atom:01M9ARCRJ5N5BGAP3AKNGN09CG",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-culture-compare",
+			"title": "Compare everyday life across cultures",
+			"domain": "englisch/intercultural",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-culture-compare",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRJ20WSAWPBXFNKYQMD1",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "intercultural",
+					"topic_title": "Meet other cultures"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRJ60VVXD3W9QBY2QBKH",
+					"slug": "efos11-culture-compare-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What do the three portraits show?",
+					"concept": "Three individual routines, each in its own situation.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Three individual routines, each in its own situation.",
+							"Three typical national ways of life."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-culture-compare"
+				},
+				{
+					"id": "01M9ARCRJ7PD2MC79Z8VDRSQXX",
+					"slug": "efos11-culture-compare-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Prepare a short talk for an exchange group: two everyday situations in your own town and in a partner town, with one difference and one common point each.",
+					"concept": "Kulturell vergleichen heißt: an konkreten Alltagshandlungen ansetzen, mit gleichen Fragen arbeiten und die eigene Prägung mitdenken.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "In my town, the working day starts at seven, and many people use the bus. In the partner town, the day starts later and more people drive. A common point is that both places are quiet at the weekend. A difference is the lunch break: we eat at home, and in the partner town people eat together in the canteen. These are observations from a few people, not rules for the whole town."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-culture-compare"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRJ8DW2G2V6VRJWQRWR2",
+			"atom_uri": "urn:zam:atom:01M9ARCRJ8DW2G2V6VRJWQRWR2",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-culture-misunderstanding",
+			"title": "Clear up misunderstandings",
+			"domain": "englisch/intercultural",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-culture-misunderstanding",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRJ5N5BGAP3AKNGN09CG",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "intercultural",
+					"topic_title": "Meet other cultures"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRJ9XJ70VHTWSY3RHMBP",
+					"slug": "efos11-culture-misunderstanding-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How does the trainee clear up the misunderstanding about the start time?",
+					"concept": "She asks for the current timetable and checks the details.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"She asks for the current timetable and checks the details.",
+							"She guesses the time and goes home early."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-culture-misunderstanding"
+				},
+				{
+					"id": "01M9ARCRJAZNWAPZ5YJJ639YGH",
+					"slug": "efos11-culture-misunderstanding-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Role play with a partner: your plan was misunderstood. Ask two clarifying questions, react politely to the correction and agree on the next step.",
+					"concept": "Missverständnisse klären: nachfragen, die Perspektive des anderen mitdenken, höflich korrigieren und die eigene Unsicherheit benennen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "So, what I heard is that the meeting starts at nine, not at ten. Did I understand you correctly? And does the new time work for everyone? When you say that, you mean the room on the first floor? Then I will send the plan again with the new time."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-culture-misunderstanding"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRJBA1HG283M399NNAMD",
+			"atom_uri": "urn:zam:atom:01M9ARCRJBA1HG283M399NNAMD",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-text-tools",
+			"title": "Work through a text with a dictionary",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-text-tools",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRJ8DW2G2V6VRJWQRWR2",
+					"type": "soft",
+					"rationale": "Baut auf der letzten Lektion der vorherigen Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRJCR7Q7FMGQ1XC1GF4Y",
+					"slug": "efos11-text-tools-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How should you read this text with a dictionary?",
+					"concept": "First for the topic and the structure, then for details and hard words.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"First for the topic and the structure, then for details and hard words.",
+							"Word by word from the first line."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-text-tools"
+				},
+				{
+					"id": "01M9ARCRJDTMDTRQE92DD91AW3",
+					"slug": "efos11-text-tools-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "You have an authentic article about waste and recycling at school. Plan the first ten minutes of reading and what you will look up afterwards.",
+					"concept": "Erst Globalverständnis und Argumentationsaufbau, dann Detailarbeit; das Wörterbuch kommt gezielt und mit einer Vermutung davor.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First ten minutes: title, first and last paragraph, the key terms, my own guess at the argument. Afterwards: two hard words, one number and one opinion. I write my guess down before the dictionary and correct it afterwards, so I can see how far I was right."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-text-tools"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRJER45BBREZQTTYK1EC",
+			"atom_uri": "urn:zam:atom:01M9ARCRJER45BBREZQTTYK1EC",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-outline-arguments",
+			"title": "Build an outline before you write",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-outline-arguments",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRJBA1HG283M399NNAMD",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRJFDVV555VZJGV9V3CN",
+					"slug": "efos11-outline-arguments-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is missing from these draft notes?",
+					"concept": "An order, a clear position and the counterargument.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"An order, a clear position and the counterargument.",
+							"More technical terms."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-outline-arguments"
+				},
+				{
+					"id": "01M9ARCRJGDCKGA12T045773JH",
+					"slug": "efos11-outline-arguments-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Exam task with forty minutes on the question: Should students be paid for their work during a company placement? Prepare an outline with a position, two arguments, one counterargument and a weighing.",
+					"concept": "Arbeitsgrundlage: Argumente sammeln, nach Relevanz ordnen, Position und Gegenargument festlegen, dann erst schreiben.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Position: a small payment makes the placement more fair. Argument one: students cover real costs for travel and food. Argument two: the payment shows that the work is valued. Counterargument: small companies cannot pay much. Weighing and conclusion: a symbolic amount plus travel costs is possible for most firms, so the rule should be clear from the start."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-outline-arguments"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRJHFR8P4AC72MAZW651",
+			"atom_uri": "urn:zam:atom:01M9ARCRJHFR8P4AC72MAZW651",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-argumentative-text",
+			"title": "Write an argumentative text",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-argumentative-text",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRJER45BBREZQTTYK1EC",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRJJ4DMHHTYVPFH4ZXWW",
+					"slug": "efos11-argumentative-text-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does the introduction of an argumentative text do?",
+					"concept": "It names the question and the position of the writer.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It names the question and the position of the writer.",
+							"It lists every example."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-argumentative-text"
+				},
+				{
+					"id": "01M9ARCRJKGFDXE5FC3JCBWDH4",
+					"slug": "efos11-argumentative-text-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Exam task. Write the full argumentative text on the question: Should phones be banned during lessons? Use an introduction, two arguments, a counterargument, a weighing and a conclusion.",
+					"concept": "Einleitung mit Fragestellung, Argumente mit Beleg, Gegenargument mit Abwägung, Schlussfolgerung und kohärente Verknüpfung.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Should phones be banned during lessons? In my view they should be, because they take attention away from the course. My first argument is concentration, since a message that arrives in class is hard to ignore, and my second argument is fairness, because students who do not use their phones are interrupted by those who do. The strongest point against the ban is that a phone can be needed for a medical reason. Nevertheless a rule with a clear exception is better than a rule without one, so phones should stay in the bag during lessons."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-argumentative-text"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRJM8064NS82RD2NQWMT",
+			"atom_uri": "urn:zam:atom:01M9ARCRJM8064NS82RD2NQWMT",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-research-check",
+			"title": "Research and check what you find",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-research-check",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRJHFR8P4AC72MAZW651",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRJNB4FBCBVKP30XEMFD",
+					"slug": "efos11-research-check-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why do you record the date and the exact wording of a figure?",
+					"concept": "So that you can check the claim and quote it correctly.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"So that you can check the claim and quote it correctly.",
+							"To make the list look complete."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-research-check"
+				},
+				{
+					"id": "01M9ARCRJPDFBCW58RX6RMZGZQ",
+					"slug": "efos11-research-check-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Exam task. You have to research the claim that students who sleep less learn less. Write a search plan with three search terms, three source types and two checks.",
+					"concept": "Recherche heißt: Suchbegriffe festlegen, Quellenart wählen, Datum und Wortlaut notieren, Zahlen in der Originalquelle prüfen und Kernaussagen filtern.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Search terms: sleep duration and exam results, sleep and learning in secondary school, sleep and grades research. Source types: a study from a university or a public research body, a report of a school or health office, and an independent article that checks popular claims. Checks: the same figure in the original study, and the group that was actually measured."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-research-check"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRJQGVPNKV2D0P0CAM23",
+			"atom_uri": "urn:zam:atom:01M9ARCRJQGVPNKV2D0P0CAM23",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-learning-vocabulary",
+			"title": "Find your way to learn vocabulary",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-learning-vocabulary",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRJM8064NS82RD2NQWMT",
+					"type": "soft",
+					"rationale": "Baut auf der letzten Lektion der vorherigen Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "methods",
+					"topic_title": "Learn and research on your own"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRJR1S5AX7QX3R0GYEBH",
+					"slug": "efos11-learning-vocabulary-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which method suits a learner who concentrates best while doing something with the hands?",
+					"concept": "Sorting index cards into synonym and opposite groups.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sorting index cards into synonym and opposite groups.",
+							"Using the method that sounds the most scientific."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-learning-vocabulary"
+				},
+				{
+					"id": "01M9ARCRJSW0GKN11612CD0FJQ",
+					"slug": "efos11-learning-vocabulary-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Plan a six-week vocabulary routine for a classmate who must give a short talk: learning type, matching tools and one short test per stage.",
+					"concept": "Bestimme zuerst deinen Lerntyp, dann wähle das passende Werkzeug: Karteikarten für den haptischen Weg, Mindmaps für den visuellen, Selbstgespräche für den kommunikativen, Aufnehmen und Nachsprechen für den auditiven Weg.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First I ask the classmate which way of learning works best for him and which tools he already owns. In the first two weeks he works with index cards, sorting new words into synonyms, opposites and useful phrases. In weeks three and four he uses the same words in self-talk and in a short dialogue with a classmate. In weeks five and six he records himself, listens back and marks the words he still confuses. After each stage he tests ten words and writes down which tool brought the most correct recalls."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-learning-vocabulary"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRJTJQ31A9EBYKJ0W8KS",
+			"atom_uri": "urn:zam:atom:01M9ARCRJTJQ31A9EBYKJ0W8KS",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-study-plan",
+			"title": "Plan your learning and skim texts",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-study-plan",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRJQGVPNKV2D0P0CAM23",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "methods",
+					"topic_title": "Learn and research on your own"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRJVC6DTHTXE7YP48G5K",
+					"slug": "efos11-study-plan-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is the first step when the group opens the article?",
+					"concept": "They skim it in one minute to see the structure and the names.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"They skim it in one minute to see the structure and the names.",
+							"They search for the year the plan was approved."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-study-plan"
+				},
+				{
+					"id": "01M9ARCRJWGS963GC1WHGPFG0D",
+					"slug": "efos11-study-plan-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "You have one hour before a short talk. Describe how you would prepare and which reading strategy you use at each step.",
+					"concept": "Erst skimmen, dann scannen, dann genau lesen: Planung in Etappen mit festen Terminen und geteilter Verantwortung hält deinen Lernfortschritt in Bewegung.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "In the first ten minutes I skim the briefing for the structure, the names and the main claim. In the next twenty minutes I scan for the three data points I need for my argument and mark the lines. Then I collect the arguments that fit my position and write them in three short sentences. In the last twenty minutes I read the contested part closely, because that is where my talk will be questioned. Finally I record myself twice and check whether my first minute is clear."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-study-plan"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRJXFDWSMHSW71V8G8V3",
+			"atom_uri": "urn:zam:atom:01M9ARCRJXFDWSMHSW71V8G8V3",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-sources-credibility",
+			"title": "Judge origin and credibility",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-sources-credibility",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRJTJQ31A9EBYKJ0W8KS",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "methods",
+					"topic_title": "Learn and research on your own"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRJYX5403XVYAN3107K5",
+					"slug": "efos11-sources-credibility-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which check exposes the discussion post?",
+					"concept": "Who wrote it, when it appeared and where the proof is.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Who wrote it, when it appeared and where the proof is.",
+							"Whether its number is bigger than the numbers of the other entries."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-sources-credibility"
+				},
+				{
+					"id": "01M9ARCRJZR99G02EW10QBFPV0",
+					"slug": "efos11-sources-credibility-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "A source is given for your short talk. Write how you would check it before you use it and what you do when a check fails.",
+					"concept": "Prüfe bei jeder Quelle sechs Punkte: Urheber, Institution, Datum, Interessenlage, Beleg und zweite Quelle. Erst danach entscheidest du über die Glaubwürdigkeit.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First I record author, institution, date, interest, evidence and a second source. If author and date are missing, I treat the claim as unverified and look for another entry. If the numbers differ from the second source, I report the difference and do not use the number. If the interest is visible but the evidence is solid, I use the source and name the limitation. What I present is always the check itself, so the audience can follow the decision."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-sources-credibility"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRK0TACXRQJZ1AART9R6",
+			"atom_uri": "urn:zam:atom:01M9ARCRK0TACXRQJZ1AART9R6",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-present-media",
+			"title": "Present with media and answer questions",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-present-media",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRJXFDWSMHSW71V8G8V3",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "methods",
+					"topic_title": "Learn and research on your own"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRK1GDC1GNGA7G6KYQ3R",
+					"slug": "efos11-present-media-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What did the group do when a question had no ready answer?",
+					"concept": "They named the year of the measurement instead of guessing.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"They named the year of the measurement instead of guessing.",
+							"They repeated the last slide word for word."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-present-media"
+				},
+				{
+					"id": "01M9ARCRK253AJFVBMBX5RJPNY",
+					"slug": "efos11-present-media-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Answer two follow-up questions about your topic, and one of them asks for evidence you do not have.",
+					"concept": "Gliederung zuerst: eine Botschaft pro Folie, Medien mit Aufgabe statt Dekoration. In der Rückfrage nennst du den Beleg oder die Grenze deiner Aussage.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "For the first question I answer with the year and the source we used, because that is what the measurement gives us. For the second question I say that we do not have figures for that region yet and I offer to look them up and report back. Then I point to the slide that shows what we do know. I do not invent a number and I do not repeat the slide word for word."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-present-media"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRK32ATQG3Z721MSHYHE",
+			"atom_uri": "urn:zam:atom:01M9ARCRK32ATQG3Z721MSHYHE",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-topic-sport-health",
+			"title": "Sport and health in everyday life",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-topic-sport-health",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRK0TACXRQJZ1AART9R6",
+					"type": "soft",
+					"rationale": "Baut auf der letzten Lektion der vorherigen Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "topics",
+					"topic_title": "Life, work and the world"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRK46NYMRRHFR0EHE1G1",
+					"slug": "efos11-topic-sport-health-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which habit does the writer still keep?",
+					"concept": "Walking home instead of taking the bus.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Walking home instead of taking the bus.",
+							"Eating breakfast every morning."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-topic-sport-health"
+				},
+				{
+					"id": "01M9ARCRK5FW1581R9BV0QAG5E",
+					"slug": "efos11-topic-sport-health-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Give a two-minute recommendation on sport or sleep to a classmate who struggles to concentrate and say how far your advice goes.",
+					"concept": "Bei einer Empfehlung zu Gesundheit und Bewegung nennst du deine eigene Erfahrung, den beobachteten Effekt und die Grenze deiner Aussage.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "I would suggest one small change, not a whole programme: a walk of twenty minutes after school and a fixed end of revision in the evening. In my case the walk and the regular end helped, and the tiredness in class disappeared after a fortnight. I cannot promise the same for you, because I do not know how your timetable looks and I do not know whether sleep is really the problem. If the tiredness continues, I would ask a doctor first. What I can offer is a low effort start that I can describe accurately."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-topic-sport-health"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRK6NCHJD7MG67N4VAFY",
+			"atom_uri": "urn:zam:atom:01M9ARCRK6NCHJD7MG67N4VAFY",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-topic-school-work",
+			"title": "School, internships and the world of work",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-topic-school-work",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRK32ATQG3Z721MSHYHE",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "topics",
+					"topic_title": "Life, work and the world"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRK740BF9J4DW5ZG72J2",
+					"slug": "efos11-topic-school-work-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What did the writer learn to do on the phone?",
+					"concept": "Repeat the problem in own words before giving an answer.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Repeat the problem in own words before giving an answer.",
+							"Promise a quick solution to calm the customer down."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-topic-school-work"
+				},
+				{
+					"id": "01M9ARCRK8B86489YC71KM63W2",
+					"slug": "efos11-topic-school-work-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "You start a new placement next week. Write what you do on your first day, what you promise and what you do when you are unsure.",
+					"concept": "In der Arbeitswelt gelten klare Regeln und Absprachen: Was du zusagst, hältst du auch, und über Unklarheiten fragst du vorher nach.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "On the first day I ask for the list of tasks, the working hours and the rules of the team, and I write them down. I promise to be on time, to ask before I change something and to report a problem on the same day. When I am unsure, I ask one short question before I act, because a wrong change is harder to repair than a question. At the end of the week I look at my notes with my supervisor and ask what she would like me to do differently."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-topic-school-work"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRK96GEZ6TCANT6Z2CWB",
+			"atom_uri": "urn:zam:atom:01M9ARCRK96GEZ6TCANT6Z2CWB",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-topic-leisure",
+			"title": "Free time: what people do and why",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-topic-leisure",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRK6NCHJD7MG67N4VAFY",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "topics",
+					"topic_title": "Life, work and the world"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRKACG4TZP640SC18SVX",
+					"slug": "efos11-topic-leisure-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why does Mira prefer outdoor activities?",
+					"concept": "She wants to switch off after a long school day and to notice the result.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"She wants to switch off after a long school day and to notice the result.",
+							"She believes that every free time activity has to be done outdoors."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-topic-leisure"
+				},
+				{
+					"id": "01M9ARCRKBK81PF7QT85NZF6CN",
+					"slug": "efos11-topic-leisure-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "You have to give a short talk to a partner school about leisure habits in your class. Present two typical free time activities, justify both with a reason, and compare them with the habits in the text. End with one sentence that shows your own view.",
+					"concept": "Freizeit wird über Aktivität plus Grund beschrieben. Nenne Aktivität, Grund und Kontext, bevor du vergleichst.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "In our class, two habits are typical. Many of us play team sports in the afternoon because the activity gives us energy for the next school day. Some students spend their evening online because they want to keep in touch with friends who live far away. The habits in the text are similar in one way: the reason matters more than the activity itself. In my view, digital and outdoor free time can both work well if the result is visible in the evening."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-topic-leisure"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRKCDMR6JSC9DEV24MD7",
+			"atom_uri": "urn:zam:atom:01M9ARCRKCDMR6JSC9DEV24MD7",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-topic-tourism-environment",
+			"title": "Tourism and the environment",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-topic-tourism-environment",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRK96GEZ6TCANT6Z2CWB",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "topics",
+					"topic_title": "Life, work and the world"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRKDHANBX2566XDKE1MH",
+					"slug": "efos11-topic-tourism-environment-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What does the community project achieve?",
+					"concept": "It brings guests by train, keeps them in small guest houses and repairs the cliff path.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It brings guests by train, keeps them in small guest houses and repairs the cliff path.",
+							"It gives up all income from visitors in order to protect the coast."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-topic-tourism-environment"
+				},
+				{
+					"id": "01M9ARCRKE6W96NTFA7RS1Q5V4",
+					"slug": "efos11-topic-tourism-environment-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Your friend is planning a trip to a coastal region and asks whether it is worth the price. Write a short answer of about one hundred and twenty words in which you weigh benefits and costs, name one measure that protects the region and give your own recommendation.",
+					"concept": "Nachhaltiger Tourismus prüft drei Ebenen: Nutzen für die Region, Belastung der Umwelt und Verteilung der Lasten. Nenne immer beides, Nutzen und Belastung.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A trip to a coastal region can be worth it if the money stays in the region. Guests who travel by train and stay in small guest houses support local work and help to repair paths that would otherwise be neglected. At the same time, cars, parking and a wastewater system that is too small can damage the place that visitors came to see. One useful measure is a limit for day visitors, because it keeps noise and waste down without stopping tourism completely. My recommendation is to travel in the off-season, by train and in a small guest house, because the region then benefits while the pressure stays lower."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-topic-tourism-environment"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRKFV173Q2PMGMS1EK12",
+			"atom_uri": "urn:zam:atom:01M9ARCRKFV173Q2PMGMS1EK12",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-topic-current-events",
+			"title": "Current events and developments",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-topic-current-events",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRKCDMR6JSC9DEV24MD7",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "topics",
+					"topic_title": "Life, work and the world"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRKGVQE83M14QHC27J05",
+					"slug": "efos11-topic-current-events-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which item of the digest is the weakest as evidence?",
+					"concept": "The student comparison, because the text says the numbers are only a rough estimate.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The student comparison, because the text says the numbers are only a rough estimate.",
+							"The city report, because the city has an interest in more night buses."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-topic-current-events"
+				},
+				{
+					"id": "01M9ARCRKHRXE26MKGHM4RTT4E",
+					"slug": "efos11-topic-current-events-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "A headline about a health claim appears in your feed. Write a short answer of about one hundred and twenty words in which you check the claim, describe what reliable evidence would have to look like, and give your own opinion with a reason.",
+					"concept": "Eine Meldung ist erst brauchbar, wenn du Quelle, Datum, Beleg und Grenze nennst. Prüfe immer, was die Quelle selbst einschränkt.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "I would first look for the original claim and the source behind it, not for the headline. A video without a named source is not evidence. For me, reliable evidence means a source that names its method, a clear date and a limit of the claim, ideally with an independent check of the same question. I also want to know who benefits if the claim turns out to be true, and my own opinion is that I stay open until I have seen that kind of evidence. A single video is not enough for me, because health claims spread quickly and can change how people behave."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-topic-current-events"
+				}
+			]
+		},
+		{
+			"id": "01M9ARCRKJEAT7G1NKJTERP4MR",
+			"atom_uri": "urn:zam:atom:01M9ARCRKJEAT7G1NKJTERP4MR",
+			"namespace": "zam-academy-englisch-fos-11",
+			"slug": "efos11-english-world",
+			"title": "English-speaking cultures: USA, Great Britain, Australia",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 16,
+			"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-english-world",
+			"prerequisites": [
+				{
+					"atom_id": "01M9ARCRKFV173Q2PMGMS1EK12",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-fos-11",
+					"topic_code": "topics",
+					"topic_title": "Life, work and the world"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "fos",
+					"grade": 11,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": false
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M9ARCRKKMMKN0MJXQW1RJ376",
+					"slug": "efos11-english-world-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What do the three cultural areas have in common?",
+					"concept": "They all use English for daily life and keep it alive with new words and new ways of being polite.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"They all use English for daily life and keep it alive with new words and new ways of being polite.",
+							"Only Great Britain uses English correctly and the other areas make mistakes."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-english-world"
+				},
+				{
+					"id": "01M9ARCRKMKKNJMBXJSNWM6946",
+					"slug": "efos11-english-world-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "You are asked to introduce your own English to students from another country. Write a short answer of about one hundred and twenty words in which you explain which variety you use, what learners often get wrong about it, and what you think about the claim that one variety is the correct one.",
+					"concept": "Englisch als Verbund von Varietäten verstehen: Wortwahl, Schreibweise und Sprechweise verraten den Kulturrraum. Vergleiche, statt eine Variante zur Norm zu erklären.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "I mainly use the variety I learned at school, which follows British spelling and a fairly clear pronunciation. People often get two things wrong: they think that written English has to sound the way it is written, and they expect the same word to mean the same thing in every country. Both expectations are wrong, because each area uses English for its own daily life. In my view, the claim about a correct variety is not useful, since it turns a living language into a test of correctness. A better goal is to understand several varieties and to know which one you are using and why."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-fos-11/#lesson=efos11-english-world"
+				}
+			]
+		}
+	]
+}

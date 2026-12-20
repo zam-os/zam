@@ -20,19 +20,16 @@ import type {
   ChoiceEvidence,
   Database,
   EditorialState,
-  KnowledgeContext,
   ListTokensOptions,
   NeighborhoodToken,
   Rating,
   ReviewActionType,
-  SourceProposalInput,
   SymbiosisMode,
   TokenPattern,
 } from "../../kernel/index.js";
 import {
   addTrustedFolder,
   appendUiObservationReport,
-  applySourceProposals,
   assignTokenToContext,
   BUILT_IN_SENSITIVE_MATCHERS,
   buildReviewQueue,
@@ -48,7 +45,6 @@ import {
   confirmEndpoint,
   confirmFoundations,
   confirmSourceImport,
-  countUserCardsForCurriculumTopic,
   createToken,
   credentialsNeedVaultAccess,
   DEFAULT_VOICE_ENGINE_PREFERENCE,
@@ -56,7 +52,6 @@ import {
   decidePostCapture,
   decidePreCapture,
   deleteCardForUser,
-  deleteCurriculumCardForUser,
   deleteToken,
   deleteTokens,
   discoverSkills,
@@ -87,6 +82,7 @@ import {
   getPreviousLibrary,
   getProviderApiKey,
   getReviewActivity,
+  getSessionOffer,
   getSetting,
   getStudyLearningSettings,
   getStudyWorkloadSettings,
@@ -97,6 +93,7 @@ import {
   getTokensDeleteImpact,
   getTursoCredentials,
   hasCommand,
+  hasNonAcademyCurriculumCells,
   importCurriculumCards,
   inventoryObservationFiles,
   isBitwardenVaultEnabled,
@@ -121,7 +118,6 @@ import {
   listTokens,
   listUnchosenGroups,
   listUnchosenMembers,
-  listUserCardsForCurriculumTopic,
   loadStoredCredentials,
   type ModelCapability,
   type ModelEntry,
@@ -185,9 +181,20 @@ import {
   academyListHandler,
   academyUpdateHandler,
 } from "../academy/handlers.js";
+import { academyProgress } from "../academy/progress.js";
 import {
-  CONTENT_USER_AGENT,
-  cleanHtml,
+  academyProviderAddHandler,
+  academyProviderCheckHandler,
+  academyProviderListHandler,
+  academyProviderRemoveHandler,
+  enrolInstalledHandler,
+  installedProviderTilesHandler,
+  providerEnrolHandler,
+  providerInstallForLibraryHandler,
+  providerListHandler,
+  providerUpdateHandler,
+} from "../academy/provider-handlers.js";
+import {
   readImageOCR,
   readLocalFile,
   readWebLink,
@@ -278,28 +285,7 @@ import {
   resolveKnowledgeContexts,
 } from "../bridge-handlers.js";
 import { installCliShim } from "../cli-install.js";
-import { mapWithConcurrency } from "../curriculum/concurrency.js";
-import {
-  assessCurriculumText,
-  CURRICULUM_PROVIDERS,
-  type CurriculumBreadcrumb,
-  type CurriculumLevel,
-  type CurriculumReadinessReason,
-  type CurriculumSelection,
-  type CurriculumTextReadiness,
-  type CurriculumTopicAlternative,
-  curriculumTopicContentStatus,
-  findCurriculumTopicAlternatives,
-  getCurriculumProvider,
-  getLastCurriculumSelection,
-  setLastCurriculumSelection,
-  type TopicNode,
-} from "../curriculum/index.js";
-import {
-  extractPdfText,
-  isPdfUrl,
-  plainTextToExtractableHtml,
-} from "../curriculum/pdf-text.js";
+import { getLastCurriculumSelection } from "../curriculum/breadcrumb.js";
 import { entraCliLogin } from "../db/entra-cli.js";
 import {
   connectTeamLibrary,
@@ -394,7 +380,6 @@ import {
 } from "../material-import.js";
 import { stageMaterialImport } from "../material-staging.js";
 import { createMobilePairingPayload } from "../mobile-pairing.js";
-import { safeFetch } from "../net/safe-fetch.js";
 import { listOpenContentCatalog } from "../open-content/catalog.js";
 import {
   confirmOpenContentImport,
@@ -454,6 +439,7 @@ import {
   isTeamLibrary,
   resolveUser,
 } from "../users/identity.js";
+import { workClose, workHandOver, workPlan } from "../work-handlers.js";
 import {
   activateWorkspacePath,
   defaultWorkspaceDir,
@@ -508,6 +494,8 @@ function progressOut(event: {
   type: string;
   done: number;
   total: number;
+  cellId?: string;
+  phase?: "installing" | "enrolling";
 }): void {
   process.stderr.write(`${JSON.stringify(event)}\n`);
 }
@@ -1088,6 +1076,8 @@ bridgeCommand
             outboundText: outboundTextIds.has(h.id),
             /** True when the outbound adapter accepts local image files. */
             outboundImage: modalities.image === true,
+            /** True when the adapter accepts PDF attachments or document paths. */
+            outboundFile: modalities.file === true,
             /** True when the adapter forwards a reasoning-effort setting. */
             outboundEffort: adapter?.supportsEffort === true,
             /** Recommended cheap default model id for this harness. */
@@ -1700,6 +1690,125 @@ bridgeCommand
       try {
         const result = await handleEndSession(db, { session: opts.session });
         jsonOut(result);
+      } catch (err) {
+        jsonError((err as Error).message);
+      }
+    });
+  });
+
+// ── zam bridge work-plan / work-hand-over / work-close (ADR 2026-11-15) ────
+
+bridgeCommand
+  .command("work-plan")
+  .description(
+    'Record or update a guided-work session\'s subtasks; reads {"subtasks": [...]} on stdin, an empty list only reads (JSON)',
+  )
+  .requiredOption("--session <id>", "Session ID")
+  .option("--user <id>", "User ID (default: whoami)")
+  .action(async (opts) => {
+    let raw: string;
+    if (isServeMode) {
+      raw = serveStdinPayload ?? "";
+    } else {
+      const chunks: Buffer[] = [];
+      for await (const chunk of process.stdin) {
+        chunks.push(chunk as Buffer);
+      }
+      raw = Buffer.concat(chunks).toString("utf-8").trim();
+    }
+    let subtasks: unknown = [];
+    if (raw) {
+      try {
+        const parsed = JSON.parse(raw) as unknown;
+        subtasks = Array.isArray(parsed)
+          ? parsed
+          : (parsed as { subtasks?: unknown } | null)?.subtasks;
+      } catch (err) {
+        jsonError(`Invalid JSON on stdin: ${(err as Error).message}`);
+      }
+    }
+    if (!Array.isArray(subtasks)) {
+      jsonError('stdin must be {"subtasks": [...]} or a list of subtasks');
+    }
+    await withDb(async (db) => {
+      try {
+        jsonOut(
+          await workPlan(db, {
+            user: opts.user,
+            session: opts.session,
+            subtasks: subtasks as Parameters<typeof workPlan>[1]["subtasks"],
+          }),
+        );
+      } catch (err) {
+        jsonError((err as Error).message);
+      }
+    });
+  });
+
+/** A subtask ordinal from the command line, 1 to 9. */
+function parseOrdinal(value: string): number {
+  const ordinal = Number(value);
+  if (!Number.isInteger(ordinal) || ordinal < 1 || ordinal > 9) {
+    jsonError("--subtask must be a whole number from 1 to 9");
+  }
+  return ordinal;
+}
+
+bridgeCommand
+  .command("work-hand-over")
+  .description(
+    "Hand the learner's subtask over; the answer says to end the turn (JSON)",
+  )
+  .requiredOption("--session <id>", "Session ID")
+  .requiredOption("--subtask <n>", "Ordinal of the subtask, 1 to 9")
+  .option("--user <id>", "User ID (default: whoami)")
+  .action(async (opts) => {
+    const subtask = parseOrdinal(opts.subtask);
+    await withDb(async (db) => {
+      try {
+        jsonOut(
+          await workHandOver(db, {
+            user: opts.user,
+            session: opts.session,
+            subtask,
+          }),
+        );
+      } catch (err) {
+        jsonError((err as Error).message);
+      }
+    });
+  });
+
+bridgeCommand
+  .command("work-close")
+  .description(
+    "Close a guided-work subtask this session finished, with who did it and its check (JSON)",
+  )
+  .requiredOption("--session <id>", "Session ID")
+  .requiredOption("--subtask <n>", "Ordinal of the subtask, 1 to 9")
+  .requiredOption("--done-by <who>", "user | agent")
+  .requiredOption("--checked <result>", "passed | failed | not_checked")
+  .option("--help-given <help>", "none | pointer | pattern | agent_did_it")
+  .option("--commit <sha>", "Commit id of the work")
+  .option("--user <id>", "User ID (default: whoami)")
+  .action(async (opts) => {
+    const subtask = parseOrdinal(opts.subtask);
+    if (opts.doneBy !== "user" && opts.doneBy !== "agent") {
+      jsonError("--done-by must be user or agent");
+    }
+    await withDb(async (db) => {
+      try {
+        jsonOut(
+          await workClose(db, {
+            user: opts.user,
+            session: opts.session,
+            subtask,
+            doneBy: opts.doneBy,
+            checked: opts.checked,
+            help: opts.helpGiven,
+            commit: opts.commit,
+          }),
+        );
       } catch (err) {
         jsonError((err as Error).message);
       }
@@ -3532,11 +3641,13 @@ bridgeCommand
       // Probe gates readiness; modalities declare what the adapter can do.
       detected.text = probe.available && modalities.text !== false;
       detected.image = probe.available && modalities.image === true;
+      detected.file = probe.available && modalities.file === true;
       const defaultCaps = {
         ...emptyCapabilityFlags(),
         text: true,
         // Multimodal agents default image on so vision OCR can use them.
         image: modalities.image === true,
+        file: modalities.file === true,
       };
       const requested = opts.capabilities
         ? parseCapabilityFlags(opts.capabilities)
@@ -3547,6 +3658,7 @@ bridgeCommand
       capabilities.text = requested.text !== false;
       capabilities.image =
         modalities.image === true && requested.image === true;
+      capabilities.file = modalities.file === true && requested.file === true;
       const VALID_EFFORTS = new Set([
         "none",
         "minimal",
@@ -3776,14 +3888,25 @@ bridgeCommand
       }
       const probe = await adapter.probe();
       const modalities = adapter.modalities ?? { text: true };
+      if (!probe.available) {
+        // Like a failed HTTP re-check, leave the last capability verdict and
+        // learner choices intact. An offline run is no new capability test.
+        jsonError(probe.detail ?? "Agent is unavailable.");
+      }
       const detected = emptyCapabilityFlags();
       detected.text = probe.available && modalities.text !== false;
       detected.image = probe.available && modalities.image === true;
+      detected.file = probe.available && modalities.file === true;
       // Preserve user intent; detection alone gates runtime selection.
       const capabilities = emptyCapabilityFlags();
       capabilities.text = entry.capabilities.text === true;
       capabilities.image =
         entry.capabilities.image === true && modalities.image === true;
+      // Newly supported PDF input appears enabled after a re-check. A PDF
+      // switch the learner already turned off stays off.
+      capabilities.file =
+        modalities.file === true &&
+        (entry.capabilities.file === true || !entry.detectedCapabilities.file);
       const updated: ModelEntry = {
         ...entry,
         capabilities,
@@ -4387,7 +4510,7 @@ bridgeCommand
       let resolvedContextContent: string | null = opts.sourceContent ?? null;
       if (resolvedContextContent == null && opts.sourceLink) {
         try {
-          const resolved = await resolveReviewContext(opts.sourceLink);
+          const resolved = await resolveReviewContext(opts.sourceLink, { db });
           resolvedContextContent = resolved?.content ?? null;
         } catch {
           // ignore context resolution errors
@@ -4506,7 +4629,7 @@ bridgeCommand
       let resolvedContextContent: string | null = opts.sourceContent ?? null;
       if (resolvedContextContent == null && opts.sourceLink) {
         try {
-          const resolved = await resolveReviewContext(opts.sourceLink);
+          const resolved = await resolveReviewContext(opts.sourceLink, { db });
           resolvedContextContent = resolved?.content ?? null;
         } catch {
           // ignore context resolution errors
@@ -4549,6 +4672,7 @@ bridgeCommand
   .command("desktop-bootstrap")
   .description("Initialize first-run desktop state (JSON)")
   .option("--user <id>", "Preferred user ID when none is configured")
+  .option("--time-zone <iana>", "IANA time zone for the local learning day")
   .action(async (opts) => {
     // Hardware detection shells out to PowerShell synchronously (several
     // seconds on slow Windows machines). Run it before the database is
@@ -4565,6 +4689,7 @@ bridgeCommand
       // desktop app: link the bundled CLI onto the user's PATH. installCliShim
       // never throws and never shadows an externally installed `zam`.
       const cli = installCliShim();
+      const dueSummary = await getDueSummary(db, userId);
       jsonOut({
         userId,
         locale,
@@ -4575,7 +4700,14 @@ bridgeCommand
         // one — one more request over the persistent bridge host and nine
         // more reads on every start, for three numbers. Same eligibility as
         // the review queue, one light read instead of a full card pull.
-        dueSummary: await getDueSummary(db, userId),
+        dueSummary,
+        // What a session would really offer, from the queue itself. Nothing
+        // past its schedule means nothing to offer, so that start stays one
+        // light read.
+        sessionOffer:
+          dueSummary.dueCount > 0
+            ? await getSessionOffer(db, userId, opts.timeZone)
+            : { reviews: 0, newCards: 0 },
         activeWorkspaceId,
         workspaceDir,
         skillLinks,
@@ -4607,6 +4739,9 @@ bridgeCommand
         // Workspace page state (Phase 6): the active workspace's fresh-setup
         // structure, so the page can offer create/repair honestly.
         workspaceStructure: inspectWorkspaceStructure(workspaceDir),
+        // Free-mode first-run content step shows the Bavarian curriculum
+        // path only while non-Academy bundled cells remain.
+        hasNonAcademyCurriculumCells: hasNonAcademyCurriculumCells(),
       });
     });
   });
@@ -7944,1126 +8079,6 @@ bridgeCommand
     });
   });
 
-// ── zam bridge curriculum-list-providers ────────────────────────────────────
-
-bridgeCommand
-  .command("curriculum-list-providers")
-  .description("List registered curriculum providers (JSON)")
-  .action(() => {
-    jsonOut({
-      success: true,
-      providers: CURRICULUM_PROVIDERS.map((provider) => ({
-        id: provider.id,
-        country: provider.country,
-        countryLabel: provider.countryLabel,
-        region: provider.region,
-        regionLabel: provider.regionLabel,
-        label: provider.label,
-      })),
-    });
-  });
-
-// ── zam bridge curriculum-list-level ────────────────────────────────────────
-
-const CURRICULUM_LEVELS: CurriculumLevel[] = [
-  "schoolType",
-  "grade",
-  "subject",
-  "track",
-  "topic",
-];
-
-bridgeCommand
-  .command("curriculum-list-level")
-  .description("List taxonomy options for the next import-wizard step (JSON)")
-  .requiredOption("--provider <id>", "Curriculum provider id")
-  .requiredOption(
-    "--level <level>",
-    `Level to list: ${CURRICULUM_LEVELS.join("|")}`,
-  )
-  .option("--selection <json>", "JSON selection made so far", "{}")
-  .action((opts) => {
-    const provider = getCurriculumProvider(opts.provider);
-    if (!provider) jsonError(`Unknown curriculum provider: ${opts.provider}`);
-
-    if (!CURRICULUM_LEVELS.includes(opts.level)) {
-      jsonError(
-        `Invalid --level: ${opts.level}. Use one of ${CURRICULUM_LEVELS.join(", ")}.`,
-      );
-    }
-
-    let selection: CurriculumSelection;
-    try {
-      selection = JSON.parse(opts.selection);
-    } catch {
-      jsonError("Invalid --selection JSON");
-      return;
-    }
-
-    const level = opts.level as CurriculumLevel;
-    if (level === "schoolType") {
-      jsonOut({ success: true, options: provider.listSchoolTypes() });
-      return;
-    }
-
-    if (!selection.schoolType) jsonError("selection.schoolType is required");
-    if (level === "grade") {
-      jsonOut({
-        success: true,
-        options: provider.listGrades(selection.schoolType),
-      });
-      return;
-    }
-
-    if (!selection.grade) jsonError("selection.grade is required");
-    if (level === "subject") {
-      jsonOut({
-        success: true,
-        options: provider.listSubjects(selection.schoolType, selection.grade),
-      });
-      return;
-    }
-
-    if (!selection.subject) jsonError("selection.subject is required");
-    if (level === "track") {
-      jsonOut({
-        success: true,
-        options: provider.listTracks(
-          selection.schoolType,
-          selection.grade,
-          selection.subject,
-        ),
-      });
-      return;
-    }
-
-    jsonOut({ success: true, options: provider.listTopics(selection) });
-  });
-
-// ── zam bridge curriculum-resolve-topics ─────────────────────────────────────
-
-bridgeCommand
-  .command("curriculum-resolve-topics")
-  .description("Resolve selected curriculum topics to source URLs (JSON)")
-  .requiredOption("--provider <id>", "Curriculum provider id")
-  .requiredOption("--topics <json>", "JSON array of topic nodes to resolve")
-  .action((opts) => {
-    const provider = getCurriculumProvider(opts.provider);
-    if (!provider) jsonError(`Unknown curriculum provider: ${opts.provider}`);
-
-    let topics: TopicNode[];
-    try {
-      topics = JSON.parse(opts.topics);
-    } catch {
-      jsonError("Invalid --topics JSON");
-      return;
-    }
-
-    const resolved = topics.map((topic) => provider.resolveTopic(topic));
-    jsonOut({ success: true, resolved });
-  });
-
-/** Official curriculum PDFs run to several megabytes. */
-const CURRICULUM_MAX_BYTES = 30 * 1024 * 1024;
-
-/**
- * Fetch a curriculum source document as extractable HTML.
- * PDF official sources (e.g. Bremen Bildungspläne) are converted via pdftotext.
- */
-async function fetchRawHtml(url: string): Promise<string> {
-  // The outbound fetcher (ADR 2026-10-08b D2) checks every redirect, which
-  // the one-off isSafeUrl check before a redirect-following fetch did not.
-  try {
-    const res = await safeFetch(url, {
-      headers: { "User-Agent": CONTENT_USER_AGENT },
-      maxBytes: CURRICULUM_MAX_BYTES,
-      timeoutMs: 20_000,
-    });
-    if (!res.ok) {
-      throw new Error(`Web server responded with status ${res.status}`);
-    }
-    const contentType = res.headers.get("content-type") || "";
-    if (isPdfUrl(url, contentType)) {
-      const bytes = new Uint8Array(await res.arrayBuffer());
-      const text = extractPdfText(bytes);
-      return plainTextToExtractableHtml(text);
-    }
-    if (
-      !contentType.includes("text/html") &&
-      !contentType.includes("application/xhtml+xml") &&
-      !contentType.includes("text/plain")
-    ) {
-      throw new Error(`Unsupported content type: ${contentType}`);
-    }
-    return await res.text();
-  } catch (err) {
-    if (err instanceof Error && /timed out/.test(err.message)) {
-      throw new Error("Connection request timed out after 20 seconds");
-    }
-    throw err;
-  }
-}
-
-const CURRICULUM_TOPIC_URI_PREFIX = "zam-curriculum-topic://";
-
-function topicAlternatives(
-  providerId: string,
-  selection: CurriculumSelection,
-  topic: TopicNode,
-): CurriculumTopicAlternative[] {
-  return findCurriculumTopicAlternatives(
-    CURRICULUM_PROVIDERS,
-    providerId,
-    selection,
-    topic,
-  );
-}
-
-function assertVerifiedCurriculumTopic(
-  provider: NonNullable<ReturnType<typeof getCurriculumProvider>>,
-  topic: TopicNode,
-): void {
-  if (curriculumTopicContentStatus(provider, topic) !== "verified") {
-    throw new Error(
-      `Curriculum topic "${topic.id}" is marked missing because its official source has not been verified as sufficiently detailed.`,
-    );
-  }
-}
-
-function extractTopicTextFromRaw(
-  provider: NonNullable<ReturnType<typeof getCurriculumProvider>>,
-  topic: TopicNode,
-  rawHtml: string,
-): {
-  resolvedTopicId: string;
-  text: string;
-  readiness: CurriculumTextReadiness;
-} {
-  if (!provider.extractTopics) {
-    throw new Error(
-      `Curriculum provider "${provider.id}" does not implement extractTopics; ` +
-        `whole-page fallback is not allowed for selected-topic import.`,
-    );
-  }
-  const resolved = provider.resolveTopic(topic);
-  const text = (
-    provider.extractTopics(rawHtml, [resolved.topicId])[resolved.topicId] ?? ""
-  ).trim();
-  return {
-    resolvedTopicId: resolved.topicId,
-    text,
-    readiness: assessCurriculumText(text),
-  };
-}
-
-function insufficientCurriculumTextError(
-  topicId: string,
-  readiness: CurriculumTextReadiness,
-): Error {
-  return new Error(
-    `Curriculum topic "${topicId}" is missing sufficiently detailed content ` +
-      `(${readiness.reason}; ${readiness.textLength} characters, ` +
-      `${readiness.wordCount} words, ${readiness.sentenceCount} sentences).`,
-  );
-}
-
-// ── zam bridge curriculum-topic-readiness ───────────────────────────────────
-
-bridgeCommand
-  .command("curriculum-topic-readiness")
-  .description(
-    "Check whether one topic has enough coherent source text and list verified alternatives (JSON)",
-  )
-  .requiredOption("--provider <id>", "Curriculum provider id")
-  .requiredOption("--topic <json>", "Single topic node JSON")
-  .requiredOption("--selection <json>", "Current curriculum selection JSON")
-  .action(async (opts) => {
-    try {
-      const provider = getCurriculumProvider(opts.provider);
-      if (!provider) jsonError(`Unknown curriculum provider: ${opts.provider}`);
-
-      let topic: TopicNode;
-      let selection: CurriculumSelection;
-      try {
-        topic = JSON.parse(opts.topic);
-        selection = JSON.parse(opts.selection);
-      } catch {
-        jsonError("Invalid --topic or --selection JSON");
-        return;
-      }
-
-      const alternatives = topicAlternatives(provider.id, selection, topic);
-      if (curriculumTopicContentStatus(provider, topic) !== "verified") {
-        jsonOut({
-          success: true,
-          status: "missing",
-          reason: "unverified_source" satisfies CurriculumReadinessReason,
-          textLength: 0,
-          wordCount: 0,
-          sentenceCount: 0,
-          alternatives,
-        });
-        return;
-      }
-
-      try {
-        const resolved = provider.resolveTopic(topic);
-        const rawHtml = await fetchRawHtml(resolved.uri);
-        const { readiness } = extractTopicTextFromRaw(provider, topic, rawHtml);
-        jsonOut({ success: true, ...readiness, alternatives });
-      } catch (err) {
-        jsonOut({
-          success: true,
-          status: "missing",
-          reason: "source_error" satisfies CurriculumReadinessReason,
-          textLength: 0,
-          wordCount: 0,
-          sentenceCount: 0,
-          detail: err instanceof Error ? err.message : String(err),
-          alternatives,
-        });
-      }
-    } catch (err) {
-      jsonError((err as Error).message || String(err));
-    }
-  });
-
-interface StoredCurriculumTopic {
-  topicId: string;
-  uri: string;
-  sourceId: string;
-  topicSourceId: string;
-  textLength: number;
-}
-
-async function extractAndStoreCurriculumTopics(
-  db: Database,
-  provider: NonNullable<ReturnType<typeof getCurriculumProvider>>,
-  topics: TopicNode[],
-): Promise<StoredCurriculumTopic[]> {
-  const topicsByUri = new Map<string, TopicNode[]>();
-  for (const topic of topics) {
-    assertVerifiedCurriculumTopic(provider, topic);
-    const resolved = provider.resolveTopic(topic);
-    const list = topicsByUri.get(resolved.uri) || [];
-    list.push(topic);
-    topicsByUri.set(resolved.uri, list);
-  }
-
-  const extracted: StoredCurriculumTopic[] = [];
-
-  for (const [uri, uriTopics] of topicsByUri.entries()) {
-    const rawHtml = await fetchRawHtml(uri);
-
-    if (!provider.extractTopics) {
-      throw new Error(
-        `Curriculum provider "${provider.id}" does not implement extractTopics; ` +
-          `whole-page fallback is not allowed for selected-topic import.`,
-      );
-    }
-
-    const fullTopicIds = uriTopics.map((t) => `${t.sourceRef}#${t.id}`);
-    const extractedTexts = provider.extractTopics(rawHtml, fullTopicIds);
-
-    // Strict selected-topic contract: every selected topic must yield its own
-    // section text. Missing matches must not fall back to page body or labels.
-    const missing = fullTopicIds.filter(
-      (id) => !(extractedTexts[id] && extractedTexts[id].trim().length > 0),
-    );
-    if (missing.length > 0) {
-      throw new Error(
-        `No curriculum text extracted for topic(s): ${missing.join(", ")}. ` +
-          `The source document must contain a matching section for each selected topic.`,
-      );
-    }
-
-    for (const fullTopicId of fullTopicIds) {
-      const readiness = assessCurriculumText(
-        extractedTexts[fullTopicId].trim(),
-      );
-      if (readiness.status !== "verified") {
-        throw insufficientCurriculumTextError(fullTopicId, readiness);
-      }
-    }
-
-    const pageCleanedText = cleanHtml(rawHtml);
-    const sourceId = ulid();
-    await db
-      .prepare(
-        `INSERT INTO sources (id, type, uri, content)
-         VALUES (?, 'web', ?, ?)
-         ON CONFLICT(uri) DO UPDATE SET
-           type = excluded.type,
-           content = excluded.content`,
-      )
-      .run(sourceId, uri, pageCleanedText);
-
-    const record = (await db
-      .prepare("SELECT id FROM sources WHERE uri = ?")
-      .get(uri)) as { id: string };
-
-    for (const topic of uriTopics) {
-      const resolved = provider.resolveTopic(topic);
-      const text = extractedTexts[resolved.topicId].trim();
-      const topicUri = `${CURRICULUM_TOPIC_URI_PREFIX}${resolved.topicId}`;
-      const topicSourceId = ulid();
-      await db
-        .prepare(
-          `INSERT INTO sources (id, type, uri, content)
-           VALUES (?, 'web', ?, ?)
-           ON CONFLICT(uri) DO UPDATE SET
-             content = excluded.content`,
-        )
-        .run(topicSourceId, topicUri, text);
-
-      const topicRecord = (await db
-        .prepare("SELECT id FROM sources WHERE uri = ?")
-        .get(topicUri)) as { id: string };
-
-      extracted.push({
-        topicId: resolved.topicId,
-        uri,
-        sourceId: record.id,
-        topicSourceId: topicRecord.id,
-        textLength: text.length,
-      });
-    }
-  }
-
-  return extracted;
-}
-
-async function assignConfirmedProposalContexts(
-  db: Database,
-  proposals: Array<{
-    question: string;
-    concept: string;
-    domain: string;
-  }>,
-  contexts: KnowledgeContext[],
-): Promise<void> {
-  for (const p of proposals) {
-    const baseText =
-      p.question && p.question.trim().length > 0 ? p.question : p.concept;
-    const cleanDomain = slugify(p.domain || "");
-    const cleanBase = slugify(baseText);
-    let baseSlug = cleanDomain ? `${cleanDomain}-${cleanBase}` : cleanBase;
-    if (baseSlug.length > 60) {
-      baseSlug = baseSlug.slice(0, 60).replace(/-$/, "");
-    }
-    if (!baseSlug) {
-      baseSlug = "token";
-    }
-    const token = await getTokenBySlug(db, baseSlug);
-    if (token) {
-      for (const context of contexts) {
-        await assignTokenToContext(db, token.id, context.id);
-      }
-    }
-  }
-}
-
-// ── zam bridge curriculum-import-status ──────────────────────────────────────
-
-bridgeCommand
-  .command("curriculum-import-status")
-  .description(
-    "Check which selected curriculum topics are already imported for a user (JSON)",
-  )
-  .requiredOption("--provider <id>", "Curriculum provider id")
-  .requiredOption("--topics <json>", "JSON array of selected topic nodes")
-  .option("--user <id>", "User ID (default: whoami)")
-  .action(async (opts) => {
-    await withDb(async (db) => {
-      const userId = await resolveUser(opts, db, { json: true });
-      const provider = getCurriculumProvider(opts.provider);
-      if (!provider) jsonError(`Unknown curriculum provider: ${opts.provider}`);
-
-      let topics: TopicNode[];
-      try {
-        topics = JSON.parse(opts.topics);
-      } catch {
-        jsonError("Invalid --topics JSON");
-        return;
-      }
-
-      const status: Array<{
-        topicId: string;
-        shortId: string;
-        cardCount: number;
-        alreadyImported: boolean;
-        error?: string;
-      }> = [];
-
-      for (const topic of topics) {
-        try {
-          const resolved = provider.resolveTopic(topic);
-          const cardCount = await countUserCardsForCurriculumTopic(
-            db,
-            userId,
-            provider.id,
-            resolved.topicId,
-          );
-          status.push({
-            topicId: resolved.topicId,
-            shortId: topic.id,
-            cardCount,
-            alreadyImported: cardCount > 0,
-          });
-        } catch (err) {
-          status.push({
-            topicId: topic.id,
-            shortId: topic.id,
-            cardCount: 0,
-            alreadyImported: false,
-            error: (err as Error).message || String(err),
-          });
-        }
-      }
-
-      jsonOut({ success: true, status });
-    });
-  });
-
-// ── zam bridge curriculum-import-topic ───────────────────────────────────────
-
-bridgeCommand
-  .command("curriculum-import-topic")
-  .description(
-    "Extract, LLM-preview, and confirm-import one curriculum topic server-side (JSON)",
-  )
-  .requiredOption("--provider <id>", "Curriculum provider id")
-  .requiredOption("--topic <json>", "Single topic node JSON")
-  .requiredOption("--domain <domain>", "Subject label for imported card domain")
-  .option("--user <id>", "User ID (default: whoami)")
-  .option(
-    "--knowledge-context <context>",
-    "Assign confirmed tokens to a knowledge context (repeatable)",
-    (val, memo: string[]) => {
-      memo.push(val);
-      return memo;
-    },
-    [],
-  )
-  .action(async (opts) => {
-    await withDb(async (db) => {
-      const userId = await resolveUser(opts, db, { json: true });
-      const provider = getCurriculumProvider(opts.provider);
-      if (!provider) jsonError(`Unknown curriculum provider: ${opts.provider}`);
-
-      let topic: TopicNode;
-      try {
-        topic = JSON.parse(opts.topic);
-      } catch {
-        jsonError("Invalid --topic JSON");
-        return;
-      }
-
-      const extracted = await extractAndStoreCurriculumTopics(db, provider, [
-        topic,
-      ]);
-      const item = extracted[0];
-      if (!item || item.textLength === 0) {
-        jsonError(`No curriculum text extracted for topic "${topic.id}"`);
-      }
-
-      const contextNames = parseKnowledgeContextNames(
-        opts.knowledgeContext || [],
-      );
-      const contexts = await resolveKnowledgeContexts(db, contextNames);
-      const firstContext = contexts[0]?.name;
-
-      const topicRow = (await db
-        .prepare("SELECT content FROM sources WHERE id = ?")
-        .get(item.topicSourceId)) as { content: string | null };
-      const curriculumText = topicRow.content ?? "";
-
-      const cards = await importCurriculumViaLLM(
-        db,
-        curriculumText,
-        opts.domain,
-        item.uri,
-        { knowledgeContext: firstContext },
-      );
-
-      if (cards.length === 0) {
-        jsonError(`No cards were generated for ${item.topicId}`);
-      }
-
-      const proposals = cards.map((card) => ({
-        question: card.question,
-        concept: card.concept,
-        question_segments: card.question_segments ?? null,
-        concept_segments: card.concept_segments ?? null,
-        domain: card.domain,
-        title: card.title,
-        bloom_level: card.bloom_level,
-        symbiosis_mode: card.symbiosis_mode || "none",
-        excerpt: card.context || "",
-        page_number: null,
-        provider: provider.id,
-        topic_id: item.topicId,
-        prerequisites: card.prerequisites,
-      }));
-
-      const result = await confirmSourceImport(
-        db,
-        userId,
-        item.sourceId,
-        proposals,
-      );
-
-      await assignConfirmedProposalContexts(db, proposals, contexts);
-
-      jsonOut({
-        success: true,
-        topicId: item.topicId,
-        proposalCount: proposals.length,
-        createdCount: result.createdCount,
-        ensuredCount: result.linkedCount,
-      });
-    });
-  });
-
-function proposalBaseSlug(
-  domain: string,
-  question: string,
-  concept: string,
-): string {
-  const baseText = question?.trim() ? question : concept;
-  const cleanDomain = slugify(domain || "");
-  const cleanBase = slugify(baseText);
-  let baseSlug = cleanDomain ? `${cleanDomain}-${cleanBase}` : cleanBase;
-  if (baseSlug.length > 60) {
-    baseSlug = baseSlug.slice(0, 60).replace(/-$/, "");
-  }
-  return baseSlug || "token";
-}
-
-interface CurriculumConfirmOperation {
-  sourceId: string;
-  provider: string;
-  topicId: string;
-  create: SourceProposalInput[];
-  removeSlugs: string[];
-}
-
-async function executeCurriculumConfirmOperations(
-  db: Database,
-  userId: string,
-  operations: CurriculumConfirmOperation[],
-  contexts: KnowledgeContext[],
-): Promise<{
-  createdCount: number;
-  ensuredCount: number;
-  removedCount: number;
-}> {
-  let createdCount = 0;
-  let ensuredCount = 0;
-  let removedCount = 0;
-
-  await db.transaction(async (tx) => {
-    for (const op of operations) {
-      if (op.create.length > 0) {
-        const result = await applySourceProposals(
-          tx,
-          userId,
-          op.sourceId,
-          op.create,
-        );
-        createdCount += result.createdCount;
-        ensuredCount += result.linkedCount;
-        await assignConfirmedProposalContexts(tx, op.create, contexts);
-      }
-      for (const slug of op.removeSlugs) {
-        if (
-          await deleteCurriculumCardForUser(
-            tx,
-            userId,
-            slug,
-            op.provider,
-            op.topicId,
-          )
-        ) {
-          removedCount++;
-        }
-      }
-    }
-  });
-
-  return { createdCount, ensuredCount, removedCount };
-}
-
-// ── zam bridge curriculum-list-subtopics ─────────────────────────────────────
-
-bridgeCommand
-  .command("curriculum-list-subtopics")
-  .description(
-    "List finer units inside a Lernbereich for chunked import (JSON)",
-  )
-  .requiredOption("--provider <id>", "Curriculum provider id")
-  .requiredOption("--topic <json>", "Single topic node JSON")
-  .action(async (opts) => {
-    try {
-      const provider = getCurriculumProvider(opts.provider);
-      if (!provider) jsonError(`Unknown curriculum provider: ${opts.provider}`);
-      if (!provider.extractSubTopics) {
-        jsonOut({ success: true, subTopics: [] });
-        return;
-      }
-
-      let topic: TopicNode;
-      try {
-        topic = JSON.parse(opts.topic);
-      } catch {
-        jsonError("Invalid --topic JSON");
-        return;
-      }
-
-      assertVerifiedCurriculumTopic(provider, topic);
-      const resolved = provider.resolveTopic(topic);
-      const rawHtml = await fetchRawHtml(resolved.uri);
-      const { readiness } = extractTopicTextFromRaw(provider, topic, rawHtml);
-      if (readiness.status !== "verified") {
-        throw insufficientCurriculumTextError(resolved.topicId, readiness);
-      }
-      const subTopics = provider
-        .extractSubTopics(rawHtml, resolved.topicId)
-        .map(({ id, label, textLength }) => ({ id, label, textLength }));
-
-      jsonOut({ success: true, topicId: resolved.topicId, subTopics });
-    } catch (err) {
-      jsonError((err as Error).message || String(err));
-    }
-  });
-
-// ── zam bridge curriculum-preview-topic ──────────────────────────────────────
-
-bridgeCommand
-  .command("curriculum-preview-topic")
-  .description(
-    "Preview importable cards for one topic (existing + LLM proposals) (JSON)",
-  )
-  .requiredOption("--provider <id>", "Curriculum provider id")
-  .requiredOption("--topic <json>", "Single topic node JSON")
-  .requiredOption("--domain <domain>", "Subject label for imported card domain")
-  .option("--subTopics <json>", "JSON array of sub-topic ids to include")
-  .option("--user <id>", "User ID (default: whoami)")
-  .option(
-    "--knowledge-context <context>",
-    "Knowledge context for LLM prompt (repeatable)",
-    (val, memo: string[]) => {
-      memo.push(val);
-      return memo;
-    },
-    [],
-  )
-  .action(async (opts) => {
-    await withDb(async (db) => {
-      const userId = await resolveUser(opts, db, { json: true });
-      const provider = getCurriculumProvider(opts.provider);
-      if (!provider) jsonError(`Unknown curriculum provider: ${opts.provider}`);
-
-      let topic: TopicNode;
-      try {
-        topic = JSON.parse(opts.topic);
-      } catch {
-        jsonError("Invalid --topic JSON");
-        return;
-      }
-
-      const resolved = provider.resolveTopic(topic);
-      const extracted = await extractAndStoreCurriculumTopics(db, provider, [
-        topic,
-      ]);
-      const item = extracted[0];
-      if (!item || item.textLength === 0) {
-        jsonError(`No curriculum text extracted for topic "${topic.id}"`);
-      }
-
-      const contextNames = parseKnowledgeContextNames(
-        opts.knowledgeContext || [],
-      );
-      const contexts = await resolveKnowledgeContexts(db, contextNames);
-      const firstContext = contexts[0]?.name;
-
-      let subTopicIds: string[] | undefined;
-      if (opts.subTopics) {
-        try {
-          subTopicIds = JSON.parse(opts.subTopics);
-        } catch {
-          jsonError("Invalid --subTopics JSON");
-          return;
-        }
-      }
-
-      const rawHtml = await fetchRawHtml(item.uri);
-      const chunks: Array<{ subTopicId: string | null; text: string }> = [];
-
-      if (provider.extractSubTopics) {
-        const subTopics = provider.extractSubTopics(rawHtml, resolved.topicId);
-        const selected =
-          subTopicIds && subTopicIds.length > 0
-            ? subTopics.filter((st) => subTopicIds!.includes(st.id))
-            : subTopics;
-
-        if (selected.length > 0) {
-          for (const st of selected) {
-            chunks.push({ subTopicId: st.id, text: st.text });
-          }
-        }
-      }
-
-      if (chunks.length === 0) {
-        const topicRow = (await db
-          .prepare("SELECT content FROM sources WHERE id = ?")
-          .get(item.topicSourceId)) as { content: string | null };
-        chunks.push({
-          subTopicId: null,
-          text: topicRow.content ?? "",
-        });
-      }
-
-      const existingCards = await listUserCardsForCurriculumTopic(
-        db,
-        userId,
-        provider.id,
-        resolved.topicId,
-      );
-      const existingSlugs = new Set(existingCards.map((c) => c.slug));
-
-      const items: Array<{
-        id: string;
-        slug: string | null;
-        question: string;
-        concept: string;
-        domain: string;
-        bloom_level: number;
-        symbiosis_mode: string;
-        excerpt: string;
-        isExisting: boolean;
-        selected: boolean;
-        subTopicId: string | null;
-        parentTopicId: string;
-        proposal?: {
-          question: string;
-          concept: string;
-          domain: string;
-          bloom_level: number;
-          symbiosis_mode: string;
-          excerpt: string;
-          page_number: string | null;
-          provider: string;
-          topic_id: string;
-        };
-      }> = [];
-
-      for (const card of existingCards) {
-        items.push({
-          id: `existing:${card.slug}`,
-          slug: card.slug,
-          question: card.question ?? "",
-          concept: card.concept,
-          domain: card.domain,
-          bloom_level: card.bloomLevel,
-          symbiosis_mode: card.symbiosisMode ?? "none",
-          excerpt: "",
-          isExisting: true,
-          selected: true,
-          subTopicId: card.topicId?.includes("@")
-            ? (card.topicId.split("@").pop() ?? null)
-            : null,
-          parentTopicId: resolved.topicId,
-        });
-      }
-
-      const generationChunks = chunks.filter((chunk) => chunk.text.trim());
-      const textProvider = await getProviderForRole(db, "text");
-      const generatedChunks = await mapWithConcurrency(
-        generationChunks,
-        textProvider.local ? 1 : 3,
-        async (chunk) => ({
-          chunk,
-          cards: await importCurriculumViaLLM(
-            db,
-            chunk.text,
-            opts.domain,
-            item.uri,
-            { knowledgeContext: firstContext },
-          ),
-        }),
-      );
-
-      let proposalIndex = 0;
-      for (const { chunk, cards } of generatedChunks) {
-        const scopedTopicId = chunk.subTopicId
-          ? `${resolved.topicId}@${chunk.subTopicId}`
-          : resolved.topicId;
-
-        for (const card of cards) {
-          const targetDomain =
-            (typeof opts.domain === "string" ? opts.domain.trim() : "") ||
-            card.domain;
-          const slug = proposalBaseSlug(
-            targetDomain.split("/")[0] || targetDomain,
-            card.question,
-            card.concept,
-          );
-          if (existingSlugs.has(slug)) {
-            continue;
-          }
-
-          const proposal = {
-            question: card.question,
-            concept: card.concept,
-            domain: targetDomain,
-            bloom_level: card.bloom_level,
-            symbiosis_mode: card.symbiosis_mode || "none",
-            excerpt: card.context || "",
-            page_number: null as string | null,
-            provider: provider.id,
-            topic_id: scopedTopicId,
-          };
-
-          items.push({
-            id: `new:${proposalIndex++}`,
-            slug: null,
-            question: proposal.question,
-            concept: proposal.concept,
-            domain: proposal.domain,
-            bloom_level: proposal.bloom_level,
-            symbiosis_mode: proposal.symbiosis_mode,
-            excerpt: proposal.excerpt,
-            isExisting: false,
-            selected: true,
-            subTopicId: chunk.subTopicId,
-            parentTopicId: resolved.topicId,
-            proposal,
-          });
-        }
-      }
-
-      if (items.length === 0) {
-        jsonError(`No importable cards for topic "${topic.id}"`);
-      }
-
-      jsonOut({
-        success: true,
-        topicId: resolved.topicId,
-        sourceId: item.sourceId,
-        items,
-      });
-    });
-  });
-
-// ── zam bridge curriculum-confirm-topic ──────────────────────────────────────
-
-bridgeCommand
-  .command("curriculum-confirm-topic")
-  .description(
-    "Create selected new cards and remove deselected existing cards (JSON)",
-  )
-  .requiredOption("--provider <id>", "Curriculum provider id")
-  .requiredOption("--topicId <id>", "Resolved curriculum topic id")
-  .requiredOption("--sourceId <id>", "Parent page source database ID")
-  .requiredOption(
-    "--create <json>",
-    "JSON array of SourceProposalInput objects to import",
-  )
-  .requiredOption(
-    "--removeSlugs <json>",
-    "JSON array of token slugs whose user cards should be deleted",
-  )
-  .option("--user <id>", "User ID (default: whoami)")
-  .option(
-    "--knowledge-context <context>",
-    "Assign confirmed tokens to a knowledge context (repeatable)",
-    (val, memo: string[]) => {
-      memo.push(val);
-      return memo;
-    },
-    [],
-  )
-  .action(async (opts) => {
-    await withDb(async (db) => {
-      const userId = await resolveUser(opts, db, { json: true });
-      const provider = getCurriculumProvider(opts.provider);
-      if (!provider) jsonError(`Unknown curriculum provider: ${opts.provider}`);
-
-      let create: SourceProposalInput[];
-      let removeSlugs: string[];
-      try {
-        create = JSON.parse(opts.create);
-        removeSlugs = JSON.parse(opts.removeSlugs);
-      } catch {
-        jsonError("Invalid --create or --removeSlugs JSON");
-        return;
-      }
-
-      const contextNames = parseKnowledgeContextNames(
-        opts.knowledgeContext || [],
-      );
-      const contexts = await resolveKnowledgeContexts(db, contextNames);
-
-      try {
-        const result = await executeCurriculumConfirmOperations(
-          db,
-          userId,
-          [
-            {
-              sourceId: opts.sourceId,
-              provider: provider.id,
-              topicId: opts.topicId,
-              create,
-              removeSlugs,
-            },
-          ],
-          contexts,
-        );
-        jsonOut({ success: true, ...result });
-      } catch (err) {
-        jsonError((err as Error).message || String(err));
-      }
-    });
-  });
-
-// ── zam bridge curriculum-confirm-batch ────────────────────────────────────────
-
-bridgeCommand
-  .command("curriculum-confirm-batch")
-  .description("Atomically confirm multiple curriculum topic selections (JSON)")
-  .requiredOption(
-    "--operations <json>",
-    "JSON array of {sourceId, provider, topicId, create, removeSlugs}",
-  )
-  .option("--user <id>", "User ID (default: whoami)")
-  .option(
-    "--knowledge-context <context>",
-    "Assign confirmed tokens to a knowledge context (repeatable)",
-    (val, memo: string[]) => {
-      memo.push(val);
-      return memo;
-    },
-    [],
-  )
-  .action(async (opts) => {
-    await withDb(async (db) => {
-      const userId = await resolveUser(opts, db, { json: true });
-
-      let operations: CurriculumConfirmOperation[];
-      try {
-        operations = JSON.parse(opts.operations);
-      } catch {
-        jsonError("Invalid --operations JSON");
-        return;
-      }
-
-      if (!Array.isArray(operations) || operations.length === 0) {
-        jsonError("--operations must be a non-empty JSON array");
-      }
-
-      for (const op of operations) {
-        if (!op?.sourceId || !op?.provider || !op?.topicId) {
-          jsonError("Each operation requires sourceId, provider, and topicId");
-        }
-        if (!getCurriculumProvider(op.provider)) {
-          jsonError(`Unknown curriculum provider: ${op.provider}`);
-        }
-        if (!Array.isArray(op.create) || !Array.isArray(op.removeSlugs)) {
-          jsonError("Each operation requires create and removeSlugs arrays");
-        }
-      }
-
-      const contextNames = parseKnowledgeContextNames(
-        opts.knowledgeContext || [],
-      );
-      const contexts = await resolveKnowledgeContexts(db, contextNames);
-
-      try {
-        const result = await executeCurriculumConfirmOperations(
-          db,
-          userId,
-          operations,
-          contexts,
-        );
-        jsonOut({ success: true, ...result });
-      } catch (err) {
-        jsonError((err as Error).message || String(err));
-      }
-    });
-  });
-
-// ── zam bridge curriculum-extract-topics ─────────────────────────────────────
-
-bridgeCommand
-  .command("curriculum-extract-topics")
-  .description(
-    "Fetch and extract specific texts for selected curriculum topics (JSON)",
-  )
-  .requiredOption("--provider <id>", "Curriculum provider id")
-  .requiredOption("--topics <json>", "JSON array of selected topic nodes")
-  .action(async (opts) => {
-    await withDb(async (db) => {
-      const provider = getCurriculumProvider(opts.provider);
-      if (!provider) jsonError(`Unknown curriculum provider: ${opts.provider}`);
-
-      let topics: TopicNode[];
-      try {
-        topics = JSON.parse(opts.topics);
-      } catch {
-        jsonError("Invalid --topics JSON");
-        return;
-      }
-
-      const extracted = await extractAndStoreCurriculumTopics(
-        db,
-        provider,
-        topics,
-      );
-
-      jsonOut({ success: true, extracted });
-    });
-  });
-
-// ── zam bridge curriculum-get-last-selection ─────────────────────────────────
-
-bridgeCommand
-  .command("curriculum-get-last-selection")
-  .description("Read the learner's last navigated curriculum path (JSON)")
-  .action(async () => {
-    await withDb(async (db) => {
-      const breadcrumb = await getLastCurriculumSelection(db);
-      jsonOut({ success: true, breadcrumb: breadcrumb ?? null });
-    });
-  });
-
-// ── zam bridge curriculum-set-last-selection ─────────────────────────────────
-
-bridgeCommand
-  .command("curriculum-set-last-selection")
-  .description("Persist the learner's last navigated curriculum path (JSON)")
-  .requiredOption(
-    "--breadcrumb <json>",
-    "JSON breadcrumb: {providerId, schoolType?, grade?, subject?, track?}",
-  )
-  .action(async (opts) => {
-    await withDb(async (db) => {
-      let breadcrumb: CurriculumBreadcrumb;
-      try {
-        breadcrumb = JSON.parse(opts.breadcrumb);
-      } catch {
-        jsonError("Invalid --breadcrumb JSON");
-        return;
-      }
-      if (!breadcrumb.providerId) {
-        jsonError("breadcrumb.providerId is required");
-        return;
-      }
-      await setLastCurriculumSelection(db, breadcrumb);
-      jsonOut({ success: true });
-    });
-  });
-
 // ── zam bridge list-knowledge-contexts ────────────────────────────────────────
 
 bridgeCommand
@@ -9609,6 +8624,7 @@ bridgeCommand
         const result = await handleEnrolBundledCell(db, {
           cellId,
           user: opts.user,
+          onProgress: academyProgress(cellId, progressOut),
         });
         jsonOut(result);
       } catch (err: unknown) {
@@ -9622,16 +8638,27 @@ bridgeCommand
 // a click. They are the only code that fetches academy.zam-os.org, and they
 // are deliberately not in STUDIO_BRIDGE_COMMANDS or behind an MCP tool.
 
+// With `--provider <id>` the same three act on a private provider the learner
+// confirmed on this machine (ADR 2026-11-25 D4–D6).
+
 bridgeCommand
   .command("academy-list")
   .description(
     "Read the ZAM Academy catalog and list its cells with enrolment status (JSON)",
   )
   .option("--user <userId>", "User ID to check status for")
+  .option("--provider <id>", "A confirmed private provider instead")
   .action(async (opts) => {
     await withDb(async (db) => {
       try {
-        jsonOut(await academyListHandler(db, { user: opts.user }));
+        jsonOut(
+          opts.provider
+            ? await providerListHandler(db, {
+                provider: opts.provider,
+                user: opts.user,
+              })
+            : await academyListHandler(db, { user: opts.user }),
+        );
       } catch (err: unknown) {
         jsonError((err as Error).message || String(err));
       }
@@ -9642,10 +8669,25 @@ bridgeCommand
   .command("academy-enrol <cellId>")
   .description("Enrol in a ZAM Academy cell, newest version known (JSON)")
   .option("--user <userId>", "User ID to enrol")
+  .option("--provider <id>", "A confirmed private provider instead")
   .action(async (cellId, opts) => {
     await withDb(async (db) => {
       try {
-        jsonOut(await academyEnrolHandler(db, { cellId, user: opts.user }));
+        const onProgress = academyProgress(cellId, progressOut);
+        jsonOut(
+          opts.provider
+            ? await providerEnrolHandler(db, {
+                provider: opts.provider,
+                cellId,
+                user: opts.user,
+                onProgress,
+              })
+            : await academyEnrolHandler(db, {
+                cellId,
+                user: opts.user,
+                onProgress,
+              }),
+        );
       } catch (err: unknown) {
         jsonError((err as Error).message || String(err));
       }
@@ -9654,14 +8696,158 @@ bridgeCommand
 
 bridgeCommand
   .command("academy-update <cellId>")
+  .description("Update a held Academy cell or collect missing cards (JSON)")
+  .option(
+    "--collect",
+    "Collect missing public Academy cards from the library offline",
+  )
+  .option("--user <userId>", "User ID")
+  .option("--provider <id>", "A confirmed private provider instead")
+  .action(async (cellId, opts) => {
+    await withDb(async (db) => {
+      try {
+        if (opts.collect && opts.provider) {
+          throw new Error("--collect is only available for the public Academy");
+        }
+        const onProgress = academyProgress(cellId, progressOut);
+        jsonOut(
+          opts.provider
+            ? await providerUpdateHandler(db, {
+                provider: opts.provider,
+                cellId,
+                user: opts.user,
+                onProgress,
+              })
+            : await academyUpdateHandler(db, {
+                cellId,
+                user: opts.user,
+                collect: opts.collect,
+                onProgress,
+              }),
+        );
+      } catch (err: unknown) {
+        jsonError((err as Error).message || String(err));
+      }
+    });
+  });
+
+// ── zam bridge academy-provider-* ──────────────────────────────────────────
+// Adding a private provider decides where a login token goes (ADR 2026-11-25
+// D3). Studio's „Anbieter hinzufügen“ calls check, then add with the hash the
+// learner saw. Like the academy actions above, these are deliberately not in
+// STUDIO_BRIDGE_COMMANDS and not behind an MCP tool.
+
+bridgeCommand
+  .command("academy-provider-check <url>")
   .description(
-    "Install the catalog's newer version of one held ZAM Academy cell (JSON)",
+    "Read a provider's zam-provider.json for the learner to confirm; writes nothing (JSON)",
+  )
+  .action(async (url) => {
+    try {
+      jsonOut(await academyProviderCheckHandler({ url }));
+    } catch (err: unknown) {
+      jsonError((err as Error).message || String(err));
+    }
+  });
+
+bridgeCommand
+  .command("academy-provider-add <url>")
+  .description(
+    "Save a provider the learner confirmed; the file must still have the checked hash (JSON)",
+  )
+  .requiredOption("--sha256 <hex>", "Hash of the provider file the learner saw")
+  .action(async (url, opts) => {
+    try {
+      jsonOut(await academyProviderAddHandler({ url, sha256: opts.sha256 }));
+    } catch (err: unknown) {
+      jsonError((err as Error).message || String(err));
+    }
+  });
+
+bridgeCommand
+  .command("academy-provider-remove <id>")
+  .description("Forget a provider and its cache; cards stay (JSON)")
+  .action((id) => {
+    try {
+      jsonOut(academyProviderRemoveHandler({ id }));
+    } catch (err: unknown) {
+      jsonError((err as Error).message || String(err));
+    }
+  });
+
+bridgeCommand
+  .command("academy-provider-list")
+  .description("List the providers confirmed on this machine (JSON)")
+  .action(() => {
+    try {
+      jsonOut(academyProviderListHandler());
+    } catch (err: unknown) {
+      jsonError((err as Error).message || String(err));
+    }
+  });
+
+// ── zam bridge academy-install-for-library / academy-installed-list /
+//    academy-enrol-installed ──────────────────────────────────────────────
+// A team library (ADR 2026-11-25 D7): a curator installs a provider's package
+// once, with their own login; every member lists and enrols from what the
+// library holds, with no network. Learner clicks, not panel commands.
+
+bridgeCommand
+  .command("academy-install-for-library <cellId>")
+  .description(
+    "Install a confirmed provider's package into the team library (curator, JSON)",
+  )
+  .action(async (cellId) => {
+    await withDb(async (db) => {
+      try {
+        const onProgress = academyProgress(cellId, progressOut);
+        jsonOut(
+          await providerInstallForLibraryHandler(db, {
+            cellId,
+            onProgress: (progress) =>
+              onProgress({ phase: "installing", ...progress }),
+          }),
+        );
+      } catch (err: unknown) {
+        jsonError((err as Error).message || String(err));
+      }
+    });
+  });
+
+bridgeCommand
+  .command("academy-installed-list")
+  .description(
+    "List the provider packages this library holds, with the learner's state (JSON)",
+  )
+  .option("--user <userId>", "User ID")
+  .action(async (opts) => {
+    await withDb(async (db) => {
+      try {
+        jsonOut(await installedProviderTilesHandler(db, { user: opts.user }));
+      } catch (err: unknown) {
+        jsonError((err as Error).message || String(err));
+      }
+    });
+  });
+
+bridgeCommand
+  .command("academy-enrol-installed <cellId>")
+  .description(
+    "Enrol in a provider package the library holds; no download (JSON)",
   )
   .option("--user <userId>", "User ID")
   .action(async (cellId, opts) => {
     await withDb(async (db) => {
       try {
-        jsonOut(await academyUpdateHandler(db, { cellId, user: opts.user }));
+        const onProgress = academyProgress(cellId, progressOut);
+        jsonOut(
+          await enrolInstalledHandler(db, {
+            cellId,
+            user: opts.user,
+            onProgress: (progress) =>
+              onProgress({ phase: "enrolling", ...progress }),
+          }),
+        );
       } catch (err: unknown) {
         jsonError((err as Error).message || String(err));
       }
@@ -9895,15 +9081,6 @@ function presentLearningContentSource(): {
       activeWorkspaceId,
     };
   }
-  if (resolved.kind === "curriculum") {
-    return {
-      success: true,
-      stored,
-      selection: { kind: "curriculum" },
-      workspaces: listed,
-      activeWorkspaceId,
-    };
-  }
   if (resolved.kind === "folder") {
     return {
       success: true,
@@ -9940,7 +9117,7 @@ bridgeCommand
   .description(
     "Read or set the Quelle Lerninhalte shows. Machine-local presentation state only (JSON)",
   )
-  .option("--kind <kind>", "workspace, folder, or curriculum")
+  .option("--kind <kind>", "workspace or folder")
   .option("--id <id>", "Workspace id, when --kind is workspace")
   .option("--path <path>", "Folder path, when --kind is folder")
   .action((opts: { kind?: string; id?: string; path?: string }) => {
@@ -9958,10 +9135,8 @@ bridgeCommand
         const folder = typeof opts.path === "string" ? opts.path.trim() : "";
         if (!folder) jsonError("A folder path is required");
         setLearningContentSource({ kind: "folder", path: resolve(folder) });
-      } else if (kind === "curriculum") {
-        setLearningContentSource({ kind: "curriculum" });
       } else {
-        jsonError("Kind must be workspace, folder, or curriculum");
+        jsonError("Kind must be workspace or folder");
       }
     } catch (err: unknown) {
       jsonError(err instanceof Error ? err.message : String(err));

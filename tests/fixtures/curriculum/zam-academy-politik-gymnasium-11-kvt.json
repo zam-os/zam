@@ -1,0 +1,3622 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:politik-gymnasium-11",
+  "version": "2026.12.0",
+  "title": "Politik und Gesellschaft 11 Gymnasium (ZAM Academy)",
+  "description": "Politik und Gesellschaft 11 Gymnasium Bayern (zweistündig in HG, SG, NTG, MuG, WWG sowie dreistündig im SWG, LehrplanPLUS): demografischer Wandel und Wertewandel, politische Willensbildung im Medienzeitalter, demokratischer Rechtsstaat und wehrhafte Demokratie, föderale und direkte Demokratie sowie globale Politik und Vereinte Nationen. 42 Lektionen (26 gemeinsame Kernlektionen + 16 SWG-Vertiefungen) und 84 Karten.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/pug/zweistuendig",
+      "label": "ISB Bayern · LehrplanPLUS PuG 11 (HG, SG, NTG, MuG, WWG · zweistündig)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/pug/dreistuendig",
+      "label": "ISB Bayern · LehrplanPLUS PuG 11 (SWG · dreistündig)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachprofil/gymnasium/pug",
+      "label": "ISB Bayern · Fachprofil Politik und Gesellschaft Gymnasium",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/",
+      "label": "Grundgesetz · amtliches Inhaltsverzeichnis",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_1.html",
+      "label": "Grundgesetz · Art. 1 (Menschenwürde und Grundrechtsbindung)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_2.html",
+      "label": "Grundgesetz · Art. 2 (Freie Entfaltung der Persönlichkeit)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_3.html",
+      "label": "Grundgesetz · Art. 3 (Gleichheit vor dem Gesetz)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_5.html",
+      "label": "Grundgesetz · Art. 5 (Meinungs- und Pressefreiheit)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_6.html",
+      "label": "Grundgesetz · Art. 6 (Ehe und Familie)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_9.html",
+      "label": "Grundgesetz · Art. 9 (Vereinigungsfreiheit und Verbot)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_18.html",
+      "label": "Grundgesetz · Art. 18 (Verwirkung von Grundrechten)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_19.html",
+      "label": "Grundgesetz · Art. 19 (Rechtsweggarantie und Wesensgehalt)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_20.html",
+      "label": "Grundgesetz · Art. 20 (Verfassungsprinzipien, Rechtsstaat, Widerstandsrecht)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_21.html",
+      "label": "Grundgesetz · Art. 21 (Parteien und Parteiverbot)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_28.html",
+      "label": "Grundgesetz · Art. 28 (Verfassungsordnung der Länder und kommunale Selbstverwaltung)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_29.html",
+      "label": "Grundgesetz · Art. 29 (Neugliederung des Bundesgebietes)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_30.html",
+      "label": "Grundgesetz · Art. 30 (Zuständigkeit der Länder)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_70.html",
+      "label": "Grundgesetz · Art. 70 (Gesetzgebungszuständigkeit von Bund und Ländern)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_72.html",
+      "label": "Grundgesetz · Art. 72 (Konkurrierende Gesetzgebung und gleichwertige Lebensverhältnisse)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_79.html",
+      "label": "Grundgesetz · Art. 79 (Verfassungsänderung und Ewigkeitsklausel)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_146.html",
+      "label": "Grundgesetz · Art. 146 (Geltungsdauer und Volksabstimmung)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/stgb/__130.html",
+      "label": "Strafgesetzbuch · § 130 StGB (Volksverhetzung)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/agg/",
+      "label": "Allgemeines Gleichbehandlungsgesetz (AGG)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/beeg/",
+      "label": "Bundeselterngeld- und Elternzeitgesetz (BEEG)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-bayern.de/Content/Document/BayVerf-11",
+      "label": "Bayerische Verfassung · Art. 11 (Gemeinden und Gemeindeverbände)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-bayern.de/Content/Document/BayVerf-74",
+      "label": "Bayerische Verfassung · Art. 74 (Volksbegehren und Volksentscheid)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-bayern.de/Content/Document/BayVerf-75",
+      "label": "Bayerische Verfassung · Art. 75 (Verfassungsänderung per Volksentscheid)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-bayern.de/Content/Document/BayGO-18a",
+      "label": "Gemeindeordnung Bayern · Art. 18a (Bürgerbegehren und Bürgerentscheid)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-bayern.de/Content/Document/BayLWG-63",
+      "label": "Bayerisches Landeswahlgesetz · Art. 63 (Zulassungsantrag Volksbegehren)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-bayern.de/Content/Document/BayLWG-65",
+      "label": "Bayerisches Landeswahlgesetz · Art. 65 (Eintragungsfrist Volksbegehren)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.gesetze-bayern.de/Content/Document/BayLWG-79",
+      "label": "Bayerisches Landeswahlgesetz · Art. 79 (Ergebnis des Volksentscheids)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html",
+      "label": "Statistisches Bundesamt · Bevölkerung in Deutschland",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.destatis.de/DE/Themen/Querschnitt/Demografischer-Wandel/_inhalt.html",
+      "label": "Statistisches Bundesamt · Demografischer Wandel in Deutschland",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://familienportal.de/familienportal/familienleistungen/elterngeld",
+      "label": "Familienportal des Bundes · Elterngeld",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.antidiskriminierungsstelle.de/DE/startseite/startseite-node.html",
+      "label": "Antidiskriminierungsstelle des Bundes",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/",
+      "label": "bpb · Das Politiklexikon",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bpb.de/kurz-knapp/lexika/recht-a-z/",
+      "label": "bpb · Das Rechtslexikon",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/soziale-lage/demografischer-wandel/",
+      "label": "bpb · Themenfeld Demografischer Wandel",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/politisches-system/deutsche-demokratie/",
+      "label": "bpb · Deutsche Demokratie",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/medien-journalismus/",
+      "label": "bpb · Medien und Journalismus",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/rechtsextremismus/",
+      "label": "bpb · Themenfeld Rechtsextremismus",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/islamismus/",
+      "label": "bpb · Themenfeld Islamismus",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/linksextremismus/",
+      "label": "bpb · Themenfeld Linksextremismus",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/17497/foederalismus/",
+      "label": "bpb · Politiklexikon: Föderalismus",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/wirtschaft/globalisierung/",
+      "label": "bpb · Themenfeld Globalisierung",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/internationale-organisationen/vereinte-nationen/",
+      "label": "bpb · Vereinte Nationen",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.presserat.de/pressekodex.html",
+      "label": "Deutscher Presserat · Pressekodex",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://digital-strategy.ec.europa.eu/de/policies/digital-services-act-package",
+      "label": "Europäische Kommission · Digital Services Act (DSA)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bundesverfassungsgericht.de/DE/Homepage/homepage_node.html",
+      "label": "Bundesverfassungsgericht · Aufgaben und Verfahren",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.stmi.bayern.de/suv/wahlen/index.php",
+      "label": "Bayerisches Staatsministerium des Innern · Wahlen und Abstimmungen",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bayern.landtag.de/",
+      "label": "Bayerischer Landtag · Parlament und Aufgaben",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.auswaertiges-amt.de/de",
+      "label": "Auswärtiges Amt · Deutsche Außenpolitik",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.bmz.de/de",
+      "label": "BMZ · Entwicklungspolitik und globale Kooperation",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://unric.org/de/",
+      "label": "UNRIC · Regionales Informationszentrum der Vereinten Nationen",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://unric.org/de/die-charta-der-vereinten-nationen/",
+      "label": "UNRIC · Die Charta der Vereinten Nationen",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://unric.org/de/17ziele/",
+      "label": "UNRIC · 17 Ziele für nachhaltige Entwicklung (SDGs)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.unicef.de/",
+      "label": "UNICEF Deutschland · Kinderhilfswerk der Vereinten Nationen",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Demografischer_Wandel_in_Deutschland",
+      "label": "Wikipedia · Demografischer Wandel in Deutschland",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Generationenvertrag",
+      "label": "Wikipedia · Generationenvertrag",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Wertewandel",
+      "label": "Wikipedia · Wertewandel",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Individualisierung",
+      "label": "Wikipedia · Individualisierung",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Vierte_Gewalt",
+      "label": "Wikipedia · Vierte Gewalt",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Deutscher_Presserat",
+      "label": "Wikipedia · Deutscher Presserat",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Infotainment",
+      "label": "Wikipedia · Infotainment",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Bot",
+      "label": "Wikipedia · Bot (inkl. Social Bots)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Verschw%C3%B6rungstheorie",
+      "label": "Wikipedia · Verschwörungstheorie",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Desinformation",
+      "label": "Wikipedia · Desinformation",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_digitale_Dienste",
+      "label": "Wikipedia · Gesetz über digitale Dienste (DSA)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Pressefreiheit",
+      "label": "Wikipedia · Pressefreiheit",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Rechtsstaat",
+      "label": "Wikipedia · Rechtsstaat",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Unschuldsvermutung",
+      "label": "Wikipedia · Unschuldsvermutung",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Extremismus",
+      "label": "Wikipedia · Extremismus",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Streitbare_Demokratie",
+      "label": "Wikipedia · Streitbare Demokratie",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Populismus",
+      "label": "Wikipedia · Populismus",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Zivilcourage",
+      "label": "Wikipedia · Zivilcourage",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/F%C3%B6deralismus_in_Deutschland",
+      "label": "Wikipedia · Föderalismus in Deutschland",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Zentralismus",
+      "label": "Wikipedia · Zentralismus",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Subsidiarit%C3%A4t",
+      "label": "Wikipedia · Subsidiarität",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Volksgesetzgebung_in_Bayern",
+      "label": "Wikipedia · Volksgesetzgebung in Bayern",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/B%C3%BCrgerentscheid",
+      "label": "Wikipedia · Bürgerentscheid",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Globalisierung",
+      "label": "Wikipedia · Globalisierung",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Vereinte_Nationen",
+      "label": "Wikipedia · Vereinte Nationen",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Sicherheitsrat_der_Vereinten_Nationen",
+      "label": "Wikipedia · Sicherheitsrat der Vereinten Nationen",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Ziele_f%C3%BCr_nachhaltige_Entwicklung",
+      "label": "Wikipedia · Ziele für nachhaltige Entwicklung",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Global_Governance",
+      "label": "Wikipedia · Global Governance",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Regimetheorie",
+      "label": "Wikipedia · Regimetheorie (Internationale Regime)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/%C3%9Cbereinkommen_von_Paris",
+      "label": "Wikipedia · Übereinkommen von Paris",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Montreal-Protokoll",
+      "label": "Wikipedia · Montreal-Protokoll",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Glokalisierung",
+      "label": "Wikipedia · Glokalisierung",
+      "checked": "2026-12-06"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M95P8ZQPMGHV7QC5M6CQD1RR",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPMGHV7QC5M6CQD1RR",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-bevoelkerungsstruktur-altersaufbau",
+      "title": "Bevölkerungsstruktur und Altersaufbau in Deutschland",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-bevoelkerungsstruktur-altersaufbau",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb1",
+          "topic_title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQPSBTV9MM0CEHZJBZ6",
+          "slug": "pg11-bevoelkerungsstruktur-altersaufbau-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was misst der demografische Altenquotient einer Bevölkerung?",
+          "concept": "Das Verhältnis der Menschen im Ruhestandsalter zur Bevölkerung im erwerbsfähigen Alter.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-bevoelkerungsstruktur-altersaufbau",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Verhältnis der Menschen im Ruhestandsalter zur Bevölkerung im erwerbsfähigen Alter.",
+              "Den reinen Anteil der unter zwanzigjährigen Jugendlichen an der Gesamtbevölkerung."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Den Anteil ausländischer Haushalte an allen Mietwohnungen in Bayern.",
+              "reason": "Verwechselt altersbezogene Versorgungskennziffer mit Wohnungs- und Staatsangehörigkeitsdaten."
+            },
+            {
+              "text": "Die durchschnittliche Quadratmeterzahl einer Wohnung pro Haushaltsmitglied.",
+              "reason": "Verwechselt demografischen Altersaufbau mit rein räumlichen Wohnflächenangaben."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQPGK3Q0FZKZMVJCBVV",
+          "slug": "pg11-bevoelkerungsstruktur-altersaufbau-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre den Übergang von der Alterspyramide zur Urnenform und zwei Folgen für Arbeitsmarkt und Infrastruktur.",
+          "concept": "Weniger Geburten und längere Lebenserwartung lassen die Basis schrumpfen und erhöhen den Altenquotienten; dadurch fehlen Erwerbskräfte und wächst in alternden Regionen der Pflege- und Anpassungsbedarf.",
+          "sample_solution": "Weniger Geburten und längere Lebenserwartung lassen die Basis schrumpfen und erhöhen den Altenquotienten; dadurch fehlen Erwerbskräfte und wächst in alternden Regionen der Pflege- und Anpassungsbedarf.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-bevoelkerungsstruktur-altersaufbau"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPE05ZF6JQHZVPPB64",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPE05ZF6JQHZVPPB64",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-demografie-diagramme-pruefen",
+      "title": "Demografische Datenreihen und Diagramme kritisch prüfen",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-demografie-diagramme-pruefen",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPMGHV7QC5M6CQD1RR",
+          "reason": "Baut auf dem Vorwissen aus „Bevölkerungsstruktur und Altersaufbau in Deutschland“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb1",
+          "topic_title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQP2R2KKSGQKFE259BB",
+          "slug": "pg11-demografie-diagramme-pruefen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Gestaltungsgriff vergrößert kleine Schwankungen einer Datenreihe im Liniendiagramm optisch am stärksten?",
+          "concept": "Ein abgeschnittener Achsenbeginn knapp unter dem kleinsten Messwert statt bei null.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-demografie-diagramme-pruefen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein abgeschnittener Achsenbeginn knapp unter dem kleinsten Messwert statt bei null.",
+              "Die Wahl eines besonders breiten dreißigjährigen Gesamtzeitraums mit Nulllinie."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die konsequente Beschriftung jeder einzelnen Jahreszahl an der waagerechten Achse.",
+              "reason": "Hält korrekte Zeitachsenbeschriftung für eine manipulative Verzerrung."
+            },
+            {
+              "text": "Die Umrechnung absoluter Geburten in Kinder je Frau als relative Kennziffer.",
+              "reason": "Verwechselt sachgerechte Standardisierung mit optischer Verzerrung durch Achsenschnitt."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQP3ZD7GFX42MYJ4057",
+          "slug": "pg11-demografie-diagramme-pruefen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Nenne die Prüfschritte, mit denen du Aussagewert und Intention einer demografischen Grafik beurteilst.",
+          "concept": "Quelle und Zeitraum ablesen, Achsenstart auf Nullprüfung kontrollieren, ein selektives Zeitfenster prüfen, absolute von relativen Größen trennen und auf mögliche Zuspitzungsabsichten schließen.",
+          "sample_solution": "Quelle und Zeitraum ablesen, Achsenstart auf Nullprüfung kontrollieren, ein selektives Zeitfenster prüfen, absolute von relativen Größen trennen und auf mögliche Zuspitzungsabsichten schließen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-demografie-diagramme-pruefen"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPWMXEBFEM4V45YB2B",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPWMXEBFEM4V45YB2B",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-ursachen-demografischer-wandel",
+      "title": "Ursachen des demografischen Wandels und staatliche Steuerung",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-ursachen-demografischer-wandel",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPMGHV7QC5M6CQD1RR",
+          "reason": "Baut auf dem Vorwissen aus „Bevölkerungsstruktur und Altersaufbau in Deutschland“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb1",
+          "topic_title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQPW1SXVF82XQQCVXKJ",
+          "slug": "pg11-ursachen-demografischer-wandel-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei Hauptfaktoren bestimmen die demografische Entwicklung einer Bevölkerung?",
+          "concept": "Geburtenrate, Lebenserwartung sowie der Wanderungssaldo einer Gesellschaft.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-ursachen-demografischer-wandel",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Geburtenrate, Lebenserwartung sowie der Wanderungssaldo einer Gesellschaft.",
+              "Vor allem das Renteneintrittsalter sowie die aktuelle Höhe des Erwerbseinkommens."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ausschließlich die Anzahl jährlicher Landtagswahlen und vergebener Mandate.",
+              "reason": "Verwechselt politische Wahlzyklen mit den drei biologisch-räumlichen Bevölkerungsfaktoren."
+            },
+            {
+              "text": "Nur das Bruttoinlandsprodukt je Einwohner sowie die jährliche Inflationsrate.",
+              "reason": "Verwechselt konjunkturelle Wirtschaftsdaten mit den Ursachen von Bevölkerungsveränderung."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQP2KYWE7AGPT6ZZFPX",
+          "slug": "pg11-ursachen-demografischer-wandel-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre anhand von Art. 6 und Art. 2 Abs. 1 GG, warum staatliche Demografiepolitik bei Geburten nur Anreize setzen darf.",
+          "concept": "Ehe, Familie und persönliche Lebensentfaltung stehen unter Grundrechtsschutz; der Staat darf Familien über Betreuung und Elterngeld entlasten, aber niemals Kinderzahlen vorschreiben.",
+          "sample_solution": "Ehe, Familie und persönliche Lebensentfaltung stehen unter Grundrechtsschutz; der Staat darf Familien über Betreuung und Elterngeld entlasten, aber niemals Kinderzahlen vorschreiben.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-ursachen-demografischer-wandel"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPT10PEA2BJ0FQPZBJ",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPT10PEA2BJ0FQPZBJ",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-lebensbereiche-generationenvertrag",
+      "title": "Generationenvertrag und Alltag im demografischen Wandel",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-lebensbereiche-generationenvertrag",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPWMXEBFEM4V45YB2B",
+          "reason": "Baut auf dem Vorwissen aus „Ursachen des demografischen Wandels und staatliche Steuerung“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb1",
+          "topic_title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQPY8BS6JRENWTC03KH",
+          "slug": "pg11-lebensbereiche-generationenvertrag-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Auf welchem Finanzierungsprinzip beruht der Generationenvertrag in der gesetzlichen Rentenversicherung?",
+          "concept": "Auf dem Umlageverfahren: Laufende Beiträge der Erwerbstätigen finanzieren direkt die aktuellen Renten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-lebensbereiche-generationenvertrag",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf dem Umlageverfahren: Laufende Beiträge der Erwerbstätigen finanzieren direkt die aktuellen Renten.",
+              "Auf einem verpflichtenden Staatsfonds, der Beiträge vierzig Jahre lang allein für den eigenen Jahrgang anlegt."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Auf individuellen Sparkonten, aus denen jede Person später nur eigene Einzahlungen entnimmt.",
+              "reason": "Verwechselt das solidarische Umlageverfahren mit privater Kapitaldeckung."
+            },
+            {
+              "text": "Auf freiwilligen Spenden einzelner Betriebe an die jeweilige Gemeindekasse.",
+              "reason": "Verkennt die gesetzliche Beitragspflicht im solidarischen Sozialversicherungssystem."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQPMHV6ADWNRPEX9C0T",
+          "slug": "pg11-lebensbereiche-generationenvertrag-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Zeige an zwei Lebensbereichen wie Wohnungsmarkt und ÖPNV, wie ein Generationen- und Regionenkonflikt entstehen kann.",
+          "concept": "In Zuzugsstädten verteuern knappe Wohnungen das Leben für Junge, während abwandernde Kreise Buslinien ausdünnen und steigende Rentenbeiträge Verteilungskämpfe zwischen Alt und Jung verschärfen.",
+          "sample_solution": "In Zuzugsstädten verteuern knappe Wohnungen das Leben für Junge, während abwandernde Kreise Buslinien ausdünnen und steigende Rentenbeiträge Verteilungskämpfe zwischen Alt und Jung verschärfen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-lebensbereiche-generationenvertrag"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP77W7R2VA37N9CPS9",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP77W7R2VA37N9CPS9",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-solidaritaet-zusammenhalt",
+      "title": "Solidarität, Sozialstaat und gesellschaftlicher Zusammenhalt",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-solidaritaet-zusammenhalt",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPT10PEA2BJ0FQPZBJ",
+          "reason": "Baut auf dem Vorwissen aus „Generationenvertrag und Alltag im demografischen Wandel“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb1",
+          "topic_title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQP8HQDCE0HSBESKGSY",
+          "slug": "pg11-solidaritaet-zusammenhalt-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche rechtliche Bedeutung hat Art. 72 Abs. 2 GG für die Herstellung gleichwertiger Lebensverhältnisse in Deutschland?",
+          "concept": "Als Erforderlichkeitsklausel begrenzt er die konkurrierende Bundesgesetzgebung auf bestimmte Sachgebiete des Art. 74 Abs. 1 GG.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-solidaritaet-zusammenhalt",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Als Erforderlichkeitsklausel begrenzt er die konkurrierende Bundesgesetzgebung auf bestimmte Sachgebiete des Art. 74 Abs. 1 GG.",
+              "Er verpflichtet als unmittelbar geltendes Grundrecht jede Gemeinde auf eine einheitliche bundesweite ÖPNV-Taktung."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Er ermächtigt den Bund ohne sachliche Begrenzung, kommunale Daseinsvorsorge vollständig in eigene Regie zu übernehmen.",
+              "reason": "Verkennt die Kompetenzschranke und die Bindung an abschließende Gebiete des Art. 74 Abs. 1 GG."
+            },
+            {
+              "text": "Er ersetzt das Sozialstaatsprinzip aus Art. 20 Abs. 1 GG durch eine reine freiwillige Länderkooperation ohne Bundesrecht.",
+              "reason": "Verwechselt die bundesstaatliche Kompetenzzuweisung mit der Aufhebung des Sozialstaatsgebots."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQPDEQPMZ08HYMM7CHF",
+          "slug": "pg11-solidaritaet-zusammenhalt-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre, wie staatliche Daseinsvorsorge und gelebte Solidarität im Alltag gesellschaftlichen Zusammenhalt stabilisieren.",
+          "concept": "Indem das Sozialstaatsprinzip (Art. 20 Abs. 1 GG) angepasste Infrastruktur wie Rufbusse, Telemedizin und Mehrgenerationenhäuser stützt, während Ehrenamt und Solidarität Vertrauen zwischen Stadt, Land und Generationen sichern.",
+          "sample_solution": "Indem das Sozialstaatsprinzip (Art. 20 Abs. 1 GG) angepasste Infrastruktur wie Rufbusse, Telemedizin und Mehrgenerationenhäuser stützt, während Ehrenamt und Solidarität Vertrauen zwischen Stadt, Land und Generationen sichern.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-solidaritaet-zusammenhalt"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP6M1N8KD1W0F6M04N",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP6M1N8KD1W0F6M04N",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-familienpolitik-privatleben",
+      "title": "Familienpolitik und Grenzen staatlicher Einflussnahme (SWG)",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-familienpolitik-privatleben",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPWMXEBFEM4V45YB2B",
+          "reason": "Baut auf dem Vorwissen aus „Ursachen des demografischen Wandels und staatliche Steuerung“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb1",
+          "topic_title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+          "exam_relevant": true,
+          "track": "SWG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQPMVJFB88VQ2DN71VW",
+          "slug": "pg11-familienpolitik-privatleben-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Ziel verfolgen die Partnermonate beim Elterngeld nach dem BEEG neben dem Einkommensersatz?",
+          "concept": "Sie setzen einen Anreiz für beide Elternteile, Erwerbs- und Sorgearbeit partnerschaftlich aufzuteilen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-familienpolitik-privatleben",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie setzen einen Anreiz für beide Elternteile, Erwerbs- und Sorgearbeit partnerschaftlich aufzuteilen.",
+              "Sie schreiben eine exakt hälftige gesetzliche Arbeitszeitaufteilung nach Ende der Elternzeit verbindlich vor."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie verpflichten Großeltern rechtlich zur unbezahlten Ganztagsbetreuung aller Enkelkinder.",
+              "reason": "Verkennt die Funktion staatlicher Einkommensersatzleistungen für Elternzeit."
+            },
+            {
+              "text": "Sie ersetzen den Rechtsanspruch auf wohnortnahe Kindertagesstätten vollständig durch Einmalprämien.",
+              "reason": "Verwechselt zeitlich befristeten Einkommensersatz mit dem Ausbau sozialer Betreuungsinfrastruktur."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQPCF5A8SWB29J373SW",
+          "slug": "pg11-familienpolitik-privatleben-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Beurteile Chancen und Grenzen jüngerer familienpolitischer Reformen im Blick auf Geburtenrate und Privatsphäre.",
+          "concept": "Elterngeld und Kita-Ausbau sichern Wahlfreiheit und Rückkehr in den Beruf, erhöhen Geburten aber wegen Wohnkosten und Lebensplänen nur begrenzt; Eingriffszwang verbietet Art. 6 GG.",
+          "sample_solution": "Elterngeld und Kita-Ausbau sichern Wahlfreiheit und Rückkehr in den Beruf, erhöhen Geburten aber wegen Wohnkosten und Lebensplänen nur begrenzt; Eingriffszwang verbietet Art. 6 GG.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-familienpolitik-privatleben"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP115AZRVKZ6387PAB",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP115AZRVKZ6387PAB",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-wertewandel-theorien",
+      "title": "Theorien zum Wertewandel: Bewahrung und Veränderung (SWG)",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-wertewandel-theorien",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPMGHV7QC5M6CQD1RR",
+          "reason": "Baut auf dem Vorwissen aus „Bevölkerungsstruktur und Altersaufbau in Deutschland“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb1",
+          "topic_title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+          "exam_relevant": true,
+          "track": "SWG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQPE0E8ATQSFQ0M0XRT",
+          "slug": "pg11-wertewandel-theorien-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche zwei Annahmen verknüpft Ronald Inglehart in seiner Theorie des Wertewandels hin zum Postmaterialismus?",
+          "concept": "Die Mangelhypothese zu knappen Gütern sowie die Sozialisationshypothese der Jugendprägung.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-wertewandel-theorien",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Mangelhypothese zu knappen Gütern sowie die Sozialisationshypothese der Jugendprägung.",
+              "Die Annahme einer festen genetischen Wertestabilität ohne Einfluss der Wirtschaftslage in der Jugend."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Behauptung, dass sich Werte von Erwachsenen unabhängig von Sicherheit jede Woche umkehren.",
+              "reason": "Widerspricht genau der von Inglehart betonten langfristigen Jugendprägung."
+            },
+            {
+              "text": "Die These, dass Pflicht- und Akzeptanzwerte durch das Grundgesetz ausdrücklich verboten wurden.",
+              "reason": "Verwechselt soziologische Wertverschiebung bei Klages mit rechtlichen Verboten."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQPBDSTNZ2ZKJ6C2JZC",
+          "slug": "pg11-wertewandel-theorien-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Vergleiche Ronald Ingleharts Begriffspaar Materialismus/Postmaterialismus mit Helmut Klages’ Konzept der Wertesynthese.",
+          "concept": "Inglehart beschreibt den Übergang von Sicherheits- zu Selbstentfaltungswerten über Jugendwohlstand, während Klages zeigt, dass sich Pflicht- und Selbstentfaltungswerte als Wertesynthese kombinieren lassen.",
+          "sample_solution": "Inglehart beschreibt den Übergang von Sicherheits- zu Selbstentfaltungswerten über Jugendwohlstand, während Klages zeigt, dass sich Pflicht- und Selbstentfaltungswerte als Wertesynthese kombinieren lassen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-wertewandel-theorien"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP637H5MJFSZVTDSF9",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP637H5MJFSZVTDSF9",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-wertewandel-individualisierung",
+      "title": "Wertewandel, Individualisierung und eigene Lebensgestaltung (SWG)",
+      "domain": "pug/lb1",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-wertewandel-individualisierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQP115AZRVKZ6387PAB",
+          "reason": "Baut auf dem Vorwissen aus „Theorien zum Wertewandel: Bewahrung und Veränderung (SWG)“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb1",
+          "topic_title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb1",
+          "topic_title": "Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+          "exam_relevant": true,
+          "track": "SWG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQPCR2AJWVY44KBVXD9",
+          "slug": "pg11-wertewandel-individualisierung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bezeichnet der soziologische Prozess der „Enttraditionalisierung“ im Zusammenhang mit Wertewandel?",
+          "concept": "Vorgegebene Lebenswege durch Herkunft oder Geschlecht verlieren ihre alte Verbindlichkeit.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-wertewandel-individualisierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vorgegebene Lebenswege durch Herkunft oder Geschlecht verlieren ihre alte Verbindlichkeit.",
+              "Die völlige Ablehnung jeder freiwilligen sozialen Bindung zugunsten rein isolierter Lebensweisen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die rechtliche Pflicht, denselben Beruf und Wohnort der eigenen Eltern verbindlich zu übernehmen.",
+              "reason": "Beschreibt das genaue Gegenteil von Enttraditionalisierung und Wahlfreiheit."
+            },
+            {
+              "text": "Die gesetzliche Auflösung aller Familienformen zugunsten verpflichtender Wohngemeinschaften.",
+              "reason": "Verwechselt die Pluralisierung verschiedener Lebensformen mit einem Verbot der Familie."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQPVD5A6BR020XG54H4",
+          "slug": "pg11-wertewandel-individualisierung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre, warum Wertewandel zugleich Ursache und Folge soziokulturellen Wandels ist, und reflektiere Folgen für deine Lebensgestaltung.",
+          "concept": "Bildungsexpansion und Mobilität lockerten traditionelle Rollen (Folge), während neue Autonomieansprüche wiederum Arbeit, Engagement und Pluralität der Lebensformen umbauen (Ursache); Freiheit erfordert dann eigene Orientierung.",
+          "sample_solution": "Bildungsexpansion und Mobilität lockerten traditionelle Rollen (Folge), während neue Autonomieansprüche wiederum Arbeit, Engagement und Pluralität der Lebensformen umbauen (Ursache); Freiheit erfordert dann eigene Orientierung.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-wertewandel-individualisierung"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPZ14EM0M81KEBFNWX",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPZ14EM0M81KEBFNWX",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-medienlandschaft-wandel",
+      "title": "Wandel der Medienlandschaft und Mediennutzung",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-medienlandschaft-wandel",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQPNB8PM2N23M8T5F63",
+          "slug": "pg11-medienlandschaft-wandel-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was beschreibt im Medienwandel die „Krise des Printjournalismus“?",
+          "concept": "Sinkende Zeitungsauflagen und abwandernde Werbeeinnahmen schwächen die Finanzierung klassischer Lokal- und Redaktionsarbeit.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-medienlandschaft-wandel",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sinkende Zeitungsauflagen und abwandernde Werbeeinnahmen schwächen die Finanzierung klassischer Lokal- und Redaktionsarbeit.",
+              "Ein generelles staatliches Verbot für Printverlage, eigene Nachrichten auch über digitale Plattformen zu verbreiten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Weigerung öffentlich-rechtlicher Sender, eigene Online-Mediatheken anzubieten.",
+              "reason": "Verwechselt die wirtschaftliche Lage von Zeitungsverlagen mit dem Rundfunkangebot."
+            },
+            {
+              "text": "Ein gesetzliches Monopol von Bürgerjournalisten über alle lokalen Nachrichten in Deutschland.",
+              "reason": "Verwechselt niedrigschwellige Laienberichte mit einem rechtlichen Verlagsverbot."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQPCJZ4TMRGPGMRJ5MX",
+          "slug": "pg11-medienlandschaft-wandel-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Beschreibe, wie sich Medienlandschaft und Informationsverhalten zwischen verschiedenen Alterskohorten verschoben haben.",
+          "concept": "Während ältere Kohorten häufiger abonnierte Zeitungen und lineares Fernsehen nutzen, informieren sich Jüngere stärker über algorithmische Social-Media-Feeds, Streaming und Bürgerjournalismus.",
+          "sample_solution": "Während ältere Kohorten häufiger abonnierte Zeitungen und lineares Fernsehen nutzen, informieren sich Jüngere stärker über algorithmische Social-Media-Feeds, Streaming und Bürgerjournalismus.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-medienlandschaft-wandel"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP482CJK84FTBQM8JS",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP482CJK84FTBQM8JS",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-medien-vierte-gewalt",
+      "title": "Medien als „Vierte Gewalt“ – Kontrolle und Spannungsfelder",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-medien-vierte-gewalt",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPZ14EM0M81KEBFNWX",
+          "reason": "Baut auf dem Vorwissen aus „Wandel der Medienlandschaft und Mediennutzung“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQPV1CQPFMPC02ND5GX",
+          "slug": "pg11-medien-vierte-gewalt-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Schutz- und Selbstkontrollaufgabe erfüllt der Deutsche Presserat für gedruckte und redaktionelle Medien?",
+          "concept": "Er wacht über den Pressekodex aus Wahrhaftigkeit und Sorgfalt und spricht Rügen aus.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-medien-vierte-gewalt",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er wacht über den Pressekodex aus Wahrhaftigkeit und Sorgfalt und spricht Rügen aus.",
+              "Er fungiert als staatliche Medienaufsicht der Bundesregierung und verhängt gesetzliche Bußgelder."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Er vergibt als staatliche Wahlkommission die Sitze der Parteien im Bundestag.",
+              "reason": "Verwechselt freiwillige Medienselbstkontrolle mit staatlicher Wahlverwaltung."
+            },
+            {
+              "text": "Er garantiert Verlagen feste staatliche Werbebudgets unabhängig von ihrer Auflage.",
+              "reason": "Verkennt die Aufgabe ethischer Sorgfaltsprüfung ohne wirtschaftliche Subventionsgarantie."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQP88QH2BD6NKJVPPHQ",
+          "slug": "pg11-medien-vierte-gewalt-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre den Begriff der Medien als „Vierte Gewalt“ im Kontext der Gewaltenteilung samt zweier Kritikpunkte an diesem Bild.",
+          "concept": "Medien kontrollieren Politik durch Information und investigativen Journalismus (Art. 5 GG), besitzen aber selbst keine demokratische Wahllegitimation und unterliegen wirtschaftlichen Interessen.",
+          "sample_solution": "Medien kontrollieren Politik durch Information und investigativen Journalismus (Art. 5 GG), besitzen aber selbst keine demokratische Wahllegitimation und unterliegen wirtschaftlichen Interessen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-medien-vierte-gewalt"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPXXWCN9PE68R9S03E",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPXXWCN9PE68R9S03E",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-politik-inszenierung-medien",
+      "title": "Politikvermittlung, Inszenierung und Infotainment",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-politik-inszenierung-medien",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQP482CJK84FTBQM8JS",
+          "reason": "Baut auf dem Vorwissen aus „Medien als „Vierte Gewalt“ – Kontrolle und Spannungsfelder“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQPE94K6EA7R5HAJV3X",
+          "slug": "pg11-politik-inszenierung-medien-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Risiko birgt starke Personalisierung und „Infotainment“ bei der Politikvermittlung?",
+          "concept": "Komplexe Sachargumente und Kompromisse werden durch unterhaltsame Zuspitzung und inszeniertes Privatleben überdeckt.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-politik-inszenierung-medien",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Komplexe Sachargumente und Kompromisse werden durch unterhaltsame Zuspitzung und inszeniertes Privatleben überdeckt.",
+              "Relevante Konfliktfelder verschwinden vollständig aus der Berichterstattung, weil Talkshows ausschließlich über Haushaltszahlen streiten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Politikerinnen und Politiker dürfen rechtlich keine Interviews in Talkshows mehr geben.",
+              "reason": "Verwechselt inhaltliche Verkürzung mit einem rechtlichen Auftrittsverbot."
+            },
+            {
+              "text": "Die Meinungsvielfalt steigt automatisch, sobald Argumente auf zwanzig Sekunden gekürzt werden.",
+              "reason": "Verkennt den Verlust an Differenzierung bei extremer Vereinfachung."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQP9R8CKYW8MHEKQW7S",
+          "slug": "pg11-politik-inszenierung-medien-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Nenne zentrale Prüfkriterien, mit denen du mediale Politikdarstellung und Selbstdarstellung von Politikerinnen beurteilst.",
+          "concept": "Kernaussage herausschälen, Gestaltungsmittel wie Kamera oder Privatbezug benennen, Grad der Personalisierung testen und ausgelassene Kosten sowie Gegenpositionen aufdecken.",
+          "sample_solution": "Kernaussage herausschälen, Gestaltungsmittel wie Kamera oder Privatbezug benennen, Grad der Personalisierung testen und ausgelassene Kosten sowie Gegenpositionen aufdecken.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-politik-inszenierung-medien"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPQ904ET7J9XCSX4YX",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPQ904ET7J9XCSX4YX",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-digitaler-diskurs-einflussnahme",
+      "title": "Digitaler Diskurs zwischen Wahl-O-Mat, Bots und Manipulation",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-digitaler-diskurs-einflussnahme",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPZ14EM0M81KEBFNWX",
+          "reason": "Baut auf dem Vorwissen aus „Wandel der Medienlandschaft und Mediennutzung“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQPJW16WFBNHBZ75XK2",
+          "slug": "pg11-digitaler-diskurs-einflussnahme-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worin besteht der gezielte Störeffekt von Social Bots in politischen Online-Debatten?",
+          "concept": "Automatisierte Konten täuschen künstliche Mehrheiten oder Empörungswellen vor und verzerren Empfehlungsalgorithmen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-digitaler-diskurs-einflussnahme",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Automatisierte Konten täuschen künstliche Mehrheiten oder Empörungswellen vor und verzerren Empfehlungsalgorithmen.",
+              "Sie gleichen als moderierte Debattierplattformen alle extremen Meinungsbeiträge durch Gegengutachten automatisch aus."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie sind amtlich geprüfte Informationsportale der Bundeszentrale für politische Bildung.",
+              "reason": "Verwechselt manipulative Fake-Konten mit neutralen Angeboten wie dem Wahl-O-Mat."
+            },
+            {
+              "text": "Sie garantieren, dass jeder Kommentar vor Veröffentlichung durch ein Gericht geprüft wird.",
+              "reason": "Verkennt die automatisierte Massenwirkung ohne Qualitätskontrolle."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQP4CMH5CJB3AWTKTWV",
+          "slug": "pg11-digitaler-diskurs-einflussnahme-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Stelle positive digitale Orientierungshilfen (z. B. Wahl-O-Mat) schädlichen Eingriffen (Desinformation, Bots, Hacks) gegenüber und benenne Folgen für die Demokratie.",
+          "concept": "Transparente Tools fördern Programmvergleich, während Bots, Desinformation und Cyberangriffe künstliche Stimmungen erzeugen und Vertrauen in Wahlen sowie repräsentative Institutionen schwächen.",
+          "sample_solution": "Transparente Tools fördern Programmvergleich, während Bots, Desinformation und Cyberangriffe künstliche Stimmungen erzeugen und Vertrauen in Wahlen sowie repräsentative Institutionen schwächen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-digitaler-diskurs-einflussnahme"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPCQYV46Z9ND9R9KTZ",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPCQYV46Z9ND9R9KTZ",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-verschwoerungsmythen-durchschauen",
+      "title": "Verschwörungsmythen durchschauen und einordnen",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-verschwoerungsmythen-durchschauen",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPQ904ET7J9XCSX4YX",
+          "reason": "Baut auf dem Vorwissen aus „Digitaler Diskurs zwischen Wahl-O-Mat, Bots und Manipulation“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQP1RG5BT0WYT75CNB4",
+          "slug": "pg11-verschwoerungsmythen-durchschauen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches typische Merkmal immunisiert Verschwörungsmythen gegen jede sachliche Widerlegung?",
+          "concept": "Fehlende Beweise und widersprechende Fachgutachten werden selbst zum Beweis für die Allmacht und Vertuschung der Verschwörer erklärt.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-verschwoerungsmythen-durchschauen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Fehlende Beweise und widersprechende Fachgutachten werden selbst zum Beweis für die Allmacht und Vertuschung der Verschwörer erklärt.",
+              "Verschwörungsmythen verzichten vollständig auf Verweise zu realen Krisen und stützen sich ausschließlich auf anerkannte Methodenkritik."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Jeder Verschwörungsmythos wird vor Veröffentlichung vom Deutschen Presserat freigegeben.",
+              "reason": "Verwechselt ungeprüfte Erzählungen mit journalistischer Selbstkontrolle."
+            },
+            {
+              "text": "Verschwörungsmythen erklären Ereignisse stets als zufälliges Zusammenspiel vieler Alltagsfehler.",
+              "reason": "Kehrt das zentrale Motiv („Nichts geschieht zufällig“) ins Gegenteil um."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQPGTMJ4MHW0KPF87H9",
+          "slug": "pg11-verschwoerungsmythen-durchschauen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre am Beispiel von Holocaustleugnung, Pandemiemythen oder „Reichsbürgern“, warum Verschwörungsmythen Demokratie und Menschenwürde gefährden.",
+          "concept": "Sie arbeiten mit Sündenböcken, Antisemitismus und Rassismus (§ 130 StGB) oder leugnen den demokratischen Staat selbst, wodurch gemeinsames Vertrauen erodiert und Gewaltbereitschaft steigen kann.",
+          "sample_solution": "Sie arbeiten mit Sündenböcken, Antisemitismus und Rassismus (§ 130 StGB) oder leugnen den demokratischen Staat selbst, wodurch gemeinsames Vertrauen erodiert und Gewaltbereitschaft steigen kann.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-verschwoerungsmythen-durchschauen"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPF84NFAGYNYH4VKD2",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPF84NFAGYNYH4VKD2",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-regulierung-desinformation-netz",
+      "title": "Schutz gegen Desinformation und Regulierung im Netz",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-regulierung-desinformation-netz",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPQ904ET7J9XCSX4YX",
+          "reason": "Baut auf dem Vorwissen aus „Digitaler Diskurs zwischen Wahl-O-Mat, Bots und Manipulation“ auf."
+        },
+        {
+          "atom_id": "01M95P8ZQPCQYV46Z9ND9R9KTZ",
+          "reason": "Baut auf dem Vorwissen aus „Verschwörungsmythen durchschauen und einordnen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQP3SCR0ER8C607R4JE",
+          "slug": "pg11-regulierung-desinformation-netz-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Hauptziel verfolgt der europäische Digital Services Act (DSA) im Umgang mit großen Online-Plattformen?",
+          "concept": "Klare Meldewege für rechtswidrige Inhalte und Risikoprüfung ohne Vorzensur.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-regulierung-desinformation-netz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Klare Meldewege für rechtswidrige Inhalte und Risikoprüfung ohne Vorzensur.",
+              "Eine zentrale EU-Behörde prüft jeden hochgeladenen politischen Beitrag noch vor Veröffentlichung auf sachliche Richtigkeit."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Private Plattformen dürfen eigenmächtig Strafurteile mit Freiheitsstrafe verhängen.",
+              "reason": "Verwechselt Plattform-Sorgfaltspflichten mit staatlicher Strafjustiz."
+            },
+            {
+              "text": "Er hebt die Schranken des Grundgesetzes gegen Volksverhetzung vollständig auf.",
+              "reason": "Verkennt, dass strafrechtliche Grenzen auch im digitalen Raum fortgelten."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQPGYJ085MDW2GSYAXZ",
+          "slug": "pg11-regulierung-desinformation-netz-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Diskutiere Notwendigkeit und Grenzen staatlicher Regulierung gegen Desinformation zwischen Art. 5 Abs. 2 GG und Overblocking.",
+          "concept": "Strafbare Hetze (§ 130 StGB) muss verfolgt werden und Plattformtransparenz (DSA) ist nötig; zu harter Löschdruck birgt jedoch Overblocking zulässiger Kritik, sodass gerichtlicher Rechtsschutz zentral bleibt.",
+          "sample_solution": "Strafbare Hetze (§ 130 StGB) muss verfolgt werden und Plattformtransparenz (DSA) ist nötig; zu harter Löschdruck birgt jedoch Overblocking zulässiger Kritik, sodass gerichtlicher Rechtsschutz zentral bleibt.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-regulierung-desinformation-netz"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPBC1WW7ZKA9SKRW9G",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPBC1WW7ZKA9SKRW9G",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-medien-staatsformen-vergleich",
+      "title": "Rolle der Medien in Demokratie und Diktatur im Vergleich (SWG)",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-medien-staatsformen-vergleich",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQP482CJK84FTBQM8JS",
+          "reason": "Baut auf dem Vorwissen aus „Medien als „Vierte Gewalt“ – Kontrolle und Spannungsfelder“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren",
+          "exam_relevant": true,
+          "track": "SWG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQPJ64M97C10JWA4SAS",
+          "slug": "pg11-medien-staatsformen-vergleich-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie unterscheidet sich die Medienlage in einem autoritären Staat typischerweise von einer pluralistischen Demokratie?",
+          "concept": "Unabhängige Redaktionen werden durch Lizenzentzug, Netzsperren und Einschüchterung verdrängt, während staatsnahe Kanäle dominieren.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-medien-staatsformen-vergleich",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unabhängige Redaktionen werden durch Lizenzentzug, Netzsperren und Einschüchterung verdrängt, während staatsnahe Kanäle dominieren.",
+              "Autoritäre Systeme verbieten grundsätzlich jede digitale Infrastruktur, während sie gedruckte Oppositionsblätter frei zulassen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Autoritäre Staaten delegieren die gesamte Presseaufsicht an freiwillige Journalistenräte ohne Staatseinfluss.",
+              "reason": "Verwechselt demokratische Staatsferne mit autoritärer Medienkontrolle."
+            },
+            {
+              "text": "In Demokratien kontrolliert ein zentrales Ministerium jede Schlagzeile vor der Veröffentlichung.",
+              "reason": "Verwechselt das demokratische Zensurverbot mit totalitärer Propaganda."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQPQZ745CTR884CM7CA",
+          "slug": "pg11-medien-staatsformen-vergleich-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Begründe anhand des Staatsformenvergleichs, weshalb freie Medien für Gewaltenteilung und Wahlen unverzichtbar sind.",
+          "concept": "Nur staatsferne, vielfältige Medien ermöglichen Bürgern unabhängige Information, legen Machtmissbrauch offen und sichern Oppositionen faire Sichtbarkeit gegenüber Gleichschaltung und Zensur.",
+          "sample_solution": "Nur staatsferne, vielfältige Medien ermöglichen Bürgern unabhängige Information, legen Machtmissbrauch offen und sichern Oppositionen faire Sichtbarkeit gegenüber Gleichschaltung und Zensur.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-medien-staatsformen-vergleich"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPAK1ZCYPZBP0X7HC1",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPAK1ZCYPZBP0X7HC1",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-digitale-teilhabe-inklusion",
+      "title": "Chancen digitaler Teilhabe und barrierefreier Diskurs (SWG)",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-digitale-teilhabe-inklusion",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPQ904ET7J9XCSX4YX",
+          "reason": "Baut auf dem Vorwissen aus „Digitaler Diskurs zwischen Wahl-O-Mat, Bots und Manipulation“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren",
+          "exam_relevant": true,
+          "track": "SWG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQPYE488DCW0GENZEQN",
+          "slug": "pg11-digitale-teilhabe-inklusion-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie stärken barrierefreie digitale Formate wie Leichte Sprache, Untertitel und Screenreader die politische Willensbildung?",
+          "concept": "Sie erschließen Menschen mit Lese-, Hör- oder Sehbeeinträchtigung eigenständigen Zugang zu Wahlprogrammen, Debatten und Abstimmungen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-digitale-teilhabe-inklusion",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie erschließen Menschen mit Lese-, Hör- oder Sehbeeinträchtigung eigenständigen Zugang zu Wahlprogrammen, Debatten und Abstimmungen.",
+              "Sie ersetzen sämtliche verfassungsrechtlichen Wahlgrundsätze wie das Wahlgeheimnis durch offene Stimmabgaben per Social Media."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie verpflichten Parteien, geheime Wahlkabinen zugunsten öffentlicher Videostreams abzuschaffen.",
+              "reason": "Verwechselt barrierefreie Information mit dem geheimen Wahlakt."
+            },
+            {
+              "text": "Sie reduzieren politische Debatten ausschließlich auf kurze, unkommentierte Werbespots.",
+              "reason": "Verkennt das Ziel verständlicher und inklusiver Sachinformation."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQPMJNYYEPWKMB43A9D",
+          "slug": "pg11-digitale-teilhabe-inklusion-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Zeige an zwei Beispielen Chancen digitaler Teilhabe für Organisationen und Inklusion – sowie Grenzen rein digitaler Verfahren.",
+          "concept": "Online-Mitgliederentscheide binden breite Basen ein und Untertitel bzw. Leichte Sprache fördern Inklusion; dennoch braucht es wegen digitaler Kluft und Geheimhaltungspflichten ergänzende analoge Wege.",
+          "sample_solution": "Online-Mitgliederentscheide binden breite Basen ein und Untertitel bzw. Leichte Sprache fördern Inklusion; dennoch braucht es wegen digitaler Kluft und Geheimhaltungspflichten ergänzende analoge Wege.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-digitale-teilhabe-inklusion"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP9NH8MQF9X4YZ46KQ",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP9NH8MQF9X4YZ46KQ",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-medienskepsis-pressefreiheit",
+      "title": "Medienskepsis, „Lügenpresse“-Vorwürfe und Pressefreiheit (SWG)",
+      "domain": "pug/lb2",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-medienskepsis-pressefreiheit",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQP482CJK84FTBQM8JS",
+          "reason": "Baut auf dem Vorwissen aus „Medien als „Vierte Gewalt“ – Kontrolle und Spannungsfelder“ auf."
+        },
+        {
+          "atom_id": "01M95P8ZQPCQYV46Z9ND9R9KTZ",
+          "reason": "Baut auf dem Vorwissen aus „Verschwörungsmythen durchschauen und einordnen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb2",
+          "topic_title": "Politische Willensbildung im Medienzeitalter reflektieren",
+          "exam_relevant": true,
+          "track": "SWG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQAYGXBPZGAV23BZBS",
+          "slug": "pg11-medienskepsis-pressefreiheit-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was unterscheidet pauschale Kampfbegriffe wie „Lügenpresse“ von legitimer demokratischer Medienkritik?",
+          "concept": "Sachkritik belegt konkrete Fehler, während „Lügenpresse“ pauschal Täuschung unterstellt.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-medienskepsis-pressefreiheit",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sachkritik belegt konkrete Fehler, während „Lügenpresse“ pauschal Täuschung unterstellt.",
+              "Beide Begriffe lehnen redaktionelle Richtigstellungen gleichermaßen als Verletzung der Pressefreiheit ab."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sachliche Medienkritik untersagt Zeitungen jede Richtigstellung falscher Angaben.",
+              "reason": "Kehrt das Ziel konstruktiver Korrekturen ins Gegenteil um."
+            },
+            {
+              "text": "Beide Ausdrücke fordern übereinstimmend die Verstaatlichung privater Medienhäuser.",
+              "reason": "Verwechselt fachliche Qualitätskritik mit staatsnahem Eingriffsdenken."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQHZ1916G7GQVXNX85",
+          "slug": "pg11-medienskepsis-pressefreiheit-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre mögliche Ursachen von Medienskepsis und zeige, warum pauschale Medienfeindlichkeit das Grundrecht aus Art. 5 GG bedroht.",
+          "concept": "Zeitdruck-Fehler, Lebensweltferne und gezielte Kampagnen nähren Skepsis; führen pauschale Feindbilder zu Angriffen auf Reporter und Selbstzensur, verliert Art. 5 GG Schutz und gesellschaftliche Faktenbasis.",
+          "sample_solution": "Zeitdruck-Fehler, Lebensweltferne und gezielte Kampagnen nähren Skepsis; führen pauschale Feindbilder zu Angriffen auf Reporter und Selbstzensur, verliert Art. 5 GG Schutz und gesellschaftliche Faktenbasis.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-medienskepsis-pressefreiheit"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPZYQE454Q2VE9ZE09",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPZYQE454Q2VE9ZE09",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-rechtsstaat-kennzeichen-herausforderungen",
+      "title": "Kennzeichen des Rechtsstaats und neue Herausforderungen",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-rechtsstaat-kennzeichen-herausforderungen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQ1RG0FGYA6KRJE5BN",
+          "slug": "pg11-rechtsstaat-kennzeichen-herausforderungen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Schutzgarantie verankert Art. 19 Abs. 4 GG als zentrales Kennzeichen des Rechtsstaats?",
+          "concept": "Die Rechtsweggarantie: Jeder Eingriff der öffentlichen Gewalt in eigene Rechte kann gerichtlich überprüft werden.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-rechtsstaat-kennzeichen-herausforderungen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Rechtsweggarantie: Jeder Eingriff der öffentlichen Gewalt in eigene Rechte kann gerichtlich überprüft werden.",
+              "Das Recht staatlicher Verwaltungsbehörden, bei Sicherheitsgefahren selbst verbindlich über die eigene Zuständigkeit ohne Gericht zu entscheiden."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Das Verbot für Gerichte, Behördenentscheidungen im Nachhinein wieder aufzuheben.",
+              "reason": "Widerspricht dem Wesen richterlicher Kontrolle über die Verwaltung."
+            },
+            {
+              "text": "Die automatische Vorverurteilung Verdächtiger bereits vor Beginn eines Strafverfahrens.",
+              "reason": "Verwechselt Rechtsweggarantie mit einer Aufhebung der Unschuldsvermutung."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQVBX294B0STS8CXAM",
+          "slug": "pg11-rechtsstaat-kennzeichen-herausforderungen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre aktuelle Herausforderungen des Rechtsstaats am Beispiel von Pre-Crime-Instrumenten und juristischer Verantwortung bei Algorithmen.",
+          "concept": "Anlasslose Vorfeldüberwachung bedroht Unschuldsvermutung und Verhältnismäßigkeit, während KI-Prognosesoftware Fragen nach verzerrten Daten, Erklärbarkeit und menschlicher Haftung vor Gericht aufwirft.",
+          "sample_solution": "Anlasslose Vorfeldüberwachung bedroht Unschuldsvermutung und Verhältnismäßigkeit, während KI-Prognosesoftware Fragen nach verzerrten Daten, Erklärbarkeit und menschlicher Haftung vor Gericht aufwirft.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-rechtsstaat-kennzeichen-herausforderungen"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPQY1VWYMRT39YNR9Y",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPQY1VWYMRT39YNR9Y",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-extremismus-fundamentalismus-terrorismus",
+      "title": "Extremismus, Fundamentalismus und Terrorismus begegnen",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-extremismus-fundamentalismus-terrorismus",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPZYQE454Q2VE9ZE09",
+          "reason": "Baut auf dem Vorwissen aus „Kennzeichen des Rechtsstaats und neue Herausforderungen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQ9AF3DTDBB52R6X04",
+          "slug": "pg11-extremismus-fundamentalismus-terrorismus-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wodurch unterscheidet sich Terrorismus begrifflich von bloß verfassungsfeindlichen Einstellungen?",
+          "concept": "Terrorismus verübt planmäßig schwere Gewalt, um Angst zu säen und Ziele zu erzwingen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-extremismus-fundamentalismus-terrorismus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Terrorismus verübt planmäßig schwere Gewalt, um Angst zu säen und Ziele zu erzwingen.",
+              "Terrorismus umfasst bereits jede legale, aber scharfe Verfassungskritik ohne Gewaltanwendung oder Einschüchterungsabsicht."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Terrorismus beschränkt sich rein auf formelle Gesetzesanträge der Opposition.",
+              "reason": "Verwechselt legale Oppositionsarbeit mit gewalttätiger Einschüchterung."
+            },
+            {
+              "text": "Terrorismus richtet sich nur gegen Naturereignisse ohne politischen Machtanspruch.",
+              "reason": "Verkennt das politische bzw. ideologische Erpressungsziel terroristischer Gewalt."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQV5QZ5Z9D2CBR9TNG",
+          "slug": "pg11-extremismus-fundamentalismus-terrorismus-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Stelle staatliche und zivilgesellschaftliche Reaktionen auf Extremismus, Fundamentalismus und Terrorismus dar.",
+          "concept": "Staatlich greifen verhältnismäßige Sicherheitsgesetze, Strafverfolgung gegen Hasskriminalität und Antisemitismusbeauftragte; gesellschaftlich wirken politische Bildung, Aussteigerhilfen und lebendige Initiativen.",
+          "sample_solution": "Staatlich greifen verhältnismäßige Sicherheitsgesetze, Strafverfolgung gegen Hasskriminalität und Antisemitismusbeauftragte; gesellschaftlich wirken politische Bildung, Aussteigerhilfen und lebendige Initiativen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-extremismus-fundamentalismus-terrorismus"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP3922SRZ1CMEWG913",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP3922SRZ1CMEWG913",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-wehrhafte-demokratie-grundgesetz",
+      "title": "Wehrhafte Demokratie: Schutzinstrumente des Grundgesetzes",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-wehrhafte-demokratie-grundgesetz",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPZYQE454Q2VE9ZE09",
+          "reason": "Baut auf dem Vorwissen aus „Kennzeichen des Rechtsstaats und neue Herausforderungen“ auf."
+        },
+        {
+          "atom_id": "01M95P8ZQPQY1VWYMRT39YNR9Y",
+          "reason": "Baut auf dem Vorwissen aus „Extremismus, Fundamentalismus und Terrorismus begegnen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQ1JP1YTXFN9X8X2FV",
+          "slug": "pg11-wehrhafte-demokratie-grundgesetz-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Verfassungsorgan entscheidet nach Art. 21 Abs. 4 GG über Parteiverbot oder Ausschluss von der Parteienfinanzierung?",
+          "concept": "Ausschließlich das Bundesverfassungsgericht gemäß dem Parteienprivileg.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-wehrhafte-demokratie-grundgesetz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ausschließlich das Bundesverfassungsgericht gemäß dem Parteienprivileg.",
+              "Der Bundesinnenminister nach vorherigem Anhörungsbeschluss des Bundestags, analog zum Vereinsverbot."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Der Bundeskanzler allein mittels einer sofort wirksamen Rechtsverordnung.",
+              "reason": "Verkennt das Parteienprivileg, das Opposition vor Eingriffen der Regierung schützt."
+            },
+            {
+              "text": "Der Deutsche Presserat auf schriftlichen Antrag privater Medienverlage.",
+              "reason": "Verwechselt freiwillige Presseethik mit verfassungsgerichtlichen Parteiverfahren."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQKXQ4DNM3DJD16SZC",
+          "slug": "pg11-wehrhafte-demokratie-grundgesetz-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre den historischen Ursprung der wehrhaften Demokratie (1949) und bewerte drei ihrer Instrumente im Grundgesetz.",
+          "concept": "Aus dem Scheitern Weimars sicherte das Grundgesetz Art. 79 Abs. 3 GG sowie Art. 9 Abs. 2 (Vereine), Art. 18 (Grundrechtsverwirkung), Art. 21 Abs. 2–3 (Parteien) und Art. 20 Abs. 4 (Widerstand) – wirksam bei hohen Hürden.",
+          "sample_solution": "Aus dem Scheitern Weimars sicherte das Grundgesetz Art. 79 Abs. 3 GG sowie Art. 9 Abs. 2 (Vereine), Art. 18 (Grundrechtsverwirkung), Art. 21 Abs. 2–3 (Parteien) und Art. 20 Abs. 4 (Widerstand) – wirksam bei hohen Hürden.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-wehrhafte-demokratie-grundgesetz"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP03ZPABT63TRWK530",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP03ZPABT63TRWK530",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-ausgrenzung-engagement",
+      "title": "Alltägliche Ausgrenzung bekämpfen: Staat und Zivilcourage",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-ausgrenzung-engagement",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPZYQE454Q2VE9ZE09",
+          "reason": "Baut auf dem Vorwissen aus „Kennzeichen des Rechtsstaats und neue Herausforderungen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQHK4RBKRM2GJBVP1S",
+          "slug": "pg11-ausgrenzung-engagement-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Schutzfunktion erfüllt das Allgemeine Gleichbehandlungsgesetz (AGG) gegen alltägliche Ausgrenzungen?",
+          "concept": "Es verbietet Benachteiligungen im Arbeitsleben und Zivilrecht wegen persönlicher Merkmale.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-ausgrenzung-engagement",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es verbietet Benachteiligungen im Arbeitsleben und Zivilrecht wegen persönlicher Merkmale.",
+              "Es bindet ausschließlich staatliche Behörden gegenüber Bürgerinnen, während private Betriebe bei Arbeitsverträgen völlig ungebunden bleiben."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Es schränkt die Geltung von Art. 3 GG ausdrücklich auf behördliche Steuerbescheide ein.",
+              "reason": "Kehrt die horizontale Erweiterung des Diskriminierungsschutzes im Alltag ins Gegenteil um."
+            },
+            {
+              "text": "Es erlaubt Vermietern die willkürliche Ablehnung von Bewerbern ohne jeden Rechtsschutz.",
+              "reason": "Widerspricht dem zivilrechtlichen Benachteiligungsverbot des AGG."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQS27W70ECGG50E84T",
+          "slug": "pg11-ausgrenzung-engagement-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Verbinde rechtliche Schutzinstrumente gegen Rassismus, Antisemitismus und Sexismus mit konkreten Möglichkeiten von Zivilcourage.",
+          "concept": "Art. 3 GG, AGG, Strafrecht und Meldestellen setzen verbindliche Grenzen; im Alltag braucht es zudem solidarisches Widersprechen, Unterstützung Betroffener, Beweissicherung und Schul- oder Vereinsprojekte.",
+          "sample_solution": "Art. 3 GG, AGG, Strafrecht und Meldestellen setzen verbindliche Grenzen; im Alltag braucht es zudem solidarisches Widersprechen, Unterstützung Betroffener, Beweissicherung und Schul- oder Vereinsprojekte.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-ausgrenzung-engagement"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPMVF5REQX6D70RKEG",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPMVF5REQX6D70RKEG",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-populismus-funktionsweisen",
+      "title": "Funktionsweisen von Populismus und Folgen für die Demokratie",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-populismus-funktionsweisen",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQP3922SRZ1CMEWG913",
+          "reason": "Baut auf dem Vorwissen aus „Wehrhafte Demokratie: Schutzinstrumente des Grundgesetzes“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQF584XGTM8X8P5BKQ",
+          "slug": "pg11-populismus-funktionsweisen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet der Begriff „Anti-Pluralismus“ als Kennzeichen populistischer Bewegungen?",
+          "concept": "Die Behauptung, allein den wahren Volkswillen zu vertreten, während andere Gruppen, Medien und Gerichte als illegitim gelten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-populismus-funktionsweisen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Behauptung, allein den wahren Volkswillen zu vertreten, während andere Gruppen, Medien und Gerichte als illegitim gelten.",
+              "Das Bemühen um breite Koalitionen über alle Parteigrenzen hinweg bei ausdrücklicher Stärkung von Minderheitenrechten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Verpflichtung von Parteien, vor jedem Gesetz alle Minderheiten um Kompromiss zu bitten.",
+              "reason": "Verwechselt pluralistische Kompromisssuche mit populistischer Alleinvertretung."
+            },
+            {
+              "text": "Das vollständige Fernbleiben populistischer Politiker von sozialen Medien und Wahlkämpfen.",
+              "reason": "Ignoriert die gezielte Social-Media-Mobilisierung im Populismus."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQ3P7MRGV64SRD3QCS",
+          "slug": "pg11-populismus-funktionsweisen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Analysiere die typischen Wirkmechanismen von Populismus und beurteile mögliche Folgen für die Demokratie in Deutschland und Europa.",
+          "concept": "Die moralische Spaltung in „reines Volk“ und „korrupte Elite“ samt Social-Media-Zuspitzung entwertet Kompromisse und bringt bei Regierungsübernahme unabhängige Gerichte, Medien und Minderheiten unter Druck.",
+          "sample_solution": "Die moralische Spaltung in „reines Volk“ und „korrupte Elite“ samt Social-Media-Zuspitzung entwertet Kompromisse und bringt bei Regierungsübernahme unabhängige Gerichte, Medien und Minderheiten unter Druck.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-populismus-funktionsweisen"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPQDGES85A8YRSC0XT",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPQDGES85A8YRSC0XT",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-recht-freiheit-schutzfunktion",
+      "title": "Doppelrolle des Rechts: Schranke und Schutz der Freiheit (SWG)",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-recht-freiheit-schutzfunktion",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPZYQE454Q2VE9ZE09",
+          "reason": "Baut auf dem Vorwissen aus „Kennzeichen des Rechtsstaats und neue Herausforderungen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten",
+          "exam_relevant": true,
+          "track": "SWG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQQJD639PHKT3Z4TXB",
+          "slug": "pg11-recht-freiheit-schutzfunktion-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum zieht Art. 2 Abs. 1 GG der freien Entfaltung der Persönlichkeit Schranken wie „die Rechte anderer“?",
+          "concept": "Weil Recht unbegrenzte Willkür begrenzen muss, um durch Schutz- und Ordnungsfunktion die gleiche Freiheit aller zu sichern.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-recht-freiheit-schutzfunktion",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil Recht unbegrenzte Willkür begrenzen muss, um durch Schutz- und Ordnungsfunktion die gleiche Freiheit aller zu sichern.",
+              "Weil staatliche Gesetze grundsätzlich jedes individuelle Handeln bis ins Detail steuern müssen statt Spielräume offen zu lassen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil jedes Gesetz Freiheit ohne jeden Ausgleich für Schwächere abschaffen soll.",
+              "reason": "Verkennt die freiheitssichernde Schutz- und Ordnungsfunktion des Rechts."
+            },
+            {
+              "text": "Weil Verträge zwischen Privatpersonen rechtlich nur auf Anordnung der Polizei entstehen.",
+              "reason": "Verwechselt Privatautonomie mit rein staatlicher Zwangswirtschaft."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQA04W2TVBJ1AKGZ34",
+          "slug": "pg11-recht-freiheit-schutzfunktion-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre an einem Alltagsbeispiel, wie Einschränkung durch Gesetz und Sicherung allgemeiner Freiheit im Rechtsstaat zusammenhängen.",
+          "concept": "Verkehrsregeln oder Persönlichkeitsrechte schränken rücksichtsloses Handeln Einzelner ein und ermöglichen genau dadurch allen Teilnehmenden Sicherheit, Planbarkeit und gleiche Freiheitsausübung.",
+          "sample_solution": "Verkehrsregeln oder Persönlichkeitsrechte schränken rücksichtsloses Handeln Einzelner ein und ermöglichen genau dadurch allen Teilnehmenden Sicherheit, Planbarkeit und gleiche Freiheitsausübung.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-recht-freiheit-schutzfunktion"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPSPE61FVPXX2XJYS1",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPSPE61FVPXX2XJYS1",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-steuerung-verbot-anreiz",
+      "title": "Staatliche Steuerung zwischen Verbot und Anreiz (SWG)",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-steuerung-verbot-anreiz",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPQDGES85A8YRSC0XT",
+          "reason": "Baut auf dem Vorwissen aus „Doppelrolle des Rechts: Schranke und Schutz der Freiheit (SWG)“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten",
+          "exam_relevant": true,
+          "track": "SWG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQVTPQCPJPXTDKVWRS",
+          "slug": "pg11-steuerung-verbot-anreiz-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worin unterscheidet sich Anreizsteuerung (z. B. CO₂-Preis oder Förderprämie) vom klassischen Ordnungsrecht (Verbot)?",
+          "concept": "Anreize lassen Menschen und Unternehmen Spielraum für eigene Anpassungswege, während Verbote ein Verhalten direkt verbindlich untersagen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-steuerung-verbot-anreiz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Anreize lassen Menschen und Unternehmen Spielraum für eigene Anpassungswege, während Verbote ein Verhalten direkt verbindlich untersagen.",
+              "Anreizsteuerung greift stärker in die persönliche Handlungsfreiheit ein, weil sie jede einzelne Nutzungsvariante ordnungsrechtlich verbietet."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ordnungsrechtliche Verbote werden ausschließlich freiwillig von Privatvereinen ohne Gesetz beschlossen.",
+              "reason": "Verkennt die staatliche Verbindlichkeit von Gesetzen und Grenzwerten."
+            },
+            {
+              "text": "Anreizsysteme schließen jede finanzielle Belastung umweltschädlichen Verhaltens grundsätzlich aus.",
+              "reason": "Ignoriert Preis- und Abgabeninstrumente wie die CO₂-Bepreisung."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQ8VD3G8JKGMSE0KM5",
+          "slug": "pg11-steuerung-verbot-anreiz-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wäge am Beispiel Klimaschutz Vor- und Nachteile von Verboten und Anreizen ab und erkläre die Bedeutung eigenverantwortlichen Handelns.",
+          "concept": "Verbote setzen klare Schutzgrenzen bei hoher Eingriffstiefe; Anreize fördern Innovation und Eigenverantwortung, benötigen aber etwa über ein Klimageld sozialen Ausgleich für kleine Einkommen.",
+          "sample_solution": "Verbote setzen klare Schutzgrenzen bei hoher Eingriffstiefe; Anreize fördern Innovation und Eigenverantwortung, benötigen aber etwa über ein Klimageld sozialen Ausgleich für kleine Einkommen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-steuerung-verbot-anreiz"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP53C7R83SQTJFRB8F",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP53C7R83SQTJFRB8F",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-gesellschaftliche-spaltung-kompromiss",
+      "title": "Polarisierung überwinden: Lösungsorientierung und Kompromiss (SWG)",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-gesellschaftliche-spaltung-kompromiss",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPMVF5REQX6D70RKEG",
+          "reason": "Baut auf dem Vorwissen aus „Funktionsweisen von Populismus und Folgen für die Demokratie“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten",
+          "exam_relevant": true,
+          "track": "SWG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQCV8SMEBACJH6VHG5",
+          "slug": "pg11-gesellschaftliche-spaltung-kompromiss-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum sind Kompromissfähigkeit und Lösungsorientierung für die Stabilität einer vielfältigen Demokratie unverzichtbar?",
+          "concept": "Weil berechtigte Interessen ausgehandelt werden müssen statt Parlamente zu blockieren.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-gesellschaftliche-spaltung-kompromiss",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil berechtigte Interessen ausgehandelt werden müssen statt Parlamente zu blockieren.",
+              "Weil in einer Demokratie nur solche Beschlüsse zulässig sind, denen alle Stimmberechtigten einstimmig zustimmen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil demokratische Kompromisse alle Meinungsverschiedenheiten gerichtlich untersagen.",
+              "reason": "Verwechselt faire Konfliktbearbeitung mit einem Verbot abweichender Meinungen."
+            },
+            {
+              "text": "Weil nur geschlossene Einkammer-Diktaturen ohne Opposition schnelle Beschlüsse fassen.",
+              "reason": "Verkennt den Wert verlässlicher, gemeinsam getragener Lösungen."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQQNHX3D54437VHEY9",
+          "slug": "pg11-gesellschaftliche-spaltung-kompromiss-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre an einem Polarisierungsthema (z. B. Migration oder Pandemien), wie Spaltung entsteht und was konstruktive Lösungsorientierung leistet.",
+          "concept": "Moralische Abwertung der Gegenseite verhindert Verständigung; lösungsorientierte Politik trennt unverhandelbare Menschenwürde von aushandelbaren Sachregeln und prüft praktische Entlastung vor Ort.",
+          "sample_solution": "Moralische Abwertung der Gegenseite verhindert Verständigung; lösungsorientierte Politik trennt unverhandelbare Menschenwürde von aushandelbaren Sachregeln und prüft praktische Entlastung vor Ort.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-gesellschaftliche-spaltung-kompromiss"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP1KEXZZTQ8SST4435",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP1KEXZZTQ8SST4435",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-argumentationstraining-demokratie",
+      "title": "Politisches Argumentationstraining gegen „Stammtischparolen“ (SWG)",
+      "domain": "pug/lb3",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-argumentationstraining-demokratie",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQP03ZPABT63TRWK530",
+          "reason": "Baut auf dem Vorwissen aus „Alltägliche Ausgrenzung bekämpfen: Staat und Zivilcourage“ auf."
+        },
+        {
+          "atom_id": "01M95P8ZQP53C7R83SQTJFRB8F",
+          "reason": "Baut auf dem Vorwissen aus „Polarisierung überwinden: Lösungsorientierung und Kompromiss (SWG)“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb3",
+          "topic_title": "Für den demokratischen Rechtsstaat eintreten",
+          "exam_relevant": true,
+          "track": "SWG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQS7H116FZVGWK9S83",
+          "slug": "pg11-argumentationstraining-demokratie-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welchen Nutzen hat gezieltes Nachfragen („Wen genau meinst du?“) bei pauschalen „Stammtischparolen“?",
+          "concept": "Es zwingt zu konkreten Belegen und löst Pauschalisierungen im Gespräch auf.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-argumentationstraining-demokratie",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es zwingt zu konkreten Belegen und löst Pauschalisierungen im Gespräch auf.",
+              "Es soll die sprechende Person vor der Gruppe gezielt bloßstellen, ohne auf Belege einzugehen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Es führt rechtlich automatisch zum Ausschluss des Sprechers aus dem Verein.",
+              "reason": "Verwechselt eine Gesprächstechnik mit vereinsrechtlichen Sanktionen."
+            },
+            {
+              "text": "Es soll verhindern, dass Zuhörer im Raum Fakten und Gegenbeispiele hören.",
+              "reason": "Verkehrt das Ziel transparenter Aufklärung im Gespräch ins Gegenteil."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQQPFWPB7B3KE68EJ3",
+          "slug": "pg11-argumentationstraining-demokratie-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Beschreibe einen wirksamen vierstufigen Gesprächsaufbau im politischen Argumentationstraining und begründe die Bedeutung stiller Zuhörer.",
+          "concept": "Ruhig widersprechen, verallgemeinerte Behauptung per Rückfrage prüfen, eigene Fakten samt Grundwert setzen und lösungsorientiert öffnen – das ermutigt vor allem unsichere Dritte im Raum.",
+          "sample_solution": "Ruhig widersprechen, verallgemeinerte Behauptung per Rückfrage prüfen, eigene Fakten samt Grundwert setzen und lösungsorientiert öffnen – das ermutigt vor allem unsichere Dritte im Raum.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-argumentationstraining-demokratie"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP84WHFRQAKRWXE1RY",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP84WHFRQAKRWXE1RY",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-kommune-bayern-mitwirken",
+      "title": "Mitwirkung in Kommune und Freistaat Bayern",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-kommune-bayern-mitwirken",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb4",
+          "topic_title": "Die föderale Demokratie Deutschlands mitgestalten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb4",
+          "topic_title": "Die föderale Demokratie Deutschlands mitgestalten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQVS0APBN7PVK2DER1",
+          "slug": "pg11-kommune-bayern-mitwirken-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was garantiert Art. 28 Abs. 2 GG (zusammen mit Art. 11 der Bayerischen Verfassung) den Städten und Gemeinden?",
+          "concept": "Kommunale Selbstverwaltung: Gemeinden regeln örtliche Belange eigenverantwortlich.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-kommune-bayern-mitwirken",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kommunale Selbstverwaltung: Gemeinden regeln örtliche Belange eigenverantwortlich.",
+              "Die bloße Ausführung staatlicher Weisungen durch das Rathaus ohne eigene politische Entscheidungsbefugnis vor Ort."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Befugnis des Gemeinderats, Landes- und Bundesgesetze außer Kraft zu setzen.",
+              "reason": "Verwechselt örtliche Selbstverwaltung mit staatlicher Vorranggesetzgebung."
+            },
+            {
+              "text": "Die vollständige Befreiung der Kommunen von Grundrechten und Haushaltsrecht.",
+              "reason": "Verkennt die gesetzlichen Schranken und Grundrechtsbindung nach Art. 1 Abs. 3 GG."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQTSFJWFNZQ43MHHA9",
+          "slug": "pg11-kommune-bayern-mitwirken-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Zeige an Umweltpolitik oder Integration, welche Spielräume Kommune und Freistaat Bayern bieten und wie Einzelinteresse und Gemeinwohl abzuwägen sind.",
+          "concept": "Kommunen gestalten Radwege, Jugendtreffs und lokale Integration, der Freistaat Bayern Landesprogramme und Bildung; über Wahlen, Bürgeranträge und Petitionen bringen Bürger Interessen ein, die gewählte Räte am Gemeinwohl prüfen.",
+          "sample_solution": "Kommunen gestalten Radwege, Jugendtreffs und lokale Integration, der Freistaat Bayern Landesprogramme und Bildung; über Wahlen, Bürgeranträge und Petitionen bringen Bürger Interessen ein, die gewählte Räte am Gemeinwohl prüfen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-kommune-bayern-mitwirken"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPERQCJBZN6D84W2KQ",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPERQCJBZN6D84W2KQ",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-direkte-demokratie-bayern",
+      "title": "Direkte Demokratie in Bayern: Bürger- und Volksentscheid",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-direkte-demokratie-bayern",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQP84WHFRQAKRWXE1RY",
+          "reason": "Baut auf dem Vorwissen aus „Mitwirkung in Kommune und Freistaat Bayern“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb4",
+          "topic_title": "Die föderale Demokratie Deutschlands mitgestalten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb4",
+          "topic_title": "Die föderale Demokratie Deutschlands mitgestalten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQK702MR125BF7Y4GX",
+          "slug": "pg11-direkte-demokratie-bayern-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche zwei Hürden müssen in Bayern bei einem Volksbegehren bis zur Befassung des Landtags erfüllt sein?",
+          "concept": "25 000 Unterschriften samt Entwurf sowie Eintragung von 10 % der Wahlberechtigten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-direkte-demokratie-bayern",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "25 000 Unterschriften samt Entwurf sowie Eintragung von 10 % der Wahlberechtigten.",
+              "Bereits 25 000 Unterschriften für den Zulassungsantrag lösen unmittelbar den verbindlichen Volksentscheid ohne zweite Sammlung aus."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ein einfacher Beschluss des Bürgermeister-Diensttreffens ohne gesammelte Unterschriften.",
+              "reason": "Verwechselt behördliche Abstimmungen mit volksinitiierter Landesgesetzgebung."
+            },
+            {
+              "text": "Die vorherige Zustimmung von drei Vierteln aller Landtagsabgeordneten vor Sammlungsstart.",
+              "reason": "Kehrt das Prinzip des Volksbegehrens als Initiative aus der Bürgerschaft um."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQG4M838E3JJV3CHQ8",
+          "slug": "pg11-direkte-demokratie-bayern-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Vergleiche die Quoren des kommunalen Bürgerentscheids (Art. 18a BayGO) mit denen des bayerischen Volksentscheids (Art. 74 f. BV / BayLWG).",
+          "concept": "Bei Bürgerbegehren/Bürgerentscheid sinken die Quoren nach Einwohnerzahl (10 % bis 3 % bzw. 20 % bis 10 %); beim Volksentscheid genügt für einfache Gesetze die Mehrheit, während Verfassungsänderungen mind. 25 % aller Stimmberechtigten brauchen.",
+          "sample_solution": "Bei Bürgerbegehren/Bürgerentscheid sinken die Quoren nach Einwohnerzahl (10 % bis 3 % bzw. 20 % bis 10 %); beim Volksentscheid genügt für einfache Gesetze die Mehrheit, während Verfassungsänderungen mind. 25 % aller Stimmberechtigten brauchen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-direkte-demokratie-bayern"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPFN99ZNH1S40D30XG",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPFN99ZNH1S40D30XG",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-plebiszite-bundesebene",
+      "title": "Volksentscheide auf Bundesebene? Szenarien und Bewertung",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-plebiszite-bundesebene",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPERQCJBZN6D84W2KQ",
+          "reason": "Baut auf dem Vorwissen aus „Direkte Demokratie in Bayern: Bürger- und Volksentscheid“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb4",
+          "topic_title": "Die föderale Demokratie Deutschlands mitgestalten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb4",
+          "topic_title": "Die föderale Demokratie Deutschlands mitgestalten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQP5NGR241MG8SZV3G",
+          "slug": "pg11-plebiszite-bundesebene-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Für welche zwei Sachverhalte sieht das Grundgesetz bisher bundesweite bzw. gebietsbezogene Volksabstimmungen auf Bundesebene vor?",
+          "concept": "Bei Neugliederung des Bundesgebiets nach Art. 29 GG sowie einer neuen Verfassung nach Art. 146 GG.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-plebiszite-bundesebene",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei Neugliederung des Bundesgebiets nach Art. 29 GG sowie einer neuen Verfassung nach Art. 146 GG.",
+              "Bei jedem einfachen Bundesgesetz, sobald mindestens zehn Prozent der Wahlberechtigten eine Petition an den Bundestag zeichnen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Bei jeder Änderung der Mehrwertsteuer ab mindestens hunderttausend Online-Unterschriften.",
+              "reason": "Verwechselt Landesregelungen oder Petitionen mit bundesweiten Finanzplebisziten."
+            },
+            {
+              "text": "Bei der zwingenden Bestätigung sämtlicher Urteile des Bundesverfassungsgerichts durch das Volk.",
+              "reason": "Verkennt die Unabhängigkeit der Rechtsprechung im Grundgesetz."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQ9X9EWMEZJ1HM3A9M",
+          "slug": "pg11-plebiszite-bundesebene-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Entwirf begründete Leitplanken für mögliche bundesweite Volksentscheide und wäge Chancen gegen Risiken ab.",
+          "concept": "Chancen sind höhere Beteiligung und Impulsgebung; wegen Kampagnenmacht und Komplexität wären Tabuthemen (Grundrechte, Haushalt), dreistufige Beratung mit Bundestagsvorlage sowie Quoren und Ländermehrheit nötig.",
+          "sample_solution": "Chancen sind höhere Beteiligung und Impulsgebung; wegen Kampagnenmacht und Komplexität wären Tabuthemen (Grundrechte, Haushalt), dreistufige Beratung mit Bundestagsvorlage sowie Quoren und Ländermehrheit nötig.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-plebiszite-bundesebene"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP1T2H9HJA4WN1KCWF",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP1T2H9HJA4WN1KCWF",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-foederalismus-vs-zentralismus",
+      "title": "Föderalismus und Zentralismus im Kriterienvergleich",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-foederalismus-vs-zentralismus",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQP84WHFRQAKRWXE1RY",
+          "reason": "Baut auf dem Vorwissen aus „Mitwirkung in Kommune und Freistaat Bayern“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb4",
+          "topic_title": "Die föderale Demokratie Deutschlands mitgestalten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb4",
+          "topic_title": "Die föderale Demokratie Deutschlands mitgestalten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQA2ZKFSJ1D20D243B",
+          "slug": "pg11-foederalismus-vs-zentralismus-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worin liegt ein Hauptvorteil einer föderalistischen Staatsordnung im Vergleich zu einem reinen Zentralstaat?",
+          "concept": "Sie stärkt vertikale Gewaltenteilung, Bürgernähe, regionale Vielfalt und einen Ideenwettbewerb zwischen den Ländern.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-foederalismus-vs-zentralismus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie stärkt vertikale Gewaltenteilung, Bürgernähe, regionale Vielfalt und einen Ideenwettbewerb zwischen den Ländern.",
+              "Sie garantiert stets schnellere und bundesweit vollkommen einheitliche Verwaltungsabläufe ohne jeden Koordinierungsaufwand."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie verbietet Gemeinden und Städten jede eigene Steuer- und Bauentscheidung.",
+              "reason": "Verwechselt föderale Selbstständigkeit mit zentralistischer Entmachtung der Regionen."
+            },
+            {
+              "text": "Sie überträgt die gesamte Schul- und Polizeipolitik ausnahmslos an das Bundeskanzleramt.",
+              "reason": "Beschreibt genau das gegenteilige Bild eines Zentralstaats."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQFM9H7NHTPFR0QDK6",
+          "slug": "pg11-foederalismus-vs-zentralismus-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Beurteile Föderalismus und Zentralismus anhand von mindestens vier Vergleichskriterien (Gewaltenteilung, Effizienz, Bürgernähe, Vielfalt).",
+          "concept": "Föderalismus verteilt Macht (Art. 20 Abs. 1, Art. 79 Abs. 3 GG), wahrt regionale Vielfalt und Bürgernähe, kostet aber Koordinationszeit; Zentralismus erzielt schnellere Einheitlichkeit bei höherer Machtkonzentration.",
+          "sample_solution": "Föderalismus verteilt Macht (Art. 20 Abs. 1, Art. 79 Abs. 3 GG), wahrt regionale Vielfalt und Bürgernähe, kostet aber Koordinationszeit; Zentralismus erzielt schnellere Einheitlichkeit bei höherer Machtkonzentration.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-foederalismus-vs-zentralismus"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPV7DR2JA4TQ2ZAFNX",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPV7DR2JA4TQ2ZAFNX",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-jugendbeteiligung-kommune",
+      "title": "Ideen für kommunale Jugendbeteiligung erproben (SWG)",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-jugendbeteiligung-kommune",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQP84WHFRQAKRWXE1RY",
+          "reason": "Baut auf dem Vorwissen aus „Mitwirkung in Kommune und Freistaat Bayern“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb4",
+          "topic_title": "Die föderale Demokratie Deutschlands mitgestalten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb4",
+          "topic_title": "Die föderale Demokratie Deutschlands mitgestalten",
+          "exam_relevant": true,
+          "track": "SWG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQ2DAJXCRV0AXD9NQN",
+          "slug": "pg11-jugendbeteiligung-kommune-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was verhindert bei kommunalen Jugendräten oder Jugendforen, dass Beteiligung als bloßes Alibi empfunden wird?",
+          "concept": "Ein klares Mandat, eigene Mittel wie ein Jugendbudget und eine verbindliche Ratsantwort.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-jugendbeteiligung-kommune",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein klares Mandat, eigene Mittel wie ein Jugendbudget und eine verbindliche Ratsantwort.",
+              "Rein beratende Gesprächsrunden ohne eigenes Budget, festgelegtes Antragsrecht oder Antwortpflicht des Gemeinderats."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Verpflichtung, erst nach dem dreißigsten Lebensjahr Vorschläge im Ort einzubringen.",
+              "reason": "Schließt Jugendliche gerade von altersgerechter Teilhabe aus."
+            },
+            {
+              "text": "Der bewusste Verzicht auf Budgets, Antragsrechte und feste Ansprechpersonen im Rathaus.",
+              "reason": "Beschreibt genau die Ursachen frustrierender Alibi-Veranstaltungen."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQPRGXRG6H07TA4JKX",
+          "slug": "pg11-jugendbeteiligung-kommune-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Vergleiche formelle Jugendräte mit offenen Jugendforen sowie Jugendbudgets und skizziere ein wirksames kommunales Beteiligungsmodell.",
+          "concept": "Jugendräte sichern Kontinuität in Ausschüssen, offene Workshops erreichen breite Gruppen projektbezogen, und ein eigenes Jugendbudget macht Entscheidungswirkung mit verbindlicher Ratsantwort direkt spürbar.",
+          "sample_solution": "Jugendräte sichern Kontinuität in Ausschüssen, offene Workshops erreichen breite Gruppen projektbezogen, und ein eigenes Jugendbudget macht Entscheidungswirkung mit verbindlicher Ratsantwort direkt spürbar.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-jugendbeteiligung-kommune"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP0ZB6H6E8DDTZPSH6",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP0ZB6H6E8DDTZPSH6",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-kommunalpolitik-vor-ort",
+      "title": "Kommunalpolitik vor Ort: Gemeinderat und Bürgernähe (SWG)",
+      "domain": "pug/lb4",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-kommunalpolitik-vor-ort",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQP84WHFRQAKRWXE1RY",
+          "reason": "Baut auf dem Vorwissen aus „Mitwirkung in Kommune und Freistaat Bayern“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb4",
+          "topic_title": "Die föderale Demokratie Deutschlands mitgestalten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb4",
+          "topic_title": "Die föderale Demokratie Deutschlands mitgestalten",
+          "exam_relevant": true,
+          "track": "SWG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQGKAC60MPRGEQJZAR",
+          "slug": "pg11-kommunalpolitik-vor-ort-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was unterscheidet Aufgaben im „eigenen Wirkungskreis“ vom „übertragenen Wirkungskreis“ einer bayerischen Gemeinde?",
+          "concept": "Im eigenen Wirkungskreis entscheidet der Ort frei; im übertragenen führt er Gesetze aus.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-kommunalpolitik-vor-ort",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Im eigenen Wirkungskreis entscheidet der Ort frei; im übertragenen führt er Gesetze aus.",
+              "Im übertragenen Wirkungskreis legt der Gemeinderat frei über neue Satzungen, während der eigene nur Bundesgesetze vollzieht."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Im übertragenen Wirkungskreis bestimmt der Bürgermeister frei die Höhe des Bundeshaushalts.",
+              "reason": "Verwechselt örtliche Auftragsverwaltung mit Bundeshaushaltsrecht."
+            },
+            {
+              "text": "Beide Aufgabenbereiche untersagen jede öffentliche Teilnahme von Bürgern an Ratssitzungen.",
+              "reason": "Ignoriert das Öffentlichkeitsprinzip kommunaler Ratssitzungen."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQY1N77ETH8G5GNFV9",
+          "slug": "pg11-kommunalpolitik-vor-ort-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre, warum der direkte Besuch einer Gemeinderats- oder Stadtratssitzung die Erfahrbarkeit von Demokratie stärkt.",
+          "concept": "Man erlebt unmittelbar ehrenamtliches Engagement, reale Haushaltsgrenzen, Abwägung gegensätzlicher Ortsteilinteressen und konkrete Bürgernähe jenseits abstrakter Fernsehdebatten.",
+          "sample_solution": "Man erlebt unmittelbar ehrenamtliches Engagement, reale Haushaltsgrenzen, Abwägung gegensätzlicher Ortsteilinteressen und konkrete Bürgernähe jenseits abstrakter Fernsehdebatten.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-kommunalpolitik-vor-ort"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPJ3M19YQETEJ7N4R8",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPJ3M19YQETEJ7N4R8",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-globalisierung-dimensionen",
+      "title": "Globale Verflechtung: soziale, kulturelle und ökologische Folgen",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-globalisierung-dimensionen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQPZGA4BMF5CYKEGAR",
+          "slug": "pg11-globalisierung-dimensionen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum führt wirtschaftliche Globalisierung in der ökologischen Dimension oft zu globaler Ungleichheit?",
+          "concept": "Klimafolgen treffen oft Länder des Globalen Südens trotz geringer eigener Emissionen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-globalisierung-dimensionen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Klimafolgen treffen oft Länder des Globalen Südens trotz geringer eigener Emissionen.",
+              "Weil Umweltbelastungen globaler Lieferketten stets gleichmäßig im Verhältnis zum Anteil an den bisherigen Emissionen wirken."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weltweiter Gütertransport und Rohstoffabbau beanspruchen weder Energie noch Fläche.",
+              "reason": "Ignoriert offensichtliche ökologische Nebenwirkungen globaler Lieferketten."
+            },
+            {
+              "text": "Technologietransfer löst in jeder Weltregion sämtliche Umweltprobleme sofort und restlos.",
+              "reason": "Unterschätzt bestehende Verteilungs- und Emissionskonflikte."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQWEV9H6NCCJ6NVX29",
+          "slug": "pg11-globalisierung-dimensionen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Analysiere anhand sozialer, kultureller und ökologischer Beispiele, warum die Folgen der Globalisierung differenziert bewertet werden müssen.",
+          "concept": "Einkommenschancen, Technologietransfer und Wandel von Rollenbildern über digitale Netze stehen prekären Arbeitsbedingungen, kulturellem Anpassungsdruck und ungleich verteilten Klimafolgen gegenüber.",
+          "sample_solution": "Einkommenschancen, Technologietransfer und Wandel von Rollenbildern über digitale Netze stehen prekären Arbeitsbedingungen, kulturellem Anpassungsdruck und ungleich verteilten Klimafolgen gegenüber.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-globalisierung-dimensionen"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPCATRP0SXPWFCFKN7",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPCATRP0SXPWFCFKN7",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-globalisierung-steuerungsebenen",
+      "title": "Klimawandel und Migration: national, bilateral oder multilateral?",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-globalisierung-steuerungsebenen",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPJ3M19YQETEJ7N4R8",
+          "reason": "Baut auf dem Vorwissen aus „Globale Verflechtung: soziale, kulturelle und ökologische Folgen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQH47ZP94VXZ1VRSW9",
+          "slug": "pg11-globalisierung-steuerungsebenen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Hauptproblem entsteht, wenn Staaten bei globalen Herausforderungen wie Klimawandel nur nationalstaatlich handeln?",
+          "concept": "Trittbrettfahrer-Anreize: Vorreiter tragen Kosten allein, während globale Emissionen steigen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-globalisierung-steuerungsebenen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Trittbrettfahrer-Anreize: Vorreiter tragen Kosten allein, während globale Emissionen steigen.",
+              "Nationalstaaten können ihre eigenen Klima- und Sozialstandards ohne jedes Abstimmungsproblem auf alle Importländer zwingend ausdehnen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Nationalstaatliche Gesetze brauchen grundsätzlich die Einstimmigkeit aller 193 UN-Staaten.",
+              "reason": "Verwechselt nationale Gesetzgebungshoheit mit multilateraler Vertragsbildung."
+            },
+            {
+              "text": "Bilaterale Verträge zwischen zwei Staaten wirken automatisch weltweit ohne weitere Länder.",
+              "reason": "Überschätzt die Reichweite zweiseitiger Abkommen."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQPP78EYWQ8VP4YT4M",
+          "slug": "pg11-globalisierung-steuerungsebenen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Vergleiche Möglichkeiten und Grenzen nationalstaatlicher, bilateraler und multilateraler Regelungen anhand von Klimawandel oder Migration.",
+          "concept": "Nationales Recht wirkt direkt und schnell, reicht aber räumlich nicht; bilaterale Verträge lösen konkrete Partnerfragen, bergen aber Machtgefälle; multilaterale Verträge setzen gemeinsame Standards, leiden aber oft unter zähen Kompromissen.",
+          "sample_solution": "Nationales Recht wirkt direkt und schnell, reicht aber räumlich nicht; bilaterale Verträge lösen konkrete Partnerfragen, bergen aber Machtgefälle; multilaterale Verträge setzen gemeinsame Standards, leiden aber oft unter zähen Kompromissen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-globalisierung-steuerungsebenen"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPSVBCQQ56RQT4RJBX",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPSVBCQQ56RQT4RJBX",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-vereinte-nationen-aufbau",
+      "title": "Ziele und Aufbau der Vereinten Nationen (UN)",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-vereinte-nationen-aufbau",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPCATRP0SXPWFCFKN7",
+          "reason": "Baut auf dem Vorwissen aus „Klimawandel und Migration: national, bilateral oder multilateral?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQ9YX0DQ4R2R97H110",
+          "slug": "pg11-vereinte-nationen-aufbau-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche zwei zentralen Unterschiede bestehen zwischen der UN-Generalversammlung und dem UN-Sicherheitsrat?",
+          "concept": "Die Versammlung aller 193 Staaten gibt Empfehlungen; der 15er-Rat beschließt verbindlich.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-vereinte-nationen-aufbau",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Versammlung aller 193 Staaten gibt Empfehlungen; der 15er-Rat beschließt verbindlich.",
+              "In der Generalversammlung sitzen nur die fünf ständigen Siegermächte von 1945 ohne weitere Staaten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Der Sicherheitsrat vereint sämtliche 193 Mitgliedstaaten ohne unterschiedliches Stimmrecht.",
+              "reason": "Verwechselt die universelle Generalversammlung mit dem kleineren Sicherheitsrat."
+            },
+            {
+              "text": "Nur der Wirtschafts- und Sozialrat darf militärische Zwangsmaßnahmen gegen Staaten beschließen.",
+              "reason": "Verkennt die alleinige Friedenssicherungs-Zuständigkeit des Sicherheitsrats."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQTPPEHHTT1406DA6Y",
+          "slug": "pg11-vereinte-nationen-aufbau-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Nenne Kernziele der UN-Charta (Art. 1–2) sowie Aufgaben aller Hauptorgane der Vereinten Nationen.",
+          "concept": "Ziele sind Weltfrieden, Gewaltverbot, gleichberechtigte Kooperation und Menschenrechte; Generalversammlung (Forum aller), Sicherheitsrat (Frieden/Sanktionen), ECOSOC (Entwicklung), IGH (Recht) und Sekretariat wirken zusammen.",
+          "sample_solution": "Ziele sind Weltfrieden, Gewaltverbot, gleichberechtigte Kooperation und Menschenrechte; Generalversammlung (Forum aller), Sicherheitsrat (Frieden/Sanktionen), ECOSOC (Entwicklung), IGH (Recht) und Sekretariat wirken zusammen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-vereinte-nationen-aufbau"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPC438E922KHK0JSJY",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPC438E922KHK0JSJY",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-un-legitimation-durchsetzung",
+      "title": "UN zwischen Legitimation, Veto und Durchsetzbarkeit",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-un-legitimation-durchsetzung",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPSVBCQQ56RQT4RJBX",
+          "reason": "Baut auf dem Vorwissen aus „Ziele und Aufbau der Vereinten Nationen (UN)“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQPADW8TAF9R8EWXX1",
+          "slug": "pg11-un-legitimation-durchsetzung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie wirkt eine Stimmenthaltung eines ständigen Sicherheitsratsmitglieds bei einer Resolution mit mindestens neun Ja-Stimmen?",
+          "concept": "Die Resolution gilt nach ständiger UN-Praxis zu Art. 27 Abs. 3 UN-Charta als angenommen – nur ein Nein ist ein Veto.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-un-legitimation-durchsetzung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Resolution gilt nach ständiger UN-Praxis zu Art. 27 Abs. 3 UN-Charta als angenommen – nur ein Nein ist ein Veto.",
+              "Die Resolution ist vertagt, bis alle fünf ständigen Sicherheitsratsmitglieder mit ausdrücklichem Ja abstimmen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Eine Enthaltung eines P5-Staats zählt rechtlich exakt gleich wie ein blockierendes Nein-Veto.",
+              "reason": "Verwechselt ausdrückliches Veto (Nein) mit Duldung durch Enthaltung."
+            },
+            {
+              "text": "Bei Enthaltung übernimmt automatisch der Präsident des Internationalen Gerichtshofs die Entscheidung.",
+              "reason": "Erfindet eine Zuständigkeit, die in der UN-Charta nicht existiert."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQ3Z7AP9EJ5MFCEZVJ",
+          "slug": "pg11-un-legitimation-durchsetzung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Prüfe das Handeln der Vereinten Nationen anhand von Legitimation, Entscheidungsfähigkeit und Durchsetzbarkeit in aktuellen Krisen.",
+          "concept": "Die universelle Charta verleiht hohe Legitimation, doch Veto-Einsätze im Sicherheitsrat blockieren Großmachtkonflikte; Kapitel VI regelt friedliche Streitbeilegung, und ohne eigene UN-Armee bleiben Blauhelm-Mandate wie Kapitel-VII-Sanktionen von Truppen und Mitteln der Mitglieder abhängig.",
+          "sample_solution": "Die universelle Charta verleiht hohe Legitimation, doch Veto-Einsätze im Sicherheitsrat blockieren Großmachtkonflikte; Kapitel VI regelt friedliche Streitbeilegung, und ohne eigene UN-Armee bleiben Blauhelm-Mandate wie Kapitel-VII-Sanktionen von Truppen und Mitteln der Mitglieder abhängig.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-un-legitimation-durchsetzung"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP0HQ9MJ9KQ8WDFCM5",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP0HQ9MJ9KQ8WDFCM5",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-renationalisierung-identitaet",
+      "title": "Renationalisierung, Regionalisierung und Identität im Wandel",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-renationalisierung-identitaet",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPJ3M19YQETEJ7N4R8",
+          "reason": "Baut auf dem Vorwissen aus „Globale Verflechtung: soziale, kulturelle und ökologische Folgen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQ9DYQCVBCC74ZP1YK",
+          "slug": "pg11-renationalisierung-identitaet-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was drückt der Begriff „Glokalisierung“ im Spannungsfeld zwischen Regionalisierung und Globalisierung aus?",
+          "concept": "Die bewusste Anpassung globaler Ideen, Technologien oder Märkte an regionale Besonderheiten und Bedürfnisse vor Ort.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-renationalisierung-identitaet",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die bewusste Anpassung globaler Ideen, Technologien oder Märkte an regionale Besonderheiten und Bedürfnisse vor Ort.",
+              "Die vollständige Rücknahme aller internationalen Verträge zugunsten rein nationaler Schutzzölle und Grenzkontrollen."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die rechtliche Abschottung eines Landes durch das Verbot jeder internationalen Forschung.",
+              "reason": "Verwechselt produktive lokal-globale Verbindung mit Abschottung."
+            },
+            {
+              "text": "Die Umwandlung aller Nationalstaaten in geschlossene mittelalterliche Stadtstaaten ohne Handel.",
+              "reason": "Ignoriert den globalen Austauschanteil der Glokalisierung."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQGP7ZG52332H9SPZM",
+          "slug": "pg11-renationalisierung-identitaet-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Grenze Renationalisierung von Regionalisierung ab und reflektiere einen mehrdimensionalen Identitätsbegriff.",
+          "concept": "Renationalisierung schottet gegen Kooperation ab, während Regionalisierung kurze Wege und Heimat stärkt, ohne die Welt auszublenden; Identität verbindet regionale Verwurzelung, nationale Staatsbürgerschaft und globale Verantwortung.",
+          "sample_solution": "Renationalisierung schottet gegen Kooperation ab, während Regionalisierung kurze Wege und Heimat stärkt, ohne die Welt auszublenden; Identität verbindet regionale Verwurzelung, nationale Staatsbürgerschaft und globale Verantwortung.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-renationalisierung-identitaet"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP2S9618TM0A182B04",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP2S9618TM0A182B04",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-globalisierung-kontroverse",
+      "title": "Globalisierungskontroverse: Frieden und Demokratie auf dem Prüfstand",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-globalisierung-kontroverse",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPJ3M19YQETEJ7N4R8",
+          "reason": "Baut auf dem Vorwissen aus „Globale Verflechtung: soziale, kulturelle und ökologische Folgen“ auf."
+        },
+        {
+          "atom_id": "01M95P8ZQP0HQ9MJ9KQ8WDFCM5",
+          "reason": "Baut auf dem Vorwissen aus „Renationalisierung, Regionalisierung und Identität im Wandel“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQ2E42S79KWNW32QS3",
+          "slug": "pg11-globalisierung-kontroverse-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Auf welches Hauptargument stützen Globalisierungsbefürworter die Hoffnung auf friedlichere internationale Beziehungen?",
+          "concept": "Auf gegenseitige Verflechtung, die Kriege für beteiligte Staaten kostspielig macht.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-globalisierung-kontroverse",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf gegenseitige Verflechtung, die Kriege für beteiligte Staaten kostspielig macht.",
+              "Auf die Erwartung, dass ein einheitlicher Weltstaat künftig alle nationalen Regierungen und Parlamente vollständig ersetzt."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Auf die These, dass internationale Konzerne automatisch alle Parlamente überflüssig machen.",
+              "reason": "Verwechselt eine Sorge von Kritikern mit dem Friedensargument der Befürworter."
+            },
+            {
+              "text": "Auf das grundsätzliche Verbot von Technologietransfer zwischen verschiedenen Weltregionen.",
+              "reason": "Verkehrt das Wachstums- und Austauschargument ins Gegenteil."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQB7N8JTNP4RHYNGYP",
+          "slug": "pg11-globalisierung-kontroverse-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Stelle Argumente von Globalisierungsbefürwortern und -kritikern zum Einfluss der Globalisierung auf Frieden und Demokratie abwägend gegenüber.",
+          "concept": "Befürworter betonen Wohlstand, Austausch und kostspielige Kriege; Kritiker verweisen auf erpressbare Rohstoffabhängigkeiten zu Autokratien und Machtverlust von Parlamenten ohne globale Sozial- und Steuerregeln.",
+          "sample_solution": "Befürworter betonen Wohlstand, Austausch und kostspielige Kriege; Kritiker verweisen auf erpressbare Rohstoffabhängigkeiten zu Autokratien und Machtverlust von Parlamenten ohne globale Sozial- und Steuerregeln.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-globalisierung-kontroverse"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPKKZW54MRYV6TXVFJ",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPKKZW54MRYV6TXVFJ",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-un-sdg-hilfsorganisationen",
+      "title": "Nachhaltigkeitsziele (SDGs) und UN-Hilfsorganisationen (SWG)",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-un-sdg-hilfsorganisationen",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPSVBCQQ56RQT4RJBX",
+          "reason": "Baut auf dem Vorwissen aus „Ziele und Aufbau der Vereinten Nationen (UN)“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren",
+          "exam_relevant": true,
+          "track": "SWG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQZBD4KHNJND4W1EKY",
+          "slug": "pg11-un-sdg-hilfsorganisationen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wodurch zeichnen sich die 17 Ziele für nachhaltige Entwicklung (SDGs) der Agenda 2030 gegenüber älteren Programmen aus?",
+          "concept": "Sie verbinden soziale, wirtschaftliche und ökologische Ziele untrennbar und verpflichten alle Länder weltweit bis 2030.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-un-sdg-hilfsorganisationen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie verbinden soziale, wirtschaftliche und ökologische Ziele untrennbar und verpflichten alle Länder weltweit bis 2030.",
+              "Sie gelten als reines Entwicklungshilfeprogramm ausschließlich für Länder des Globalen Südens ohne Ziele für Industriestaaten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie gelten ausschließlich für kleine Inselstaaten im Pazifik ohne Bezug zu Europa.",
+              "reason": "Verkennt den universellen Geltungsanspruch der Agenda 2030."
+            },
+            {
+              "text": "Sie trennen Klimaschutz und Armutsbekämpfung als völlig gegensätzliche Aufgabenfelder.",
+              "reason": "Widerspricht dem integrierten Nachhaltigkeitsverständnis der 17 Ziele."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQJEQPYFN7D5XAY6E5",
+          "slug": "pg11-un-sdg-hilfsorganisationen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre die Bedeutung der SDGs und stelle die konkrete Arbeit einer UN-Hilfsorganisation (z. B. UNICEF) samt Finanzierung dar.",
+          "concept": "Die 17 SDGs setzen messbare globale Zielmarken; Hilfswerke wie UNICEF setzen sie auf Basis freiwilliger Staatenbeiträge und Spenden praktisch um – etwa durch Impfungen, Trinkwasser, Notschulen und Kinderschutz.",
+          "sample_solution": "Die 17 SDGs setzen messbare globale Zielmarken; Hilfswerke wie UNICEF setzen sie auf Basis freiwilliger Staatenbeiträge und Spenden praktisch um – etwa durch Impfungen, Trinkwasser, Notschulen und Kinderschutz.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-un-sdg-hilfsorganisationen"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQPK5M3HQCCDC3SGDHE",
+      "atom_uri": "urn:zam:atom:01M95P8ZQPK5M3HQCCDC3SGDHE",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-un-reformvorschlaege",
+      "title": "Reformvorschläge für die Vereinten Nationen diskutieren (SWG)",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-un-reformvorschlaege",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPC438E922KHK0JSJY",
+          "reason": "Baut auf dem Vorwissen aus „UN zwischen Legitimation, Veto und Durchsetzbarkeit“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren",
+          "exam_relevant": true,
+          "track": "SWG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQQ7DK19ARWKARACV4",
+          "slug": "pg11-un-reformvorschlaege-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche doppelte Hürde legt Art. 108 UN-Charta für jede formelle Änderung der Charta und des UN-Sicherheitsrats fest?",
+          "concept": "Einen Zweidrittel-Beschluss der Generalversammlung UND die Ratifikation durch zwei Drittel aller Mitglieder einschließlich aller P5.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-un-reformvorschlaege",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen Zweidrittel-Beschluss der Generalversammlung UND die Ratifikation durch zwei Drittel aller Mitglieder einschließlich aller P5.",
+              "Einen Zweidrittel-Beschluss der Generalversammlung allein ohne anschließende einzelstaatliche Ratifikation durch die P5."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die bloße Zweidrittel-Mehrheit der Generalversammlung zusammen mit dem Präsidenten des Internationalen Gerichtshofs.",
+              "reason": "Verkennt das vertragliche Ratifikationsquorum von zwei Dritteln aller Mitglieder inklusive aller P5."
+            },
+            {
+              "text": "Eine einfache Mehrheit im 15er-Sicherheitsrat sowie die anschließende Zustimmung von höchstens fünfzig UN-Mitgliedstaaten.",
+              "reason": "Unterschätzt sowohl die Zweidrittelmehrheit der Generalversammlung als auch das P5-Ratifikationsquorum."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQ9848WQE563WDG17F",
+          "slug": "pg11-un-reformvorschlaege-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Diskutiere einen Reformvorschlag für die UN (z. B. G4 oder Vetobegrenzung) vor dem Hintergrund der Komplexität nach Art. 108 UN-Charta.",
+          "concept": "G4 streben mehr regionale Gerechtigkeit an, „Uniting for Consensus“ mehr Rotationssitze, während GV-Debatten nach jedem Veto (Res. 76/262) politischen Rechtfertigungsdruck erzeugen; an Art. 108 UN-Charta (Zweidrittel-Beschluss der GV plus Ratifikation durch zwei Drittel aller Mitglieder inkl. aller P5) scheiterten Charta-Änderungen bisher.",
+          "sample_solution": "G4 streben mehr regionale Gerechtigkeit an, „Uniting for Consensus“ mehr Rotationssitze, während GV-Debatten nach jedem Veto (Res. 76/262) politischen Rechtfertigungsdruck erzeugen; an Art. 108 UN-Charta (Zweidrittel-Beschluss der GV plus Ratifikation durch zwei Drittel aller Mitglieder inkl. aller P5) scheiterten Charta-Änderungen bisher.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-un-reformvorschlaege"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP56S9GJ59QH3C87KD",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP56S9GJ59QH3C87KD",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-global-governance-idee",
+      "title": "Global Governance: Weltordnungspolitik ohne Weltregierung (SWG)",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-global-governance-idee",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQPCATRP0SXPWFCFKN7",
+          "reason": "Baut auf dem Vorwissen aus „Klimawandel und Migration: national, bilateral oder multilateral?“ auf."
+        },
+        {
+          "atom_id": "01M95P8ZQPSVBCQQ56RQT4RJBX",
+          "reason": "Baut auf dem Vorwissen aus „Ziele und Aufbau der Vereinten Nationen (UN)“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren",
+          "exam_relevant": true,
+          "track": "SWG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQS6TZQ8P3BFEX0W8C",
+          "slug": "pg11-global-governance-idee-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was beschreibt der Politikbegriff „Global Governance“ im Kern?",
+          "concept": "Regieren ohne Weltregierung durch Mehrebenen-Kooperation von Staaten, IOs und Zivilgesellschaft.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-global-governance-idee",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Regieren ohne Weltregierung durch Mehrebenen-Kooperation von Staaten, IOs und Zivilgesellschaft.",
+              "Eine überstaatliche Weltregierung mit direktem Weisungsrecht gegenüber allen nationalen Parlamenten."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Der vollständige Verzicht auf jedes internationale Abkommen zugunsten nationaler Einzelgänge.",
+              "reason": "Verwechselt kooperative Weltordnung mit unkoordiniertem Nationalismus."
+            },
+            {
+              "text": "Die Übertragung aller staatlichen Verfassungsgerichte an privat geführte Technologiekonzerne.",
+              "reason": "Verkennt das Mehrebenen-Zusammenspiel öffentlich verantworteter Kooperation."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQNJP02ATCBCMD4KG6",
+          "slug": "pg11-global-governance-idee-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Erkläre Anknüpfungspunkte, Chancen und Hemmnisse des Konzepts Global Governance.",
+          "concept": "Chancen liegen in flexibler Mehrebenen-Zusammenarbeit mit Fachexpertise (IPCC) und zivilgesellschaftlichem Druck (NGOs); Hemmnisse sind nationale Machtinteressen, Souveränitätskonflikte und geringe demokratische Kontrolle.",
+          "sample_solution": "Chancen liegen in flexibler Mehrebenen-Zusammenarbeit mit Fachexpertise (IPCC) und zivilgesellschaftlichem Druck (NGOs); Hemmnisse sind nationale Machtinteressen, Souveränitätskonflikte und geringe demokratische Kontrolle.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-global-governance-idee"
+        }
+      ]
+    },
+    {
+      "id": "01M95P8ZQP99ZJK2ZYZVTD52CW",
+      "atom_uri": "urn:zam:atom:01M95P8ZQP99ZJK2ZYZVTD52CW",
+      "namespace": "zam-academy-politik-gymnasium-11",
+      "slug": "pg11-internationale-regime-praxis",
+      "title": "Internationale Regime in der Praxis: Erfolge und Grenzen (SWG)",
+      "domain": "pug/lb5",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-internationale-regime-praxis",
+      "prerequisites": [
+        {
+          "atom_id": "01M95P8ZQP56S9GJ59QH3C87KD",
+          "reason": "Baut auf dem Vorwissen aus „Global Governance: Weltordnungspolitik ohne Weltregierung (SWG)“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "politik-gymnasium-11",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "pug",
+          "topic_code": "lb5",
+          "topic_title": "Die politische Gestaltung globalen Zusammenlebens reflektieren",
+          "exam_relevant": true,
+          "track": "SWG"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95P8ZQQWMG5M5VAXMPAW22R",
+          "slug": "pg11-internationale-regime-praxis-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum war das Montrealer Protokoll zum Schutz der Ozonschicht als internationales Regime besonders erfolgreich?",
+          "concept": "Bezahlbare Ersatzstoffe, ein Hilfsfonds und Handelsregeln gegen Trittbrettfahrer wirkten zusammen.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-internationale-regime-praxis",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bezahlbare Ersatzstoffe, ein Hilfsfonds und Handelsregeln gegen Trittbrettfahrer wirkten zusammen.",
+              "Weil der Sicherheitsrat bei Verstößen sofort automatische militärische Sanktionen nach Kapitel VII verhängte."
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil auf jede technische Alternative, Finanzhilfe und Vertragskontrolle bewusst verzichtet wurde.",
+              "reason": "Kehrt gerade die drei tragenden Säulen dieses Regimes ins Gegenteil um."
+            },
+            {
+              "text": "Weil nur drei europäische Staaten das Abkommen ohne globale Beteiligung und Kontrolle unterschrieben.",
+              "reason": "Verkennt die universelle Ratifikation durch alle UN-Mitgliedstaaten."
+            }
+          ]
+        },
+        {
+          "id": "01M95P8ZQQY7G5GMG5HVAF4201",
+          "slug": "pg11-internationale-regime-praxis-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Analysiere anhand von Montreal-Protokoll und Pariser Klimaabkommen, wann internationale Regime globale Gefährdungen wirksam mindern.",
+          "concept": "Internationale Regime wirken stark bei klarer Überprüfbarkeit, technologischen Alternativen, Finanzsolidarität mit dem Globalen Süden und Regeln gegen Trittbrettfahrer – bei tiefen Wirtschaftsfragen (Klima) bremst mangelnde Sanktionsmacht.",
+          "sample_solution": "Internationale Regime wirken stark bei klarer Überprüfbarkeit, technologischen Alternativen, Finanzsolidarität mit dem Globalen Süden und Regeln gegen Trittbrettfahrer – bei tiefen Wirtschaftsfragen (Klima) bremst mangelnde Sanktionsmacht.",
+          "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-internationale-regime-praxis"
+        }
+      ]
+    }
+  ]
+}

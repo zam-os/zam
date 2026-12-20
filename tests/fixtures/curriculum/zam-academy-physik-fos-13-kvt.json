@@ -1,0 +1,3929 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:physik-fos-13",
+  "version": "2026.12.0",
+  "title": "Physik 13 Fachoberschule (ZAM Academy)",
+  "description": "Physik der 13. Klasse der bayerischen Fachoberschule für Technik (T) für beide Lehrpläne: gültig ab 2019/20 (bis 2027/28) und gültig ab 2028/29. Jede Karte verlinkt auf die passende Lektion.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-14T12:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/physik-fos-13/",
+      "checked": "2026-12-14",
+      "label": "ZAM Academy · Physik 13 Fachoberschule"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/physik/t",
+      "checked": "2026-12-14",
+      "label": "LehrplanPLUS · Physik 13 (T), gültig ab 2019/20"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/13/physik/t_gueltig_ab_28_29",
+      "checked": "2026-12-14",
+      "label": "LehrplanPLUS · Physik 13 (T), gültig ab 2028/29"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9V3MSDDW4W08EY08XR5STW4",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDW4W08EY08XR5STW4",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ef-beschleunigen",
+      "title": "Geladene Teilchen im elektrischen Feld",
+      "domain": "physik/elektrodynamik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-beschleunigen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ef",
+          "topic_title": "Geladene Teilchen in Feldern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDKKHNC8SDHJBRTVQ3",
+          "slug": "phfos13-ef-beschleunigen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-beschleunigen",
+          "question": "Ein Elektron wird aus der Ruhe durch die doppelte Spannung beschleunigt. Wie ändert sich seine Endgeschwindigkeit?",
+          "concept": "Sie wächst auf das √2-Fache.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie wächst auf das √2-Fache.",
+              "Sie verdoppelt sich."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDH8QB6YVGAHSK518X",
+          "slug": "phfos13-ef-beschleunigen-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-beschleunigen",
+          "question": "Wie lautet die Endgeschwindigkeit eines Elektrons, das aus der Ruhe die Spannung U durchläuft?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "v=\\sqrt{\\frac{2eU}{m_e}}",
+                  "speech": "v gleich Wurzel aus zwei e U durch m e"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "v=\\frac{eU}{m_e}",
+                  "speech": "v gleich e U durch m e"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "v=\\sqrt{\\frac{2eU}{m_e}}",
+              "speech": "v gleich Wurzel aus zwei e U durch m e"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDD7HCH1YDAD1YK4Y6D",
+          "slug": "phfos13-ef-beschleunigen-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-beschleunigen",
+          "question": "Ein Proton und ein Elektron starten gemeinsam aus der Ruhe zwischen denselben Platten mit 300 V Spannung. Vergleiche ihre kinetischen Energien und ihre Geschwindigkeiten und begründe den Unterschied.",
+          "concept": "Beide erhalten dieselbe Energie von 300 eV. Weil das Proton rund 1836-mal schwerer ist, ist der Betrag seiner Geschwindigkeit nur etwa 1/√1836 ≈ 1/43 so groß wie der des Elektrons; das Elektron ist also etwa 43-mal schneller. Das Elektron erreicht mit 300 V etwa 1,03 · 10⁷ m/s, das Proton etwa 2,4 · 10⁵ m/s.",
+          "materiality": "material",
+          "sample_solution": "Beide erhalten dieselbe Energie von 300 eV. Weil das Proton rund 1836-mal schwerer ist, ist der Betrag seiner Geschwindigkeit nur etwa 1/√1836 ≈ 1/43 so groß wie der des Elektrons; das Elektron ist also etwa 43-mal schneller. Das Elektron erreicht mit 300 V etwa 1,03 · 10⁷ m/s, das Proton etwa 2,4 · 10⁵ m/s."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDD51YM98PJ00G35DNF",
+      "atom_uri": "urn:zam:atom:01M9V3MSDD51YM98PJ00G35DNF",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ef-lorentz",
+      "title": "Lorentzkraft und Kreisbahn",
+      "domain": "physik/elektrodynamik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-lorentz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDW4W08EY08XR5STW4"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ef",
+          "topic_title": "Geladene Teilchen in Feldern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDD1SMPKZBFQ23GE22H",
+          "slug": "phfos13-ef-lorentz-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-lorentz",
+          "question": "Welche Arbeit verrichtet die Lorentzkraft an einem geladenen Teilchen?",
+          "concept": "Keine, weil sie immer senkrecht zur Geschwindigkeit steht.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Keine, weil sie immer senkrecht zur Geschwindigkeit steht.",
+              "Positive Arbeit, weil sie das Teilchen ständig antreibt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDDXJJAXTSZ15DFHZX",
+          "slug": "phfos13-ef-lorentz-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-lorentz",
+          "question": "Welche Formel beschreibt den Bahnradius eines geladenen Teilchens senkrecht zu einem homogenen Magnetfeld?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "r=\\frac{mv}{qB}",
+                  "speech": "r gleich m v durch q B"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "r=\\frac{qB}{mv}",
+                  "speech": "r gleich q B durch m v"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "r=\\frac{mv}{qB}",
+              "speech": "r gleich m v durch q B"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDD6SEDRJY0WNYXM7C4",
+          "slug": "phfos13-ef-lorentz-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-lorentz",
+          "question": "Ein Proton und ein Elektron haben dieselbe Geschwindigkeit und fliegen senkrecht in dasselbe Magnetfeld. Vergleiche ihre Bahnradien und erkläre, warum die spezifische Ladung die Kreisbahn bestimmt.",
+          "concept": "Der Protonenradius ist rund 1836-mal so groß wie der Elektronenradius, weil das Proton bei gleicher Ladung die viel größere Masse hat. Allgemein gilt r = (m/q) · v/B: Bei gleicher Geschwindigkeit und Flussdichte wächst der Radius proportional zum Verhältnis m/q.",
+          "materiality": "material",
+          "sample_solution": "Der Protonenradius ist rund 1836-mal so groß wie der Elektronenradius, weil das Proton bei gleicher Ladung die viel größere Masse hat. Allgemein gilt r = (m/q) · v/B: Bei gleicher Geschwindigkeit und Flussdichte wächst der Radius proportional zum Verhältnis m/q."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDT6CX8BRK66KZWTTW",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDT6CX8BRK66KZWTTW",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ef-filter",
+      "title": "Geschwindigkeitsfilter",
+      "domain": "physik/elektrodynamik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-filter",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDD51YM98PJ00G35DNF"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ef",
+          "topic_title": "Geladene Teilchen in Feldern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDQJH2RETMY3W1DRY8",
+          "slug": "phfos13-ef-filter-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-filter",
+          "question": "Warum hängt die ausgewählte Geschwindigkeit im Filter nicht von der Ladung ab?",
+          "concept": "Weil q in der Gleichung qE = qvB auf beiden Seiten vorkommt und sich kürzt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil q in der Gleichung qE = qvB auf beiden Seiten vorkommt und sich kürzt.",
+              "Weil die Masse die elektrische Kraft immer aufhebt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDD65BDAV93ZG6FG59Q",
+          "slug": "phfos13-ef-filter-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-filter",
+          "question": "Welche Bedingung gilt im gekreuzten Feld für einen geradlinigen Durchgang?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "v=\\frac{E}{B}",
+                  "speech": "v gleich E durch B"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "v=E\\cdot B",
+                  "speech": "v gleich E mal B"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "v=\\frac{E}{B}",
+              "speech": "v gleich E durch B"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDDPBKT3ECPD9V7PVVS",
+          "slug": "phfos13-ef-filter-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-filter",
+          "question": "Ein doppelt geladenes Ion und ein einfach geladenes Ion fliegen mit derselben Geschwindigkeit in den Filter. Prüfe, ob beide passieren, und erkläre, was bei doppelter Spannung mit der Filtergeschwindigkeit geschieht.",
+          "concept": "Beide Ionen passieren, weil sich die Ladung in 2qE = 2qvB wieder herauskürzt und dieselbe Geschwindigkeit E/B gleich bleibt. Bei doppelter Spannung wird E doppelt so groß; die Filtergeschwindigkeit verdoppelt sich ebenfalls, sofern B unverändert bleibt.",
+          "materiality": "material",
+          "sample_solution": "Beide Ionen passieren, weil sich die Ladung in 2qE = 2qvB wieder herauskürzt und dieselbe Geschwindigkeit E/B gleich bleibt. Bei doppelter Spannung wird E doppelt so groß; die Filtergeschwindigkeit verdoppelt sich ebenfalls, sofern B unverändert bleibt."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDE5RC9F2KX6717D31",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDE5RC9F2KX6717D31",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ef-massenspektrometer",
+      "title": "Massenspektrometer",
+      "domain": "physik/elektrodynamik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-massenspektrometer",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDT6CX8BRK66KZWTTW"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ef",
+          "topic_title": "Geladene Teilchen in Feldern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDY162Y547WWTW83B2",
+          "slug": "phfos13-ef-massenspektrometer-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-massenspektrometer",
+          "question": "Zwei einfach geladene Ionen treten mit gleicher Geschwindigkeit in dasselbe Magnetfeld. Ion B hat die doppelte Masse von Ion A. Wie groß ist sein Bahnradius?",
+          "concept": "Doppelt so groß.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Doppelt so groß.",
+              "Halb so groß."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDH2P5RH9JS1NSVK9Y",
+          "slug": "phfos13-ef-massenspektrometer-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-massenspektrometer",
+          "question": "Bei gleicher Ladung und Beschleunigungsspannung: Wie ändert sich der Bahnradius, wenn die Ionmasse vervierfacht wird?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er verdoppelt sich, weil der Radius proportional zu √m wächst.",
+              "Er vervierfacht sich, weil der Radius proportional zur Masse wächst."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Er verdoppelt sich, weil der Radius proportional zu √m wächst."
+        },
+        {
+          "id": "01M9V3MSDDN47HFN429FYD76W3",
+          "slug": "phfos13-ef-massenspektrometer-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-massenspektrometer",
+          "question": "Ein Isotopengemisch enthält einfach geladene Ionen mit 20 u und 22 u. Erkläre, wie du im Massenspektrum die beiden Sorten unterscheidest, und berechne das Verhältnis ihrer Radien bei gleicher Spannung und Flussdichte.",
+          "concept": "Die beiden Isotope erscheinen als getrennte Peaks, wobei das schwerere Ion 22 u weiter außen auftrifft. Das Radiusverhältnis beträgt √(22/20) ≈ 1,049; der Radius ist also nur rund 4,9 % größer. Zur Trennung braucht das Spektrometer genügend Auflösung, weil die Radien dicht beieinanderliegen.",
+          "materiality": "material",
+          "sample_solution": "Die beiden Isotope erscheinen als getrennte Peaks, wobei das schwerere Ion 22 u weiter außen auftrifft. Das Radiusverhältnis beträgt √(22/20) ≈ 1,049; der Radius ist also nur rund 4,9 % größer. Zur Trennung braucht das Spektrometer genügend Auflösung, weil die Radien dicht beieinanderliegen."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDD0B2S42NWRY4GATVX",
+      "atom_uri": "urn:zam:atom:01M9V3MSDD0B2S42NWRY4GATVX",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ef-bucherer",
+      "title": "Bucherer-Versuch und relativistische Effekte",
+      "domain": "physik/elektrodynamik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-bucherer",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDD51YM98PJ00G35DNF"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ef",
+          "topic_title": "Geladene Teilchen in Feldern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDY8KJ3MBFPWNRKZ71",
+          "slug": "phfos13-ef-bucherer-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-bucherer",
+          "question": "Was sagt der Bucherer-Versuch über die spezifische Ladung schneller Elektronen aus?",
+          "concept": "Ihr wirksamer Wert sinkt mit der Geschwindigkeit, wie es die relativistische Dynamik vorhersagt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ihr wirksamer Wert sinkt mit der Geschwindigkeit, wie es die relativistische Dynamik vorhersagt.",
+              "Sie ist für alle Geschwindigkeiten exakt konstant wie in der klassischen Mechanik."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDEJZP4QJNMRKPES0X",
+          "slug": "phfos13-ef-bucherer-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-bucherer",
+          "question": "Welche Beziehung gilt für die Gesamtenergie eines relativistischen Teilchens?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "E^2=(pc)^2+(m_0c^2)^2",
+                  "speech": "E Quadrat gleich p c in Klammern zum Quadrat plus m null c Quadrat in Klammern zum Quadrat"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "E=pc+m_0c^2",
+                  "speech": "E gleich p c plus m null c Quadrat"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "E^2=(pc)^2+(m_0c^2)^2",
+              "speech": "E Quadrat gleich p c in Klammern zum Quadrat plus m null c Quadrat in Klammern zum Quadrat"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDDHQH8DXN65C49YMZ7",
+          "slug": "phfos13-ef-bucherer-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-bucherer",
+          "question": "Ein Elektron hat die Gesamtenergie 2,044 MeV. Bestimme γ, v/c und den Impuls in MeV/c. Begründe, warum die klassische Formel p = m₀v hier unbrauchbar wird.",
+          "concept": "γ = 2,044/0,511 = 4,0. Damit ist v/c = √(1 − 1/16) = √(15/16) ≈ 0,968. Der Impuls beträgt p = √(4² − 1) · 0,511 MeV/c ≈ 1,98 MeV/c. Die klassische Rechnung würde mit m₀v einen deutlich kleineren Impuls liefern, weil sie den Faktor γ ≈ 4 nicht berücksichtigt.",
+          "materiality": "material",
+          "sample_solution": "γ = 2,044/0,511 = 4,0. Damit ist v/c = √(1 − 1/16) = √(15/16) ≈ 0,968. Der Impuls beträgt p = √(4² − 1) · 0,511 MeV/c ≈ 1,98 MeV/c. Die klassische Rechnung würde mit m₀v einen deutlich kleineren Impuls liefern, weil sie den Faktor γ ≈ 4 nicht berücksichtigt."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDD1XZ026B106XSZVNJ",
+      "atom_uri": "urn:zam:atom:01M9V3MSDD1XZ026B106XSZVNJ",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ef-beschleuniger",
+      "title": "Teilchenbeschleuniger und Synchrotron",
+      "domain": "physik/elektrodynamik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-beschleuniger",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDD0B2S42NWRY4GATVX"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ef",
+          "topic_title": "Geladene Teilchen in Feldern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Geladene mikroskopische Teilchen in elektrischen und magnetischen Feldern"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDD0FC0MA10Z8JH3H2V",
+          "slug": "phfos13-ef-beschleuniger-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-beschleuniger",
+          "question": "Warum reicht ein klassisches Zyklotron mit fester Hochfrequenz für extrem hohe Elektronenenergien nicht aus?",
+          "concept": "Weil der relativistische Impuls die Umlaufdauer ändert und die feste Wechselspannung nicht mehr synchron ist.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil der relativistische Impuls die Umlaufdauer ändert und die feste Wechselspannung nicht mehr synchron ist.",
+              "Weil das Magnetfeld die Elektronen abstößt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDMBJ5WX6G38VCDN95",
+          "slug": "phfos13-ef-beschleuniger-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-beschleuniger",
+          "question": "Warum passt ein Synchrotron Magnetfeld und Hochfrequenz während der Beschleunigung laufend an?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil sich der relativistische Impuls und die Umlaufdauer ändern; nur mit angepasstem B und passender Frequenz bleiben Bahn und Synchronisation erhalten.",
+              "Weil die elektrische Ladung der Teilchen mit der Energie wächst."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Weil sich der relativistische Impuls und die Umlaufdauer ändern; nur mit angepasstem B und passender Frequenz bleiben Bahn und Synchronisation erhalten."
+        },
+        {
+          "id": "01M9V3MSDDDEC3AWPSKS8FCW8F",
+          "slug": "phfos13-ef-beschleuniger-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-beschleuniger",
+          "question": "Ein Proton besitzt die Gesamtenergie 3,0 GeV. Bestimme γ, seinen Impuls in GeV/c und die Flussdichte, die es auf einem Ring mit r = 20 m benötigt. Die Ruheenergie des Protons beträgt 938 MeV.",
+          "concept": "γ = 3,0/0,938 ≈ 3,20. Der Impuls ist p = √(3,0² − 0,938²) GeV/c ≈ 2,85 GeV/c. Für r = 20 m folgt B = p/(er). Mit p in SI ergibt sich B ≈ 0,475 T.",
+          "materiality": "material",
+          "sample_solution": "γ = 3,0/0,938 ≈ 3,20. Der Impuls ist p = √(3,0² − 0,938²) GeV/c ≈ 2,85 GeV/c. Für r = 20 m folgt B = p/(er). Mit p in SI ergibt sich B ≈ 0,475 T."
+        }
+      ]
+    },
+    {
+      "id": "01M9V9PW32HDD5WNW2J5CCCEAS",
+      "atom_uri": "urn:zam:atom:01M9V9PW32HDD5WNW2J5CCCEAS",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ef-ladung",
+      "title": "Millikan-Versuch und Elementarladung",
+      "domain": "physik/elektrodynamik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-ladung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDW4W08EY08XR5STW4"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ef",
+          "topic_title": "Geladene Teilchen in Feldern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Geladene Teilchen in elektrischen und magnetischen Feldern"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V9PW328RA4EASD6B6GEF1J",
+          "slug": "phfos13-ef-ladung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-ladung",
+          "question": "Warum ergeben die Messungen an Öltröpfchen immer Vielfache derselben kleinsten Ladung?",
+          "concept": "Weil die Ladung gequantelt ist: Jedes Tröpfchen trägt ein ganzzahliges Vielfaches der Elementarladung e.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil die Ladung gequantelt ist: Jedes Tröpfchen trägt ein ganzzahliges Vielfaches der Elementarladung e.",
+              "Weil die Öltröpfchen immer dieselbe Masse besitzen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V9PW32GMSSH93DKN0B33G2",
+          "slug": "phfos13-ef-ladung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-ladung",
+          "question": "Wie lautet die Gleichgewichtsbedingung für ein schwebendes Öltröpfchen im Plattenkondensator?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "q\\frac{U}{d}=mg",
+                  "speech": "q mal U durch d gleich m g"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "q\\frac{d}{U}=mg",
+                  "speech": "q mal d durch U gleich m g"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "q\\frac{U}{d}=mg",
+              "speech": "q mal U durch d gleich m g"
+            }
+          ]
+        },
+        {
+          "id": "01M9V9PW32E6M3G43NH2AZWWTF",
+          "slug": "phfos13-ef-ladung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-ladung",
+          "question": "Im Fadenstrahlrohr werden Elektronen mit 300 V beschleunigt und laufen in einem Magnetfeld von 1,0 mT auf einem Kreis mit dem Radius 5,8 cm. Berechne e/m und vergleiche das Ergebnis mit dem Literaturwert 1,76 · 10¹¹ C/kg.",
+          "concept": "Mit U = 300 V, B = 1,0 · 10⁻³ T und r = 0,058 m folgt e/m = 600 V/(1,0 · 10⁻⁶ T² · 0,003364 m²) ≈ 1,78 · 10¹¹ C/kg. Das Ergebnis stimmt im Rahmen der Messgenauigkeit mit dem Literaturwert 1,76 · 10¹¹ C/kg überein.",
+          "materiality": "material",
+          "sample_solution": "Mit U = 300 V, B = 1,0 · 10⁻³ T und r = 0,058 m folgt e/m = 600 V/(1,0 · 10⁻⁶ T² · 0,003364 m²) ≈ 1,78 · 10¹¹ C/kg. Das Ergebnis stimmt im Rahmen der Messgenauigkeit mit dem Literaturwert 1,76 · 10¹¹ C/kg überein."
+        }
+      ]
+    },
+    {
+      "id": "01M9V9PW328PC1QSZJ7QW10VGR",
+      "atom_uri": "urn:zam:atom:01M9V9PW328PC1QSZJ7QW10VGR",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ef-forschung",
+      "title": "Teilchenbeschleuniger und Grundlagenforschung",
+      "domain": "physik/elektrodynamik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-forschung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDD1XZ026B106XSZVNJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ef",
+          "topic_title": "Geladene Teilchen in Feldern"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb1",
+          "topic_title": "Geladene Teilchen in elektrischen und magnetischen Feldern"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V9PW322T8N9RB03MH7Z54E",
+          "slug": "phfos13-ef-forschung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-forschung",
+          "question": "Welche Aussage beschreibt die Bedeutung von Anlagen wie CERN für die Grundlagenforschung am treffendsten?",
+          "concept": "Sie ermöglichen Experimente bei sehr hohen Energien, mit denen sich kleinste Strukturen und neue Elementarteilchen untersuchen lassen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie ermöglichen Experimente bei sehr hohen Energien, mit denen sich kleinste Strukturen und neue Elementarteilchen untersuchen lassen.",
+              "Sie dienen ausschließlich der industriellen Produktion von Elektrizität."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V9PW32C5GQ0DEQE4E22DNS",
+          "slug": "phfos13-ef-forschung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-forschung",
+          "question": "Welche Rolle spielen Großanlagen wie der LHC für die Prüfung physikalischer Theorien?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie ermöglichen Streuexperimente bei sehr hohen Energien, mit denen Vorhersagen des Standardmodells und Teilchen wie das Higgs-Boson geprüft werden.",
+              "Sie ersetzen theoretische Modelle vollständig, weil Experimente allein alle Fragen beantworten."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Sie ermöglichen Streuexperimente bei sehr hohen Energien, mit denen Vorhersagen des Standardmodells und Teilchen wie das Higgs-Boson geprüft werden."
+        },
+        {
+          "id": "01M9V9PW32EMGAKFZXERJJHBNR",
+          "slug": "phfos13-ef-forschung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ef-forschung",
+          "question": "In einer Diskussion behauptet jemand: „Großanlagen wie CERN sind reine Geldverschwendung, weil sie keinen direkten Nutzen für die Gesellschaft haben.“ Beurteile diese Aussage anhand von mindestens drei Kriterien und formuliere eine ausgewogene Gegenposition oder Zustimmung.",
+          "concept": "Die Aussage ist zu pauschal. Sie übersieht den Erkenntnisgewinn über die Naturgesetze und die langfristigen Spin-offs, etwa in Detektor- und Medizintechnik sowie in der Datenverarbeitung. Zugleich sind die Kosten, der Ressourcenverbrauch und die Prioritätensetzung gegenüber anderen gesellschaftlichen Aufgaben ernstzunehmende Kritikpunkte. Eine ausgewogene Beurteilung vergleicht diese Punkte mit nachvollziehbaren Kriterien und kommt je nach Gewichtung zu einer begründeten Zustimmung oder Ablehnung, ohne die Gegenargumente zu verschweigen.",
+          "materiality": "material",
+          "sample_solution": "Die Aussage ist zu pauschal. Sie übersieht den Erkenntnisgewinn über die Naturgesetze und die langfristigen Spin-offs, etwa in Detektor- und Medizintechnik sowie in der Datenverarbeitung. Zugleich sind die Kosten, der Ressourcenverbrauch und die Prioritätensetzung gegenüber anderen gesellschaftlichen Aufgaben ernstzunehmende Kritikpunkte. Eine ausgewogene Beurteilung vergleicht diese Punkte mit nachvollziehbaren Kriterien und kommt je nach Gewichtung zu einer begründeten Zustimmung oder Ablehnung, ohne die Gegenargumente zu verschweigen."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDD5X7RZVM97F9NPJPK",
+      "atom_uri": "urn:zam:atom:01M9V3MSDD5X7RZVM97F9NPJPK",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ew-schwingkreis",
+      "title": "Der elektromagnetische Schwingkreis",
+      "domain": "physik/wellenoptik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-schwingkreis",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ew",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDWATX1MESR9T0QZGE",
+          "slug": "phfos13-ew-schwingkreis-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-schwingkreis",
+          "question": "Wodurch entsteht die freie Schwingung im LC-Kreis?",
+          "concept": "Durch das abwechselnde Umladen des Kondensators über die Spule, die den Stromaufbau verzögert.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch das abwechselnde Umladen des Kondensators über die Spule, die den Stromaufbau verzögert.",
+              "Durch eine äußere Wechselspannungsquelle, die dauerhaft angeschlossen bleibt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDZA7H9M5HN7MR4B8Y",
+          "slug": "phfos13-ew-schwingkreis-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-schwingkreis",
+          "question": "Wie lautet die Thomson-Gleichung für die Eigenfrequenz eines idealen LC-Schwingkreises?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "f=\\frac{1}{2\\pi\\sqrt{LC}}",
+                  "speech": "f gleich eins durch zwei pi Wurzel aus L C"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "f=2\\pi\\sqrt{LC}",
+                  "speech": "f gleich zwei pi Wurzel aus L C"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "f=\\frac{1}{2\\pi\\sqrt{LC}}",
+              "speech": "f gleich eins durch zwei pi Wurzel aus L C"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDDRTBNX5WYYE9DZKD8",
+          "slug": "phfos13-ew-schwingkreis-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-schwingkreis",
+          "question": "Ein Schwingkreis soll auf 1,0 MHz schwingen und hat eine Spule mit L = 2,0 mH. Berechne die benötigte Kapazität und erkläre, wie sich die Frequenz ändert, wenn du die Kapazität vervierfachst.",
+          "concept": "Aus C = 1/(4π² f² L) folgt mit f = 1,0 · 10⁶ Hz und L = 2,0 · 10⁻³ H eine Kapazität von etwa 12,7 pF. Vervierfacht man C, wächst √(LC) auf das Doppelte; die Frequenz halbiert sich also auf 0,50 MHz.",
+          "materiality": "material",
+          "sample_solution": "Aus C = 1/(4π² f² L) folgt mit f = 1,0 · 10⁶ Hz und L = 2,0 · 10⁻³ H eine Kapazität von etwa 12,7 pF. Vervierfacht man C, wächst √(LC) auf das Doppelte; die Frequenz halbiert sich also auf 0,50 MHz."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDJ5RF59QDJTFEY6J4",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDJ5RF59QDJTFEY6J4",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ew-energie",
+      "title": "Energie im Schwingkreis",
+      "domain": "physik/wellenoptik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-energie",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDD5X7RZVM97F9NPJPK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ew",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDRF7ZS38FR6Y8NZ2Y",
+          "slug": "phfos13-ew-energie-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-energie",
+          "question": "Wann ist die magnetische Energie im idealen Schwingkreis maximal?",
+          "concept": "Wenn die Spannung am Kondensator null ist und der Strom maximal ist.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn die Spannung am Kondensator null ist und der Strom maximal ist.",
+              "Wenn die Spannung maximal ist und der Strom null ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDCQXR95282PTK673E",
+          "slug": "phfos13-ew-energie-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-energie",
+          "question": "Wann ist im idealen Schwingkreis die elektrische Feldenergie maximal?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn die Spannung am Kondensator maximal und der Strom durch die Spule null ist.",
+              "Wenn der Strom durch die Spule maximal und die Spannung null ist."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Wenn die Spannung am Kondensator maximal und der Strom durch die Spule null ist."
+        },
+        {
+          "id": "01M9V3MSDDJ74GRV64D3SC5AM9",
+          "slug": "phfos13-ew-energie-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-energie",
+          "question": "Ein Schwingkreis wird mit doppelter Spannung geladen, während C und L unverändert bleiben. Vergleiche Gesamtenergie, maximale Stromstärke und die Dauer bis zum ersten Nulldurchgang der Spannung mit dem Ausgangszustand.",
+          "concept": "Die Gesamtenergie vervierfacht sich, weil E = CU²/2 von U² abhängt. Die maximale Stromstärke verdoppelt sich, denn Î ist proportional zu Û. Die Zeit bis zum ersten Nulldurchgang der Spannung bleibt T/4 und ändert sich nicht, weil T nur von L und C abhängt.",
+          "materiality": "material",
+          "sample_solution": "Die Gesamtenergie vervierfacht sich, weil E = CU²/2 von U² abhängt. Die maximale Stromstärke verdoppelt sich, denn Î ist proportional zu Û. Die Zeit bis zum ersten Nulldurchgang der Spannung bleibt T/4 und ändert sich nicht, weil T nur von L und C abhängt."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDVGHS1XZA9HHYM80E",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDVGHS1XZA9HHYM80E",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ew-daempfung",
+      "title": "Gedämpfte Schwingung im realen Kreis",
+      "domain": "physik/wellenoptik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-daempfung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDD5X7RZVM97F9NPJPK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ew",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDFPMGZHF21PYE3ZQ5",
+          "slug": "phfos13-ew-daempfung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-daempfung",
+          "question": "Was beobachtest du bei zunehmendem ohmschen Widerstand in einem realen Schwingkreis?",
+          "concept": "Die Amplituden von Spannung und Strom klingen schneller ab; bei sehr großem Widerstand schwingt der Kreis gar nicht mehr.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Amplituden von Spannung und Strom klingen schneller ab; bei sehr großem Widerstand schwingt der Kreis gar nicht mehr.",
+              "Die Eigenfrequenz verdoppelt sich, die Amplituden bleiben konstant."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDKWDPPTWVN349VKAA",
+          "slug": "phfos13-ew-daempfung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-daempfung",
+          "question": "Was geschieht mit der Spannungskurve eines realen Schwingkreises bei starker Dämpfung?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Amplitude fällt nach wenigen Perioden stark ab; bei noch größerer Dämpfung entlädt sich der Kondensator aperiodisch.",
+              "Die Frequenz verdoppelt sich, während die Amplitude konstant bleibt."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Die Amplitude fällt nach wenigen Perioden stark ab; bei noch größerer Dämpfung entlädt sich der Kondensator aperiodisch."
+        },
+        {
+          "id": "01M9V3MSDDDKH1WDWQMZ1S4CY8",
+          "slug": "phfos13-ew-daempfung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-daempfung",
+          "question": "Ein realer Schwingkreis wird nach dem Aufladen sich selbst überlassen. Erkläre, warum seine Schwingung nicht ewig andauert, und begründe, warum eine größere Spule bei gleichen übrigen Bauteilen die Dämpfung verringern kann.",
+          "concept": "Im Widerstand von Spule und Leitungen wird elektrische Energie in Wärme umgewandelt, außerdem strahlt der Kreis einen Teil der Energie ab. Beide Vorgänge verringern die Feldenergie von Periode zu Periode. Eine größere Induktivität speichert bei gleicher Energie einen kleineren Strom; weil die Wärmeverluste mit I² wachsen, sinken sie bei sonst gleichen Bedingungen.",
+          "materiality": "material",
+          "sample_solution": "Im Widerstand von Spule und Leitungen wird elektrische Energie in Wärme umgewandelt, außerdem strahlt der Kreis einen Teil der Energie ab. Beide Vorgänge verringern die Feldenergie von Periode zu Periode. Eine größere Induktivität speichert bei gleicher Energie einen kleineren Strom; weil die Wärmeverluste mit I² wachsen, sinken sie bei sonst gleichen Bedingungen."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDGF0CSZZNTYQNQN0V",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDGF0CSZZNTYQNQN0V",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ew-dipol",
+      "title": "Der λ/2-Dipol als offener Schwingkreis",
+      "domain": "physik/wellenoptik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-dipol",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDD5X7RZVM97F9NPJPK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ew",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDVD4AXKY0884RVKTF",
+          "slug": "phfos13-ew-dipol-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-dipol",
+          "question": "Wo liegt beim λ/2-Dipol in der Grundschwingung das Strommaximum?",
+          "concept": "In der Mitte des Stabes.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In der Mitte des Stabes.",
+              "An den beiden Enden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDYQK6575X0BTVGCEG",
+          "slug": "phfos13-ew-dipol-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-dipol",
+          "question": "Wo liegen beim λ/2-Dipol in der Grundschwingung die Spannungsbäuche?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An den beiden Enden des Stabes.",
+              "In der Mitte des Stabes."
+            ],
+            "correct_index": 0
+          },
+          "concept": "An den beiden Enden des Stabes."
+        },
+        {
+          "id": "01M9V3MSDD97TSEY08PZKACMKB",
+          "slug": "phfos13-ew-dipol-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-dipol",
+          "question": "Ein Dipol wird für 50 MHz ausgelegt. Berechne seine Länge und beschreibe mit eigenen Worten, wie sich das Feldlinienbild in der Nähe des Dipols innerhalb einer halben Periode ändert.",
+          "concept": "λ = (3,0 · 10⁸)/(5,0 · 10⁷) m = 6,0 m, also ℓ = 3,0 m. Zu einem Zeitpunkt maximaler Spannung laufen die Feldlinien vom positiven zum negativen Ende und krümmen sich nach außen. Eine halbe Periode später sind die Ladungen an den Enden vertauscht; die Feldrichtung zeigt überall in die umgekehrte Richtung.",
+          "materiality": "material",
+          "sample_solution": "λ = (3,0 · 10⁸)/(5,0 · 10⁷) m = 6,0 m, also ℓ = 3,0 m. Zu einem Zeitpunkt maximaler Spannung laufen die Feldlinien vom positiven zum negativen Ende und krümmen sich nach außen. Eine halbe Periode später sind die Ladungen an den Enden vertauscht; die Feldrichtung zeigt überall in die umgekehrte Richtung."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDD3QMRNEP39JMAJ5N5",
+      "atom_uri": "urn:zam:atom:01M9V3MSDD3QMRNEP39JMAJ5N5",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ew-abstrahlung",
+      "title": "Abstrahlung und Empfang mit Dipolen",
+      "domain": "physik/wellenoptik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-abstrahlung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDGF0CSZZNTYQNQN0V"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ew",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDD0AEHGZSG65KZ2K05",
+          "slug": "phfos13-ew-abstrahlung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-abstrahlung",
+          "question": "Aus welcher Richtung empfängt ein waagerechter Dipol am besten?",
+          "concept": "Aus einer Richtung senkrecht zur Stabachse, wenn das elektrische Feld parallel zum Stab schwingt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus einer Richtung senkrecht zur Stabachse, wenn das elektrische Feld parallel zum Stab schwingt.",
+              "Aus der Verlängerung der Stabachse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDA6H05VDYR7JC5G7T",
+          "slug": "phfos13-ew-abstrahlung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-abstrahlung",
+          "question": "Wie lang ist ein optimal empfangender λ/2-Dipol bei der Frequenz f?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "\\ell=\\frac{c}{2f}",
+                  "speech": "ell gleich c durch zwei f"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "\\ell=\\frac{c}{f}",
+                  "speech": "ell gleich c durch f"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "\\ell=\\frac{c}{2f}",
+              "speech": "ell gleich c durch zwei f"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDDXM10ZYR17PK0H7ZJ",
+          "slug": "phfos13-ew-abstrahlung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-abstrahlung",
+          "question": "Ein Schiff empfängt auf Mittelwelle bei 1,0 MHz und auf UKW bei 100 MHz. Vergleiche die optimalen Dipollängen und beurteile, warum man für Mittelwelle oft Spulenantennen verwendet. Erkläre außerdem, wie eine Rahmen- oder Spulenantenne zur einfallenden Welle ausgerichtet sein muss, damit sie das magnetische Wechselfeld maximal aufnimmt, und wann der Empfang schlecht ist.",
+          "concept": "Bei 1,0 MHz ist λ = 300 m, der λ/2-Dipol wäre 150 m lang. Bei 100 MHz genügt mit 1,5 m eine handliche Länge. Für Mittelwelle sind so lange Stäbe unpraktisch; eine Spulenantenne nutzt das magnetische Wechselfeld und kann deutlich kleiner gebaut werden. Eine Rahmen- oder Spulenantenne nimmt maximal auf, wenn ihre Spulenfläche senkrecht zum magnetischen Feldvektor steht, der Spulenachse also parallel zum B-Feld liegt; bei einer einfallenden Welle steht B senkrecht zur Ausbreitungsrichtung und senkrecht zum E-Feld. Steht die Spulenfläche parallel zum B-Feld, durchsetzt die Wechselflussdichte sie kaum, und der Empfang ist schlecht. Eine Ferritstabantenne wird entsprechend mit ihrer Stabachse parallel zum B-Feld ausgerichtet.",
+          "materiality": "material",
+          "sample_solution": "Bei 1,0 MHz ist λ = 300 m, der λ/2-Dipol wäre 150 m lang. Bei 100 MHz genügt mit 1,5 m eine handliche Länge. Für Mittelwelle sind so lange Stäbe unpraktisch; eine Spulenantenne nutzt das magnetische Wechselfeld und kann deutlich kleiner gebaut werden. Eine Rahmen- oder Spulenantenne nimmt maximal auf, wenn ihre Spulenfläche senkrecht zum magnetischen Feldvektor steht, der Spulenachse also parallel zum B-Feld liegt; bei einer einfallenden Welle steht B senkrecht zur Ausbreitungsrichtung und senkrecht zum E-Feld. Steht die Spulenfläche parallel zum B-Feld, durchsetzt die Wechselflussdichte sie kaum, und der Empfang ist schlecht. Eine Ferritstabantenne wird entsprechend mit ihrer Stabachse parallel zum B-Feld ausgerichtet."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDPTGDSEED830YT0A0",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDPTGDSEED830YT0A0",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ew-dipol-interferenz",
+      "title": "Interferenz mit Dipolstrahlung",
+      "domain": "physik/wellenoptik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-dipol-interferenz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDD3QMRNEP39JMAJ5N5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ew",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDDZ90BSG5C6D55VZ3",
+          "slug": "phfos13-ew-dipol-interferenz-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-dipol-interferenz",
+          "question": "Zwei gleichphasige Dipole strahlen mit λ = 4,0 cm. Bei welchem Gangunterschied entsteht ein Minimum?",
+          "concept": "Bei 2,0 cm, also bei einer halben Wellenlänge.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei 2,0 cm, also bei einer halben Wellenlänge.",
+              "Bei 4,0 cm, also bei einer ganzen Wellenlänge."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDY5GHB7GQRA9JXHX1",
+          "slug": "phfos13-ew-dipol-interferenz-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-dipol-interferenz",
+          "question": "Welche Bedingung gilt für ein Interferenzmaximum zweier gleichphasiger Quellen?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "\\Delta s=k\\lambda",
+                  "speech": "Delta s gleich k lambda"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "\\Delta s=\\left(k+\\frac{1}{2}\\right)\\lambda",
+                  "speech": "Delta s gleich k plus ein halb in Klammern mal lambda"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "\\Delta s=k\\lambda",
+              "speech": "Delta s gleich k lambda"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDD3X259DAE5VK2MEQ8",
+          "slug": "phfos13-ew-dipol-interferenz-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-dipol-interferenz",
+          "question": "Zwei Dipole im Abstand 12 cm strahlen mit einer gemeinsamen Wellenlänge. Auf einem Schirm in 1,2 m Entfernung liegen benachbarte Maxima 4,0 cm auseinander. Berechne die Wellenlänge und die Entfernung des Maximums 2. Ordnung von der Mitte.",
+          "concept": "Mit d = 12 cm, Δy = 4,0 cm und L = 120 cm folgt λ = d Δy/L = 12 · 4,0/120 cm = 0,40 cm = 4,0 mm. Das Maximum 2. Ordnung liegt bei y₂ = 2 · 0,40 cm · 120/12 = 8,0 cm von der Mitte entfernt.",
+          "materiality": "material",
+          "sample_solution": "Mit d = 12 cm, Δy = 4,0 cm und L = 120 cm folgt λ = d Δy/L = 12 · 4,0/120 cm = 0,40 cm = 4,0 mm. Das Maximum 2. Ordnung liegt bei y₂ = 2 · 0,40 cm · 120/12 = 8,0 cm von der Mitte entfernt."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDKGBY419SNGGNVEKT",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDKGBY419SNGGNVEKT",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ew-lichtwelle",
+      "title": "Licht als elektromagnetische Welle",
+      "domain": "physik/wellenoptik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-lichtwelle",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDGF0CSZZNTYQNQN0V"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ew",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDJWB4SKETC17FJKDX",
+          "slug": "phfos13-ew-lichtwelle-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-lichtwelle",
+          "question": "Warum kann Licht polarisiert werden, Schall in Luft aber nicht?",
+          "concept": "Licht ist eine Transversalwelle, Schall in Luft ist eine Longitudinalwelle.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Licht ist eine Transversalwelle, Schall in Luft ist eine Longitudinalwelle.",
+              "Schall hat keine Wellenlänge und kann deshalb nicht polarisiert werden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDD5XFBKFYBHZW5XKYG",
+          "slug": "phfos13-ew-lichtwelle-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-lichtwelle",
+          "question": "Welche Eigenschaft setzt voraus, dass Licht eine Transversalwelle ist?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Polarisation.",
+              "Die Beugung."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Die Polarisation."
+        },
+        {
+          "id": "01M9V3MSDDCVDGNEKDRFCV42CN",
+          "slug": "phfos13-ew-lichtwelle-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-lichtwelle",
+          "question": "Ein Laserstrahl mit λ = 600 nm trifft schräg auf eine Glasplatte mit n = 1,5. Berechne Frequenz und Wellenlänge im Glas und begründe, warum der Strahl beim Eintritt die Richtung ändert.",
+          "concept": "Die Frequenz beträgt f = c/λ = (3,0 · 10⁸)/(600 · 10⁻⁹) Hz = 5,0 · 10¹⁴ Hz. Im Glas ist v = c/1,5 = 2,0 · 10⁸ m/s, also λ_Glas = v/f = 400 nm. Beim schrägen Eintritt wird ein Teil der Wellenfront zuerst abgebremst; dadurch dreht sich die Ausbreitungsrichtung zur Grenzflächennormalen hin.",
+          "materiality": "material",
+          "sample_solution": "Die Frequenz beträgt f = c/λ = (3,0 · 10⁸)/(600 · 10⁻⁹) Hz = 5,0 · 10¹⁴ Hz. Im Glas ist v = c/1,5 = 2,0 · 10⁸ m/s, also λ_Glas = v/f = 400 nm. Beim schrägen Eintritt wird ein Teil der Wellenfront zuerst abgebremst; dadurch dreht sich die Ausbreitungsrichtung zur Grenzflächennormalen hin."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDZ52S3ZN22FJY2D1C",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDZ52S3ZN22FJY2D1C",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ew-gitter",
+      "title": "Doppelspalt und optisches Gitter",
+      "domain": "physik/wellenoptik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-gitter",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDPTGDSEED830YT0A0"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ew",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDY5KMY2WYD9HD0QA0",
+          "slug": "phfos13-ew-gitter-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-gitter",
+          "question": "Ein Gitter mit 500 Linien pro Millimeter wird mit rotem Laserlicht beleuchtet. Was bewirkt eine größere Zahl beleuchteter Spalte?",
+          "concept": "Die Hauptmaxima werden schmaler und heller, ihre Winkel bleiben gleich.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Hauptmaxima werden schmaler und heller, ihre Winkel bleiben gleich.",
+              "Die Maxima wandern zu größeren Winkeln."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDK4WRWBKWVRXC9505",
+          "slug": "phfos13-ew-gitter-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-gitter",
+          "question": "Welche Bedingung gilt für die Hauptmaxima am optischen Gitter?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "d\\sin\\theta=k\\lambda",
+                  "speech": "d mal Sinus theta gleich k mal lambda"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "d\\sin\\theta=\\left(k+\\frac{1}{2}\\right)\\lambda",
+                  "speech": "d mal Sinus theta gleich k plus ein halb in Klammern mal lambda"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "d\\sin\\theta=k\\lambda",
+              "speech": "d mal Sinus theta gleich k mal lambda"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDDJKRTPFTS5JRS62NY",
+          "slug": "phfos13-ew-gitter-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-gitter",
+          "question": "Ein Gitter mit 500 Linien pro Millimeter zeigt mit ultraviolettem Licht das Maximum 2. Ordnung unter dem Winkel 20,0° gegenüber der Senkrechten. Berechne die Wellenlänge und prüfe, ob ein Maximum 4. Ordnung existieren kann.",
+          "concept": "d = 1/500 mm = 2,0 µm = 2000 nm. Mit sin 20,0° ≈ 0,342 folgt λ = 2000 nm · 0,342/2 ≈ 342 nm, also ultraviolettes Licht. Für k = 4 wäre sinθ = 4 · 342/2000 ≈ 0,684; das ist kleiner als 1, ein Maximum 4. Ordnung wäre also möglich. Ob es beobachtet wird, hängt zusätzlich von der Intensität und dem Empfänger ab.",
+          "materiality": "material",
+          "sample_solution": "d = 1/500 mm = 2,0 µm = 2000 nm. Mit sin 20,0° ≈ 0,342 folgt λ = 2000 nm · 0,342/2 ≈ 342 nm, also ultraviolettes Licht. Für k = 4 wäre sinθ = 4 · 342/2000 ≈ 0,684; das ist kleiner als 1, ein Maximum 4. Ordnung wäre also möglich. Ob es beobachtet wird, hängt zusätzlich von der Intensität und dem Empfänger ab."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDDN8KR7F3FCP8YRBQ",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDDN8KR7F3FCP8YRBQ",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ew-spektren",
+      "title": "Spektren und spektrale Zerlegung",
+      "domain": "physik/wellenoptik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-spektren",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDZ52S3ZN22FJY2D1C"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ew",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDD7GV0E7SB274HGM73",
+          "slug": "phfos13-ew-spektren-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-spektren",
+          "question": "Woran erkennst du ein Linienspektrum einer Gasentladungsröhre?",
+          "concept": "Es zeigt nur einzelne scharfe, farbige Linien mit bestimmten Wellenlängen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es zeigt nur einzelne scharfe, farbige Linien mit bestimmten Wellenlängen.",
+              "Es zeigt alle Farben lückenlos als Regenbogen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDD0CEJS5Z7SBJ5HVKR",
+          "slug": "phfos13-ew-spektren-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-spektren",
+          "question": "Wie unterscheidet sich das Spektrum einer Gasentladungsröhre von dem einer Glühlampe?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Gasentladung zeigt ein Linienspektrum mit einzelnen Wellenlängen, die Glühlampe ein kontinuierliches Spektrum.",
+              "Die Gasentladung zeigt ein Kontinuum, die Glühlampe nur einzelne Linien."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Die Gasentladung zeigt ein Linienspektrum mit einzelnen Wellenlängen, die Glühlampe ein kontinuierliches Spektrum."
+        },
+        {
+          "id": "01M9V3MSDDWX5Q4ZTCATZBTTBW",
+          "slug": "phfos13-ew-spektren-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-spektren",
+          "question": "Mit einem Gitter mit 400 Linien pro Millimeter wird das Spektrum einer Gasentladungslampe 2. Ordnung beobachtet. Eine Linie liegt bei 21°. Berechne ihre Wellenlänge und beurteile, welche Farbe du siehst. Erkläre, warum eine Glühlampe statt einer Linie einen breiten Farbstreifen an dieser Stelle zeigt.",
+          "concept": "d = 1/400 mm = 2500 nm. Mit θ = 21° und k = 2 folgt λ = 2500 · sin 21°/2 nm ≈ 448 nm. Das Licht erscheint blauviolett. Eine Glühlampe sendet kontinuierlich alle Wellenlängen aus; deshalb entsteht an der Stelle kein einzelner Strich, sondern ein breiter Farbbereich, dessen Wellenlängen je nach Winkel zwischen den benachbarten Farben liegen.",
+          "materiality": "material",
+          "sample_solution": "d = 1/400 mm = 2500 nm. Mit θ = 21° und k = 2 folgt λ = 2500 · sin 21°/2 nm ≈ 448 nm. Das Licht erscheint blauviolett. Eine Glühlampe sendet kontinuierlich alle Wellenlängen aus; deshalb entsteht an der Stelle kein einzelner Strich, sondern ein breiter Farbbereich, dessen Wellenlängen je nach Winkel zwischen den benachbarten Farben liegen."
+        }
+      ]
+    },
+    {
+      "id": "01M9V9PW320PKXFFD2GMK3SCBN",
+      "atom_uri": "urn:zam:atom:01M9V9PW320PKXFFD2GMK3SCBN",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ew-rueckkopplung",
+      "title": "Rückkopplung und ungedämpfte Schwingungen",
+      "domain": "physik/wellenoptik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-rueckkopplung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDD5X7RZVM97F9NPJPK"
+        },
+        {
+          "atom_id": "01M9V3MSDDVGHS1XZA9HHYM80E"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ew",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V9PW3293VX4KEQX1WMJKJN",
+          "slug": "phfos13-ew-rueckkopplung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-rueckkopplung",
+          "question": "Warum braucht ein realer Schwingkreis für eine dauerhafte ungedämpfte Schwingung eine Rückkopplung?",
+          "concept": "Weil die Rückkopplung die Verluste durch Widerstand und Abstrahlung phasenrichtig ausgleicht.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil die Rückkopplung die Verluste durch Widerstand und Abstrahlung phasenrichtig ausgleicht.",
+              "Weil die Rückkopplung die Kapazität ständig vergrößert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V9PW32GE3M278JDCZZW4EF",
+          "slug": "phfos13-ew-rueckkopplung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-rueckkopplung",
+          "question": "Welche Bedingung muss eine Rückkopplung erfüllen, damit eine ungedämpfte Schwingung entsteht?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie muss phasenrichtig in Phase Energie zuführen und die Verluste mindestens ausgleichen.",
+              "Sie muss gegenphasig wirken und die Verstärkung abschalten."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Sie muss phasenrichtig in Phase Energie zuführen und die Verluste mindestens ausgleichen."
+        },
+        {
+          "id": "01M9V9PW32T9M792S9T86G9267",
+          "slug": "phfos13-ew-rueckkopplung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-rueckkopplung",
+          "question": "Ein Sender soll mit einem LC-Schwingkreis bei f = 1,0 MHz arbeiten. Die Spule hat L = 100 µH. Berechne die nötige Kapazität und erläutere, warum die Rückkopplung die Frequenz nur wenig verändern darf.",
+          "concept": "Aus C = 1/(4π²f²L) folgt mit f = 1,0 · 10⁶ Hz und L = 1,0 · 10⁻⁴ H eine Kapazität von etwa 2,5 · 10⁻¹⁰ F = 253 pF. Eine zu starke Rückkopplung verschiebt die wirksame Resonanzfrequenz und kann unerwünschte Nebenschwingungen anregen; deshalb koppelt man nur schwach zurück und stellt die Phase sauber ein.",
+          "materiality": "material",
+          "sample_solution": "Aus C = 1/(4π²f²L) folgt mit f = 1,0 · 10⁶ Hz und L = 1,0 · 10⁻⁴ H eine Kapazität von etwa 2,5 · 10⁻¹⁰ F = 253 pF. Eine zu starke Rückkopplung verschiebt die wirksame Resonanzfrequenz und kann unerwünschte Nebenschwingungen anregen; deshalb koppelt man nur schwach zurück und stellt die Phase sauber ein."
+        }
+      ]
+    },
+    {
+      "id": "01M9V9PW32PDS7QQCJSGVYQ96M",
+      "atom_uri": "urn:zam:atom:01M9V9PW32PDS7QQCJSGVYQ96M",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ew-gekoppelt",
+      "title": "Induktiv gekoppelte Schwingkreise und drahtlose Energieübertragung",
+      "domain": "physik/wellenoptik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-gekoppelt",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDD5X7RZVM97F9NPJPK"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ew",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V9PW329K0C1TEGXJE6GFT6",
+          "slug": "phfos13-ew-gekoppelt-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-gekoppelt",
+          "question": "Bei welcher Erregerfrequenz wird zwischen zwei identischen, induktiv gekoppelten Schwingkreisen die größte Leistung übertragen?",
+          "concept": "Bei der gemeinsamen Eigenfrequenz der beiden Schwingkreise.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei der gemeinsamen Eigenfrequenz der beiden Schwingkreise.",
+              "Bei der doppelten Eigenfrequenz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V9PW32T5V8Q5HFE94346PY",
+          "slug": "phfos13-ew-gekoppelt-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-gekoppelt",
+          "question": "Wann ist die induktive Energieübertragung zwischen zwei Schwingkreisen maximal?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn Erregerfrequenz und Resonanzfrequenz übereinstimmen.",
+              "Wenn die Erregerfrequenz möglichst weit über der Resonanzfrequenz liegt."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Wenn Erregerfrequenz und Resonanzfrequenz übereinstimmen."
+        },
+        {
+          "id": "01M9V9PW32972KWAM66Z5128KG",
+          "slug": "phfos13-ew-gekoppelt-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-gekoppelt",
+          "question": "Zeichne für die Messreihe im Text die Resonatorspannung und die Phasenverschiebung in Abhängigkeit von der Erregerfrequenz in ein gemeinsames Diagramm. Bestimme daraus die Resonanzfrequenz und die Phasenverschiebung bei Resonanz und begründe, bei welcher Frequenz die drahtlose Energieübertragung optimal ist.",
+          "concept": "Im Diagramm steigt die Resonatorspannung von 1,8 V bei 60 kHz auf ein Maximum von 12,0 V bei 100 kHz und fällt danach wieder auf 1,7 V bei 140 kHz ab. Die Phasenverschiebung wächst von 20° über 90° bei 100 kHz auf 160° bei 140 kHz. Maximum und Phasendurchgang bei 90° fallen bei 100 kHz zusammen; dort ist die Resonanzfrequenz, und bei dieser Frequenz ist die drahtlose Energieübertragung optimal.",
+          "materiality": "material",
+          "sample_solution": "Im Diagramm steigt die Resonatorspannung von 1,8 V bei 60 kHz auf ein Maximum von 12,0 V bei 100 kHz und fällt danach wieder auf 1,7 V bei 140 kHz ab. Die Phasenverschiebung wächst von 20° über 90° bei 100 kHz auf 160° bei 140 kHz. Maximum und Phasendurchgang bei 90° fallen bei 100 kHz zusammen; dort ist die Resonanzfrequenz, und bei dieser Frequenz ist die drahtlose Energieübertragung optimal."
+        }
+      ]
+    },
+    {
+      "id": "01M9V9PW32N0VAV8V9PZQV5GZQ",
+      "atom_uri": "urn:zam:atom:01M9V9PW32N0VAV8V9PZQV5GZQ",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ew-strahlung",
+      "title": "Nichtionisierende Strahlung: Risiken und Schutzmaßnahmen",
+      "domain": "physik/wellenoptik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-strahlung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDKGBY419SNGGNVEKT"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ew",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V9PW32AD7RDVNFSEMGSKHQ",
+          "slug": "phfos13-ew-strahlung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-strahlung",
+          "question": "Warum kann Mikrowellenstrahlung Gewebe erwärmen, aber keine Atome ionisieren?",
+          "concept": "Ihre Photonenenergie ist viel zu klein für Ionisation, wird aber von Molekülen als Schwingungs- und Wärmeenergie aufgenommen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ihre Photonenenergie ist viel zu klein für Ionisation, wird aber von Molekülen als Schwingungs- und Wärmeenergie aufgenommen.",
+              "Weil Mikrowellen keine elektromagnetische Strahlung sind."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V9PW32J4Y4817HYP2Y4R0P",
+          "slug": "phfos13-ew-strahlung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-strahlung",
+          "question": "Warum ist Mikrowellenstrahlung nichtionisierend?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ihre Photonenenergie ist viel zu klein, um Elektronen aus Atomen zu lösen.",
+              "Weil Mikrowellen keine elektromagnetischen Wellen sind."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Ihre Photonenenergie ist viel zu klein, um Elektronen aus Atomen zu lösen."
+        },
+        {
+          "id": "01M9V9PW327022HCD7CTJMAY78",
+          "slug": "phfos13-ew-strahlung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-strahlung",
+          "question": "Beurteile für einen Laserpointer im Unterricht und für ein WLAN-Gerät zu Hause je ein Risiko und eine Schutzmaßnahme. Nenne die Kriterien, nach denen du die Risiken vergleichst.",
+          "concept": "Beim Laserpointer ist der Strahl stark gebündelt und kann bei direktem Blick ins Auge die Netzhaut schädigen; Schutzmaßnahme: nur zulässige Laserklasse verwenden, nicht auf Personen richten, keine Schutzbrille umgehen und Aufsicht beachten. Beim WLAN ist die Leistung gering und die Strahlung wird räumlich verteilt; die Photonenenergie ist viel kleiner als bei Licht, die Hauptwirkung wäre Erwärmung, die bei den geringen Intensitäten weit unter der Schwelle liegt. Schutz: übliche Geräte verwenden, nicht dicht am Körper dauerhaft mit maximaler Leistung senden. Vergleichskriterien sind Frequenz beziehungsweise Photonenenergie, Leistung und Bündelung, Dauer und Abstand sowie die Art der biologischen Wirkung.",
+          "materiality": "material",
+          "sample_solution": "Beim Laserpointer ist der Strahl stark gebündelt und kann bei direktem Blick ins Auge die Netzhaut schädigen; Schutzmaßnahme: nur zulässige Laserklasse verwenden, nicht auf Personen richten, keine Schutzbrille umgehen und Aufsicht beachten. Beim WLAN ist die Leistung gering und die Strahlung wird räumlich verteilt; die Photonenenergie ist viel kleiner als bei Licht, die Hauptwirkung wäre Erwärmung, die bei den geringen Intensitäten weit unter der Schwelle liegt. Schutz: übliche Geräte verwenden, nicht dicht am Körper dauerhaft mit maximaler Leistung senden. Vergleichskriterien sind Frequenz beziehungsweise Photonenenergie, Leistung und Bündelung, Dauer und Abstand sowie die Art der biologischen Wirkung."
+        }
+      ]
+    },
+    {
+      "id": "01M9V9PW3277B5KR3EQYW5WEXF",
+      "atom_uri": "urn:zam:atom:01M9V9PW3277B5KR3EQYW5WEXF",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-ew-anwendung",
+      "title": "Gitterkonstanten periodischer Strukturen bestimmen",
+      "domain": "physik/wellenoptik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-anwendung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDZ52S3ZN22FJY2D1C"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "ew",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb2",
+          "topic_title": "Elektromagnetische Schwingungen und Wellen"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V9PW32PZ3BGBW0YFE1K7KE",
+          "slug": "phfos13-ew-anwendung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-anwendung",
+          "question": "Welche Größe bestimmst du aus dem Winkel des Maximums 1. Ordnung eines Beugungsversuchs an einem optischen Datenträger?",
+          "concept": "Den Abstand der periodischen Spuren d über d = λ/sinθ.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Abstand der periodischen Spuren d über d = λ/sinθ.",
+              "Die Masse des Datenträgers."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V9PW32X3VKGBVC0GP597QA",
+          "slug": "phfos13-ew-anwendung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-anwendung",
+          "question": "Welche Bedingung verknüpft bei einer periodischen Struktur den Spurabstand d, den Beugungswinkel θ und die Wellenlänge λ?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "d\\sin\\theta_k=k\\lambda",
+                  "speech": "d mal Sinus theta k gleich k lambda"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "d\\cos\\theta_k=k\\lambda",
+                  "speech": "d mal Kosinus theta k gleich k lambda"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "d\\sin\\theta_k=k\\lambda",
+              "speech": "d mal Sinus theta k gleich k lambda"
+            }
+          ]
+        },
+        {
+          "id": "01M9V9PW32YMHJ3RMBBHMR20SD",
+          "slug": "phfos13-ew-anwendung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=ew-anwendung",
+          "question": "Ein optischer Datenträger mit einer Spurbreite von 1,6 µm wird mit einem Laser der Wellenlänge 650 nm senkrecht bestrahlt. Berechne den Abstand x des Maximums 2. Ordnung auf einem Schirm im Abstand 10,0 cm von der Mitte. Beurteile, ob sich der Versuch für die Bestimmung einer noch feineren Spurbreite eignet.",
+          "concept": "Mit d = 1,6 µm und λ = 0,65 µm folgt für k = 2: sinθ = 2 · 0,65/1,6 = 0,8125. Daraus ist tanθ = sinθ/√(1 − sin²θ) ≈ 1,394 und x = 10,0 cm · 1,394 ≈ 13,9 cm. Für eine feinere Spurbreite wird sinθ noch größer; bei k = 2 kann der Winkel nahe an 90° rücken und das Maximum schwer messbar werden. Dann verwendet man besser die 1. Ordnung oder einen größeren Schirmabstand.",
+          "materiality": "material",
+          "sample_solution": "Mit d = 1,6 µm und λ = 0,65 µm folgt für k = 2: sinθ = 2 · 0,65/1,6 = 0,8125. Daraus ist tanθ = sinθ/√(1 − sin²θ) ≈ 1,394 und x = 10,0 cm · 1,394 ≈ 13,9 cm. Für eine feinere Spurbreite wird sinθ noch größer; bei k = 2 kann der Winkel nahe an 90° rücken und das Maximum schwer messbar werden. Dann verwendet man besser die 1. Ordnung oder einen größeren Schirmabstand."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDD9XQHHAC2NPYEXNG8",
+      "atom_uri": "urn:zam:atom:01M9V3MSDD9XQHHAC2NPYEXNG8",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-qa-doppelspalt",
+      "title": "Quantenobjekte am Doppelspalt",
+      "domain": "physik/quantenphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-doppelspalt",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDKGBY419SNGGNVEKT"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "qa",
+          "topic_title": "Quanten- und Atomphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Quanten- und Atomphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDQ03JR9SHFVSV2PF7",
+          "slug": "phfos13-qa-doppelspalt-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-doppelspalt",
+          "question": "Was beobachtet man, wenn man einzelne Elektronen nacheinander durch einen Doppelspalt schickt und die Auftrefforte registriert?",
+          "concept": "Zuerst einzelne Punkte, nach sehr vielen Elektronen ein Interferenzmuster.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zuerst einzelne Punkte, nach sehr vielen Elektronen ein Interferenzmuster.",
+              "Von Anfang an zwei getrennte Streifen ohne Interferenz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDJ050YQY1ZD0KQME5",
+          "slug": "phfos13-qa-doppelspalt-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-doppelspalt",
+          "question": "Wie lautet die De-Broglie-Beziehung für die Wellenlänge eines Teilchens?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "\\lambda=\\frac{h}{p}",
+                  "speech": "lambda gleich h durch p"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "\\lambda=h\\cdot p",
+                  "speech": "lambda gleich h mal p"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "\\lambda=\\frac{h}{p}",
+              "speech": "lambda gleich h durch p"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDDTABATDPDN31KAFJY",
+          "slug": "phfos13-qa-doppelspalt-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-doppelspalt",
+          "question": "Ein Elektron wird mit 400 V beschleunigt. Berechne seine De-Broglie-Wellenlänge und vergleiche sie mit einem Proton, das dieselbe Spannung durchläuft. Begründe, warum beim Proton die Beugung schwerer zu beobachten ist.",
+          "concept": "Für das Elektron folgt λ ≈ 6,13 · 10⁻¹¹ m = 61,3 pm. Das Proton hat dieselbe Ladung, aber die rund 1836-fache Masse; seine Wellenlänge ist deshalb um den Faktor √1836 ≈ 43 kleiner, also etwa 1,43 pm. Beugung wird nur sichtbar, wenn die Wellenlänge mit den Abständen der Struktur vergleichbar ist; für das Proton sind viel kleinere Spalte nötig.",
+          "materiality": "material",
+          "sample_solution": "Für das Elektron folgt λ ≈ 6,13 · 10⁻¹¹ m = 61,3 pm. Das Proton hat dieselbe Ladung, aber die rund 1836-fache Masse; seine Wellenlänge ist deshalb um den Faktor √1836 ≈ 43 kleiner, also etwa 1,43 pm. Beugung wird nur sichtbar, wenn die Wellenlänge mit den Abständen der Struktur vergleichbar ist; für das Proton sind viel kleinere Spalte nötig."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDD0K6G88E8CBD59W41",
+      "atom_uri": "urn:zam:atom:01M9V3MSDD0K6G88E8CBD59W41",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-qa-welcher-weg",
+      "title": "Welcher-Weg-Information und Komplementarität",
+      "domain": "physik/quantenphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-welcher-weg",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDD9XQHHAC2NPYEXNG8"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "qa",
+          "topic_title": "Quanten- und Atomphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Quanten- und Atomphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDAVDQ1KSVM5RNJRGT",
+          "slug": "phfos13-qa-welcher-weg-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-welcher-weg",
+          "question": "Warum verschwinden die Interferenzstreifen, wenn ein Detektor eindeutig misst, durch welchen Spalt ein Elektron geht?",
+          "concept": "Weil die Weginformation die Phasenbeziehung zwischen den beiden Möglichkeiten zerstört.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil die Weginformation die Phasenbeziehung zwischen den beiden Möglichkeiten zerstört.",
+              "Weil der Detektor das Elektron stoppt und verschluckt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDXZVW7ECYF923NTTH",
+          "slug": "phfos13-qa-welcher-weg-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-welcher-weg",
+          "question": "Was geschieht mit dem Interferenzmuster, wenn eine Messung den Weg eindeutig festlegt?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es verschwindet, weil die Weginformation die Phasenbeziehung zwischen den Wegen zerstört.",
+              "Es wird kontrastreicher, weil der Weg genauer bekannt ist."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Es verschwindet, weil die Weginformation die Phasenbeziehung zwischen den Wegen zerstört."
+        },
+        {
+          "id": "01M9V3MSDD6WH4127YG8W2KJ73",
+          "slug": "phfos13-qa-welcher-weg-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-welcher-weg",
+          "question": "Erkläre, warum eine Messung ohne bewussten Beobachter die Interferenz zerstören kann, und begründe, warum ein Quantenradierer keine Nachrichten schneller als Licht übermitteln kann.",
+          "concept": "Die Messung koppelt das Quantenobjekt an ein Messgerät oder an Photonen, die den Weg unterscheidbar machen. Diese Information bleibt in der Umgebung gespeichert, auch wenn niemand sie liest; die Phasenbeziehung zwischen den Wegen ist damit zerstört. Beim Quantenradierer entsteht die Information über das Wiederherstellen der Interferenz erst, wenn die passenden Teilmessungen verglichen werden. Am einzelnen Schirm ändert sich das Muster allein durch die spätere Entscheidung nicht, deshalb lassen sich keine Signale schneller als mit Licht senden.",
+          "materiality": "material",
+          "sample_solution": "Die Messung koppelt das Quantenobjekt an ein Messgerät oder an Photonen, die den Weg unterscheidbar machen. Diese Information bleibt in der Umgebung gespeichert, auch wenn niemand sie liest; die Phasenbeziehung zwischen den Wegen ist damit zerstört. Beim Quantenradierer entsteht die Information über das Wiederherstellen der Interferenz erst, wenn die passenden Teilmessungen verglichen werden. Am einzelnen Schirm ändert sich das Muster allein durch die spätere Entscheidung nicht, deshalb lassen sich keine Signale schneller als mit Licht senden."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDZRY129XWNAQYK1YC",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDZRY129XWNAQYK1YC",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-qa-elektronenbeugung",
+      "title": "Elektronenbeugung und Bragg-Bedingung",
+      "domain": "physik/quantenphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-elektronenbeugung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDD9XQHHAC2NPYEXNG8"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "qa",
+          "topic_title": "Quanten- und Atomphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Quanten- und Atomphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDD3D70RZKT79Y3QKWR",
+          "slug": "phfos13-qa-elektronenbeugung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-elektronenbeugung",
+          "question": "Was geschieht mit den Beugungsringen, wenn du die Beschleunigungsspannung der Elektronenbeugungsröhre erhöhst?",
+          "concept": "Die Ringe werden kleiner, weil die Elektronen eine kürzere Wellenlänge haben.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Ringe werden kleiner, weil die Elektronen eine kürzere Wellenlänge haben.",
+              "Die Ringe werden größer, weil die Elektronen schneller werden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDBT9CMKREFNETZ10P",
+          "slug": "phfos13-qa-elektronenbeugung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-elektronenbeugung",
+          "question": "Wie lautet die Bragg-Bedingung für konstruktive Interferenz an Netzebenen?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "2d\\sin\\theta=n\\lambda",
+                  "speech": "zwei d mal Sinus theta gleich n lambda"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "d\\sin\\theta=2n\\lambda",
+                  "speech": "d mal Sinus theta gleich zwei n lambda"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "2d\\sin\\theta=n\\lambda",
+              "speech": "zwei d mal Sinus theta gleich n lambda"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDDC8M7B9WV5XH03DW0",
+          "slug": "phfos13-qa-elektronenbeugung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-elektronenbeugung",
+          "question": "Bei 3000 V misst du auf dem Schirm im Abstand 13,5 cm einen inneren Ringradius von 14,2 mm. Berechne mit d = 0,213 nm die experimentelle Wellenlänge und vergleiche sie mit der De-Broglie-Vorhersage.",
+          "concept": "Die experimentelle Wellenlänge ist λ ≈ 0,213 nm · 0,0142/0,135 ≈ 0,0224 nm = 22,4 pm. Die De-Broglie-Vorhersage liefert 1,226 nm/√3000 ≈ 0,0224 nm = 22,4 pm. Beide Werte stimmen im Rahmen der Messgenauigkeit überein; die kleine Näherung für den Winkel ist hier gut erfüllt.",
+          "materiality": "material",
+          "sample_solution": "Die experimentelle Wellenlänge ist λ ≈ 0,213 nm · 0,0142/0,135 ≈ 0,0224 nm = 22,4 pm. Die De-Broglie-Vorhersage liefert 1,226 nm/√3000 ≈ 0,0224 nm = 22,4 pm. Beide Werte stimmen im Rahmen der Messgenauigkeit überein; die kleine Näherung für den Winkel ist hier gut erfüllt."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDX3QNPC1GRXPST4F5",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDX3QNPC1GRXPST4F5",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-qa-fotoeffekt",
+      "title": "Äußerer Fotoeffekt",
+      "domain": "physik/quantenphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-fotoeffekt",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDKGBY419SNGGNVEKT"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "qa",
+          "topic_title": "Quanten- und Atomphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Quanten- und Atomphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDXVATSFXEAQ66H1J8",
+          "slug": "phfos13-qa-fotoeffekt-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-fotoeffekt",
+          "question": "Was ändert sich an der maximalen kinetischen Energie der Fotoelektronen, wenn du die Intensität bei gleicher Frequenz verdoppelst?",
+          "concept": "Nichts; es werden nur mehr Elektronen ausgelöst.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nichts; es werden nur mehr Elektronen ausgelöst.",
+              "Sie verdoppelt sich, weil mehr Lichtenergie ankommt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDN9GEPJYGC7CTFXN6",
+          "slug": "phfos13-qa-fotoeffekt-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-fotoeffekt",
+          "question": "Wovon hängt die maximale kinetische Energie der Elektronen beim äußeren Fotoeffekt ab?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von der Frequenz des Lichts und der Austrittsarbeit des Metalls.",
+              "Nur von der Intensität des Lichts."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Von der Frequenz des Lichts und der Austrittsarbeit des Metalls."
+        },
+        {
+          "id": "01M9V3MSDD9WHQD6SCWC1YY6NZ",
+          "slug": "phfos13-qa-fotoeffekt-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-fotoeffekt",
+          "question": "Bei einer Fotozelle liefert Licht mit 5,0 · 10¹⁴ Hz die maximale kinetische Energie 0,45 eV. Bestimme Austrittsarbeit und Grenzfrequenz und berechne die Wellenlänge des Lichts in nm.",
+          "concept": "E_Ph = 4,136 · 10⁻¹⁵ eV·s · 5,0 · 10¹⁴ Hz = 2,068 eV. Damit ist W = 2,068 eV − 0,45 eV ≈ 1,62 eV. Die Grenzfrequenz ist f_G = W/h ≈ 3,91 · 10¹⁴ Hz. Die Wellenlänge des eingestrahlten Lichts beträgt λ = c/f = (3,0 · 10⁸)/(5,0 · 10¹⁴) m = 600 nm.",
+          "materiality": "material",
+          "sample_solution": "E_Ph = 4,136 · 10⁻¹⁵ eV·s · 5,0 · 10¹⁴ Hz = 2,068 eV. Damit ist W = 2,068 eV − 0,45 eV ≈ 1,62 eV. Die Grenzfrequenz ist f_G = W/h ≈ 3,91 · 10¹⁴ Hz. Die Wellenlänge des eingestrahlten Lichts beträgt λ = c/f = (3,0 · 10⁸)/(5,0 · 10¹⁴) m = 600 nm."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDMASDEMKV1WWJ5A18",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDMASDEMKV1WWJ5A18",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-qa-compton",
+      "title": "Compton-Effekt und Paarbildung",
+      "domain": "physik/quantenphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-compton",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDX3QNPC1GRXPST4F5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "qa",
+          "topic_title": "Quanten- und Atomphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Quanten- und Atomphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDNEGE600FEG216DTK",
+          "slug": "phfos13-qa-compton-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-compton",
+          "question": "Warum ändert sich beim Compton-Effekt die Wellenlänge des gestreuten Photons?",
+          "concept": "Weil ein Teil der Energie und des Impulses auf das Elektron übergeht.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil ein Teil der Energie und des Impulses auf das Elektron übergeht.",
+              "Weil das Photon am Elektron reflektiert wird und dabei doppelt so schnell wird."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDBQWJFV2BKZ2QM0TD",
+          "slug": "phfos13-qa-compton-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-compton",
+          "question": "Wie lautet die Compton-Verschiebung der Wellenlänge beim Streuwinkel φ?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "\\Delta\\lambda=\\lambda_C(1-\\cos\\varphi)",
+                  "speech": "Delta lambda gleich lambda C mal eins minus Kosinus phi"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "\\Delta\\lambda=\\lambda_C\\cos\\varphi",
+                  "speech": "Delta lambda gleich lambda C mal Kosinus phi"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "\\Delta\\lambda=\\lambda_C(1-\\cos\\varphi)",
+              "speech": "Delta lambda gleich lambda C mal eins minus Kosinus phi"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDD51Q8199JHANQ8NB6",
+          "slug": "phfos13-qa-compton-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-compton",
+          "question": "Ein Photon hat die Energie 1,50 MeV und erzeugt in der Nähe eines Kerns ein Elektron-Positron-Paar. Berechne die verbleibende kinetische Energie und begründe, warum ein einzelnes Photon im leeren Raum kein Paar bilden kann.",
+          "concept": "Die Ruheenergie des Paares ist 1,022 MeV. Von 1,50 MeV bleiben 0,478 MeV als kinetische Energie für Elektron und Positron zusammen. Im leeren Raum lässt sich nicht gleichzeitig Energie und Impuls erhalten, weil ein einzelnes Photon Impuls p = E/c besitzt, das Paar aber eine Masse und damit eine andere Energie-Impuls-Beziehung hat. Der schwere Kern nimmt den überschüssigen Impuls auf.",
+          "materiality": "material",
+          "sample_solution": "Die Ruheenergie des Paares ist 1,022 MeV. Von 1,50 MeV bleiben 0,478 MeV als kinetische Energie für Elektron und Positron zusammen. Im leeren Raum lässt sich nicht gleichzeitig Energie und Impuls erhalten, weil ein einzelnes Photon Impuls p = E/c besitzt, das Paar aber eine Masse und damit eine andere Energie-Impuls-Beziehung hat. Der schwere Kern nimmt den überschüssigen Impuls auf."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDSV4QEY4VH6SH4P5S",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDSV4QEY4VH6SH4P5S",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-qa-atomanregung",
+      "title": "Anregung von Atomen: Franck-Hertz und Resonanzfluoreszenz",
+      "domain": "physik/atomphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-atomanregung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDX3QNPC1GRXPST4F5"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "qa",
+          "topic_title": "Quanten- und Atomphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Quanten- und Atomphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDY08PYCG6VW4GKJ7K",
+          "slug": "phfos13-qa-atomanregung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-atomanregung",
+          "question": "Warum sinkt der Auffängerstrom im Franck-Hertz-Versuch bei bestimmten Beschleunigungsspannungen?",
+          "concept": "Weil Elektronen dann bei einem Stoß genau die Anregungsenergie an ein Atom abgeben und danach die Gegenfeldspannung nicht mehr überwinden können.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil Elektronen dann bei einem Stoß genau die Anregungsenergie an ein Atom abgeben und danach die Gegenfeldspannung nicht mehr überwinden können.",
+              "Weil die Atome die Elektronen vollständig verschlucken."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDS0B971X6RF6H309D",
+          "slug": "phfos13-qa-atomanregung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-atomanregung",
+          "question": "Worin unterscheidet sich die Anregung durch ein stoßendes Elektron von der Absorption eines Photons?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Elektron kann genau den passenden Betrag ΔE abgeben und den Rest behalten; ein Photon muss exakt ΔE besitzen und wird sonst nicht absorbiert.",
+              "Das Photon gibt einen beliebigen Teil seiner Energie ab, während das Elektron immer seine gesamte Energie verliert."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Das Elektron kann genau den passenden Betrag ΔE abgeben und den Rest behalten; ein Photon muss exakt ΔE besitzen und wird sonst nicht absorbiert."
+        },
+        {
+          "id": "01M9V3MSDDJQYDA243D4K4EYG9",
+          "slug": "phfos13-qa-atomanregung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-atomanregung",
+          "question": "Ein Wasserstoffatom wird von n = 2 nach n = 3 angeregt. Berechne die benötigte Photonenenergie in eV und die Wellenlänge in nm. Prüfe, ob ein Elektron mit 1,5 eV diese Anregung auslösen könnte.",
+          "concept": "E₂ = −13,6/4 eV = −3,40 eV und E₃ = −13,6/9 eV ≈ −1,51 eV. Die Differenz ist ΔE ≈ 1,89 eV. Daraus folgt λ = 1240/1,89 nm ≈ 656 nm, das ist die rote Hα-Linie. Ein Elektron mit 1,5 eV hat zu wenig Energie; es kann diese Anregung nicht auslösen.",
+          "materiality": "material",
+          "sample_solution": "E₂ = −13,6/4 eV = −3,40 eV und E₃ = −13,6/9 eV ≈ −1,51 eV. Die Differenz ist ΔE ≈ 1,89 eV. Daraus folgt λ = 1240/1,89 nm ≈ 656 nm, das ist die rote Hα-Linie. Ein Elektron mit 1,5 eV hat zu wenig Energie; es kann diese Anregung nicht auslösen."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDSVQ861STS79DF8NB",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDSVQ861STS79DF8NB",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-qa-wasserstoff",
+      "title": "Wasserstoffspektrum und Serienformel",
+      "domain": "physik/atomphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-wasserstoff",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDSV4QEY4VH6SH4P5S"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "qa",
+          "topic_title": "Quanten- und Atomphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Quanten- und Atomphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDSMD5SR7NKNXT43DY",
+          "slug": "phfos13-qa-wasserstoff-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-wasserstoff",
+          "question": "Welche Übergänge erzeugen die sichtbaren Linien des Wasserstoffs (Balmer-Serie)?",
+          "concept": "Übergänge in das Niveau n = 2 aus höheren Niveaus.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Übergänge in das Niveau n = 2 aus höheren Niveaus.",
+              "Übergänge in den Grundzustand n = 1."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDWTF9E8T0N2S3GKQ9",
+          "slug": "phfos13-qa-wasserstoff-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-wasserstoff",
+          "question": "Wie lautet die Serienformel für die Wellenlängen im Wasserstoffspektrum?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "\\frac{1}{\\lambda}=R_\\infty\\left(\\frac{1}{n_1^2}-\\frac{1}{n_2^2}\\right)",
+                  "speech": "eins durch lambda gleich R unendlich mal eins durch n eins Quadrat minus eins durch n zwei Quadrat"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "\\frac{1}{\\lambda}=R_\\infty\\left(n_2^2-n_1^2\\right)",
+                  "speech": "eins durch lambda gleich R unendlich mal n zwei Quadrat minus n eins Quadrat"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "\\frac{1}{\\lambda}=R_\\infty\\left(\\frac{1}{n_1^2}-\\frac{1}{n_2^2}\\right)",
+              "speech": "eins durch lambda gleich R unendlich mal eins durch n eins Quadrat minus eins durch n zwei Quadrat"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDDPPR2Y8BYNV5FFVH6",
+          "slug": "phfos13-qa-wasserstoff-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-wasserstoff",
+          "question": "Berechne die Wellenlänge der Lyman-α-Linie für den Übergang von n = 2 nach n = 1 und ordne sie dem Spektralbereich zu. Erkläre, warum die Lyman-Linien nicht mit bloßem Auge sichtbar sind.",
+          "concept": "Die Energiedifferenz ist ΔE = −3,4 eV − (−13,6 eV) = 10,2 eV. Damit ist λ = 1240/10,2 nm ≈ 122 nm. Diese Strahlung liegt im Ultravioletten und ist für das menschliche Auge unsichtbar; sie wird von der Hornhaut und Luft stark absorbiert.",
+          "materiality": "material",
+          "sample_solution": "Die Energiedifferenz ist ΔE = −3,4 eV − (−13,6 eV) = 10,2 eV. Damit ist λ = 1240/10,2 nm ≈ 122 nm. Diese Strahlung liegt im Ultravioletten und ist für das menschliche Auge unsichtbar; sie wird von der Hornhaut und Luft stark absorbiert."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDD3H9S6CZPV21QAJ0R",
+      "atom_uri": "urn:zam:atom:01M9V3MSDD3H9S6CZPV21QAJ0R",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-qa-potenzialtopf",
+      "title": "Eindimensionaler Potenzialtopf",
+      "domain": "physik/quantenphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-potenzialtopf",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDSVQ861STS79DF8NB"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "qa",
+          "topic_title": "Quanten- und Atomphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Quanten- und Atomphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDD3V5JVWRDZE28RVCA",
+          "slug": "phfos13-qa-potenzialtopf-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-potenzialtopf",
+          "question": "Warum hat das Elektron im unendlich hohen Potenzialtopf keine Energie null?",
+          "concept": "Weil seine Wellenfunktion an beiden Wänden null sein muss und die kleinste passende Stehwelle bereits eine halbe Wellenlänge besitzt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil seine Wellenfunktion an beiden Wänden null sein muss und die kleinste passende Stehwelle bereits eine halbe Wellenlänge besitzt.",
+              "Weil die Wände unendlich viel Energie abgeben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDWXEVVR5XG0Z8WM6H",
+          "slug": "phfos13-qa-potenzialtopf-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-potenzialtopf",
+          "question": "Wie lauten die Energieniveaus E_n im unendlich hohen eindimensionalen Potenzialtopf der Breite L?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "E_n=\\frac{n^2h^2}{8mL^2}",
+                  "speech": "E n gleich n Quadrat h Quadrat durch acht m L Quadrat"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "E_n=\\frac{nh^2}{8mL^2}",
+                  "speech": "E n gleich n h Quadrat durch acht m L Quadrat"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "E_n=\\frac{n^2h^2}{8mL^2}",
+              "speech": "E n gleich n Quadrat h Quadrat durch acht m L Quadrat"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDDAQNEY6K9E6WVD2CA",
+          "slug": "phfos13-qa-potenzialtopf-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-potenzialtopf",
+          "question": "Ein Elektron im Topf der Breite 0,50 nm fällt vom Niveau n = 2 auf n = 1. Berechne die Energie des emittierten Photons in eV und seine Wellenlänge in nm.",
+          "concept": "Für L = 0,50 nm ist E₁ = 4 · 0,376 eV ≈ 1,50 eV. Damit ist E₂ = 6,02 eV und ΔE = E₂ − E₁ = 3 E₁ ≈ 4,51 eV. Das Photon hat λ = 1240/4,51 nm ≈ 275 nm, also ultraviolettes Licht.",
+          "materiality": "material",
+          "sample_solution": "Für L = 0,50 nm ist E₁ = 4 · 0,376 eV ≈ 1,50 eV. Damit ist E₂ = 6,02 eV und ΔE = E₂ − E₁ = 3 E₁ ≈ 4,51 eV. Das Photon hat λ = 1240/4,51 nm ≈ 275 nm, also ultraviolettes Licht."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDKKDDQWFS68Q59C5H",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDKKDDQWFS68Q59C5H",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-qa-mehrelektronen",
+      "title": "Mehrere Elektronen im Potenzialtopf",
+      "domain": "physik/quantenphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-mehrelektronen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDD3H9S6CZPV21QAJ0R"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "qa",
+          "topic_title": "Quanten- und Atomphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Quanten- und Atomphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDDPSH2HFCHPMF4MGZW",
+          "slug": "phfos13-qa-mehrelektronen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-mehrelektronen",
+          "question": "Wie viele Elektronen können im eindimensionalen Potenzialtopf das Niveau n = 1 höchstens besetzen?",
+          "concept": "Zwei, mit entgegengesetztem Spin.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwei, mit entgegengesetztem Spin.",
+              "Beliebig viele, weil das Niveau unendlich viel Platz hat."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDHS3MZ62ZQBR3H4GX",
+          "slug": "phfos13-qa-mehrelektronen-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-mehrelektronen",
+          "question": "Von welchem Niveau auf welches Niveau führt die erste Anregung bei vier Elektronen im Potenzialtopf?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Von Niveau n = 2 auf das freie Niveau n = 3.",
+              "Von Niveau n = 1 auf das freie Niveau n = 2."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Von Niveau n = 2 auf das freie Niveau n = 3."
+        },
+        {
+          "id": "01M9V3MSDD5YRMW0YWXCE6M5QY",
+          "slug": "phfos13-qa-mehrelektronen-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-mehrelektronen",
+          "question": "Sechs Elektronen befinden sich in einem Topf der Breite 1,0 nm. Gib die Besetzung im Grundzustand an, berechne die Gesamtenergie in eV und die Energie der ersten Anregung.",
+          "concept": "Die Besetzung ist n = 1 mit zwei, n = 2 mit zwei und n = 3 mit zwei Elektronen. Die Gesamtenergie beträgt 2(E₁ + E₂ + E₃) = 2(1 + 4 + 9)E₁ = 28E₁ ≈ 10,5 eV. Die erste Anregung von n = 3 auf n = 4 kostet (16 − 9)E₁ = 7E₁ ≈ 2,63 eV.",
+          "materiality": "material",
+          "sample_solution": "Die Besetzung ist n = 1 mit zwei, n = 2 mit zwei und n = 3 mit zwei Elektronen. Die Gesamtenergie beträgt 2(E₁ + E₂ + E₃) = 2(1 + 4 + 9)E₁ = 28E₁ ≈ 10,5 eV. Die erste Anregung von n = 3 auf n = 4 kostet (16 − 9)E₁ = 7E₁ ≈ 2,63 eV."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDD0R7T46PF84NJY94Z",
+      "atom_uri": "urn:zam:atom:01M9V3MSDD0R7T46PF84NJY94Z",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-qa-potenziale",
+      "title": "Potenziale digital erkunden",
+      "domain": "physik/quantenphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-potenziale",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDD3H9S6CZPV21QAJ0R"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "qa",
+          "topic_title": "Quanten- und Atomphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Quanten- und Atomphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDD4CKGQD0G40SR29DG",
+          "slug": "phfos13-qa-potenziale-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-potenziale",
+          "question": "Welche Aussage über die Energieniveaus eines harmonischen Oszillators im Vergleich zum unendlich hohen Topf ist richtig?",
+          "concept": "Beim harmonischen Oszillator sind die Abstände benachbarter Niveaus gleich, beim unendlich hohen Topf wachsen sie mit n.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beim harmonischen Oszillator sind die Abstände benachbarter Niveaus gleich, beim unendlich hohen Topf wachsen sie mit n.",
+              "Beide haben mit n² wachsende Abstände."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDT250JCVKQ1J8VZ20",
+          "slug": "phfos13-qa-potenziale-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-potenziale",
+          "question": "Welches Niveauschema beschreibt die gebundenen Zustände des Wasserstoffatoms?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "E_n = −13,6 eV/n², wobei sich die Niveaus der Ionisationsgrenze 0 eV annähern.",
+              "E_n = n² · 0,376 eV, wobei die Niveauabstände nach oben wachsen."
+            ],
+            "correct_index": 0
+          },
+          "concept": "E_n = −13,6 eV/n², wobei sich die Niveaus der Ionisationsgrenze 0 eV annähern."
+        },
+        {
+          "id": "01M9V3MSDD9BBD9SMSEPJJ9FYH",
+          "slug": "phfos13-qa-potenziale-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-potenziale",
+          "question": "Erkläre, warum dasselbe Elektron in einem sehr breiten Topf nahezu klassisch wirkt, während in einem Topf von Atomgröße die Energieniveaus deutlich getrennt sind. Gehe auf die Formel E_n = n²h²/(8mL²) ein.",
+          "concept": "Die Energie hängt von 1/L² ab. Wird der Topf sehr breit, werden alle Niveaus sehr klein und ihre Abstände verschwinden praktisch; das Elektron verhält sich dann wie ein klassisches Teilchen mit nahezu kontinuierlichen Energien. Bei L in der Größenordnung von Nanometern sind die Abstände dagegen mehrere Zehntel Elektronvolt bis einige Elektronvolt, also messbar diskret. Die Quantelung wird durch die räumliche Begrenzung erzwungen.",
+          "materiality": "material",
+          "sample_solution": "Die Energie hängt von 1/L² ab. Wird der Topf sehr breit, werden alle Niveaus sehr klein und ihre Abstände verschwinden praktisch; das Elektron verhält sich dann wie ein klassisches Teilchen mit nahezu kontinuierlichen Energien. Bei L in der Größenordnung von Nanometern sind die Abstände dagegen mehrere Zehntel Elektronvolt bis einige Elektronvolt, also messbar diskret. Die Quantelung wird durch die räumliche Begrenzung erzwungen."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDWW45C4X4Y14XAAE2",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDWW45C4X4Y14XAAE2",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-qa-roentgen",
+      "title": "Röntgenstrahlung",
+      "domain": "physik/atomphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-roentgen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDSV4QEY4VH6SH4P5S"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "qa",
+          "topic_title": "Quanten- und Atomphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Quanten- und Atomphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDD04QX5W68NJNXTFSA",
+          "slug": "phfos13-qa-roentgen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-roentgen",
+          "question": "Was geschieht mit der Grenzwellenlänge des Röntgenspektrums, wenn du die Beschleunigungsspannung erhöhst?",
+          "concept": "Sie wird kleiner, weil die Elektronen mehr kinetische Energie haben und energiereichere Photonen erzeugen können.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie wird kleiner, weil die Elektronen mehr kinetische Energie haben und energiereichere Photonen erzeugen können.",
+              "Sie wird größer, weil die Röhre heißer wird."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDDR8HXQ1XD03G4M3XB",
+          "slug": "phfos13-qa-roentgen-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-roentgen",
+          "question": "Wie lautet die Grenzwellenlänge der Bremsstrahlung bei der Beschleunigungsspannung U?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "\\lambda_{\\mathrm{min}}=\\frac{hc}{eU}",
+                  "speech": "lambda min gleich h c durch e U"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "\\lambda_{\\mathrm{min}}=\\frac{eU}{hc}",
+                  "speech": "lambda min gleich e U durch h c"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "\\lambda_{\\mathrm{min}}=\\frac{hc}{eU}",
+              "speech": "lambda min gleich h c durch e U"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDD2AQESZYG0VTW8QD3",
+          "slug": "phfos13-qa-roentgen-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-roentgen",
+          "question": "Eine Röntgenröhre liefert eine Kα-Linie bei etwa 8,05 keV. Berechne die Wellenlänge in pm und den Bragg-Winkel 1. Ordnung an einem Kristall mit d = 282 pm. Erläutere zwei Maßnahmen zum Strahlenschutz bei medizinischem Einsatz.",
+          "concept": "Mit E = 8,05 keV und hc = 1239,84 keV·pm folgt λ = 1239,84/8,05 pm ≈ 154 pm. Aus sinθ = 154/(2 · 282) ≈ 0,273 folgt θ ≈ 15,8°. Zum Schutz vor ionisierender Strahlung sollen Aufenthaltszeit kurz, Abstand groß und Bleiabschirmung verwendet werden; außerdem sind Indikation und Dosis zu begrenzen.",
+          "materiality": "material",
+          "sample_solution": "Mit E = 8,05 keV und hc = 1239,84 keV·pm folgt λ = 1239,84/8,05 pm ≈ 154 pm. Aus sinθ = 154/(2 · 282) ≈ 0,273 folgt θ ≈ 15,8°. Zum Schutz vor ionisierender Strahlung sollen Aufenthaltszeit kurz, Abstand groß und Bleiabschirmung verwendet werden; außerdem sind Indikation und Dosis zu begrenzen."
+        }
+      ]
+    },
+    {
+      "id": "01M9V9PW32A4B295KKMS4D6A7N",
+      "atom_uri": "urn:zam:atom:01M9V9PW32A4B295KKMS4D6A7N",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-qa-mehrdimensional",
+      "title": "Potenzialtopf in zwei und drei Dimensionen",
+      "domain": "physik/quantenphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-mehrdimensional",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDD3H9S6CZPV21QAJ0R"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "qa",
+          "topic_title": "Quanten- und Atomphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb3",
+          "topic_title": "Quanten- und Atomphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V9PW3213QY080C38B6SDDJ",
+          "slug": "phfos13-qa-mehrdimensional-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-mehrdimensional",
+          "question": "Warum haben im Würfel die Zustände (1,1,2), (1,2,1) und (2,1,1) dieselbe Energie?",
+          "concept": "Weil die Energie nur von der Summe nx² + ny² + nz² abhängt und die Vertauschung der Quantenzahlen diese Summe nicht ändert.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil die Energie nur von der Summe nx² + ny² + nz² abhängt und die Vertauschung der Quantenzahlen diese Summe nicht ändert.",
+              "Weil die drei Zustände dieselbe Wellenfunktion besitzen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V9PW32Q1Q88PNFYZS0GDWA",
+          "slug": "phfos13-qa-mehrdimensional-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-mehrdimensional",
+          "question": "Was bedeutet Entartung im dreidimensionalen Würfel?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mehrere verschiedene Quantenzahl-Tripel wie (1,1,2), (1,2,1) und (2,1,1) haben dieselbe Energie, weil die drei Raumrichtungen gleichberechtigt sind.",
+              "Nur der Zustand (1,1,1) darf im Würfel besetzt werden, alle anderen sind verboten."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Mehrere verschiedene Quantenzahl-Tripel wie (1,1,2), (1,2,1) und (2,1,1) haben dieselbe Energie, weil die drei Raumrichtungen gleichberechtigt sind."
+        },
+        {
+          "id": "01M9V9PW32C78KSSSKKMK9R5SP",
+          "slug": "phfos13-qa-mehrdimensional-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=qa-mehrdimensional",
+          "question": "Ein Quader hat in x-Richtung eine andere Kantenlänge als in y- und z-Richtung. Erkläre, was mit der Entartung der Zustände (1,1,2), (1,2,1) und (2,1,1) geschieht, und begründe, warum die quantenmechanische Beschreibung in zwei oder drei Dimensionen die reale Welt besser modelliert als ein eindimensionaler Topf.",
+          "concept": "Beim Quader mit Lx ≠ Ly = Lz tragen (1,1,2) und (1,2,1) die 2 in y- beziehungsweise z-Richtung und bleiben gleich energiegleich; (2,1,1) trägt die 2 in x-Richtung und hat wegen der anderen Kantenlänge eine andere Energie. Die Entartung ist also teilweise aufgehoben: Die Symmetrie des Kastens bestimmt, welche Zustände dieselbe Energie besitzen. Reale Quantenobjekte sind in mindestens drei Raumrichtungen eingeschlossen, zum Beispiel Elektronen in Quantenpunkten oder Atomen; der eindimensionale Topf ist nur eine didaktische Vereinfachung.",
+          "materiality": "material",
+          "sample_solution": "Beim Quader mit Lx ≠ Ly = Lz tragen (1,1,2) und (1,2,1) die 2 in y- beziehungsweise z-Richtung und bleiben gleich energiegleich; (2,1,1) trägt die 2 in x-Richtung und hat wegen der anderen Kantenlänge eine andere Energie. Die Entartung ist also teilweise aufgehoben: Die Symmetrie des Kastens bestimmt, welche Zustände dieselbe Energie besitzen. Reale Quantenobjekte sind in mindestens drei Raumrichtungen eingeschlossen, zum Beispiel Elektronen in Quantenpunkten oder Atomen; der eindimensionale Topf ist nur eine didaktische Vereinfachung."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDDQSMYB4M1065HTK3K",
+      "atom_uri": "urn:zam:atom:01M9V3MSDDQSMYB4M1065HTK3K",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-kp-kernaufbau",
+      "title": "Kernaufbau, starke Kernkraft und Bindungsenergie",
+      "domain": "physik/kernphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-kernaufbau",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "kp",
+          "topic_title": "Kernphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDE3YA7NTY3PTDWAN2Q",
+          "slug": "phfos13-kp-kernaufbau-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-kernaufbau",
+          "question": "Warum setzen sowohl Kernfusion leichter Kerne als auch Kernspaltung schwerer Kerne Energie frei?",
+          "concept": "Weil beide Wege zu Kernen mit größerer Bindungsenergie pro Nukleon führen, die näher am Eisenmaximum liegen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil beide Wege zu Kernen mit größerer Bindungsenergie pro Nukleon führen, die näher am Eisenmaximum liegen.",
+              "Weil bei beiden Prozessen Masse aus dem Nichts entsteht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDE43FNS8RA2MEWAWFN",
+          "slug": "phfos13-kp-kernaufbau-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-kernaufbau",
+          "question": "Wo liegt das Maximum der Bindungsenergie pro Nukleon?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei mittelschweren Kernen um Eisen-56 mit etwa 8,8 MeV pro Nukleon.",
+              "Bei den leichtesten Kernen wie Wasserstoff."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Bei mittelschweren Kernen um Eisen-56 mit etwa 8,8 MeV pro Nukleon."
+        },
+        {
+          "id": "01M9V3MSDE4H0N5VZ3DY42W4N9",
+          "slug": "phfos13-kp-kernaufbau-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-kernaufbau",
+          "question": "Berechne für einen Kern mit 12 Protonen und 12 Neutronen den Massendefekt und die Bindungsenergie pro Nukleon in MeV. Verwende m_H = 1,007825 u, m_n = 1,008665 u und die Atommasse 23,985 u für Magnesium-24.",
+          "concept": "Die Summe der Bausteine ist 12 · 1,007825 u + 12 · 1,008665 u = 24,197880 u. Mit der Atommasse von 23,985 u folgt Δm ≈ 0,21288 u. Die Bindungsenergie beträgt E_B = 0,21288 · 931,5 MeV ≈ 198,3 MeV, pro Nukleon also 198,3/24 ≈ 8,26 MeV.",
+          "materiality": "material",
+          "sample_solution": "Die Summe der Bausteine ist 12 · 1,007825 u + 12 · 1,008665 u = 24,197880 u. Mit der Atommasse von 23,985 u folgt Δm ≈ 0,21288 u. Die Bindungsenergie beträgt E_B = 0,21288 · 931,5 MeV ≈ 198,3 MeV, pro Nukleon also 198,3/24 ≈ 8,26 MeV."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDENE6A87DH4ZPBGVBR",
+      "atom_uri": "urn:zam:atom:01M9V3MSDENE6A87DH4ZPBGVBR",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-kp-radioaktivitaet",
+      "title": "Radioaktive Strahlung und Kernumwandlung",
+      "domain": "physik/kernphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-radioaktivitaet",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDQSMYB4M1065HTK3K"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "kp",
+          "topic_title": "Kernphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDE2KVF72GVMJFB2601",
+          "slug": "phfos13-kp-radioaktivitaet-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-radioaktivitaet",
+          "question": "Welche Strahlung wird in einem Magnetfeld nicht abgelenkt und durchdringt mehrere Zentimeter Blei?",
+          "concept": "Gammastrahlung, weil sie ungeladen ist und als energiereiches Photon erst von viel Material geschwächt wird.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gammastrahlung, weil sie ungeladen ist und als energiereiches Photon erst von viel Material geschwächt wird.",
+              "Alphastrahlung, weil sie aus schweren Kernen besteht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDEB6KNGVR8HFZSSNM7",
+          "slug": "phfos13-kp-radioaktivitaet-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-radioaktivitaet",
+          "question": "Welche Umwandlung findet beim β⁻-Zerfall im Kern statt?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Neutron wandelt sich in ein Proton um; dabei entstehen ein Elektron und ein Antineutrino.",
+              "Ein Proton wandelt sich in ein Neutron um; dabei entstehen ein Positron und ein Neutrino."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Ein Neutron wandelt sich in ein Proton um; dabei entstehen ein Elektron und ein Antineutrino."
+        },
+        {
+          "id": "01M9V3MSDE8PGTKZBAHY61RZ2R",
+          "slug": "phfos13-kp-radioaktivitaet-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-radioaktivitaet",
+          "question": "Vervollständige die Zerfallsgleichungen: ^226_88Ra → ^222_86Rn + ? und ^32_15P → ^32_16S + ?. Bestimme jeweils die Strahlungsart und begründe, warum beim ersten Zerfall ein Tunneln durch die Coulomb-Barriere nötig ist.",
+          "concept": "Beim Radium-Zerfall fehlt ^4_2He, also ein Alpha-Teilchen; 226 = 222 + 4 und 88 = 86 + 2. Das Alpha-Teilchen muss die elektrische Abstoßung des Tochterkerns überwinden; seine Energie liegt unter der Barrierehöhe, deshalb kann es den Kern nur durch den Tunneleffekt verlassen. Beim Phosphor-32 fehlt ein Elektron plus Antineutrino: ^32_15P → ^32_16S + e⁻ + ν̄ₑ, das ist ein β⁻-Zerfall mit Umwandlung eines Neutrons in ein Proton.",
+          "materiality": "material",
+          "sample_solution": "Beim Radium-Zerfall fehlt ^4_2He, also ein Alpha-Teilchen; 226 = 222 + 4 und 88 = 86 + 2. Das Alpha-Teilchen muss die elektrische Abstoßung des Tochterkerns überwinden; seine Energie liegt unter der Barrierehöhe, deshalb kann es den Kern nur durch den Tunneleffekt verlassen. Beim Phosphor-32 fehlt ein Elektron plus Antineutrino: ^32_15P → ^32_16S + e⁻ + ν̄ₑ, das ist ein β⁻-Zerfall mit Umwandlung eines Neutrons in ein Proton."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDEGT4NDNAMVSGTRB0W",
+      "atom_uri": "urn:zam:atom:01M9V3MSDEGT4NDNAMVSGTRB0W",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-kp-kernreaktionen",
+      "title": "Kernreaktionen und Energiebilanz",
+      "domain": "physik/kernphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-kernreaktionen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDDQSMYB4M1065HTK3K"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "kp",
+          "topic_title": "Kernphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDED250JXVSQMBZ57FV",
+          "slug": "phfos13-kp-kernreaktionen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-kernreaktionen",
+          "question": "Was bedeutet ein positiver Q-Wert einer Kernreaktion?",
+          "concept": "Die Produkte sind leichter als die Ausgangskerne; die Massendifferenz tritt als Energie auf.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Produkte sind leichter als die Ausgangskerne; die Massendifferenz tritt als Energie auf.",
+              "Die Reaktion benötigt zusätzliche Energie von außen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDEB8PKDQTANK785WW7",
+          "slug": "phfos13-kp-kernreaktionen-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-kernreaktionen",
+          "question": "Wie wird der Q-Wert einer Kernreaktion aus der Massendifferenz Δm berechnet?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "Q=\\Delta m\\,c^2",
+                  "speech": "Q gleich Delta m mal c Quadrat"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "Q=\\frac{\\Delta m}{c^2}",
+                  "speech": "Q gleich Delta m durch c Quadrat"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "Q=\\Delta m\\,c^2",
+              "speech": "Q gleich Delta m mal c Quadrat"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDEMQRC31QWE525H7FN",
+          "slug": "phfos13-kp-kernreaktionen-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-kernreaktionen",
+          "question": "Ergänze das fehlende Teilchen und berechne den Q-Wert in MeV: ^14_7N + ^4_2He → ^17_8O + ?. Verwende m(^14N) = 14,003074 u, m(^4He) = 4,002603 u, m(^17O) = 16,999132 u und m(^1H) = 1,007825 u.",
+          "concept": "Das fehlende Teilchen ist ^1_1H. Die Masse links beträgt 14,003074 + 4,002603 = 18,005677 u, rechts 16,999132 + 1,007825 = 18,006957 u. Die Produkte sind um 0,001280 u schwerer; Q = −0,001280 · 931,5 MeV ≈ −1,19 MeV. Die Reaktion ist endotherm und benötigt mindestens diese Energie.",
+          "materiality": "material",
+          "sample_solution": "Das fehlende Teilchen ist ^1_1H. Die Masse links beträgt 14,003074 + 4,002603 = 18,005677 u, rechts 16,999132 + 1,007825 = 18,006957 u. Die Produkte sind um 0,001280 u schwerer; Q = −0,001280 · 931,5 MeV ≈ −1,19 MeV. Die Reaktion ist endotherm und benötigt mindestens diese Energie."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDEEHK45A6GJ1HM2BK5",
+      "atom_uri": "urn:zam:atom:01M9V3MSDEEHK45A6GJ1HM2BK5",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-kp-zerfallsspektren",
+      "title": "Energiespektren bei α- und β-Zerfall",
+      "domain": "physik/kernphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-zerfallsspektren",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDENE6A87DH4ZPBGVBR"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "kp",
+          "topic_title": "Kernphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDEEJV9D34H69BC146R",
+          "slug": "phfos13-kp-zerfallsspektren-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-zerfallsspektren",
+          "question": "Warum ist das Energiespektrum der Betaelektronen kontinuierlich, das der Alphateilchen aber diskret?",
+          "concept": "Beim Betazerfall teilen sich drei Teilchen die Energie; das Antineutrino trägt einen variablen Anteil. Beim Alphazerfall gibt es nur Tochterkern und Alphateilchen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beim Betazerfall teilen sich drei Teilchen die Energie; das Antineutrino trägt einen variablen Anteil. Beim Alphazerfall gibt es nur Tochterkern und Alphateilchen.",
+              "Weil die Alphateilchen aus dem Tunneln stammen und deshalb nur bestimmte Energien haben; Betateilchen werden kontinuierlich beschleunigt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDEHRNZ39ZY88QEZMPP",
+          "slug": "phfos13-kp-zerfallsspektren-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-zerfallsspektren",
+          "question": "Warum ist das Betaspektrum kontinuierlich?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil sich die Energie beim β-Zerfall auf Tochterkern, Elektron und Antineutrino verteilt.",
+              "Weil die Betaelektronen die Kernbarriere durch Tunneln verlassen."
+            ],
+            "correct_index": 0
+          },
+          "concept": "Weil sich die Energie beim β-Zerfall auf Tochterkern, Elektron und Antineutrino verteilt."
+        },
+        {
+          "id": "01M9V3MSDEE53MXZARZFXKH26S",
+          "slug": "phfos13-kp-zerfallsspektren-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-zerfallsspektren",
+          "question": "Ein angeregter Tochterkern hat oberhalb des Grundzustands die Niveaus bei 0,66 MeV und bei 2,50 MeV. Er fällt vom 2,50-MeV-Niveau über das 0,66-MeV-Niveau in den Grundzustand. Berechne die Energien und Wellenlängen der beiden Gammaquanten in pm.",
+          "concept": "Der erste Übergang setzt 2,50 − 0,66 = 1,84 MeV frei, der zweite 0,66 MeV. Mit hc = 1,23984 MeV·pm folgt λ₁ = 1,23984/1,84 pm ≈ 0,674 pm und λ₂ = 1,23984/0,66 pm ≈ 1,88 pm. Beide Werte liegen im Gammabereich.",
+          "materiality": "material",
+          "sample_solution": "Der erste Übergang setzt 2,50 − 0,66 = 1,84 MeV frei, der zweite 0,66 MeV. Mit hc = 1,23984 MeV·pm folgt λ₁ = 1,23984/1,84 pm ≈ 0,674 pm und λ₂ = 1,23984/0,66 pm ≈ 1,88 pm. Beide Werte liegen im Gammabereich."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDEDGBXSPM7GXQHYWJQ",
+      "atom_uri": "urn:zam:atom:01M9V3MSDEDGBXSPM7GXQHYWJQ",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-kp-zerfallsgesetz",
+      "title": "Abklingkurven und Halbwertszeit",
+      "domain": "physik/kernphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-zerfallsgesetz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDENE6A87DH4ZPBGVBR"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "kp",
+          "topic_title": "Kernphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDEGYCEP0T925EKS5NF",
+          "slug": "phfos13-kp-zerfallsgesetz-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-zerfallsgesetz",
+          "question": "Eine Probe hat die Halbwertszeit 10 Tage. Welcher Anteil der ursprünglichen Aktivität ist nach 30 Tagen noch vorhanden?",
+          "concept": "Ein Achtel, weil 30 Tage drei Halbwertszeiten sind.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Achtel, weil 30 Tage drei Halbwertszeiten sind.",
+              "Ein Drittel, weil 30 durch 10 geteilt wird."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDECN446QXRTJ64776D",
+          "slug": "phfos13-kp-zerfallsgesetz-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-zerfallsgesetz",
+          "question": "Wie lautet das Zerfallsgesetz für die Zahl der noch vorhandenen Kerne?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "N(t)=N_0e^{-\\lambda t}",
+                  "speech": "N von t gleich N null mal e hoch minus lambda t"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "N(t)=N_0e^{\\lambda t}",
+                  "speech": "N von t gleich N null mal e hoch lambda t"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "N(t)=N_0e^{-\\lambda t}",
+              "speech": "N von t gleich N null mal e hoch minus lambda t"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDEHE3KG4ACYN1WK4X7",
+          "slug": "phfos13-kp-zerfallsgesetz-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-zerfallsgesetz",
+          "question": "Bei einer Messreihe sinkt die um den Untergrund korrigierte Aktivität in 18 Tagen von 800 Bq auf 100 Bq. Bestimme die Halbwertszeit und die Zerfallskonstante in 10⁻⁶ s⁻¹.",
+          "concept": "Der Faktor 8 entspricht drei Halbwertszeiten. Also ist 3 T₁/₂ = 18 Tage und T₁/₂ = 6 Tage. In Sekunden sind 6 Tage = 6 · 86400 s = 518 400 s. Damit ist λ = 0,6931/518 400 s ≈ 1,34 · 10⁻⁶ s⁻¹.",
+          "materiality": "material",
+          "sample_solution": "Der Faktor 8 entspricht drei Halbwertszeiten. Also ist 3 T₁/₂ = 18 Tage und T₁/₂ = 6 Tage. In Sekunden sind 6 Tage = 6 · 86400 s = 518 400 s. Damit ist λ = 0,6931/518 400 s ≈ 1,34 · 10⁻⁶ s⁻¹."
+        }
+      ]
+    },
+    {
+      "id": "01M9V3MSDERRCGA4VTEB4FWEXJ",
+      "atom_uri": "urn:zam:atom:01M9V3MSDERRCGA4VTEB4FWEXJ",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-kp-abschirmung",
+      "title": "Abschirmung und Halbwertsdicke",
+      "domain": "physik/kernphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-abschirmung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDEDGBXSPM7GXQHYWJQ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "kp",
+          "topic_title": "Kernphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V3MSDEXZ8DTY4ZJ2Y0771H",
+          "slug": "phfos13-kp-abschirmung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-abschirmung",
+          "question": "Was geschieht mit der Halbwertsdicke eines Absorbers, wenn du eine höhere Gammastrahlungsenergie verwendest?",
+          "concept": "Sie wird meist größer, weil hochenergetische Photonen schwerer absorbiert werden.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie wird meist größer, weil hochenergetische Photonen schwerer absorbiert werden.",
+              "Sie wird immer kleiner, weil höhere Energie stärker wechselwirkt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V3MSDE04YNEN7RYNNSY4TF",
+          "slug": "phfos13-kp-abschirmung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-abschirmung",
+          "question": "Wie nimmt die Intensität eines schmalen Gammabündels mit der Absorberdicke x ab?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "I(x)=I_0e^{-\\mu x}",
+                  "speech": "I von x gleich I null mal e hoch minus mü x"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "I(x)=I_0e^{\\mu x}",
+                  "speech": "I von x gleich I null mal e hoch mü x"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "I(x)=I_0e^{-\\mu x}",
+              "speech": "I von x gleich I null mal e hoch minus mü x"
+            }
+          ]
+        },
+        {
+          "id": "01M9V3MSDED536GV1566HZB0RZ",
+          "slug": "phfos13-kp-abschirmung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-abschirmung",
+          "question": "Eine Messreihe mit Bleiplatten zeigt bei 0 mm 640 Impulse pro Minute, bei 6 mm 160 Impulse pro Minute und bei 12 mm 40 Impulse pro Minute (Untergrund bereits abgezogen). Bestimme die Halbwertsdicke und den Absorptionskoeffizienten μ in cm⁻¹.",
+          "concept": "Zwischen 0 mm und 6 mm sinkt die Intensität auf ein Viertel, also um zwei Halbwertsdicken. Damit ist d₁/₂ = 6 mm/2 = 3 mm = 0,30 cm. Der Absorptionskoeffizient beträgt μ = ln 2/0,30 cm ≈ 2,31 cm⁻¹. Die Messung bei 12 mm passt dazu: Nach vier Halbwertsdicken bleibt 640/16 = 40.",
+          "materiality": "material",
+          "sample_solution": "Zwischen 0 mm und 6 mm sinkt die Intensität auf ein Viertel, also um zwei Halbwertsdicken. Damit ist d₁/₂ = 6 mm/2 = 3 mm = 0,30 cm. Der Absorptionskoeffizient beträgt μ = ln 2/0,30 cm ≈ 2,31 cm⁻¹. Die Messung bei 12 mm passt dazu: Nach vier Halbwertsdicken bleibt 640/16 = 40."
+        }
+      ]
+    },
+    {
+      "id": "01M9V9PW320CYGBFSCHTD6NQ67",
+      "atom_uri": "urn:zam:atom:01M9V9PW320CYGBFSCHTD6NQ67",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-kp-streuung",
+      "title": "Streuexperimente und Auflösung subatomarer Strukturen",
+      "domain": "physik/kernphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-streuung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDD1XZ026B106XSZVNJ"
+        },
+        {
+          "atom_id": "01M9V3MSDDZRY129XWNAQYK1YC"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "kp",
+          "topic_title": "Kernphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V9PW32622763JN8EP42SCN",
+          "slug": "phfos13-kp-streuung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-streuung",
+          "question": "Warum benötigt man für die Untersuchung immer kleinerer Strukturen höhere Teilchenenergien?",
+          "concept": "Weil die de-Broglie-Wellenlänge mit wachsendem Impuls kleiner wird und nur Wellenlängen kleiner als die Struktur sie auflösen können.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil die de-Broglie-Wellenlänge mit wachsendem Impuls kleiner wird und nur Wellenlängen kleiner als die Struktur sie auflösen können.",
+              "Weil höhere Energie die Ladung der Teilchen vergrößert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V9PW32F7QZ48QTEGWSMD2H",
+          "slug": "phfos13-kp-streuung-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-streuung",
+          "question": "Wie hängt die de-Broglie-Wellenlänge vom Impuls ab?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "\\lambda=\\frac{h}{p}",
+                  "speech": "lambda gleich h durch p"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "\\lambda=h\\cdot p",
+                  "speech": "lambda gleich h mal p"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "\\lambda=\\frac{h}{p}",
+              "speech": "lambda gleich h durch p"
+            }
+          ]
+        },
+        {
+          "id": "01M9V9PW32RVFBSAAMVDQBC74M",
+          "slug": "phfos13-kp-streuung-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-streuung",
+          "question": "Um eine Struktur von 1,0 fm aufzulösen, soll ein Elektron mit einer de-Broglie-Wellenlänge von höchstens 1,0 fm verwendet werden. Berechne den nötigen Impuls p c und die Gesamtenergie in GeV. Vergleiche mit der Ruheenergie des Elektrons und erkläre, warum die Näherung E ≈ p c hier gut ist.",
+          "concept": "Für λ = 1,0 fm ist p c = 1239,84 MeV ≈ 1,24 GeV. Die Ruheenergie des Elektrons ist mit 0,511 MeV rund 2400-mal kleiner; deshalb ist E ≈ p c ≈ 1,24 GeV und die relativistische Näherung E ≈ p c ist hier sehr gut. Die kinetische Energie liegt fast bei 1,24 GeV.",
+          "materiality": "material",
+          "sample_solution": "Für λ = 1,0 fm ist p c = 1239,84 MeV ≈ 1,24 GeV. Die Ruheenergie des Elektrons ist mit 0,511 MeV rund 2400-mal kleiner; deshalb ist E ≈ p c ≈ 1,24 GeV und die relativistische Näherung E ≈ p c ist hier sehr gut. Die kinetische Energie liegt fast bei 1,24 GeV."
+        }
+      ]
+    },
+    {
+      "id": "01M9V9PW32HEWR40JV6BHX0V7V",
+      "atom_uri": "urn:zam:atom:01M9V9PW32HEWR40JV6BHX0V7V",
+      "namespace": "zam-academy-physik-fos-13",
+      "slug": "phfos13-kp-strahlenschutz",
+      "title": "Strahlungsdosis, Medizin und Strahlenschutz",
+      "domain": "physik/kernphysik",
+      "reduction": "classical",
+      "typical_age_min": 18,
+      "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-strahlenschutz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9V3MSDENE6A87DH4ZPBGVBR"
+        },
+        {
+          "atom_id": "01M9V3MSDERRCGA4VTEB4FWEXJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "physik-fos-13",
+          "topic_code": "kp",
+          "topic_title": "Kernphysik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "fos",
+          "grade": 13,
+          "subject": "physik",
+          "exam_relevant": true,
+          "track": "T",
+          "topic_code": "lb4",
+          "topic_title": "Kernphysik"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9V9PW32Q1267BGZNDSB3CP5",
+          "slug": "phfos13-kp-strahlenschutz-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-strahlenschutz",
+          "question": "Warum kann dieselbe Energiedosis durch Alpha-Strahlung eine größere Äquivalentdosis ergeben als durch Gammastrahlung?",
+          "concept": "Weil Alpha-Strahlung einen höheren Strahlungs-Wichtungsfaktor hat und im Gewebe stärker ionisiert.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil Alpha-Strahlung einen höheren Strahlungs-Wichtungsfaktor hat und im Gewebe stärker ionisiert.",
+              "Weil Alpha-Strahlung immer eine größere Masse hat als das Gewebe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9V9PW32XG9HATQ989CY8X3C",
+          "slug": "phfos13-kp-strahlenschutz-zusammenhang",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-strahlenschutz",
+          "question": "Wie wird die Äquivalentdosis H aus der Energiedosis D berechnet?",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "H=w_R D",
+                  "speech": "H gleich w R mal D"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "H=\\frac{D}{w_R}",
+                  "speech": "H gleich D durch w R"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "H=w_R D",
+              "speech": "H gleich w R mal D"
+            }
+          ]
+        },
+        {
+          "id": "01M9V9PW32HPT3SXWP8W0XARE9",
+          "slug": "phfos13-kp-strahlenschutz-anwendung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/physik-fos-13/#lesson=kp-strahlenschutz",
+          "question": "Ein Patient erhält bei einer Untersuchung eine Äquivalentdosis von 2,0 mSv. Vergleiche Nutzen und Risiko einer Röntgenaufnahme und einer PET-Untersuchung und nenne zwei Strahlenschutzmaßnahmen, die beim Personal wirksam sind.",
+          "concept": "Bei einer Röntgenaufnahme ist die Dosis meist klein, während sie bei einer CT oder PET höher sein kann; deshalb muss jede Untersuchung medizinisch begründet sein und die Dosis so niedrig wie möglich gehalten werden. Die PET liefert Stoffwechselinformationen mit radioaktiven Markern, die im Körper zerfallen und 511-keV-Photonen aussenden; der Nutzen für die Diagnose wird gegen das Strahlenrisiko abgewogen. Beim Personal senken kurze Aufenthaltszeit, möglichst großer Abstand und geeignete Abschirmung (zum Beispiel Bleischürze bei Röntgen) die Dosis; zusätzlich gelten Rechtfertigung und Optimierung nach dem ALARA-Prinzip.",
+          "materiality": "material",
+          "sample_solution": "Bei einer Röntgenaufnahme ist die Dosis meist klein, während sie bei einer CT oder PET höher sein kann; deshalb muss jede Untersuchung medizinisch begründet sein und die Dosis so niedrig wie möglich gehalten werden. Die PET liefert Stoffwechselinformationen mit radioaktiven Markern, die im Körper zerfallen und 511-keV-Photonen aussenden; der Nutzen für die Diagnose wird gegen das Strahlenrisiko abgewogen. Beim Personal senken kurze Aufenthaltszeit, möglichst großer Abstand und geeignete Abschirmung (zum Beispiel Bleischürze bei Röntgen) die Dosis; zusätzlich gelten Rechtfertigung und Optimierung nach dem ALARA-Prinzip."
+        }
+      ]
+    }
+  ]
+}

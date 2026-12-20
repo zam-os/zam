@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "status": "proposal-only",
+  "approved": null,
+  "note": "Kein BOS-Französisch-Altbestand in zam-os/zam gefunden. Geprüft wurden Commit 215ee0dc470436bc38286b52fad5e5f8630db8d4 und der vollständige Repository-Baum. Die vorhandenen Französisch-Zellen gehören zum Gymnasium bzw. zur Realschule und bleiben dort zugeordnet; daher keine Ersetzungen oder Stilllegungen.",
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [],
+  "rows": []
+}

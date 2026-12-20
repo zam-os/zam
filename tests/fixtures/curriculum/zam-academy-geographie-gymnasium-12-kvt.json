@@ -1,0 +1,2076 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:geographie-gymnasium-12",
+  "version": "2026.12.0",
+  "title": "Geographie 12 Gymnasium (ZAM Academy)",
+  "description": "Geographie für Jahrgangsstufe 12 am bayerischen Gymnasium, grundlegendes und erhöhtes Anforderungsniveau.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-11T00:00:00Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/geographie-gymnasium-12/",
+      "checked": "2026-12-11",
+      "label": "Geographie 12 Gymnasium (ZAM Academy)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/geographie/grundlegend",
+      "checked": "2026-12-11",
+      "label": "LehrplanPLUS Geographie 12 · gA"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/geographie/erhoeht",
+      "checked": "2026-12-11",
+      "label": "LehrplanPLUS Geographie 12 · eA"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9JFPQ6XFC2E7PE1ND00T43G",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XFC2E7PE1ND00T43G",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-karten",
+      "title": "Karten und Satellitenbilder auswerten",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=karten",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XBMY8RQ2BP75SPATN",
+          "slug": "geo12-karten-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=karten",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was prüfst du zuerst, wenn eine Fläche im Satellitenbild rot erscheint?",
+          "concept": "Die Legende und die verwendeten Spektralkanäle.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Legende und die verwendeten Spektralkanäle.",
+              "Die Einwohnerzahl der Fläche."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XPWAWFH11D2V9CVJR",
+          "slug": "geo12-karten-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=karten",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Zwei Bilder zeigen am Fluss verschieden große dunkle Flächen. Warum sind Aufnahmedaten wichtig?",
+          "concept": "Jahreszeit, Wasserstand und Beleuchtung könnten abweichen.",
+          "sample_solution": "Jahreszeit, Wasserstand und Beleuchtung könnten abweichen. Die gleiche Farbe kann durch verschiedene Oberflächen und Aufnahmebedingungen entstehen."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6X0GP2KPFN5A9FDQE0",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6X0GP2KPFN5A9FDQE0",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-klimadiagramm",
+      "title": "Klimadiagramme und Daten vergleichen",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=klimadiagramm",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XVZCYTYMW4MVN1M5R",
+          "slug": "geo12-klimadiagramm-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=klimadiagramm",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche beiden Werte brauchst du für die Jahresamplitude der Temperatur?",
+          "concept": "Das höchste und das niedrigste Monatsmittel der Temperatur.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das höchste und das niedrigste Monatsmittel der Temperatur.",
+              "Die zwei niederschlagsreichsten Monatswerte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XYDDYXMYRZP44D6FN",
+          "slug": "geo12-klimadiagramm-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=klimadiagramm",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Zwei Stationen haben 600 mm Jahresniederschlag. Welche Zusatzinformation ist für die Bewässerung besonders wichtig?",
+          "concept": "Wie sich Niederschlag und Wärme über das Jahr verteilen.",
+          "sample_solution": "Wie sich Niederschlag und Wärme über das Jahr verteilen. Der Wasserbedarf hängt davon ab, wann Niederschlag und Wärme auftreten."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XPBDQFMJ7MKH72D2Y",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XPBDQFMJ7MKH72D2Y",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-methoden",
+      "title": "Wirkungsgefüge, Recherche und Exkursion",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=methoden",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb1",
+          "topic_title": "Geographische Arbeitstechniken für Jahrgangsstufe 12 und 13",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XM13D97G3GTZC9B9B",
+          "slug": "geo12-methoden-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=methoden",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welchen Vorteil haben zeitgleiche Temperaturmessungen auf zwei Standorten?",
+          "concept": "Die Erwärmung im Tagesverlauf verzerrt den Ortsvergleich weniger.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Erwärmung im Tagesverlauf verzerrt den Ortsvergleich weniger.",
+              "Der Einfluss der Bebauung ist damit vollständig isoliert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XDTS59NR3GY8AKWF3",
+          "slug": "geo12-methoden-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=methoden",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Ein Park ist kühler als ein Platz. Welcher nächste Schritt verbessert deine Erklärung?",
+          "concept": "Wiederholung an weiteren Standorten und Prüfung von Schatten und Wind.",
+          "sample_solution": "Wiederholung an weiteren Standorten und Prüfung von Schatten und Wind. Weitere Daten helfen, konkurrierende Erklärungen zu prüfen."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6X1BGJ7HSNJKM0C537",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6X1BGJ7HSNJKM0C537",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-strahlung",
+      "title": "Atmosphäre, Strahlung und Treibhauseffekt",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=strahlung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb2",
+          "topic_title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6X8BKB0T3FRCWRAC47",
+          "slug": "geo12-strahlung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=strahlung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Strahlung absorbieren Treibhausgase für den Treibhauseffekt vor allem?",
+          "concept": "Langwellige Wärmestrahlung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Langwellige Wärmestrahlung.",
+              "Sichtbares Sonnenlicht in allen Farben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XDXT5Y69560Z5JPV4",
+          "slug": "geo12-strahlung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=strahlung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Zwei Flächen erhalten gleich viel Sonnenstrahlung. Welche nimmt bei sonst gleichen Bedingungen mehr auf?",
+          "concept": "Die dunkle Fläche mit geringer Albedo.",
+          "sample_solution": "Die dunkle Fläche mit geringer Albedo. Eine geringere Albedo bedeutet geringere Reflexion."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XEAKCCYM8CD0TPRPD",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XEAKCCYM8CD0TPRPD",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-zirkulation",
+      "title": "Globale Winde und indischer Monsun",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=zirkulation",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JFPQ6X1BGJ7HSNJKM0C537",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb2",
+          "topic_title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XMCDFSETJXNVYJRCZ",
+          "slug": "geo12-zirkulation-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=zirkulation",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum häufen sich Wolken im Bereich der ITCZ?",
+          "concept": "Feuchte bodennahe Luft strömt zusammen und steigt auf.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Feuchte bodennahe Luft strömt zusammen und steigt auf.",
+              "Die Luft sinkt dort aus der Stratosphäre ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6X3AVYBSRH50ZT341J",
+          "slug": "geo12-zirkulation-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=zirkulation",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Weshalb fällt bei feuchter Südwestströmung an Indiens Westghats auf der Luvseite viel Niederschlag?",
+          "concept": "Die Gebirgsflanke zwingt feuchte Luft zum Aufsteigen.",
+          "sample_solution": "Die Gebirgsflanke zwingt feuchte Luft zum Aufsteigen. Hebung fördert Abkühlung und Kondensation."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6X2Q4G9CXYYD6MGDJC",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6X2Q4G9CXYYD6MGDJC",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-ozean-enso",
+      "title": "Meeresströmungen und El Niño",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=ozean-enso",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JFPQ6XEAKCCYM8CD0TPRPD",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb2",
+          "topic_title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XTV13PYC0YNX86FHK",
+          "slug": "geo12-ozean-enso-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=ozean-enso",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was hält den östlichen tropischen Pazifik im Normalzustand vergleichsweise kühl?",
+          "concept": "Der Auftrieb von kaltem Wasser.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Auftrieb von kaltem Wasser.",
+              "Ein gleichmäßiger warmer Oberflächenstrom nach Osten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XA99547400N89H1VP",
+          "slug": "geo12-ozean-enso-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=ozean-enso",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was ist vor Peru bei einem ausgeprägten El Niño plausibel?",
+          "concept": "Weniger Nährstoffnachschub in den oberen Wasserschichten.",
+          "sample_solution": "Weniger Nährstoffnachschub in den oberen Wasserschichten. Die im Osten tiefere Thermokline erschwert kalten, nährstoffreichen Auftrieb."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XBCQE2N34N40F0VX2",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XBCQE2N34N40F0VX2",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-klimawandel",
+      "title": "Klimawandel: Ursachen, Folgen und Handlung",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=klimawandel",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb2",
+          "topic_title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb2",
+          "topic_title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6X0Q2YJJS8ZPKEKM0W",
+          "slug": "geo12-klimawandel-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=klimawandel",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Vorgang trägt zum globalen mittleren Meeresspiegelanstieg bei?",
+          "concept": "Die thermische Ausdehnung des Meerwassers.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die thermische Ausdehnung des Meerwassers.",
+              "Das Schmelzen von frei schwimmendem Meereis als Hauptursache."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6X4JH05DE208D4ADW2",
+          "slug": "geo12-klimawandel-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=klimawandel",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Maßnahme ist in erster Linie Anpassung?",
+          "concept": "Gefährdete Siedlungsflächen von Neubauten freihalten.",
+          "sample_solution": "Gefährdete Siedlungsflächen von Neubauten freihalten. Freihaltung verändert die Exposition gegenüber einer Folge."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XPB5Y95N8N7P9Z30W",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XPB5Y95N8N7P9Z30W",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-jetstream-zonen",
+      "title": "Polarfrontjet und Abweichungen von Klimazonen",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=jetstream-zonen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JFPQ6XEAKCCYM8CD0TPRPD",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb2",
+          "topic_title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XC5PVNQ50WPF4ZRC8",
+          "slug": "geo12-jetstream-zonen-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=jetstream-zonen",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wo verläuft der Polarfrontjet typischerweise?",
+          "concept": "In der oberen Troposphäre der mittleren Breiten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In der oberen Troposphäre der mittleren Breiten.",
+              "Bodennah unmittelbar am Äquator."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XVZ0WXG25X0TYSB1N",
+          "slug": "geo12-jetstream-zonen-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=jetstream-zonen",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Zwei Orte liegen ähnlich weit nördlich. Weshalb kann der östliche Ort hinter einem Gebirge deutlich trockener sein?",
+          "concept": "Er kann im Regenschatten liegen.",
+          "sample_solution": "Er kann im Regenschatten liegen. Am Luv fällt bei Hebung Niederschlag, im Lee sinkt Luft häufig ab."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XMCAMXCXQV0A2KTNE",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XMCAMXCXQV0A2KTNE",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-klimamodelle-argo",
+      "title": "Klimaszenarien, AMOC und Euro-Argo",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=klimamodelle-argo",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JFPQ6X2Q4G9CXYYD6MGDJC",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb2",
+          "topic_title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb2",
+          "topic_title": "Klima und Klimawandel als Folge atmosphärischer und ozeanischer Prozesse sowie anthropogener Einflüsse",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6X706ABSNCD71XMGR6",
+          "slug": "geo12-klimamodelle-argo-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=klimamodelle-argo",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was beschreibt ein Emissionsszenario?",
+          "concept": "Eine angenommene Entwicklung künftiger Emissionen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine angenommene Entwicklung künftiger Emissionen.",
+              "Eine sichere Vorhersage des Wetters eines Jahres."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6X2KVYBN9M79W31WYV",
+          "slug": "geo12-klimamodelle-argo-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=klimamodelle-argo",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welcher Schluss aus warmen Argo-Profilen im Nordatlantik ist gerechtfertigt?",
+          "concept": "Die erfassten Wasserschichten waren warm. Für einen AMOC-Trend braucht es weitere Daten.",
+          "sample_solution": "Die erfassten Wasserschichten waren warm. Für einen AMOC-Trend braucht es weitere Daten. Ein Temperaturprofil allein misst keine umgewälzte Wassermenge."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XGPCYNJS5Y246XK1A",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XGPCYNJS5Y246XK1A",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-tropenzonen",
+      "title": "Tropische Ökozonen und Böden",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=tropenzonen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JFPQ6XEAKCCYM8CD0TPRPD",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb3",
+          "topic_title": "Mensch-Umwelt-Beziehungen in den Tropen zwischen Vulnerabilität und Nachhaltigkeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Mensch-Umwelt-Beziehungen in den Tropen zwischen Vulnerabilität und Nachhaltigkeit",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Mensch-Umwelt-Beziehungen in den Tropen zwischen Vulnerabilität und Nachhaltigkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XW5JXYDP15XXG9B25",
+          "slug": "geo12-tropenzonen-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=tropenzonen",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum bleibt der Nährstoffkreislauf unter vielen tropischen Regenwäldern eng an die Vegetation gebunden?",
+          "concept": "Nährstoffe werden nach der Zersetzung rasch wieder von Pflanzen aufgenommen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nährstoffe werden nach der Zersetzung rasch wieder von Pflanzen aufgenommen.",
+              "Der Unterboden speichert stets den Großteil der verfügbaren Nährstoffe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XP8KN2PV5ED7ZER9Q",
+          "slug": "geo12-tropenzonen-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=tropenzonen",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was ist bei gleicher hoher Jahresmitteltemperatur ein Hinweis auf eine wechselfeuchte Savanne?",
+          "concept": "Eine ausgeprägte Trockenzeit mit angepasstem Gras- und Baumbestand.",
+          "sample_solution": "Eine ausgeprägte Trockenzeit mit angepasstem Gras- und Baumbestand. Der Niederschlagsjahresgang unterscheidet die feuchten Tropenzonen."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XHTK940WJ3WQZC0HB",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XHTK940WJ3WQZC0HB",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-regenwald",
+      "title": "Regenwald nutzen und erhalten",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=regenwald",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JFPQ6XGPCYNJS5Y246XK1A",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb3",
+          "topic_title": "Mensch-Umwelt-Beziehungen in den Tropen zwischen Vulnerabilität und Nachhaltigkeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Mensch-Umwelt-Beziehungen in den Tropen zwischen Vulnerabilität und Nachhaltigkeit",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Mensch-Umwelt-Beziehungen in den Tropen zwischen Vulnerabilität und Nachhaltigkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XWPRM5RFDRZGNZKHY",
+          "slug": "geo12-regenwald-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=regenwald",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist ein Merkmal eines Agroforstsystems?",
+          "concept": "Die gezielte Kombination von Nutzpflanzen und Bäumen auf einer Fläche.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die gezielte Kombination von Nutzpflanzen und Bäumen auf einer Fläche.",
+              "Die vollständige Entfernung von Gehölzen rund um Felder."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XHEGCRGX9WQ0S0QD6",
+          "slug": "geo12-regenwald-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=regenwald",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Kakaoplantage soll in Primärwald entstehen und Schattenbäume behalten. Was muss in das Urteil einfließen?",
+          "concept": "Der Verlust von Waldarten und Kohlenstoff gegenüber dem Ausgangszustand.",
+          "sample_solution": "Der Verlust von Waldarten und Kohlenstoff gegenüber dem Ausgangszustand. Die Wirkung hängt davon ab, welche Landnutzung ersetzt wird."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6X5VCJMBEWQDYN7V32",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6X5VCJMBEWQDYN7V32",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-sahel",
+      "title": "Desertifikation im Sahel",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=sahel",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JFPQ6XGPCYNJS5Y246XK1A",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb3",
+          "topic_title": "Mensch-Umwelt-Beziehungen in den Tropen zwischen Vulnerabilität und Nachhaltigkeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Mensch-Umwelt-Beziehungen in den Tropen zwischen Vulnerabilität und Nachhaltigkeit",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Mensch-Umwelt-Beziehungen in den Tropen zwischen Vulnerabilität und Nachhaltigkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XTQGDA2GJ6RGV5H6Y",
+          "slug": "geo12-sahel-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=sahel",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Weshalb beschleunigt abnehmende Bodenbedeckung häufig Landdegradation?",
+          "concept": "Abfluss und Erosion nehmen bei Starkregen leichter zu.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Abfluss und Erosion nehmen bei Starkregen leichter zu.",
+              "Wurzeln stabilisieren den Boden dann stärker."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XZ5AW299J2DMKCH40",
+          "slug": "geo12-sahel-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=sahel",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Maßnahme adressiert gleichzeitig Wasserrückhalt und Erosion am Hang?",
+          "concept": "Steinlinien quer zum Gefälle.",
+          "sample_solution": "Steinlinien quer zum Gefälle. Querlinien reduzieren Fließgeschwindigkeit und fördern Versickerung."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6X2F87AG6DMPQTJZY3",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6X2F87AG6DMPQTJZY3",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-wuesten",
+      "title": "Wüstentypen und Nutzung",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=wuesten",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JFPQ6XEAKCCYM8CD0TPRPD",
+          "type": "hard"
+        },
+        {
+          "atom_id": "01M9JFPQ6X2Q4G9CXYYD6MGDJC",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb3",
+          "topic_title": "Mensch-Umwelt-Beziehungen in den Tropen zwischen Vulnerabilität und Nachhaltigkeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Mensch-Umwelt-Beziehungen in den Tropen zwischen Vulnerabilität und Nachhaltigkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6X8KFE92W5F061VKXH",
+          "slug": "geo12-wuesten-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=wuesten",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie kann kaltes Küstenwasser Wüstenklima begünstigen?",
+          "concept": "Es stabilisiert die bodennahe Luft und erschwert tiefreichende Konvektion.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es stabilisiert die bodennahe Luft und erschwert tiefreichende Konvektion.",
+              "Es sorgt unter allen Bedingungen für kräftige Schauer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6X8DW8J07XVKA3VC0Z",
+          "slug": "geo12-wuesten-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=wuesten",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "An einer Nebelküste wird ein Großbetrieb vorgeschlagen. Was muss vor einer Entscheidung geprüft werden?",
+          "concept": "Ob saisonaler Nebelertrag und Grundwasserneubildung den Bedarf langfristig decken.",
+          "sample_solution": "Ob saisonaler Nebelertrag und Grundwasserneubildung den Bedarf langfristig decken. Der mögliche Ertrag und die Wasserbilanz begrenzen die Nutzung."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6X3Z92FH50PA5J7ASG",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6X3Z92FH50PA5J7ASG",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-tropen-lieferketten",
+      "title": "Kakao, Rohstoffe und Interessen in den Tropen",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=tropen-lieferketten",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb3",
+          "topic_title": "Mensch-Umwelt-Beziehungen in den Tropen zwischen Vulnerabilität und Nachhaltigkeit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb3",
+          "topic_title": "Mensch-Umwelt-Beziehungen in den Tropen zwischen Vulnerabilität und Nachhaltigkeit",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb3",
+          "topic_title": "Mensch-Umwelt-Beziehungen in den Tropen zwischen Vulnerabilität und Nachhaltigkeit",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XHXFJP5AKXQ5T75GA",
+          "slug": "geo12-tropen-lieferketten-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=tropen-lieferketten",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was macht ein ökologischer Fußabdruck vergleichbar?",
+          "concept": "Den Flächenbedarf für Konsum und die Aufnahme zugeordneter Abfälle im gewählten Modell.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Flächenbedarf für Konsum und die Aufnahme zugeordneter Abfälle im gewählten Modell.",
+              "Alle Menschenrechtsrisiken eines Produkts."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XNDVNBC27V91EPYQS",
+          "slug": "geo12-tropen-lieferketten-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=tropen-lieferketten",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was zeigt eine Karte, in der Minen und indigene Territorien überlappen?",
+          "concept": "Wo räumliche Interessenkonflikte zu untersuchen sind.",
+          "sample_solution": "Wo räumliche Interessenkonflikte zu untersuchen sind. Überlagerung ist ein Hinweis. Rechte, Genehmigungen und Folgen brauchen weitere Belege."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XJQESKT7C6WK2142J",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XJQESKT7C6WK2142J",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-polarraeume",
+      "title": "Polare Räume, Permafrost und Albedo",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=polarraeume",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JFPQ6X1BGJ7HSNJKM0C537",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb4",
+          "topic_title": "Globale Bedeutung der Subpolaren und Polaren Zone"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Globale Bedeutung der Subpolaren und Polaren Zone",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Globale Bedeutung der Subpolaren und Polaren Zone - Klimaforschung und Geopolitik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XQARZ4XVK66FFFNVH",
+          "slug": "geo12-polarraeume-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=polarraeume",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann heißt Untergrund Permafrost?",
+          "concept": "Wenn seine Temperatur mindestens zwei Jahre in Folge höchstens 0 °C bleibt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn seine Temperatur mindestens zwei Jahre in Folge höchstens 0 °C bleibt.",
+              "Wenn er in jedem Winter kurz gefriert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XTCXNJPMXQXSG7C37",
+          "slug": "geo12-polarraeume-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=polarraeume",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum verstärkt Meereisrückgang die Erwärmung der Arktis?",
+          "concept": "Dunkles Meer absorbiert mehr Sonnenstrahlung als helles Eis.",
+          "sample_solution": "Dunkles Meer absorbiert mehr Sonnenstrahlung als helles Eis. Die verringerte Albedo führt zu zusätzlicher Energieaufnahme."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XAJ0XM1ECY4KHFYVP",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XAJ0XM1ECY4KHFYVP",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-arktis-nutzung",
+      "title": "Arktische Nutzung und antarktischer Schutz",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=arktis-nutzung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb4",
+          "topic_title": "Globale Bedeutung der Subpolaren und Polaren Zone"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb4",
+          "topic_title": "Globale Bedeutung der Subpolaren und Polaren Zone",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Globale Bedeutung der Subpolaren und Polaren Zone - Klimaforschung und Geopolitik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XB95SH4WWK7ZYE98C",
+          "slug": "geo12-arktis-nutzung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=arktis-nutzung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Weshalb kann eine Route trotz weniger Meereis unsicher bleiben?",
+          "concept": "Wetter, Resteis und begrenzte Rettungsinfrastruktur bleiben bedeutend.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wetter, Resteis und begrenzte Rettungsinfrastruktur bleiben bedeutend.",
+              "Nur die Fahrtdistanz bestimmt, ob eine Route sicher ist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XBDEXQCXY3JVRTM3X",
+          "slug": "geo12-arktis-nutzung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=arktis-nutzung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was ist ein geeigneter lokaler Beleg, um einen Hafenstandort zu bewerten?",
+          "concept": "Karten von Tierwanderungen und Nutzungsgebieten der Anwohnenden.",
+          "sample_solution": "Karten von Tierwanderungen und Nutzungsgebieten der Anwohnenden. Lokal wirken räumliche Überschneidungen von Nutzung und sensiblen Gebieten."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6X7Z80PZBACSVFFSFC",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6X7Z80PZBACSVFFSFC",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-polar-forschung",
+      "title": "Klimaarchive, Kippelemente und Südpolarmeer",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=polar-forschung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JFPQ6XJQESKT7C6WK2142J",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb4",
+          "topic_title": "Globale Bedeutung der Subpolaren und Polaren Zone - Klimaforschung und Geopolitik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb4",
+          "topic_title": "Globale Bedeutung der Subpolaren und Polaren Zone - Klimaforschung und Geopolitik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6X3THDHSAYR581TGC9",
+          "slug": "geo12-polar-forschung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=polar-forschung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was speichern Luftblasen aus einem Eisbohrkern?",
+          "concept": "Proben früherer atmosphärischer Luft.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Proben früherer atmosphärischer Luft.",
+              "Die damalige Temperatur als Thermometerwert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XZ5AEVT30953Q9YGC",
+          "slug": "geo12-polar-forschung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=polar-forschung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Weshalb kann bei einem Eisschild weiteres Abschmelzen auch über eine Höhenrückkopplung begünstigt werden?",
+          "concept": "Die tiefer liegende Oberfläche ist im Mittel wärmerer Luft ausgesetzt.",
+          "sample_solution": "Die tiefer liegende Oberfläche ist im Mittel wärmerer Luft ausgesetzt. Die Änderung der Höhe verstärkt unter geeigneten Bedingungen den Massenverlust."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6X0CZ35KVDTMT9SH10",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6X0CZ35KVDTMT9SH10",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-europa-klima",
+      "title": "Westwindzone und Mittelmeerklima",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=europa-klima",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JFPQ6XEAKCCYM8CD0TPRPD",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb5",
+          "topic_title": "Ressourcenkonflikte und Ressourcenmanagement in den Mittleren Breiten und Subtropen in Europa"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb5",
+          "topic_title": "Ressourcenkonflikte und Ressourcenmanagement in den Mittleren Breiten und Subtropen in Europa",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Ressourcenkonflikte und Ressourcenmanagement in den Mittleren Breiten und Subtropen in Europa",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XQ9F7XPJM20HZ9FB1",
+          "slug": "geo12-europa-klima-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=europa-klima",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wodurch wird Sommerdürre im Mittelmeerraum häufig begünstigt?",
+          "concept": "Absinkende Luft unter subtropischem Hochdruckeinfluss.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Absinkende Luft unter subtropischem Hochdruckeinfluss.",
+              "Häufige winterliche Atlantiktiefs."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XYGJBH6YR4343MP41",
+          "slug": "geo12-europa-klima-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=europa-klima",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was zeigen eng benachbarte Isobaren im Vergleich zur Umgebung?",
+          "concept": "Einen größeren horizontalen Druckgradienten.",
+          "sample_solution": "Einen größeren horizontalen Druckgradienten. Isobaren verbinden Orte gleichen Luftdrucks. Ihr Abstand zeigt, wie schnell sich Druck räumlich ändert."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XCN9V229ZH491MM80",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XCN9V229ZH491MM80",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-wasser-mittelmeer",
+      "title": "Wasserknappheit und Bewässerung in Südspanien",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=wasser-mittelmeer",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JFPQ6X0CZ35KVDTMT9SH10",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb5",
+          "topic_title": "Ressourcenkonflikte und Ressourcenmanagement in den Mittleren Breiten und Subtropen in Europa"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb5",
+          "topic_title": "Ressourcenkonflikte und Ressourcenmanagement in den Mittleren Breiten und Subtropen in Europa",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Ressourcenkonflikte und Ressourcenmanagement in den Mittleren Breiten und Subtropen in Europa",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XKM21FRKXFE764WRM",
+          "slug": "geo12-wasser-mittelmeer-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=wasser-mittelmeer",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie kann Bewässerung effizienter werden und die Gesamtentnahme trotzdem steigen?",
+          "concept": "Wenn mehr Fläche bewässert oder eine wasserintensivere Kultur angebaut wird.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenn mehr Fläche bewässert oder eine wasserintensivere Kultur angebaut wird.",
+              "Wenn der Wasserbedarf jeder Pflanze unverändert bleibt und keine Fläche hinzukommt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XVX51Z40MYK2WDMT9",
+          "slug": "geo12-wasser-mittelmeer-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=wasser-mittelmeer",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum kann Grundwasserförderung in Küstennähe problematisch sein?",
+          "concept": "Sinkender Süßwasserdruck kann Salzwasser in den Grundwasserleiter ziehen.",
+          "sample_solution": "Sinkender Süßwasserdruck kann Salzwasser in den Grundwasserleiter ziehen. Das Verhältnis von Süßwasser- und Meerwasserdruck beeinflusst die Salzfront."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XCV9PRXPJ4H9G0VE9",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XCV9PRXPJ4H9G0VE9",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-hochwasser",
+      "title": "Hochwasser im Ahrtal und Raumplanung",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=hochwasser",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb5",
+          "topic_title": "Ressourcenkonflikte und Ressourcenmanagement in den Mittleren Breiten und Subtropen in Europa"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb5",
+          "topic_title": "Ressourcenkonflikte und Ressourcenmanagement in den Mittleren Breiten und Subtropen in Europa",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Ressourcenkonflikte und Ressourcenmanagement in den Mittleren Breiten und Subtropen in Europa",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XSWXKHB3RTGDA2M35",
+          "slug": "geo12-hochwasser-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=hochwasser",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum kann sich Hochwasser in einem engen Tal sehr schnell verschärfen?",
+          "concept": "Nebenbäche führen Wasser rasch zusammen und der Fluss hat wenig Ausbreitungsfläche.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nebenbäche führen Wasser rasch zusammen und der Fluss hat wenig Ausbreitungsfläche.",
+              "Engere Täler führen stets zu weniger Abfluss."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XT2XR1GTJ1DTN8CYH",
+          "slug": "geo12-hochwasser-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=hochwasser",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was bewirkt ein Baustopp in einer regelmäßig überfluteten Aue unmittelbar?",
+          "concept": "Er verhindert zusätzliche Exposition neuer Gebäude.",
+          "sample_solution": "Er verhindert zusätzliche Exposition neuer Gebäude. Raumplanung steuert, welche Sachwerte und Personen im Gefahrenraum liegen."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XD38GFS98WCGQ148E",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XD38GFS98WCGQ148E",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-wald",
+      "title": "Waldnutzung und Klimaanpassung",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=wald",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb5",
+          "topic_title": "Ressourcenkonflikte und Ressourcenmanagement in den Mittleren Breiten und Subtropen in Europa"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb5",
+          "topic_title": "Ressourcenkonflikte und Ressourcenmanagement in den Mittleren Breiten und Subtropen in Europa",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Ressourcenkonflikte und Ressourcenmanagement in den Mittleren Breiten und Subtropen in Europa",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XAFKS06WSEJPEZG8E",
+          "slug": "geo12-wald-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=wald",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was kann einen Wald gegen den Ausfall einer einzelnen Baumart robuster machen?",
+          "concept": "Eine standortgerechte Mischung mit unterschiedlichen Empfindlichkeiten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine standortgerechte Mischung mit unterschiedlichen Empfindlichkeiten.",
+              "Ein gleichaltriger Bestand einer einzigen Baumart."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6X7SHDEPF1VG2ESFJY",
+          "slug": "geo12-wald-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=wald",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Angabe ist für die Klimawirkung genutzten Holzes wichtig?",
+          "concept": "Wie lange der Kohlenstoff in Wald und Produkt gespeichert bleibt.",
+          "sample_solution": "Wie lange der Kohlenstoff in Wald und Produkt gespeichert bleibt. Speicherdauer und nachfolgende Nutzung verändern die Bilanz."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XMJ986KNMGDSNFMP3",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XMJ986KNMGDSNFMP3",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-boden-trinkwasser",
+      "title": "Bodenprofil, Trinkwasser und Flächenkonkurrenz",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=boden-trinkwasser",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb5",
+          "topic_title": "Ressourcenkonflikte und Ressourcenmanagement in den Mittleren Breiten und Subtropen in Europa"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb5",
+          "topic_title": "Ressourcenkonflikte und Ressourcenmanagement in den Mittleren Breiten und Subtropen in Europa",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6X89VKH1481GDY67WA",
+          "slug": "geo12-boden-trinkwasser-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=boden-trinkwasser",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was kennzeichnet den Bt-Horizont einer typischen Parabraunerde?",
+          "concept": "Er ist durch Tonanreicherung geprägt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er ist durch Tonanreicherung geprägt.",
+              "Er besteht immer ausschließlich aus frischer Streu."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XX1AKJ4MT21YK7CTP",
+          "slug": "geo12-boden-trinkwasser-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=boden-trinkwasser",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Maßnahme setzt direkt an Nitratrisiken unter Ackerflächen an?",
+          "concept": "Die Düngung am Pflanzenbedarf ausrichten und Auswaschung mindern.",
+          "sample_solution": "Die Düngung am Pflanzenbedarf ausrichten und Auswaschung mindern. Ein geringerer Stickstoffüberschuss kann den Nitrataustrag senken."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XNNGGNZ2J52YH9D9T",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XNNGGNZ2J52YH9D9T",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-alpen-entstehung",
+      "title": "Gebirgsbildung, Verwitterung und Erosion",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=alpen-entstehung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb6",
+          "topic_title": "Nutzung und Vulnerabilität von Hochgebirgsräumen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb6",
+          "topic_title": "Nutzung und Vulnerabilität von Hochgebirgsräumen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb6",
+          "topic_title": "Nutzung und Vulnerabilität von Hochgebirgsräumen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XTMRY2V431A8Q7MDM",
+          "slug": "geo12-alpen-entstehung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=alpen-entstehung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Beobachtung stützt die Deutung einer tektonischen Überschiebung?",
+          "concept": "Gesteinspakete sind entlang einer flachen Störung übereinander geschoben.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gesteinspakete sind entlang einer flachen Störung übereinander geschoben.",
+              "Ein Fluss bildet Mäander im Talboden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XAR1KA9DXHYEZBHJW",
+          "slug": "geo12-alpen-entstehung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=alpen-entstehung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Kombination stützt frühere Gletschererosion in einem Alpental?",
+          "concept": "Breiter Trogtalquerschnitt und Moränenreste.",
+          "sample_solution": "Breiter Trogtalquerschnitt und Moränenreste. Talform und Ablagerungen geben unabhängige Hinweise auf Vergletscherung."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6X7ZQGE7PT96JHX26A",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6X7ZQGE7PT96JHX26A",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-alpen-gefahren",
+      "title": "Alpine Massenbewegungen und Anpassung",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=alpen-gefahren",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JFPQ6XNNGGNZ2J52YH9D9T",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb6",
+          "topic_title": "Nutzung und Vulnerabilität von Hochgebirgsräumen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb6",
+          "topic_title": "Nutzung und Vulnerabilität von Hochgebirgsräumen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb6",
+          "topic_title": "Nutzung und Vulnerabilität von Hochgebirgsräumen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XWBGGJ3J726RK5ZQX",
+          "slug": "geo12-alpen-gefahren-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=alpen-gefahren",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was kennzeichnet eine Mure?",
+          "concept": "Ein rasch talwärts fließendes Gemisch aus Wasser und Feststoffen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein rasch talwärts fließendes Gemisch aus Wasser und Feststoffen.",
+              "Ein ausschließlich trockener Felsblock im freien Fall."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XTDV8PKS012V1V2HW",
+          "slug": "geo12-alpen-gefahren-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=alpen-gefahren",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wann verringert eine Trassenverlegung Murenrisiko direkt?",
+          "concept": "Wenn Menschen und Infrastruktur aus der möglichen Prozessbahn genommen werden.",
+          "sample_solution": "Wenn Menschen und Infrastruktur aus der möglichen Prozessbahn genommen werden. Exposition sinkt nur, wenn der neue Standort außerhalb des betrachteten Gefahrenbereichs liegt."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XMT5WPSPBYZTRFKC3",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XMT5WPSPBYZTRFKC3",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-alpen-nutzung",
+      "title": "Transit, Tourismus und Schutz in den Alpen",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=alpen-nutzung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb6",
+          "topic_title": "Nutzung und Vulnerabilität von Hochgebirgsräumen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb6",
+          "topic_title": "Nutzung und Vulnerabilität von Hochgebirgsräumen",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb6",
+          "topic_title": "Nutzung und Vulnerabilität von Hochgebirgsräumen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XP9GC0FXM0C2H6GEN",
+          "slug": "geo12-alpen-nutzung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=alpen-nutzung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum kann ein Straßentunnel die Verkehrsbelastung eines Orts senken, ohne das Verkehrsproblem der Region aufzulösen?",
+          "concept": "Er kann Belastung räumlich verlagern, während Verkehrsmenge und Emissionen bleiben.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er kann Belastung räumlich verlagern, während Verkehrsmenge und Emissionen bleiben.",
+              "Er verhindert, dass die Verkehrsmenge auf der Zufahrtsstrecke wächst."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6X33CWYMS09QSY1X2E",
+          "slug": "geo12-alpen-nutzung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=alpen-nutzung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was begrenzt künstliche Beschneiung bei wärmeren Wintern?",
+          "concept": "Geeignete Kältefenster sowie verfügbarer Wasser- und Energieeinsatz.",
+          "sample_solution": "Geeignete Kältefenster sowie verfügbarer Wasser- und Energieeinsatz. Technischer Schnee braucht physische Voraussetzungen und Ressourcen."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6X6Y2XPE696VZ1V0XV",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6X6Y2XPE696VZ1V0XV",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-japan-risiko",
+      "title": "Japans Erdbeben- und Tsunamirisiko",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=japan-risiko",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb7",
+          "topic_title": "Gefährdungspotenzial und Risikomanagement am Beispiel eines tektonisch bedingten Ereignisses"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "gA",
+          "topic_code": "lb7",
+          "topic_title": "Gefährdungspotenzial und Risikomanagement am Beispiel eines tektonisch bedingten Ereignisses",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb7",
+          "topic_title": "Naturkatastrophen im Fokus der geographischen Risikoforschung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6XQ3SSBF0AT2NWN8JS",
+          "slug": "geo12-japan-risiko-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=japan-risiko",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum kann ein starkes Seebeben einen Tsunami auslösen?",
+          "concept": "Es kann den Meeresboden rasch vertikal versetzen und die Wassersäule bewegen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es kann den Meeresboden rasch vertikal versetzen und die Wassersäule bewegen.",
+              "Es verstärkt automatisch die Windgeschwindigkeit über dem Meer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XEXB8C7CQHZDK38DY",
+          "slug": "geo12-japan-risiko-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=japan-risiko",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Zwei Orte erleben ähnlich starke Erschütterung. Warum sind verschiedene Schäden plausibel?",
+          "concept": "Bauweise, Nutzung und Bodenbeschaffenheit können sich unterscheiden.",
+          "sample_solution": "Bauweise, Nutzung und Bodenbeschaffenheit können sich unterscheiden. Der Schaden wird nicht nur von der Stärke der Erschütterung bestimmt."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XWEBHYD68WM4DC9BS",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XWEBHYD68WM4DC9BS",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-risikoforschung",
+      "title": "Naturgefahren untersuchen und kommunizieren",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=risikoforschung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9JFPQ6X6Y2XPE696VZ1V0XV",
+          "type": "hard"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb7",
+          "topic_title": "Naturkatastrophen im Fokus der geographischen Risikoforschung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb7",
+          "topic_title": "Naturkatastrophen im Fokus der geographischen Risikoforschung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6X2GZRA9QEWEJBPQSY",
+          "slug": "geo12-risikoforschung-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=risikoforschung",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann kann eine Erdbebenfrühwarnung ausgelöst werden?",
+          "concept": "Nach dem Beginn, wenn erste registrierte Wellen detektiert sind.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nach dem Beginn, wenn erste registrierte Wellen detektiert sind.",
+              "Erst Monate vor dem Beben durch sichere Vorhersage."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XS9BSPH8WPPSPJCKV",
+          "slug": "geo12-risikoforschung-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=risikoforschung",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Was macht eine Gefahrenkarte für unterschiedliche Nutzergruppen geeigneter?",
+          "concept": "Legende, Szenarioannahmen und erreichbare Evakuierungsziele sind angegeben.",
+          "sample_solution": "Legende, Szenarioannahmen und erreichbare Evakuierungsziele sind angegeben. Transparente Angaben helfen, Wirkung und Grenzen einzuordnen."
+        }
+      ]
+    },
+    {
+      "id": "01M9JFPQ6XH9415353DHMMWKR0",
+      "atom_uri": "urn:zam:atom:01M9JFPQ6XH9415353DHMMWKR0",
+      "namespace": "zam-academy-geographie-gymnasium-12",
+      "slug": "geo12-wirbelsturm",
+      "title": "Tropische Wirbelstürme und Fernerkundung",
+      "domain": "geographie",
+      "reduction": "narrative",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=wirbelsturm",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geographie-gymnasium-12",
+          "topic_code": "lb7",
+          "topic_title": "Naturkatastrophen im Fokus der geographischen Risikoforschung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 12,
+          "subject": "geographie",
+          "track": "eA",
+          "topic_code": "lb7",
+          "topic_title": "Naturkatastrophen im Fokus der geographischen Risikoforschung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9JFPQ6X4EF3ZWHW962PV076",
+          "slug": "geo12-wirbelsturm-check",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=wirbelsturm",
+          "materiality": "material",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum behindert starke vertikale Windscherung oft die Entwicklung eines tropischen Wirbelsturms?",
+          "concept": "Sie kann die vertikale Anordnung des Gewitterkerns stören.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie kann die vertikale Anordnung des Gewitterkerns stören.",
+              "Sie sorgt immer für mehr warmes Oberflächenwasser."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9JFPQ6XZCSTA8CVY3S0SJB7",
+          "slug": "geo12-wirbelsturm-transfer",
+          "language": "de",
+          "source_link": "https://academy.zam-os.org/geographie-gymnasium-12/#lesson=wirbelsturm",
+          "materiality": "material",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Küstensiedlung liegt knapp außerhalb des Track-Kegels. Was folgt daraus?",
+          "concept": "Sie kann weiterhin von Sturmflut, Wind oder Regen getroffen werden.",
+          "sample_solution": "Sie kann weiterhin von Sturmflut, Wind oder Regen getroffen werden. Der Kegel beschreibt eine Wahrscheinlichkeitsaussage zur Zentrumslage."
+        }
+      ]
+    }
+  ]
+}

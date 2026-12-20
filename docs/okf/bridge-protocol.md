@@ -7,7 +7,7 @@ tags:
   - bridge
   - agents
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/bridge-protocol.md"
-timestamp: 2026-10-21T16:00:00.000Z
+timestamp: 2026-12-20T07:39:01.977Z
 ---
 
 `zam bridge <command>` is ZAM's machine-facing CLI transport: an agent
@@ -212,7 +212,12 @@ library rows:
   they were sent to (`sentTo`), since a failing first model hands the request
   on; the batch keeps both, and `material-import-review` returns them as
   `readBy` and `sentTo`. `material-import-models` names the models photos and
-  PDFs would go to first.
+  PDFs would go to first, including supported agent rows in the configured
+  order. Agent input uses native attachments or explicit document-reading
+  paths; direct HTTP PDFs still require native file input. Agent re-checks
+  report the adapter contract and executable availability, not a test upload
+  or proof of model access. A failed agent re-check leaves the previous
+  verdict and user capability choices intact.
 - `material-import-review --id <id>` matches the proposals against the library
   and the bundled cells, returns the rows with their presets, area groups and
   earlier imports of the same files, and stores those rows in the batch;
@@ -525,9 +530,9 @@ them. It is online-only and needs a model that reads images, or PDFs.
 The JSON bridge exposes the commit-controlled field-test path without a file or
 network import:
 
-- `bundled-cells-list` reports the four cells and per-learner
-  installed/enrolled status; `bundled-cell-enrol <cellId>` performs the
-  explicit install-then-enrol workflow idempotently.
+- `bundled-cells-list` reports the cells and per-learner installed/enrolled
+  status; `bundled-cell-enrol <cellId>` performs the explicit
+  install-then-enrol workflow idempotently.
 - `preconditions-get` and `precondition-assess <atomId> <known|learn>`
   expose finite hard-precondition deferral.
 - `pull-forward-candidates` and `pull-forward-execute` implement the
@@ -546,21 +551,54 @@ bridge's JSON helpers.
 
 # ZAM Academy commands
 
-The learner's academy actions (ADR 2026-10-19), called by Studio:
+The learner's academy actions (ADR 2026-10-19, amended by ADR 2026-11-22), called by Studio:
 
-- `academy-list` reads `https://academy.zam-os.org/catalog.json` and caches
-  it and its cells under `~/.zam/academy`. It returns each academy cell with
-  `version`, `items`, `appUrl`, `bundled`, `held`, `heldVersion` and
-  `newer`. Offline it answers from the cache, with `offline: true`. It writes
-  nothing to the library.
-- `academy-enrol <cellId>` enrols in the newest version known, bundled or
-  from the catalog.
+- `academy-list` reads `https://academy.zam-os.org/catalog.json` and the
+  lightweight `https://academy.zam-os.org/academy.json` index in parallel and
+  caches both under `~/.zam/academy` without downloading individual
+  `cell.json` bundles. It returns `taxonomy` (schools, areas, subjects,
+  subject combinations) and each academy cell enriched with `version`,
+  `items`, `appUrl`, `bundled`, `held`, `heldVersion`, `newer`, `newItems`, `preview` and
+  `facet` (school, grades, subject, lessons, topics). Offline it answers from
+  the cache or bundled tiles, with `offline: true`. It writes nothing to the
+  library. For a held public cell, `newItems` counts published items in the
+  installed version that have no card for this learner. A detached card
+  still counts as owned. `newer` indicates a version change. A fully
+  installed public package stays held when a release adds atoms if the
+  learner still covers every atom from its first installation.
+- `academy-enrol <cellId>` lazily fetches only that single cell's `cell.json`
+  when the bundled copy is older, caches it, and enrols in the newest version
+  known.
 - `academy-update <cellId>` installs the newer catalog version of one held
-  cell, and reports `updated`, `from` and `version`.
+  cell and enrols from that version's atoms. With the same catalog version
+  it can collect missing cards. `updated` reports a version change, `from`
+  accompanies a change, `version` names the installed version and
+  `cardsCreated` counts additions for the learner.
+- `academy-update <cellId> --collect` only collects missing cards from a
+  held public Academy cell in the library. It skips network and installation,
+  returns `updated: false` and reports the number added in `cardsCreated`.
+  Public Academy enrolment, update and collection each return a fresh
+  `newItems` count. An atom with an active card can contribute at most one
+  new card per action, so this count can stay positive after success.
+
+`academy-enrol` and `academy-update` also emit NDJSON progress on stderr:
+`type: "academy-progress"`, `cellId`, `phase` (`installing` or `enrolling`),
+`done` and `total`. Counts refer to processed practice items in that phase,
+including reused items. The first and last count of each phase are immediate;
+intermediate counts are emitted at most ten times a second. The final stdout
+response remains the success or failure result; a last progress count does
+not mean the transaction has committed. Desktop subscribes before starting
+and filters by cell id, then removes its listener when the call settles.
 
 None of them is in `STUDIO_BRIDGE_COMMANDS` or behind an MCP tool.
-`bundled-cells-list` also lists the cells cached by the last check, and
-`bundled-cell-enrol` enrols them without fetching.
+`bundled-cells-list` also lists both locally cached Academy cells and uncached
+catalog-only entries from the learner's last cached `catalog.json` /
+`academy.json` (marked `requiresLearnerEnrol: true`). `bundled-cell-enrol`
+enrols bundled and locally cached cells without fetching and emits the same
+`academy-progress` events; for an uncached catalog-only Academy cell it never
+reaches the network and directs the learner to click „Aufnehmen“ in ZAM
+Academy. The legacy `curriculum-*` bridge commands have been removed in favor
+of ZAM Academy.
 
 # Trust and keys
 
@@ -582,6 +620,12 @@ whose token sits in a keychain ZAM cannot read fails to open with
 `OS_SECRET_UNAVAILABLE`, distinct from `BITWARDEN_REQUIRED`.
 
 # Citations
+- Code: `src/kernel/library/bundled-cells.ts`
+- Code: `src/cli/academy/progress.ts`
+- Tests: `tests/cli/academy-progress.test.ts`
+- Code: `desktop/src/cell-import-progress.ts`, `desktop/src/academy-list.ts`, `src/kernel/library/kvt-attach.ts`, `src/kernel/library/academy-catalog.ts`, `src/kernel/library/academy-browse.ts`
+- Tests: `tests/desktop/cell-import-progress.test.ts`, `tests/desktop/academy-list.test.ts`, `tests/kernel/academy-catalog.test.ts`
+- [ADR 2026-11-22 — ZAM Academy Index Browser and Removal of the Curriculum Wizard](../adr/2026-11-22-academy-index-browser-and-wizard-removal.md)
 - [ADR 2026-10-19 — ZAM Academy Cells](../adr/2026-10-19-zam-academy-cells.md)
 - [ADR 2026-10-14b — Formulas, Images and Spoken Text in Cards](../adr/2026-10-14b-card-formulas-images-and-spoken-text.md)
 - [ADR 2026-08-14 — Central Learning Atoms and Identity](../adr/2026-08-14-central-learning-atoms-and-identity.md)

@@ -196,13 +196,12 @@ describe("ZAM Academy Biologie 10 Realschule cell", () => {
         }),
       ).toBe(false);
     }
-    // The refreshers do not mark Biologie 7 or 8 as migrated: those grades
-    // keep their own school cells. There is no Biologie 9 to cover.
+    // The refreshers do not claim earlier grades. Grades 5 to 8 have only
+    // their Academy cells (Grade 7's two school cells retired in 0.71.0).
     for (const grade of [5, 6, 7, 8]) {
-      const ids = scopeIds("realschule", grade);
-      expect(ids).not.toContain(CELL_ID);
-      expect(ids.every((id) => id.startsWith("de-by:"))).toBe(true);
-      if (grade >= 7) expect(ids).toHaveLength(2);
+      expect(scopeIds("realschule", grade)).toEqual([
+        `zam-academy:biologie-realschule-${grade}`,
+      ]);
     }
     expect(scopeIds("realschule", 9)).toEqual([]);
     expect(scopeIds("gymnasium", 10)).not.toContain(CELL_ID);

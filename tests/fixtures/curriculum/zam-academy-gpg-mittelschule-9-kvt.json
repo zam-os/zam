@@ -1,0 +1,3186 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:gpg-mittelschule-9",
+  "version": "2026.12.1",
+  "title": "Geschichte/Politik/Geographie 9 Mittelschule (ZAM Academy)",
+  "description": "30 Lektionen zu GPG 9 Mittelschule Bayern (Regelklasse und M-Zug): Europäische Union, Globalisierung, Klimawandel, NS-Gedenkstätten, DDR und Deutsche Einheit, Demographie, Terrorismus, UNO/NATO/OSZE, Konfliktanalyse sowie Migration und Integration. 60 Wiederholungsfragen; Exkursionen und aktuelle Recherchen ergänzen die App. Keine Lernstandsübertragung; Veröffentlichung über die ZAM Academy.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/gpg/regelklasse",
+      "label": "LehrplanPLUS Bayern · GPG 9 Mittelschule (Regelklasse)",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/gpg/mittlere-reife-klasse",
+      "label": "LehrplanPLUS Bayern · GPG 9 Mittelschule (M-Zug)",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://european-union.europa.eu/index_de",
+      "label": "Europäische Union · Offizielles Portal",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://european-union.europa.eu/principles-countries-history/history-eu_de",
+      "label": "Europäische Union · Geschichte und Pioniere der EU",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/europaeische-union/",
+      "label": "bpb · Europäische Union",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://klexikon.zum.de/wiki/Europ%C3%A4ische_Union",
+      "label": "Klexikon · Europäische Union",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/wirtschaft/globalisierung/",
+      "label": "bpb · Globalisierung",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/g/globalisierung.html",
+      "label": "HanisauLand (bpb) · Globalisierung",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://klexikon.zum.de/wiki/Globalisierung",
+      "label": "Klexikon · Globalisierung",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.stmwi.bayern.de/",
+      "label": "Bayerisches Wirtschaftsministerium · Standortpolitik Bayern",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/_inhalt.html",
+      "label": "Statistisches Bundesamt (Destatis) · Außenhandel",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/klimawandel/",
+      "label": "bpb · Klimawandel",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/themen/klima-energie/klimawandel",
+      "label": "Umweltbundesamt · Grundlagen des Klimawandels",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/themen/klima-energie/internationale-eu-klimapolitik",
+      "label": "Umweltbundesamt · Internationale Klimapolitik",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.lfu.bayern.de/klima/index.htm",
+      "label": "Bayerisches Landesamt für Umwelt · Klima in Bayern",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bmz.de/de/agenda-2030",
+      "label": "BMZ · Die Agenda 2030 für nachhaltige Entwicklung",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://klexikon.zum.de/wiki/Klimawandel",
+      "label": "Klexikon · Klimawandel",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.kz-gedenkstaette-dachau.de/",
+      "label": "KZ-Gedenkstätte Dachau",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.gedenkstaette-flossenbuerg.de/de",
+      "label": "KZ-Gedenkstätte Flossenbürg",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Richard-von-Weizsaecker/Reden/1985/05/19850508_Rede.html",
+      "label": "Bundespräsidialamt · Rede Richard von Weizsäckers am 8. Mai 1985",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/zeit-kulturgeschichte/nationalsozialismus-zweiter-weltkrieg/",
+      "label": "bpb · Nationalsozialismus und Zweiter Weltkrieg",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-krisenmanagement",
+      "label": "LeMO (Haus der Geschichte) · Geteiltes Deutschland: Krisenmanagement",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-modernisierung",
+      "label": "LeMO (Haus der Geschichte) · Geteiltes Deutschland: Modernisierung",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit",
+      "label": "LeMO (Haus der Geschichte) · Deutsche Einheit",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/globalisierung",
+      "label": "LeMO (Haus der Geschichte) · Globalisierung",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/deutsche-einheit/",
+      "label": "bpb · Deutsche Einheit",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/deutschlandarchiv/",
+      "label": "bpb · Deutschland Archiv",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://klexikon.zum.de/wiki/Deutsche_Demokratische_Republik",
+      "label": "Klexikon · Deutsche Demokratische Republik",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://klexikon.zum.de/wiki/Wiedervereinigung",
+      "label": "Klexikon · Wiedervereinigung",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/d/ddr.html",
+      "label": "HanisauLand (bpb) · DDR",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsvorausberechnung/_inhalt.html",
+      "label": "Statistisches Bundesamt (Destatis) · Bevölkerungsentwicklung",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/_inhalt.html",
+      "label": "Statistisches Bundesamt (Destatis) · Migration und Integration",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/wirtschaft/",
+      "label": "bpb · Themenbereich Wirtschaft",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/politisches-system/",
+      "label": "bpb · Politisches System",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://klexikon.zum.de/wiki/Demokratie",
+      "label": "Klexikon · Demokratie",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://klexikon.zum.de/wiki/Diktatur",
+      "label": "Klexikon · Diktatur",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/rechtsextremismus/",
+      "label": "bpb · Rechtsextremismus",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/linksextremismus/",
+      "label": "bpb · Linksextremismus",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/islamismus/",
+      "label": "bpb · Islamismus",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/t/terrorismus.html",
+      "label": "HanisauLand (bpb) · Terrorismus",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://klexikon.zum.de/wiki/Terrorismus",
+      "label": "Klexikon · Terrorismus",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/kriege-konflikte/",
+      "label": "bpb · Kriege und Konflikte",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/internationale-organisationen/",
+      "label": "bpb · Internationale Organisationen",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.un.org/de/",
+      "label": "Vereinte Nationen · Deutsches Informationszentrum",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/u/uno.html",
+      "label": "HanisauLand (bpb) · UNO / Vereinte Nationen",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://klexikon.zum.de/wiki/Vereinte_Nationen",
+      "label": "Klexikon · Vereinte Nationen",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.nato.int/",
+      "label": "NATO · North Atlantic Treaty Organization",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/n/nato.html",
+      "label": "HanisauLand (bpb) · NATO",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.osce.org/",
+      "label": "OSZE · Organisation für Sicherheit und Zusammenarbeit in Europa",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bundeswehr.de/de/",
+      "label": "Bundeswehr · Offizielle Website",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bundestag.de/",
+      "label": "Deutscher Bundestag · Startseite",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_23.html",
+      "label": "Grundgesetz · Art. 23 (Europäische Union)",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_24.html",
+      "label": "Grundgesetz · Art. 24 (Übertragung von Hoheitsrechten)",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_87a.html",
+      "label": "Grundgesetz · Art. 87a (Streitkräfte)",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_16a.html",
+      "label": "Grundgesetz · Art. 16a (Asylrecht)",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bpb.de/themen/migration-integration/",
+      "label": "bpb · Migration und Integration",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/m/migration.html",
+      "label": "HanisauLand (bpb) · Migration",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/a/asyl.html",
+      "label": "HanisauLand (bpb) · Asyl",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/i/integration.html",
+      "label": "HanisauLand (bpb) · Integration",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bamf.de/DE/Startseite/startseite_node.html",
+      "label": "BAMF · Bundesamt für Migration und Flüchtlinge",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/integrationskurse-node.html",
+      "label": "BAMF · Integrationskurse",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.anerkennung-in-deutschland.de/html/de/index.php",
+      "label": "Anerkennung in Deutschland · Offizielles Portal",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.jugendmigrationsdienste.de/",
+      "label": "Jugendmigrationsdienste (JMD)",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.stmas.bayern.de/",
+      "label": "Bayerisches Sozialministerium (StMAS)",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.km.bayern.de/",
+      "label": "Bayerisches Kultusministerium",
+      "checked": "2026-12-02"
+    },
+    {
+      "uri": "https://www.statistik.bayern.de/",
+      "label": "Bayerisches Landesamt für Statistik (LfStat)",
+      "checked": "2026-12-02"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB7M",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB7M",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-eu-gruendung",
+      "title": "Von der EGKS zur Europäischen Union",
+      "domain": "gpg/mittelschule-9/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-eu-gruendung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB8J",
+          "slug": "gpg9-eu-gruendung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was war der Hauptgedanke hinter der Gründung der Montanunion (EGKS) im Jahr 1951?",
+          "concept": "Kohle und Stahl gemeinsam zu verwalten, um die Aufrüstung zu erschweren und Frieden zu sichern",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-eu-gruendung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kohle und Stahl gemeinsam zu verwalten, um die Aufrüstung zu erschweren und Frieden zu sichern",
+              "Bereits 1951 sofort eine gemeinsame europäische Währung und ein gemeinsames Heer einzuführen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Bereits 1951 sofort eine gemeinsame europäische Währung und ein gemeinsames Heer einzuführen",
+              "reason": "1951 gab es noch keine gemeinsame Währung und keine europäische Armee; der Euro folgte erst 2002."
+            },
+            {
+              "text": "Alle Nationalstaaten schon 1951 aufzulösen und durch eine einzige Regierung in Brüssel zu ersetzen",
+              "reason": "Die Nationalstaaten blieben souverän und arbeiteten in bestimmten Bereichen vertraglich zusammen."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB8K",
+          "slug": "gpg9-eu-gruendung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie hat sich die europäische Einigung seit 1951 von wirtschaftlicher Kontrolle zu einem politischen Staatenverbund entwickelt?",
+          "concept": "Von der Montanunion 1951 über die Römischen Verträge 1957 und Maastricht 1992 wuchs die EU auf 27 Staaten.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-eu-gruendung",
+          "sample_solution": "Von der Montanunion 1951 über die Römischen Verträge 1957 und Maastricht 1992 wuchs die EU auf 27 Staaten.",
+          "choice_distractors": [
+            {
+              "text": "Alle Länder Europas verschmolzen bereits 1951 sofort zu einem einzigen Bundesstaat ohne nationale Regierungen.",
+              "reason": "Die EU entstand schrittweise über Verträge und umfasst souveräne Mitgliedstaaten."
+            },
+            {
+              "text": "Die Gemeinschaft blieb dauerhaft auf Kohle und Stahl zwischen drei Gründungsstaaten ohne Erweiterung begrenzt.",
+              "reason": "Mit EWG, Maastricht und den Erweiterungen wuchs die EU auf 27 Länder mit vielen Politikfeldern."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB7N",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB7N",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-eu-zusammenarbeit",
+      "title": "Politische und wirtschaftliche Zusammenarbeit in der EU",
+      "domain": "gpg/mittelschule-9/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-eu-zusammenarbeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB7M",
+          "type": "soft",
+          "rationale": "Die Zusammenarbeit der EU-Organe baut auf der historischen Gründung ab 1951 auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB8M",
+          "slug": "gpg9-eu-zusammenarbeit-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche beiden Organe beschließen in der Regel gemeinsam neue EU-Gesetze?",
+          "concept": "Das Europäische Parlament gemeinsam mit dem Rat der Europäischen Union",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-eu-zusammenarbeit",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Europäische Parlament gemeinsam mit dem Rat der Europäischen Union",
+              "Ausschließlich der Präsident des Europäischen Gerichtshofs und der Bundestag"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ausschließlich der Präsident des Europäischen Gerichtshofs und der Bundestag",
+              "reason": "Der EuGH legt Verträge aus und der Bundestag ist nationales Parlament, nicht EU-Gesetzgeber."
+            },
+            {
+              "text": "Die Europäische Zentralbank und die Landesregierungen der Bundesländer",
+              "reason": "EZB und Bundesländer verabschieden keine allgemeinen europäischen Gesetze im ordentlichen Verfahren."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB8N",
+          "slug": "gpg9-eu-zusammenarbeit-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche vier Grundfreiheiten prägen den Binnenmarkt der Europäischen Union?",
+          "concept": "Freier Verkehr von Waren, Personen, Dienstleistungen und Kapital über die Binnengrenzen der Mitgliedstaaten hinweg.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-eu-zusammenarbeit",
+          "sample_solution": "Freier Verkehr von Waren, Personen, Dienstleistungen und Kapital über die Binnengrenzen der Mitgliedstaaten hinweg.",
+          "choice_distractors": [
+            {
+              "text": "Einheitliche Steuersätze, gleiche Mindestlöhne, ein gemeinsamer Schulplan und eine verpflichtende Bundeswehr in der EU.",
+              "reason": "Steuern, Schulrecht und Streitkräfte bleiben weitgehend national; die vier Freiheiten regeln den wirtschaftlichen Austausch."
+            },
+            {
+              "text": "Zollfreiheit ausschließlich für schwere Industriegüter bei gleichzeitigem Arbeitsverbot für Bürger in Nachbarländern.",
+              "reason": "Der Binnenmarkt umfasst neben Waren ausdrücklich auch Personenfreizügigkeit, Dienstleistungen und Kapitalverkehr."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB7P",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB7P",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-eu-erweiterung",
+      "title": "EU-Erweiterung: Kriterien, Chancen und Grenzen",
+      "domain": "gpg/mittelschule-9/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-eu-erweiterung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB7N",
+          "type": "soft",
+          "rationale": "Beitrittsprüfungen setzen Wissen über Binnenmarkt und EU-Organe voraus."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB8P",
+          "slug": "gpg9-eu-erweiterung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was prüft das politische Kriterium der Kopenhagener Kriterien vor einem EU-Beitritt?",
+          "concept": "Stabile Demokratie, Rechtsstaatlichkeit, Menschenrechte und Minderheitenschutz",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-eu-erweiterung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stabile Demokratie, Rechtsstaatlichkeit, Menschenrechte und Minderheitenschutz",
+              "Ob das Beitrittsland mindestens 30 Millionen Einwohnerinnen und Einwohner besitzt"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Ob das Beitrittsland mindestens 30 Millionen Einwohnerinnen und Einwohner besitzt",
+              "reason": "Für einen EU-Beitritt gibt es keine Mindestbevölkerungszahl von 30 Millionen Einwohnern."
+            },
+            {
+              "text": "Ob die Hauptstadt des Bewerberlandes bereits den Euro als Zahlungsmittel druckt",
+              "reason": "Der Euro wird erst nach Erfüllung eigener Kriterien eingeführt und ist keine Bedingung für Verhandlungen."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB8Q",
+          "slug": "gpg9-eu-erweiterung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum reicht starkes Wirtschaftswachstum allein nicht für eine Aufnahme in die Europäische Union aus?",
+          "concept": "Die Kopenhagener Kriterien verlangen zusätzlich stabile Demokratie, Rechtsstaatlichkeit, Menschenrechte sowie Übernahme des EU-Rechts.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-eu-erweiterung",
+          "sample_solution": "Die Kopenhagener Kriterien verlangen zusätzlich stabile Demokratie, Rechtsstaatlichkeit, Menschenrechte sowie Übernahme des EU-Rechts.",
+          "choice_distractors": [
+            {
+              "text": "Neue Mitgliedstaaten müssen bereits vor Beginn der Gespräche den Euro einführen und ihren gesamten Außenhandel aufgeben.",
+              "reason": "Der Euro wird erst nach eigenen Stabilitätskriterien übernommen, und eine offene Marktwirtschaft bleibt Voraussetzung."
+            },
+            {
+              "text": "Entscheidend für einen EU-Beitritt sind vor allem die Größe der Landesfläche sowie eine hohe Zahl an Rohstoffvorkommen.",
+              "reason": "Maßgeblich sind politische, wirtschaftliche und rechtliche Kriterien (Demokratie, Rechtsstaat, Acquis), nicht Geographie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB7Q",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB7Q",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-globalisierung-formen",
+      "title": "Globalisierung: Formen, Ursachen und Welthandel",
+      "domain": "gpg/mittelschule-9/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-globalisierung-formen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB8R",
+          "slug": "gpg9-globalisierung-formen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Entwicklung hat den weltweiten Warentransport seit der zweiten Hälfte des 20. Jahrhunderts besonders stark beschleunigt?",
+          "concept": "Die Einführung standardisierter Überseecontainer und gesunkene Transport- und Kommunikationskosten",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-globalisierung-formen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Einführung standardisierter Überseecontainer und gesunkene Transport- und Kommunikationskosten",
+              "Das Verbot von Handelsschiffen auf dem Atlantik und die Rückkehr zu lokalen Zöllen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Das Verbot von Handelsschiffen auf dem Atlantik und die Rückkehr zu lokalen Zöllen",
+              "reason": "Im Gegenteil senkten Container und Abkommen die Transportkosten und vervielfachten den Seehandel."
+            },
+            {
+              "text": "Die vollständige Abschaffung nationaler Währungen in allen Staaten der Erde",
+              "reason": "Nationalwährungen wie Dollar, Euro oder Yen bestehen weiter nebeneinander."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB8S",
+          "slug": "gpg9-globalisierung-formen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche zentrale Chance und welches typische Risiko entstehen durch globale Wertschöpfungsketten?",
+          "concept": "Chancen sind breites Warenangebot und Wissensaustausch, Risiken dagegen krisenanfällige Lieferketten und Druck auf Löhne und Umwelt.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-globalisierung-formen",
+          "sample_solution": "Chancen sind breites Warenangebot und Wissensaustausch, Risiken dagegen krisenanfällige Lieferketten und Druck auf Löhne und Umwelt.",
+          "choice_distractors": [
+            {
+              "text": "Globale Vernetzung garantiert weltweit gleiche hohe Löhne und schließt Transportausfälle völlig aus.",
+              "reason": "Gerade Lohngefälle und Störungen auf Seewegen zählen zu bekannten Risiken der Globalisierung."
+            },
+            {
+              "text": "Alle beteiligten Staaten verzichten im Welthandel vollständig auf Spezialisierung und Transportwege.",
+              "reason": "Globalisierung lebt gerade von weltweiter Arbeitsteilung und großen Transportmengen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB7R",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB7R",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-bayern-vernetzt",
+      "title": "Bayern und Deutschland in der Weltwirtschaft",
+      "domain": "gpg/mittelschule-9/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-bayern-vernetzt",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB7Q",
+          "type": "soft",
+          "rationale": "Bayerns regionale Verflechtungen sind ein konkretes Beispiel allgemeiner Globalisierung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB8T",
+          "slug": "gpg9-bayern-vernetzt-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was kennzeichnet viele mittelständische Betriebe in bayerischen Regionen in der Weltwirtschaft?",
+          "concept": "Sie beziehen spezialisierte Vorprodukte international und exportieren fertige Technik in viele Länder",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-bayern-vernetzt",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie beziehen spezialisierte Vorprodukte international und exportieren fertige Technik in viele Länder",
+              "Sie verkaufen ihre Maschinen gesetzlich vorgeschrieben nur innerhalb des eigenen Landkreises"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie verkaufen ihre Maschinen gesetzlich vorgeschrieben nur innerhalb des eigenen Landkreises",
+              "reason": "Bayerische Mittelständler exportieren weltweit, statt nur innerhalb des Landkreises zu verkaufen."
+            },
+            {
+              "text": "Sie fördern alle benötigten Industriemetalle wie Lithium und Kobalt selbst in den Alpen",
+              "reason": "Rohstoffe wie Lithium oder Kobalt müssen überwiegend importiert werden."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB8V",
+          "slug": "gpg9-bayern-vernetzt-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum gefährdet das sogenannte Single Sourcing (Bezug aus nur einer Region) bayerische Industriebetriebe?",
+          "concept": "Fällt ein einzelner Zulieferer oder Transportweg aus, stockt die gesamte Montage in Bayern trotz voller Auftragsbücher.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-bayern-vernetzt",
+          "sample_solution": "Fällt ein einzelner Zulieferer oder Transportweg aus, stockt die gesamte Montage in Bayern trotz voller Auftragsbücher.",
+          "choice_distractors": [
+            {
+              "text": "Bei Störungen einer ausländischen Lieferroute übernehmen automatisch andere Kontinente ohne Kostensteigerung die Montage.",
+              "reason": "Ohne Ersatzlieferanten lassen sich spezialisierte Vorprodukte oft weder rasch noch zu gleichen Preisen ersetzen."
+            },
+            {
+              "text": "Abhängigkeit von nur einem Liefergebiet betrifft allein landwirtschaftliche Betriebe und niemals moderne Industriezweige.",
+              "reason": "Gerade Hochtechnologie wie Maschinenbau, Elektronik oder Automobilzulieferer hängt oft an wenigen Chip- oder Rohstoffquellen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB7S",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB7S",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-klimawandel-ursachen",
+      "title": "Treibhauseffekt und Ursachen des Klimawandels",
+      "domain": "gpg/mittelschule-9/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-klimawandel-ursachen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB8W",
+          "slug": "gpg9-klimawandel-ursachen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Worin liegt der entscheidende Unterschied zwischen dem natürlichen und dem menschengemachten Treibhauseffekt?",
+          "concept": "Der menschengemachte Treibhauseffekt verstärkt durch zusätzliche Gase wie CO₂ und Methan die Wärmespeicherung über das natürliche Maß hinaus",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-klimawandel-ursachen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der menschengemachte Treibhauseffekt verstärkt durch zusätzliche Gase wie CO₂ und Methan die Wärmespeicherung über das natürliche Maß hinaus",
+              "Beim natürlichen Treibhauseffekt verhindert die Atmosphäre, dass überhaupt Sonnenlicht auf die Erde fällt"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Beim natürlichen Treibhauseffekt verhindert die Atmosphäre, dass überhaupt Sonnenlicht auf die Erde fällt",
+              "reason": "Kurzwelliges Sonnenlicht gelangt durch die Atmosphäre zur Erde und erwärmt dort den Boden."
+            },
+            {
+              "text": "Der menschengemachte Treibhauseffekt wird vor allem durch größere Sonnenfleckenzyklen ausgelöst",
+              "reason": "Der rasche Temperaturanstieg seit der Industrialisierung geht auf zusätzliche Treibhausgase zurück, nicht auf Sonnenfleckenzyklen."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB8X",
+          "slug": "gpg9-klimawandel-ursachen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche zwei menschlichen Hauptquellen erhöhen die Konzentration von Treibhausgasen seit der Industrialisierung besonders stark?",
+          "concept": "Verbrennen fossiler Energien wie Kohle, Öl und Gas sowie Waldrodung und intensive Landwirtschaft.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-klimawandel-ursachen",
+          "sample_solution": "Verbrennen fossiler Energien wie Kohle, Öl und Gas sowie Waldrodung und intensive Landwirtschaft.",
+          "choice_distractors": [
+            {
+              "text": "Vermehrte Sonnenfleckenzyklen der letzten Jahrzehnte sowie reine Wasserdampfbildung über Gebirgsseen.",
+              "reason": "Messdaten belegen, dass nicht natürliche Sonnenzyklen, sondern menschliche Treibhausgase die rasche Erwärmung antreiben."
+            },
+            {
+              "text": "Ausbau moderner Windkraftanlagen sowie verstärkte Nutzung von Erdwärme in privaten Wohngebäuden.",
+              "reason": "Erneuerbare Energien wie Windkraft und Geothermie ersetzen fossile Brennstoffe und mindern zusätzliche CO₂-Emissionen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB7T",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB7T",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-klimawandel-folgen",
+      "title": "Globale und regionale Folgen des Klimawandels",
+      "domain": "gpg/mittelschule-9/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-klimawandel-folgen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB7S",
+          "type": "soft",
+          "rationale": "Globale und bayerische Klimafolgen folgen direkt aus dem verstärkten Treibhauseffekt."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB8Y",
+          "slug": "gpg9-klimawandel-folgen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum steigen durch die Erderwärmung gleichzeitig Dürregefahr in einigen und Starkregen-Hochwasser in anderen Regionen?",
+          "concept": "Wärmere Luft trocknet Böden stärker aus und speichert mehr Wasserdampf für Starkregen",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-klimawandel-folgen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wärmere Luft trocknet Böden stärker aus und speichert mehr Wasserdampf für Starkregen",
+              "Weil die Erderwärmung in Europa dauerhaft nur zu kälteren Sommern und Dauerfrost führt"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil die Erderwärmung in Europa dauerhaft nur zu kälteren Sommern und Dauerfrost führt",
+              "reason": "Auch in Europa und Bayern steigen die Jahresmitteltemperaturen deutlich an."
+            },
+            {
+              "text": "Weil allein schmelzende Eisberge im Nordmeer neue Gewitterwolken über Bayern erzeugen",
+              "reason": "Dürren entstehen durch höhere Verdunstung vor Ort, nicht durch arktische Eisberge."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB8Z",
+          "slug": "gpg9-klimawandel-folgen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche zwei konkreten Veränderungen durch den Klimawandel lassen sich schon heute in Bayern beobachten?",
+          "concept": "Rückgang der bayerischen Alpengletscher mit weniger Schnee sowie häufigerer Trockenstress in Wäldern und Starkregen-Hochwasser.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-klimawandel-folgen",
+          "sample_solution": "Rückgang der bayerischen Alpengletscher mit weniger Schnee sowie häufigerer Trockenstress in Wäldern und Starkregen-Hochwasser.",
+          "choice_distractors": [
+            {
+              "text": "Ausbreitung stabiler Gletscher bis ins Alpenvorland bei ganzjährig konstanten Niederschlägen im Sommer wie Winter.",
+              "reason": "Durch steigende Durchschnittstemperaturen schrumpfen Alpengletscher, während Extreme wie Hitze und Starkregen zunehmen."
+            },
+            {
+              "text": "Vollständiges Versiegen sämtlicher bayerischer Flüsse bei gleichzeitiger Abkühlung der Sommer auf winterliche Werte.",
+              "reason": "Steigende Temperaturen bringen heißere Sommer und wechseln sich regional mit intensiven Hochwasserlagen nach Starkregen ab."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB7V",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB7V",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-klimaschutz-massnahmen",
+      "title": "Klimaschutz: von lokal bis global",
+      "domain": "gpg/mittelschule-9/lb1",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-klimaschutz-massnahmen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB7S",
+          "type": "soft",
+          "rationale": "Klimaschutzmaßnahmen setzen direkt an den menschengemachten Emissionsquellen an."
+        },
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB7T",
+          "type": "soft",
+          "rationale": "Das Wissen über Klimafolgen begründet die Dringlichkeit von Paris 2015 und lokalem Handeln."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb1",
+          "topic_title": "Lebensraum Erde",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB90",
+          "slug": "gpg9-klimaschutz-massnahmen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches konkrete Temperaturziel vereinbarten die Staaten im Pariser Klimaabkommen von 2015?",
+          "concept": "Die Erderwärmung deutlich unter 2 °C zu halten und Anstrengungen auf 1,5 °C zu richten",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-klimaschutz-massnahmen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Erderwärmung deutlich unter 2 °C zu halten und Anstrengungen auf 1,5 °C zu richten",
+              "Den globalen Temperaturanstieg seit der vorindustriellen Zeit auf bis zu 3,5 °C zu begrenzen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Den globalen Temperaturanstieg seit der vorindustriellen Zeit auf bis zu 3,5 °C zu begrenzen",
+              "reason": "Das Pariser Abkommen strebt an, die Erderwärmung deutlich unter 2 °C und möglichst auf 1,5 °C zu begrenzen – nicht 3,5 °C."
+            },
+            {
+              "text": "Verbindliche Klimaziele ausschließlich für europäische Industriestaaten festzuschreiben",
+              "reason": "Im Pariser Abkommen legten fast alle Staaten der Welt nationale Klimaschutzpläne vor, nicht nur europäische Industriestaaten."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB91",
+          "slug": "gpg9-klimaschutz-massnahmen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum braucht wirksamer Klimaschutz sowohl globale Verträge wie Paris 2015 als auch kommunale Maßnahmen vor Ort?",
+          "concept": "Globale Abkommen verpflichten alle Länder auf gemeinsame Grenzwerte, während Kommunen und Alltag vor Ort Verkehr, Energie und Wärme konkret umbauen.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-klimaschutz-massnahmen",
+          "sample_solution": "Globale Abkommen verpflichten alle Länder auf gemeinsame Grenzwerte, während Kommunen und Alltag vor Ort Verkehr, Energie und Wärme konkret umbauen.",
+          "choice_distractors": [
+            {
+              "text": "Globale Klimaverträge regeln bereits jedes kommunale Busnetz und alle Radwege verbindlich von der UNO aus, weshalb Städte nicht selbst handeln müssen.",
+              "reason": "Internationale Verträge setzen Rahmenziele und Prüfpflichten; Radwege, ÖPNV und Wärmeplanung entscheiden Kommunen selbst."
+            },
+            {
+              "text": "Eine einzelne Stadt kann den weltweiten Temperaturanstieg allein durch lokale Sparbeschlüsse beenden, sodass internationale Abkommen überflüssig werden.",
+              "reason": "Die Erdatmosphäre kennt keine Stadtgrenzen; lokale Maßnahmen wirken am stärksten gemeinsam mit nationalen und globalen Regeln."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB7W",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB7W",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-gedenkstaetten-ns",
+      "title": "Gedenkstätten der NS-Zeit: Dachau und Flossenbürg",
+      "domain": "gpg/mittelschule-9/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-gedenkstaetten-ns",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB92",
+          "slug": "gpg9-gedenkstaetten-ns-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Bedeutung hatte das im März 1933 errichtete Konzentrationslager Dachau für das NS-Lagersystem?",
+          "concept": "Es war das erste dauerhafte Konzentrationslager und wurde von der SS als Organisationsmodell für spätere Lager genutzt",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-gedenkstaetten-ns",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es war das erste dauerhafte Konzentrationslager und wurde von der SS als Organisationsmodell für spätere Lager genutzt",
+              "Es wurde erst in den letzten Wochen des Jahres 1945 nach der Kapitulation errichtet"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Es wurde erst in den letzten Wochen des Jahres 1945 nach der Kapitulation errichtet",
+              "reason": "Dachau entstand schon wenige Wochen nach Hitlers Machtübertragung 1933, nicht erst 1945."
+            },
+            {
+              "text": "Es diente ausschließlich der Unterbringung freiwilliger Arbeitskräfte gegen regulären Lohn",
+              "reason": "In Konzentrationslagern wurden Menschen entrechtet, eingesperrt, gequält und ermordet."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB93",
+          "slug": "gpg9-gedenkstaetten-ns-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche vier Hauptfunktionen erfüllen NS-Gedenkstätten wie Dachau und Flossenbürg heute?",
+          "concept": "Würdiges Gedenken an die Opfer, Bewahren und Erforschen historischer Quellen, historische Bildung sowie Mahnung für Menschenrechte heute.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-gedenkstaetten-ns",
+          "sample_solution": "Würdiges Gedenken an die Opfer, Bewahren und Erforschen historischer Quellen, historische Bildung sowie Mahnung für Menschenrechte heute.",
+          "choice_distractors": [
+            {
+              "text": "Verwaltung staatlicher Finanzhilfe, Erteilung neuer Baugenehmigungen sowie rein militärische Ausbildung heutiger Jugendlicher.",
+              "reason": "Gedenkstätten sind historisch-politische Erinnerungs- und Lernorte, keine Verwaltungsbehörden oder Ausbildungseinrichtungen."
+            },
+            {
+              "text": "Stillschweigendes Schließen alter Lagergebäude ohne Archive und ohne öffentliche Zugänglichkeit für heutige Schulklassen.",
+              "reason": "Gerade die sichere Dokumentation von Namen und Akten sowie offene Bildungsarbeit für Jugendliche prägen Gedenkstätten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB7X",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB7X",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-achter-mai-erinnerung",
+      "title": "8. Mai 1945: Tag der Befreiung und Erinnerungskultur",
+      "domain": "gpg/mittelschule-9/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-achter-mai-erinnerung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB7W",
+          "type": "soft",
+          "rationale": "Die Erinnerung an den 8. Mai 1945 ordnet die Befreiung der NS-Lager geschichtlich ein."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB94",
+          "slug": "gpg9-achter-mai-erinnerung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was betonte Bundespräsident Richard von Weizsäcker in seiner Rede am 8. Mai 1985 über das Kriegsende 1945?",
+          "concept": "Dass der 8. Mai ein Tag der Befreiung vom menschenverachtenden System der nationalsozialistischen Gewaltherrschaft war",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-achter-mai-erinnerung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Dass der 8. Mai ein Tag der Befreiung vom menschenverachtenden System der nationalsozialistischen Gewaltherrschaft war",
+              "Dass Deutschland am 8. Mai 1945 den vollständigen militärischen Sieg über alle Nachbarstaaten errungen habe"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Dass Deutschland am 8. Mai 1945 den vollständigen militärischen Sieg über alle Nachbarstaaten errungen habe",
+              "reason": "Am 8. Mai 1945 kapitulierte die Wehrmacht bedingungslos und beendete damit die NS-Herrschaft."
+            },
+            {
+              "text": "Dass man nach vierzig Jahren alle Erinnerungen an Verfolgung und Konzentrationslager beenden solle",
+              "reason": "Weizsäcker mahnte ausdrücklich, die Vergangenheit ehrlich anzunehmen und wach zu erinnern."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB95",
+          "slug": "gpg9-achter-mai-erinnerung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum erlebten KZ-Überlebende einerseits und viele Deutsche andererseits den 8. Mai 1945 zunächst verschieden?",
+          "concept": "Verfolgte erlebten unmittelbare Rettung; viele Deutsche spürten anfangs eher Niederlage als Befreiung.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-achter-mai-erinnerung",
+          "sample_solution": "Verfolgte erlebten unmittelbare Rettung; viele Deutsche spürten anfangs eher Niederlage als Befreiung.",
+          "choice_distractors": [
+            {
+              "text": "Weil der Zweite Weltkrieg in Europa am 8. Mai 1945 noch gar nicht endete und erst 1960 vorbei war.",
+              "reason": "Die bedingungslose Kapitulation der Wehrmacht trat am 8. Mai 1945 in Kraft."
+            },
+            {
+              "text": "Weil bereits am 9. Mai 1945 alle Städte unzerstört waren und alle Besatzungstruppen sofort abzogen.",
+              "reason": "Zerstörung, Flucht und Besatzungszonen prägten die ersten Nachkriegsjahre tief."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB7Y",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB7Y",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-ddr-wirtschaft-alltag",
+      "title": "Wirtschaft und Gesellschaft in der DDR",
+      "domain": "gpg/mittelschule-9/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-ddr-wirtschaft-alltag",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB96",
+          "slug": "gpg9-ddr-wirtschaft-alltag-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum errichtete die DDR-Führung am 13. August 1961 die Berliner Mauer?",
+          "concept": "Um die massenhafte Abwanderung vor allem junger Fachkräfte in die Bundesrepublik gewaltsam zu stoppen",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-ddr-wirtschaft-alltag",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Um die massenhafte Abwanderung vor allem junger Fachkräfte in die Bundesrepublik gewaltsam zu stoppen",
+              "Um nach dem Vorbild des Marshallplans den Warenverkehr mit Westeuropa neu zu ordnen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Um nach dem Vorbild des Marshallplans den Warenverkehr mit Westeuropa neu zu ordnen",
+              "reason": "Der Marshallplan galt ab 1948 für Westeuropa; die Berliner Mauer riegelte Ost-Berlin und die DDR 1961 gegen Abwanderung ab."
+            },
+            {
+              "text": "Um auf Grundlage eines Beschlusses der UNO die Teilung Berlins vertraglich aufzuheben",
+              "reason": "Die UNO fasste keinen Beschluss zur Mauer; im Gegenteil vertiefte der Mauerbau 1961 die deutsche Teilung."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB97",
+          "slug": "gpg9-ddr-wirtschaft-alltag-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Gegensätze prägten den wirtschaftlichen und gesellschaftlichen Alltag in der DDR?",
+          "concept": "Sichere Arbeitsplätze, Kitas und billige Grundpreise standen Mangelwirtschaft, veralteten VEB-Betrieben, fehlender Reisefreiheit und Stasi-Kontrolle gegenüber.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-ddr-wirtschaft-alltag",
+          "sample_solution": "Sichere Arbeitsplätze, Kitas und billige Grundpreise standen Mangelwirtschaft, veralteten VEB-Betrieben, fehlender Reisefreiheit und Stasi-Kontrolle gegenüber.",
+          "choice_distractors": [
+            {
+              "text": "Unbegrenzte Reisefreiheit in alle Kontinente bei gleichzeitig hoher Arbeitslosigkeit ohne jede Kinderbetreuung.",
+              "reason": "Gerade Ausreiseverbote einerseits und breite Kinderbetreuung andererseits kennzeichneten die DDR."
+            },
+            {
+              "text": "Freie Preisbildung privater Großkonzerne ohne staatliche Planung bei konkurrierenden Regierungsparteien im Parlament.",
+              "reason": "Die DDR hatte zentrale Fünfjahrespläne in VEBs und eine verfassungsrechtliche SED-Führung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB7Z",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB7Z",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-udssr-glasnost-perestroika",
+      "title": "Reformkurs in der UdSSR: Glasnost und Perestroika",
+      "domain": "gpg/mittelschule-9/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-udssr-glasnost-perestroika",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB7Y",
+          "type": "soft",
+          "rationale": "Die Krise in der DDR erklärt, warum Gorbatschows Reformen dort auf Hoffnung stießen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB98",
+          "slug": "gpg9-udssr-glasnost-perestroika-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutete Gorbatschows Grundsatz „Glasnost“ ab 1985 in der Sowjetunion?",
+          "concept": "Offenheit und Transparenz, also mehr Meinungsfreiheit und öffentliche Kritik an Missständen",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-udssr-glasnost-perestroika",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Offenheit und Transparenz, also mehr Meinungsfreiheit und öffentliche Kritik an Missständen",
+              "Die strengere Zensur von Zeitungen und das Verbot öffentlicher Kritik an Betrieben"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die strengere Zensur von Zeitungen und das Verbot öffentlicher Kritik an Betrieben",
+              "reason": "Glasnost stand für Öffnung von Medien und Debatten, nicht für eine Verschärfung der Zensur."
+            },
+            {
+              "text": "Den Ausbau militärischer Kontrollen in allen Mitgliedstaaten des Warschauer Pakts",
+              "reason": "Glasnost bezog sich auf innenpolitische Transparenz und Meinungsfreiheit, nicht auf militärische Kontrollen."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB99",
+          "slug": "gpg9-udssr-glasnost-perestroika-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welchen Unterschied bezeichnen die beiden Reformbegriffe Glasnost und Perestroika ab 1985?",
+          "concept": "Glasnost stand für Meinungs- und Presseoffenheit; Perestroika bedeutete Umbau von Wirtschaft und Staat.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-udssr-glasnost-perestroika",
+          "sample_solution": "Glasnost stand für Meinungs- und Presseoffenheit; Perestroika bedeutete Umbau von Wirtschaft und Staat.",
+          "choice_distractors": [
+            {
+              "text": "Glasnost stärkte die zentrale Zensur der Medien, während Perestroika den Aufbau neuer Atomraketen beschloss.",
+              "reason": "Glasnost öffnete gerade Medien und Kritik, und Perestroika zielte auf wirtschaftliche Reformen bei paralleler Abrüstung."
+            },
+            {
+              "text": "Glasnost forderte feste Fünfjahrespläne ohne Kritik, Perestroika die Abriegelung nach Osteuropa durch Mauern.",
+              "reason": "Beide Reformen wollten Transparenz und Modernisierung innerhalb der UdSSR fördern sowie militärische Eingriffe beenden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB80",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB80",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-friedliche-revolution-einheit",
+      "title": "Friedliche Revolution und Deutsche Einheit 1990",
+      "domain": "gpg/mittelschule-9/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-friedliche-revolution-einheit",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB7Y",
+          "type": "soft",
+          "rationale": "Wirtschaftliche Engpässe und Unfreiheit der DDR lösten die Proteste 1989 aus."
+        },
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB7Z",
+          "type": "soft",
+          "rationale": "Der sowjetische Verzicht auf Militärintervention ermöglichte die Friedliche Revolution."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9A",
+          "slug": "gpg9-friedliche-revolution-einheit-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was sicherte der Zwei-plus-Vier-Vertrag vom September 1990 vor der Wiedervereinigung ab?",
+          "concept": "Die Zustimmung der vier früheren Siegermächte zur deutschen Einheit und zur vollen Souveränität bei Anerkennung der Grenzen",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-friedliche-revolution-einheit",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Zustimmung der vier früheren Siegermächte zur deutschen Einheit und zur vollen Souveränität bei Anerkennung der Grenzen",
+              "Die Verschiebung des Vereinigungstermins um weitere dreißig Jahre bis 2020"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Die Verschiebung des Vereinigungstermins um weitere dreißig Jahre bis 2020",
+              "reason": "Der Vertrag schuf die internationale Zustimmung für die rasche Wiedervereinigung noch im Jahr 1990."
+            },
+            {
+              "text": "Den sofortigen Austritt Deutschlands aus der Europäischen Gemeinschaft und den Vereinten Nationen",
+              "reason": "Das vereinte Deutschland blieb Mitglied in der Europäischen Gemeinschaft und der UNO."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9B",
+          "slug": "gpg9-friedliche-revolution-einheit-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie wirkten Bürgerprotest in der DDR und internationale Verträge bei der Deutschen Einheit 1990 zusammen?",
+          "concept": "Friedliche Demos führten 1989 zum Mauerfall; freie Wahlen und Zwei-plus-Vier-Vertrag brachten 1990 die Einheit.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-friedliche-revolution-einheit",
+          "sample_solution": "Friedliche Demos führten 1989 zum Mauerfall; freie Wahlen und Zwei-plus-Vier-Vertrag brachten 1990 die Einheit.",
+          "choice_distractors": [
+            {
+              "text": "Ein bewaffneter Aufstand beendete 1989 gewaltsam die Teilung, gefolgt von einem schnellen Beitritt ohne freie Wahlen.",
+              "reason": "Die Revolution 1989 verlief bewusst gewaltlos und mündete in die freien Volkskammerwahlen vom März 1990."
+            },
+            {
+              "text": "Allein ein Beschluss des Deutschen Bundestages in Bonn ohne Zustimmung der DDR-Bürger und der vier Siegermächte genügte.",
+              "reason": "Vor dem 3. Oktober 1990 standen sowohl der Wille der DDR-Bevölkerung als auch die Zustimmung im Zwei-plus-Vier-Vertrag."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB81",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB81",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-gesellschaft-wandel-brd",
+      "title": "Wandel der Gesellschaft in der Bundesrepublik seit 1949",
+      "domain": "gpg/mittelschule-9/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-gesellschaft-wandel-brd",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9C",
+          "slug": "gpg9-gesellschaft-wandel-brd-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum schloss die Bundesrepublik ab 1955 sogenannte Anwerbeabkommen mit Ländern wie Italien oder der Türkei?",
+          "concept": "Weil die stark wachsende Wirtschaft im Wirtschaftswunder dringend zusätzliche Arbeitskräfte benötigte",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-gesellschaft-wandel-brd",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil die stark wachsende Wirtschaft im Wirtschaftswunder dringend zusätzliche Arbeitskräfte benötigte",
+              "Weil sich ab 1955 wegen des Babybooms bereits ein Überangebot an deutschen Fachkräften zeigte"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil sich ab 1955 wegen des Babybooms bereits ein Überangebot an deutschen Fachkräften zeigte",
+              "reason": "Im Wirtschaftswunder fehlten Arbeitskräfte; der spätere Geburtenrückgang setzte erst ab Mitte der 1960er-Jahre ein."
+            },
+            {
+              "text": "Weil die Europäische Union ab 1955 alle nationalen Ausbildungsbetriebe zur Aufnahme verpflichtete",
+              "reason": "1955 gab es noch keine EU; die Bundesrepublik schloss bilaterale Anwerbeabkommen aus wirtschaftlichem Eigeninteresse."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9D",
+          "slug": "gpg9-gesellschaft-wandel-brd-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche großen Wanderungsbewegungen veränderten die Gesellschaft der Bundesrepublik zwischen 1949 und heute?",
+          "concept": "Vertriebene nach 1945, Gastarbeiter ab 1955, Spätaussiedler ab 1990 sowie Asylsuchende und Fachkräfte heute.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-gesellschaft-wandel-brd",
+          "sample_solution": "Vertriebene nach 1945, Gastarbeiter ab 1955, Spätaussiedler ab 1990 sowie Asylsuchende und Fachkräfte heute.",
+          "choice_distractors": [
+            {
+              "text": "Einmalige Arbeitszuwanderung erst ab dem Jahr 2005 bei sonst vollständig gleichbleibender Herkunft der Bevölkerung.",
+              "reason": "Flucht, Vertreibung, Anwerbeabkommen seit 1955 und Zuzug ab 1990 prägten die Bundesrepublik schon viele Jahrzehnte früher."
+            },
+            {
+              "text": "Ausschließlich Binnenwanderung zwischen bayerischen Städten und ländlichen Gemeinden ohne grenzüberschreitenden Zuzug.",
+              "reason": "Seit 1945 kamen Millionen Menschen aus Ost- und Südeuropa sowie weltweiten Krisen- und Herkunftsregionen nach Deutschland."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB82",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB82",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-alterspyramide-demografie",
+      "title": "Alterspyramide und demographischer Wandel",
+      "domain": "gpg/mittelschule-9/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-alterspyramide-demografie",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB81",
+          "type": "soft",
+          "rationale": "Der demographische Wandel erklärt die jüngeren Veränderungen der deutschen Bevölkerung."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9E",
+          "slug": "gpg9-alterspyramide-demografie-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was kennzeichnet eine „Urnenform“ bei einer Alterspyramide?",
+          "concept": "Wenige Geburten an der schmalen Basis und stark besetzte mittlere bis ältere Jahrgänge weiter oben",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-alterspyramide-demografie",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wenige Geburten an der schmalen Basis und stark besetzte mittlere bis ältere Jahrgänge weiter oben",
+              "Extrem viele Kinder unter zehn Jahren und fast keine Menschen über fünfzig"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Extrem viele Kinder unter zehn Jahren und fast keine Menschen über fünfzig",
+              "reason": "Viele Kinder unten und wenige Ältere oben zeigen eine klassische Pyramide, keine Urne."
+            },
+            {
+              "text": "Dass in jedem einzelnen Altersjahr genau gleich viele Menschen leben wie hundert Jahre zuvor",
+              "reason": "Geburtenjahrgänge verändern ihre Größe stark, etwa durch Babyboom und Geburtenrückgang."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9F",
+          "slug": "gpg9-alterspyramide-demografie-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche zentrale Belastung entsteht durch den demographischen Wandel für den Generationenvertrag?",
+          "concept": "Immer weniger Menschen im erwerbsfähigen Alter finanzieren mit ihren Beiträgen immer mehr Rentnerinnen, Rentner und Pflegebedürftige.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-alterspyramide-demografie",
+          "sample_solution": "Immer weniger Menschen im erwerbsfähigen Alter finanzieren mit ihren Beiträgen immer mehr Rentnerinnen, Rentner und Pflegebedürftige.",
+          "choice_distractors": [
+            {
+              "text": "Immer mehr junge Beitragszahlende finanzieren künftig eine schrumpfende Zahl Älterer bei sinkender durchschnittlicher Lebenserwartung.",
+              "reason": "Durch niedrige Geburtenzahlen und steigende Lebenserwartung verschiebt sich das Verhältnis gerade umgekehrt zugunsten höherer Altersgruppen."
+            },
+            {
+              "text": "Weil Renten ausschließlich aus angesparten Goldreserven jedes einzelnen Jahrgangs stammen, wirkt sich das Alter der Bevölkerung nicht aus.",
+              "reason": "Die gesetzliche Rente funktioniert im Umlageverfahren: Laufende Beiträge von Erwerbstätigen und Steuerzuschüsse zahlen aktuelle Renten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB83",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB83",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-elfter-september-2001",
+      "title": "Der 11. September 2001: Ursachen und globale Folgen",
+      "domain": "gpg/mittelschule-9/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-elfter-september-2001",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9G",
+          "slug": "gpg9-elfter-september-2001-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche bündnispolitische Entscheidung traf die NATO unmittelbar nach den Anschlägen vom 11. September 2001?",
+          "concept": "Sie stellte erstmals in ihrer Geschichte den Bündnisfall nach Artikel 5 des NATO-Vertrags fest",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-elfter-september-2001",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie stellte erstmals in ihrer Geschichte den Bündnisfall nach Artikel 5 des NATO-Vertrags fest",
+              "Sie löste sich noch im selben Monat auf und übergab alle Streitkräfte an die Vereinten Nationen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie löste sich noch im selben Monat auf und übergab alle Streitkräfte an die Vereinten Nationen",
+              "reason": "Im Gegenteil vertiefte der 11. September die Zusammenarbeit in der NATO über Jahrzehnte."
+            },
+            {
+              "text": "Sie verwies die Bekämpfung internationaler Terrornetzwerke allein an nationale Gemeindepolizeien",
+              "reason": "Terrorismusbekämpfung wurde über internationale Bündnisse, Geheimdienste und Bundesbehörden gebündelt."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9H",
+          "slug": "gpg9-elfter-september-2001-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche unmittelbare militärische Folge lösten die Terroranschläge vom 11. September 2001 in Afghanistan aus?",
+          "concept": "Weil die Taliban Al-Qaida schützten, folgten Ende 2001 der Sturz ihres Regimes und ein langer Einsatz.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-elfter-september-2001",
+          "sample_solution": "Weil die Taliban Al-Qaida schützten, folgten Ende 2001 der Sturz ihres Regimes und ein langer Einsatz.",
+          "choice_distractors": [
+            {
+              "text": "Die Taliban lieferten die Attentäter sofort an ein internationales Gericht aus, wodurch jede Operation entfiel.",
+              "reason": "Die Taliban verweigerten die Auslieferung Osama bin Ladens, was zum internationalen Militäreinsatz in Afghanistan führte."
+            },
+            {
+              "text": "Eine rein diplomatische Handelskonferenz der Vereinten Nationen beendete das Bündnis innerhalb weniger Tage.",
+              "reason": "Dem 11. September folgten ab Herbst 2001 der Sturz des Taliban-Regimes und eine fast zwanzigjährige Militär- und Stabilisierungsmission."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB84",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB84",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-sicherheitspolitik-terrorismus",
+      "title": "Terrorismusbekämpfung und internationale Sicherheitspolitik",
+      "domain": "gpg/mittelschule-9/lb2",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-sicherheitspolitik-terrorismus",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB83",
+          "type": "soft",
+          "rationale": "Moderne Sicherheitsmaßnahmen knüpfen direkt an die Erfahrungen seit 2001 an."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb2",
+          "topic_title": "Zeit und Wandel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9J",
+          "slug": "gpg9-sicherheitspolitik-terrorismus-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Unterschied besteht zwischen polizeilicher Gefahrenabwehr und langfristiger Prävention beim Schutz vor Terrorismus?",
+          "concept": "Gefahrenabwehr vereitelt akute Anschläge kurzfristig, während Bildung und Sozialarbeit Radikalisierung vorbeugen",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-sicherheitspolitik-terrorismus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gefahrenabwehr vereitelt akute Anschläge kurzfristig, während Bildung und Sozialarbeit Radikalisierung vorbeugen",
+              "Gefahrenabwehr sucht nur langfristig im Unterricht nach Ursachen, während Prävention bewaffnete Zugriffe meint"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Gefahrenabwehr sucht nur langfristig im Unterricht nach Ursachen, während Prävention bewaffnete Zugriffe meint",
+              "reason": "Umgekehrt: Gefahrenabwehr wehrt akute Gefahren durch Polizei ab, während Prävention langfristig vorbeugt."
+            },
+            {
+              "text": "Langfristige Prävention beschränkt sich auf Videoüberwachung an Bahnhöfen und schließt soziale Arbeit völlig aus",
+              "reason": "Langfristige Prävention arbeitet gerade mit Bildungs-, Jugend- und Aussteigerangeboten gegen Radikalisierung."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9K",
+          "slug": "gpg9-sicherheitspolitik-terrorismus-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welcher zentrale Grundsatz begrenzt staatliche Sicherheitsmaßnahmen zur Terrorismusbekämpfung in einer Demokratie?",
+          "concept": "Das Prinzip der Verhältnismäßigkeit und Rechtsstaatlichkeit: Grundrechte wie Privatsphäre und richterliche Kontrolle bleiben gewahrt.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-sicherheitspolitik-terrorismus",
+          "sample_solution": "Das Prinzip der Verhältnismäßigkeit und Rechtsstaatlichkeit: Grundrechte wie Privatsphäre und richterliche Kontrolle bleiben gewahrt.",
+          "choice_distractors": [
+            {
+              "text": "Polizei und Geheimdienste dürfen jederzeit ohne Gerichtsbeschluss sämtliche Bürgerrechte dauerhaft aufheben.",
+              "reason": "Gerade Gerichte und das Grundgesetz setzen staatlicher Überwachung klare verfassungsrechtliche Schranken."
+            },
+            {
+              "text": "Sicherheitsgesetze gelten ausschließlich für ausländische Gäste und niemals für eigene Staatsangehörige.",
+              "reason": "Gesetze und Schutzrechte gelten rechtsstaatlich überprüfbar und diskriminierungsfrei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB85",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB85",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-wirtschaft-brd-ddr",
+      "title": "Soziale Marktwirtschaft vs. Planwirtschaft",
+      "domain": "gpg/mittelschule-9/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-wirtschaft-brd-ddr",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB7Y",
+          "type": "soft",
+          "rationale": "Der Systemvergleich bündelt die konkreten Erfahrungen aus West- und Ostdeutschland."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9M",
+          "slug": "gpg9-wirtschaft-brd-ddr-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was unterscheidet die Soziale Marktwirtschaft der Bundesrepublik von der Planwirtschaft der DDR am klarsten?",
+          "concept": "Private Unternehmen und freie Preisbildung durch Angebot und Nachfrage – ergänzt um staatlichen Wettbewerbsschutz und Sozialsysteme",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-wirtschaft-brd-ddr",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Private Unternehmen und freie Preisbildung durch Angebot und Nachfrage – ergänzt um staatlichen Wettbewerbsschutz und Sozialsysteme",
+              "Dass alle Betriebe im Westen ebenfalls Volkseigene Betriebe waren, die einem Fünfjahresplan folgten"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Dass alle Betriebe im Westen ebenfalls Volkseigene Betriebe waren, die einem Fünfjahresplan folgten",
+              "reason": "Private Unternehmen trafen eigene Produktionsentscheidungen und folgten keinem Fünfjahresplan."
+            },
+            {
+              "text": "Dass der Staat in der Sozialen Marktwirtschaft alle Preise für Brot und Kleidung im Bundestag festlegt",
+              "reason": "Der Bundestag legt keine täglichen Ladenpreise für Brot oder Schuhe fest."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9N",
+          "slug": "gpg9-wirtschaft-brd-ddr-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum versagte die zentrale Planwirtschaft der DDR langfristig trotz niedriger Grundpreise und Arbeitsplatzgarantie?",
+          "concept": "Fehlender Wettbewerb und starre Pläne bremsten Innovation, führten zu veralteten Betrieben, Warenmangel, Umweltschäden und hoher Verschuldung.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-wirtschaft-brd-ddr",
+          "sample_solution": "Fehlender Wettbewerb und starre Pläne bremsten Innovation, führten zu veralteten Betrieben, Warenmangel, Umweltschäden und hoher Verschuldung.",
+          "choice_distractors": [
+            {
+              "text": "Weil westdeutsche Einfuhrzölle ab 1970 den Handel innerhalb des gesamten Rates für gegenseitige Wirtschaftshilfe verboten.",
+              "reason": "Die Versorgungslücken lagen vor allem in starrer zentraler Planung, fehlenden Investitionen und geringerer Produktivität der Betriebe."
+            },
+            {
+              "text": "Weil Beschäftigte in der DDR gesetzlich überhaupt keine Geldlöhne erhielten und Güter allein durch Tauschhandel erwarben.",
+              "reason": "Es gab reguläre Löhne in Mark der DDR sowie feste Grundpreise, aber zu geringe Versorgung mit moderner Technik und Konsumgütern."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB86",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB86",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-demokratie-diktatur-vergleich",
+      "title": "Demokratie in der BRD und SED-Diktatur in der DDR",
+      "domain": "gpg/mittelschule-9/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-demokratie-diktatur-vergleich",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB7Y",
+          "type": "soft",
+          "rationale": "Alltag in der DDR veranschaulicht das Funktionieren der SED-Diktatur."
+        },
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB80",
+          "type": "soft",
+          "rationale": "Die Friedliche Revolution richtete sich gerade gegen Scheinwahlen und Zensur."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9P",
+          "slug": "gpg9-demokratie-diktatur-vergleich-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woran zeigte sich konkret, dass Wahlen in der DDR keine freien demokratischen Wahlen waren?",
+          "concept": "Es gab nur eine von der SED gesteuerte Einheitsliste und offenen Druck, auf die geheime Wahlkabine zu verzichten",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-demokratie-diktatur-vergleich",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es gab nur eine von der SED gesteuerte Einheitsliste und offenen Druck, auf die geheime Wahlkabine zu verzichten",
+              "Wahlberechtigte durften nur wählen, wenn sie vorher mindestens zehn Jahre im Ausland gelebt hatten"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Wahlberechtigte durften nur wählen, wenn sie vorher mindestens zehn Jahre im Ausland gelebt hatten",
+              "reason": "Das Wahlalter oder frühere Auslandsaufenthalte spielten keine solche Rolle; entscheidend war die fehlende Auswahl."
+            },
+            {
+              "text": "Die Wahlen fanden alle sechs Monate zwischen acht völlig unabhängigen Oppositionsparteien statt",
+              "reason": "In der DDR herrschte keine freie Konkurrenz von Oppositionsparteien, sondern die SED-Alleinmacht."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9Q",
+          "slug": "gpg9-demokratie-diktatur-vergleich-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie sicherten sich SED und Staatssicherheit in der DDR gegen politische Kritik ab?",
+          "concept": "Durch Verfassungsmonopol der SED, Zensur der Medien, offene Einheitslistenwahlen sowie Überwachung und Verfolgung von Oppositionellen durch die Stasi.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-demokratie-diktatur-vergleich",
+          "sample_solution": "Durch Verfassungsmonopol der SED, Zensur der Medien, offene Einheitslistenwahlen sowie Überwachung und Verfolgung von Oppositionellen durch die Stasi.",
+          "choice_distractors": [
+            {
+              "text": "Durch freie Fernsehdebatten mit unabhängigen Oppositionsparteien und regelmäßige Normenkontrollklagen vor einem Verfassungsgericht.",
+              "reason": "Freie Medien, echte Opposition und unabhängige Verfassungsgerichte fehlten in der SED-Diktatur."
+            },
+            {
+              "text": "Durch offene Wettbewerbslisten verschiedener Bürgerrechtsgruppen sowie unabhängige Landesparlamente ohne staatliche Kontrolle.",
+              "reason": "In der DDR bestand eine einheitliche Kandidatenliste unter Führung der SED ohne unabhängige parlamentarische Opposition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB87",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB87",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-terrorismus-formen-motive",
+      "title": "Formen und Motive des Terrorismus",
+      "domain": "gpg/mittelschule-9/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-terrorismus-formen-motive",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB83",
+          "type": "soft",
+          "rationale": "Die Anschläge von 2001 liefern einen Ausgangspunkt zur Einordnung terroristischer Motive."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9R",
+          "slug": "gpg9-terrorismus-formen-motive-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was unterscheidet einen terroristischen Anschlag von einem gewöhnlichen Raubüberfall?",
+          "concept": "Er setzt gezielt Gewalt ein, um durch Angst politische oder ideologische Ziele durchzusetzen",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-terrorismus-formen-motive",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er setzt gezielt Gewalt ein, um durch Angst politische oder ideologische Ziele durchzusetzen",
+              "Terrorismus findet ausschließlich im Ausland statt und richtet sich niemals gegen Zivilpersonen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Terrorismus findet ausschließlich im Ausland statt und richtet sich niemals gegen Zivilpersonen",
+              "reason": "Terroranschläge richten sich oft bewusst gegen unbeteiligte Zivilpersonen auch im eigenen Land."
+            },
+            {
+              "text": "Bei terroristischen Anschlägen werden grundsätzlich keine Regeln des Strafrechts verletzt",
+              "reason": "Terrorismus begeht schwerste Straftaten wie Mord, Körperverletzung und Sprengstoffdelikte."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9S",
+          "slug": "gpg9-terrorismus-formen-motive-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche vier politisch-ideologischen Richtungen treten beim modernen Terrorismus vor allem auf?",
+          "concept": "Rechtsextremistischer, linksextremistischer, dschihadistischer und ethno-nationalistischer Terrorismus.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-terrorismus-formen-motive",
+          "sample_solution": "Rechtsextremistischer, linksextremistischer, dschihadistischer und ethno-nationalistischer Terrorismus.",
+          "choice_distractors": [
+            {
+              "text": "Ausschließlich Wirtschaftskriminalität, Steuerhinterziehung sowie zufällige Verkehrsunfälle im Alltag.",
+              "reason": "Terrorismus verfolgt systematisch politische, religiöse oder ideologische Ziele durch Schrecken und Gewalt."
+            },
+            {
+              "text": "Nur friedliche parlamentarische Debatten, Bürgerinitiativen sowie angemeldete Demonstrationen von Gewerkschaften.",
+              "reason": "Demokratischer Protest bleibt gewaltfrei; Terrorismus setzt bewusst schwerste Gewalt gegen Menschen ein."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB88",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB88",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-terrorismus-bedrohung-freiheit",
+      "title": "Terrorismus als Bedrohung für Freiheit und Sicherheit",
+      "domain": "gpg/mittelschule-9/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-terrorismus-bedrohung-freiheit",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB87",
+          "type": "soft",
+          "rationale": "Die Wirkung auf Freiheit lässt sich erst verstehen, wenn Terrorziele bekannt sind."
+        },
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB84",
+          "type": "soft",
+          "rationale": "Staatliche Sicherheit muss im Spannungsfeld zu demokratischen Grundrechten stehen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9T",
+          "slug": "gpg9-terrorismus-bedrohung-freiheit-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist das politische Kalkül vieler Terrorgruppen gegenüber einer offenen Demokratie?",
+          "concept": "Durch Angst Spaltung in der Gesellschaft zu säen und staatliche Überreaktionen auszulösen",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-terrorismus-bedrohung-freiheit",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch Angst Spaltung in der Gesellschaft zu säen und staatliche Überreaktionen auszulösen",
+              "Durch schnelle parlamentarische Wahlen eine friedliche Regierungsbeteiligung zu erreichen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Durch schnelle parlamentarische Wahlen eine friedliche Regierungsbeteiligung zu erreichen",
+              "reason": "Terrorgruppen bekämpfen den demokratischen Parlamentarismus mit Gewalt statt freier Wahlen."
+            },
+            {
+              "text": "Ausschließlich Sachschäden zu verursachen, ohne gesellschaftliche Debatten zu beeinflussen",
+              "reason": "Terrorismus richtet sich bewusst durch Angst und Schrecken gegen die öffentliche Sicherheit und freie Debatten."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9V",
+          "slug": "gpg9-terrorismus-bedrohung-freiheit-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie verhindert eine wehrhafte Demokratie, dass sie im Kampf gegen Terrorismus selbst ihre Freiheit aufgibt?",
+          "concept": "Sie verfolgt Täter entschlossen, wahrt dabei aber stets faire Gerichtsverfahren und Grundrechte.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-terrorismus-bedrohung-freiheit",
+          "sample_solution": "Sie verfolgt Täter entschlossen, wahrt dabei aber stets faire Gerichtsverfahren und Grundrechte.",
+          "choice_distractors": [
+            {
+              "text": "Sie schafft alle Gerichte ab und sperrt jede Verdächtige ohne Beweise oder Anwalt dauerhaft ein.",
+              "reason": "Die Aufgabe von Rechtsstaat und fairer Verteidigung würde genau die Freiheit zerstören, die geschützt werden soll."
+            },
+            {
+              "text": "Sie verzichtet auf Polizeiarbeit und lässt politische Gewalttaten im Alltag völlig straffrei.",
+              "reason": "Wehrhafte Demokratie bedeutet entschiedenes Handeln gegen Verfassungsfeinde – im Rahmen des Grundgesetzes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB89",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB89",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-uno-friedenssicherung",
+      "title": "Die Vereinten Nationen (UNO) und internationale Friedenssicherung",
+      "domain": "gpg/mittelschule-9/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-uno-friedenssicherung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9W",
+          "slug": "gpg9-uno-friedenssicherung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Besonderheit besitzen die fünf ständigen Mitglieder des UN-Sicherheitsrates (USA, Russland, China, Frankreich, Großbritannien)?",
+          "concept": "Jedes dieser fünf Länder kann mit seinem Veto einen verbindlichen Beschluss des Sicherheitsrates verhindern",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-uno-friedenssicherung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Jedes dieser fünf Länder kann mit seinem Veto einen verbindlichen Beschluss des Sicherheitsrates verhindern",
+              "Sie dürfen in der Generalversammlung niemals an Abstimmungen über Menschenrechte teilnehmen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Sie dürfen in der Generalversammlung niemals an Abstimmungen über Menschenrechte teilnehmen",
+              "reason": "In der Generalversammlung stimmen alle 193 Mitglieder immer gleichberechtigt mit ab."
+            },
+            {
+              "text": "Sie wechseln jedes Jahr durch Auslosung unter allen 193 Mitgliedstaaten der UNO",
+              "reason": "Die fünf ständigen Sitze sind seit 1945 fest vergeben und rotieren gerade nicht."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9X",
+          "slug": "gpg9-uno-friedenssicherung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Worin unterscheiden sich humanitäre UN-Hilfe und militärische bzw. Blauhelm-Einsätze?",
+          "concept": "Humanitäre Hilfe versorgt neutral Zivilisten; Sanktionen und Blauhelme brauchen ein Sicherheitsratsmandat.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-uno-friedenssicherung",
+          "sample_solution": "Humanitäre Hilfe versorgt neutral Zivilisten; Sanktionen und Blauhelme brauchen ein Sicherheitsratsmandat.",
+          "choice_distractors": [
+            {
+              "text": "Humanitäre Hilfswerke entscheiden eigenmächtig über militärische Kampfaufträge, während Blauhelme ohne Mandat handeln.",
+              "reason": "Hilfsorganisationen wie UNICEF arbeiten rein zivil und neutral; Blauhelm-Einsätze beschließt der UN-Sicherheitsrat."
+            },
+            {
+              "text": "Beide Einsatzarten erfordern stets die einstimmige Zustimmung aller 193 Staaten in der Generalversammlung vorab.",
+              "reason": "Zwangsmaßnahmen und Friedensmissionen verabschiedet der 15-köpfige Sicherheitsrat ohne Vetos der fünf ständigen Mächte."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB8A",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB8A",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-nato-osze-bundeswehr",
+      "title": "NATO, OSZE, EU und die Rolle der Bundeswehr",
+      "domain": "gpg/mittelschule-9/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-nato-osze-bundeswehr",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB89",
+          "type": "soft",
+          "rationale": "Regionale Bündnisse wie NATO und OSZE ergänzen das globale System der UNO."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9Y",
+          "slug": "gpg9-nato-osze-bundeswehr-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum bezeichnet man die Bundeswehr in Deutschland als „Parlamentsarmee“?",
+          "concept": "Weil über jeden bewaffneten Auslandseinsatz der Bundeswehr der gewählte Deutsche Bundestag vorher zustimmen muss",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-nato-osze-bundeswehr",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil über jeden bewaffneten Auslandseinsatz der Bundeswehr der gewählte Deutsche Bundestag vorher zustimmen muss",
+              "Weil Soldatinnen und Soldaten der Bundeswehr Gesetze direkt anstelle von Ministerinnen erlassen"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil Soldatinnen und Soldaten der Bundeswehr Gesetze direkt anstelle von Ministerinnen erlassen",
+              "reason": "Gesetze beschließen allein Parlament und Bundesrat, niemals die Streitkräfte."
+            },
+            {
+              "text": "Weil jedes einzelne Bundesland eine eigene Armee im Landtag aufstellt",
+              "reason": "Die Bundeswehr ist eine einheitliche Bundesstreitkraft, keine Landespolizei."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGB9Z",
+          "slug": "gpg9-nato-osze-bundeswehr-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheiden sich die Aufgaben von NATO und OSZE bei der Friedenssicherung in Europa?",
+          "concept": "Die NATO sichert Beistand nach Artikel 5, die OSZE fördert Dialog und Rüstungskontrolle in 57 Staaten.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-nato-osze-bundeswehr",
+          "sample_solution": "Die NATO sichert Beistand nach Artikel 5, die OSZE fördert Dialog und Rüstungskontrolle in 57 Staaten.",
+          "choice_distractors": [
+            {
+              "text": "Die NATO regelt allein den europäischen Binnenhandel, während die OSZE über gemeinsame Kampftruppen nach Artikel 5 verfügt.",
+              "reason": "Umgekehrt: Artikel 5 regelt den militärischen Bündnisfall der NATO; die OSZE arbeitet ohne Streitkräfte auf Dialog- und Kontrollebene."
+            },
+            {
+              "text": "Beide Bündnisse besitzen exakt dieselben zwanzig Mitgliedstaaten und entscheiden stets durch den Deutschen Bundestag.",
+              "reason": "Die OSZE umfasst 57 Teilnehmerstaaten auf der Nordhalbkugel, die NATO 32 Partner; der Bundestag entscheidet nur über Bundeswehreinsätze."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB8B",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB8B",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-politisches-ereignis",
+      "title": "Ein aktuelles politisches Ereignis analysieren",
+      "domain": "gpg/mittelschule-9/lb3",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-politisches-ereignis",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb3",
+          "topic_title": "Politik und Gesellschaft",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGBA0",
+          "slug": "gpg9-politisches-ereignis-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet es, bei einem politischen Ereignis den „Problemgehalt“ herauszuarbeiten?",
+          "concept": "Den zugrunde liegenden Ziel- oder Interessenkonflikt verschiedener Gruppen klar benennen",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-politisches-ereignis",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den zugrunde liegenden Ziel- oder Interessenkonflikt verschiedener Gruppen klar benennen",
+              "Einfach die lauteste Schlagzeile aus sozialen Netzwerken ohne eigene Prüfung abschreiben"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Einfach die lauteste Schlagzeile aus sozialen Netzwerken ohne eigene Prüfung abschreiben",
+              "reason": "Schlagzeilen allein verzerren oft komplexe Zusammenhänge und ersetzen keine eigene Prüfung."
+            },
+            {
+              "text": "Ausschließlich die Sichtweise einer Partei darstellen und Gegenargumente komplett weglassen",
+              "reason": "Einseitige Parteinahme ohne Gegenargumente verfehlt eine faire politische Analyse."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGBA1",
+          "slug": "gpg9-politisches-ereignis-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "In welchen vier Schritten analysierst du ein aktuelles politisches Ereignis methodisch sauber?",
+          "concept": "Erstens Fakten aus mehreren Quellen prüfen, zweitens Perspektiven sammeln, drittens Zielkonflikt klären, viertens Lösungen bewerten.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-politisches-ereignis",
+          "sample_solution": "Erstens Fakten aus mehreren Quellen prüfen, zweitens Perspektiven sammeln, drittens Zielkonflikt klären, viertens Lösungen bewerten.",
+          "choice_distractors": [
+            {
+              "text": "Erstens Bauchgefühl notieren, zweitens Gegner beleidigen, drittens Quellen ignorieren, viertens sofort abstimmen.",
+              "reason": "Sachliche Politikanalyse stützt sich auf geprüfte Fakten und faire Abwägung aller Seiten."
+            },
+            {
+              "text": "Erstens nur einen Kommentar lesen, zweitens Zahlen erfinden, drittens Konflikt verschweigen, viertens ohne Gründe urteilen.",
+              "reason": "Transparenz über Daten, Interessen und Folgen gehört unverzichtbar zur Urteilsbildung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB8C",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB8C",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-konfliktanalyse-methode",
+      "title": "Gesellschaftliche Konflikte systematisch untersuchen",
+      "domain": "gpg/mittelschule-9/lb4",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-konfliktanalyse-methode",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGBA2",
+          "slug": "gpg9-konfliktanalyse-methode-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum sind gesellschaftliche Konflikte in einer offenen Demokratie grundsätzlich normal und oft sogar hilfreich?",
+          "concept": "Weil sie unterschiedliche Interessen sichtbar machen und gewaltfreie Lösungen sowie gerechte Kompromisse ermöglichen",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-konfliktanalyse-methode",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil sie unterschiedliche Interessen sichtbar machen und gewaltfreie Lösungen sowie gerechte Kompromisse ermöglichen",
+              "Weil in einer Demokratie immer die lauteste Person ohne Regeln ihren Willen durchsetzt"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Weil in einer Demokratie immer die lauteste Person ohne Regeln ihren Willen durchsetzt",
+              "reason": "Demokratische Streitkultur beruht auf Regeln und Respekt, nicht auf bloßer Lautstärke."
+            },
+            {
+              "text": "Weil Konflikte erst entstehen dürfen, wenn das Parlament jede Diskussion verboten hat",
+              "reason": "In Diktaturen werden Konflikte unterdrückt; in Demokratien dürfen sie offen ausgetragen werden."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGBA3",
+          "slug": "gpg9-konfliktanalyse-methode-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche vier Bausteine gehören zu einer systematischen Konfliktanalyse?",
+          "concept": "Streitgegenstand, beteiligte Konfliktparteien, zugrunde liegende Ursachen sowie gesellschaftliche Folgen.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-konfliktanalyse-methode",
+          "sample_solution": "Streitgegenstand, beteiligte Konfliktparteien, zugrunde liegende Ursachen sowie gesellschaftliche Folgen.",
+          "choice_distractors": [
+            {
+              "text": "Persönliches Bauchgefühl, bloße Wiedergabe einer einzigen Seite, Spekulationen sowie schnelle Vorurteile.",
+              "reason": "Eine systematische Analyse klärt nachvollziehbar Streitfrage, Akteure, Interessen und Folgen statt einseitiger Meinungen."
+            },
+            {
+              "text": "Ausschließlich historische Jahreszahlen vor 1900 ohne Berücksichtigung aktueller Kosten oder Betroffener.",
+              "reason": "Aktuelle gesellschaftliche Konflikte fragen genau nach gegenwärtigen Akteuren, Ursachen und Auswirkungen auf Betroffene."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB8D",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB8D",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-konflikt-perspektiven",
+      "title": "Perspektivenwechsel und begründetes Urteil",
+      "domain": "gpg/mittelschule-9/lb4",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-konflikt-perspektiven",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB8C",
+          "type": "soft",
+          "rationale": "Begründete Werturteile setzen eine vorherige Fakten- und Akteursanalyse voraus."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGBA4",
+          "slug": "gpg9-konflikt-perspektiven-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was unterscheidet ein politisches Werturteil von einem Sachurteil?",
+          "concept": "Es bewertet eine Streitfrage nach Maßstäben wie Gerechtigkeit, gestützt auf geprüfte Fakten",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-konflikt-perspektiven",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es bewertet eine Streitfrage nach Maßstäben wie Gerechtigkeit, gestützt auf geprüfte Fakten",
+              "Beim Werturteil muss man keinerlei Gründe oder Fakten nennen, weil jede Meinung gleich richtig ist"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Beim Werturteil muss man keinerlei Gründe oder Fakten nennen, weil jede Meinung gleich richtig ist",
+              "reason": "Ein überzeugendes Werturteil braucht nachvollziehbare Gründe und Werte statt Beliebigkeit."
+            },
+            {
+              "text": "Ein Sachurteil drückt persönliche Gefühle aus, während ein Werturteil nur Zahlen aus Tabellen liest",
+              "reason": "Zahlen und Fakten gehören zum Sachurteil, nicht zur persönlichen Bewertung."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGBA5",
+          "slug": "gpg9-konflikt-perspektiven-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie gelingt beim Beurteilen eines Konflikts ein überzeugender Perspektivenwechsel?",
+          "concept": "Man prüft zuerst das stärkste Argument der Gegenseite sachlich und wägt nach Wertmaßstäben ab.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-konflikt-perspektiven",
+          "sample_solution": "Man prüft zuerst das stärkste Argument der Gegenseite sachlich und wägt nach Wertmaßstäben ab.",
+          "choice_distractors": [
+            {
+              "text": "Man erfindet möglichst schwache Vorwürfe gegen andere Gruppen, um sofort Recht zu behalten.",
+              "reason": "Fairer Perspektivenwechsel stärkt das eigene Urteil, weil er das beste Gegenargument ernst nimmt."
+            },
+            {
+              "text": "Man übernimmt ungeprüft genau die Meinung, die im eigenen Freundeskreis gerade beliebt ist.",
+              "reason": "Eigenständiges politisches Urteilen prüft Fakten und verschiedene Betroffenheiten selbst."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB8E",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB8E",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-migration-ursachen",
+      "title": "Ursachen und Formen von Migration",
+      "domain": "gpg/mittelschule-9/lb4",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-migration-ursachen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGBA6",
+          "slug": "gpg9-migration-ursachen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was versteht man in der Migrationsforschung unter „Push-Faktoren“?",
+          "concept": "Ursachen im Herkunftsland wie Krieg, Armut oder Verfolgung, die Menschen zur Abwanderung drängen",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-migration-ursachen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ursachen im Herkunftsland wie Krieg, Armut oder Verfolgung, die Menschen zur Abwanderung drängen",
+              "Besonders hohe Löhne, innere Sicherheit und gute Ausbildungschancen in einem neuen Zielland"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Besonders hohe Löhne, innere Sicherheit und gute Ausbildungschancen in einem neuen Zielland",
+              "reason": "Löhne, Frieden und Bildungschancen im Zielland zählen zu den Pull-Faktoren."
+            },
+            {
+              "text": "Ausschließlich staatliche Werbekampagnen eines Urlaubslandes für Touristinnen und Touristen",
+              "reason": "Tourismuswerbung erklärt keine existenzielle Flucht vor Krieg, Vertreibung oder Hunger."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGBA7",
+          "slug": "gpg9-migration-ursachen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Worin unterscheiden sich freiwillige Arbeitsmigration und erzwungene Flucht?",
+          "concept": "Arbeitsmigranten suchen bessere Berufschancen; Geflüchtete fliehen gezwungenermaßen vor Krieg oder Verfolgung.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-migration-ursachen",
+          "sample_solution": "Arbeitsmigranten suchen bessere Berufschancen; Geflüchtete fliehen gezwungenermaßen vor Krieg oder Verfolgung.",
+          "choice_distractors": [
+            {
+              "text": "Arbeitsmigranten wandern wegen politischer Verfolgung aus, während Geflüchtete primär höhere Löhne anstreben.",
+              "reason": "Vertauschte Rollen: Flucht erfolgt gezwungenermaßen vor Lebensgefahr oder Verfolgung, Arbeitsmigration zielt freiwillig auf Erwerbsarbeit."
+            },
+            {
+              "text": "Zwischen regulären Arbeitsvisa und humanitärem Asylschutz gibt es weder im Völkerrecht noch im Gesetz einen Unterschied.",
+              "reason": "Artikel 16a GG, Genfer Flüchtlingskonvention und Fachkräftegesetz trennen humanitären Schutz rechtlich klar von Erwerbsmigration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB8F",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB8F",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-migration-politik-region",
+      "title": "Migrationspolitik: Entscheidungen von EU bis Kommune",
+      "domain": "gpg/mittelschule-9/lb4",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-migration-politik-region",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB8E",
+          "type": "soft",
+          "rationale": "Politische Entscheidungen von EU bis Kommune reagieren auf konkrete Flucht- und Wanderungsgründe."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGBA8",
+          "slug": "gpg9-migration-politik-region-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche staatliche Aufgabe übernehmen bayerische Städte, Gemeinden und Landkreise in der Migrationspolitik vor allem?",
+          "concept": "Sie organisieren die örtliche Unterbringung, Kita- und Schulplätze sowie Teilhabe und Unterstützung im Alltag",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-migration-politik-region",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie organisieren die örtliche Unterbringung, Kita- und Schulplätze sowie Teilhabe und Unterstützung im Alltag",
+              "Jeder einzelne Gemeinderat beschließt völlig allein über die Außengrenzen der gesamten Europäischen Union"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Jeder einzelne Gemeinderat beschließt völlig allein über die Außengrenzen der gesamten Europäischen Union",
+              "reason": "Außengrenzen der EU werden europäisch und national geregelt, nicht von einem einzelnen Gemeinderat."
+            },
+            {
+              "text": "Die Gemeinden entscheiden eigenmächtig anstelle des BAMF über bundesweite Asylgesetze",
+              "reason": "Über Asylanträge entscheidet bundesweit das BAMF nach Gesetz, nicht jede Gemeinde einzeln."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGBA9",
+          "slug": "gpg9-migration-politik-region-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche zentrale Chance und welche typische Herausforderung entstehen durch Zuwanderung für bayerische Regionen?",
+          "concept": "Chancen liegen bei gesuchten Azubis und Fachkräften, Herausforderungen bei Wohnraum, Kitas und Sprachkursen.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-migration-politik-region",
+          "sample_solution": "Chancen liegen bei gesuchten Azubis und Fachkräften, Herausforderungen bei Wohnraum, Kitas und Sprachkursen.",
+          "choice_distractors": [
+            {
+              "text": "Alle Handwerksbetriebe schließen sofort, während gleichzeitig leere Wohnungen im großen Überfluss entstehen.",
+              "reason": "In vielen Regionen fehlen gerade Arbeitskräfte ebenso wie bezahlbare Wohnungen und Kita-Plätze."
+            },
+            {
+              "text": "Zuwanderung verändert weder den Arbeitsmarkt noch den örtlichen Bedarf an Wohnraum, Kitas oder Sprachkursen.",
+              "reason": "Mehr Bewohnerinnen brauchen konkret Infrastruktur vor Ort, stärken aber auch Betriebe und Vereine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB8G",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB8G",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-integration-sprache-beruf",
+      "title": "Sprachliche und berufliche Herausforderungen bei der Integration",
+      "domain": "gpg/mittelschule-9/lb4",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-integration-sprache-beruf",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB8F",
+          "type": "soft",
+          "rationale": "Sprachliche und berufliche Hürden zeigen sich im Alltag nach dem rechtlichen Ankommen."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGBAA",
+          "slug": "gpg9-integration-sprache-beruf-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum finden qualifizierte Zugewanderte trotz Berufserfahrung aus ihrem Heimatland oft nicht sofort eine passende Stelle in Deutschland?",
+          "concept": "Ausländische Abschlüsse müssen erst geprüft und anerkannt werden, zudem fehlen anfangs häufig fachsprachliche Deutschkenntnisse",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-integration-sprache-beruf",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ausländische Abschlüsse müssen erst geprüft und anerkannt werden, zudem fehlen anfangs häufig fachsprachliche Deutschkenntnisse",
+              "In Deutschland ist es allen Menschen mit ausländischem Pass grundsätzlich verboten, im Handwerk zu arbeiten"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "In Deutschland ist es allen Menschen mit ausländischem Pass grundsätzlich verboten, im Handwerk zu arbeiten",
+              "reason": "Auch ohne deutschen Pass gibt es klare Wege in Ausbildung, Praktikum und Beruf."
+            },
+            {
+              "text": "Andere Länder kennen überhaupt keine Schulen, Werkstätten oder Ausbildungsberufe",
+              "reason": "Viele Länder verfügen über eigene Schulen und Berufe, deren Zeugnisse jedoch geprüft werden müssen."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGBAB",
+          "slug": "gpg9-integration-sprache-beruf-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum reicht einfaches Alltagsdeutsch für eine Berufsausbildung in Bayern häufig noch nicht aus?",
+          "concept": "In Betrieb und Berufsschule sind sichere Fachbegriffe, schriftliche Prüfungsaufgaben und exakte Sicherheitsanweisungen erforderlich.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-integration-sprache-beruf",
+          "sample_solution": "In Betrieb und Berufsschule sind sichere Fachbegriffe, schriftliche Prüfungsaufgaben und exakte Sicherheitsanweisungen erforderlich.",
+          "choice_distractors": [
+            {
+              "text": "Weil Auszubildende in Betrieben rechtlich verpflichtet sind, vor Prüfungen zunächst zwei weitere alte Fremdsprachen fließend zu beherrschen.",
+              "reason": "Benötigt wird sicheres berufsbezogenes Fachdeutsch in Theorie und Werkstatt, keine zusätzlichen alten Fremdsprachen."
+            },
+            {
+              "text": "Weil in der Berufsschule ausschließlich mündliche Gruppenarbeit ohne schriftliche Berichte, Fachtexte oder Prüfungen stattfindet.",
+              "reason": "Gerade Berichtshefte, Sicherheitsunterweisungen und schriftliche Abschlussprüfungen setzen sicheres Fachdeutsch voraus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01M8W5HW3F5AC3DKXJ0V6KGB8H",
+      "atom_uri": "urn:zam:atom:01M8W5HW3F5AC3DKXJ0V6KGB8H",
+      "namespace": "zam-academy-gpg-mittelschule-9",
+      "slug": "gpg9-integration-unterstuetzung",
+      "title": "Unterstützungsmaßnahmen für Integration in der Region",
+      "domain": "gpg/mittelschule-9/lb4",
+      "reduction": "formal",
+      "typical_age_min": 14,
+      "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-integration-unterstuetzung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8W5HW3F5AC3DKXJ0V6KGB8G",
+          "type": "soft",
+          "rationale": "Unterstützungsangebote in der Region antworten gezielt auf Sprach- und Berufshürden."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "gpg-mittelschule-9",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "R",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "mittelschule",
+          "grade": 9,
+          "subject": "gpg",
+          "track": "M",
+          "topic_code": "lb4",
+          "topic_title": "Lebenswelt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGBAC",
+          "slug": "gpg9-integration-unterstuetzung-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche beiden Bestandteile umfasst ein regulärer Integrationskurs des BAMF?",
+          "concept": "Einen Sprachkurs zum Deutschlernen und einen Orientierungskurs zu Rechtsordnung, Kultur und Geschichte Deutschlands",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-integration-unterstuetzung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen Sprachkurs zum Deutschlernen und einen Orientierungskurs zu Rechtsordnung, Kultur und Geschichte Deutschlands",
+              "Einen medizinischen Erste-Hilfe-Lehrgang sowie eine mehrwöchige Prüfung für den Autoführerschein"
+            ],
+            "correct_index": 0
+          },
+          "choice_distractors": [
+            {
+              "text": "Einen medizinischen Erste-Hilfe-Lehrgang sowie eine mehrwöchige Prüfung für den Autoführerschein",
+              "reason": "Integrationskurse vermitteln Deutschkenntnisse sowie Wissen über Recht, Kultur und Geschichte Deutschlands – keinen Führerschein."
+            },
+            {
+              "text": "Ausschließlich eine handwerkliche Werkstattprüfung ohne Deutschunterricht und ohne Staatsbürgerkunde",
+              "reason": "Im Zentrum stehen Spracherwerb und gesellschaftliche Orientierung, keine rein handwerkliche Prüfung."
+            }
+          ]
+        },
+        {
+          "id": "01M8W5HW3F5AC3DKXJ0V6KGBAD",
+          "slug": "gpg9-integration-unterstuetzung-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche staatlichen und gesellschaftlichen Akteure helfen jungen Zugewanderten in bayerischen Regionen beim Einstieg in den Beruf?",
+          "concept": "Deutsch- und Berufsintegrationsklassen, BAMF-Kurse, Jugendmigrationsdienste sowie Ehrenamtliche im Ort.",
+          "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-integration-unterstuetzung",
+          "sample_solution": "Deutsch- und Berufsintegrationsklassen, BAMF-Kurse, Jugendmigrationsdienste sowie Ehrenamtliche im Ort.",
+          "choice_distractors": [
+            {
+              "text": "Ausschließlich zentrale Bundesministerien in Berlin ohne jede Beteiligung kommunaler Schulen oder Betriebe.",
+              "reason": "Bildung, Beratung und gesellschaftliches Miteinander tragen Staat, bayerische Kommunen, Träger vor Ort und Ehrenamt gemeinsam."
+            },
+            {
+              "text": "Private Umzugsunternehmen und touristische Auskunftsbüros ohne staatliche Sprach- oder Anerkennungsberatung.",
+              "reason": "Gezielte Integration leisten BAMF-Kurse, BIK-Klassen, Jugendmigrationsdienste, Anerkennungsstellen und Vereine vor Ort."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   type Cell,
@@ -6,26 +8,30 @@ import {
 } from "../../src/kernel/library/bundled-cells";
 
 describe("Gymnasium Klasse 8 Bayern LehrplanPLUS Cells", () => {
+  // From 0.71.0 every Grade 8 subject with a ZAM Academy course retires its
+  // school cells to tests/fixtures/legacy/.
   const gym8Cells = [
     "de-by:gymnasium-8-optik",
+    "de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung",
+    "de-by:gymnasium-8-geographie-tropen-passatzirkulation-wuesten",
+  ];
+  const retiredGym8Cells = [
     "de-by:gymnasium-8-mathematik-lineare-funktionen-gleichungssysteme",
     "de-by:gymnasium-8-mathematik-wahrscheinlichkeit-kreisgeometrie-bruchterme",
     "de-by:gymnasium-8-physik-mechanik-energie-arbeit-leistung-maschinen",
     "de-by:gymnasium-8-physik-waermelehre-thermodynamik-energieumwandlung",
     "de-by:gymnasium-8-chemie-stoffe-reaktionen-atommodelle-rutherford",
     "de-by:gymnasium-8-chemie-pse-ionenbindung-elektronenpaarbindung",
-    "de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung",
     "de-by:gymnasium-8-deutsch-eroerterung-drama-novelle-textanalyse",
     "de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa",
     "de-by:gymnasium-8-latein-ablativus-absolutus-konjunktive-consecutio",
     "de-by:gymnasium-8-franzoesisch-imparfait-passe-compose-objektpronomen",
     "de-by:gymnasium-8-biologie-verdauung-stoffwechsel-blutkreislauf-herz",
-    "de-by:gymnasium-8-geographie-tropen-passatzirkulation-wuesten",
     "de-by:gymnasium-8-geschichte-absolutismus-franzoesische-revolution-1848",
     "de-by:gymnasium-8-wirtschaft-recht-markt-geld-verbraucherschutz",
   ];
 
-  it("all 16 Gymnasium 8 cells are bundled and retrievable", () => {
+  it("the 3 remaining Gymnasium 8 school cells are bundled and retrievable", () => {
     const allCells = listBundledCells();
     const cellIds = allCells.map((c) => c.tile_id);
 
@@ -47,25 +53,20 @@ describe("Gymnasium Klasse 8 Bayern LehrplanPLUS Cells", () => {
         expect(curr?.grade).toBe(8);
       }
     }
+    expect(
+      allCells.filter((c) => c.tile_id.startsWith("de-by:gymnasium-8-")).length,
+    ).toBe(gym8Cells.length);
   });
 
-  it("allows seamless co-enrolment across NTG, SG, WSG branches for Grade 8", () => {
-    const allCells = listBundledCells();
-    const gym8Only = allCells.filter((c) => gym8Cells.includes(c.tile_id));
-    expect(gym8Only.length).toBe(16);
-
-    const totalAtoms = gym8Only.reduce((acc, c) => acc + c.atoms.length, 0);
-    const totalItems = gym8Only.reduce(
-      (acc, c) =>
-        acc +
-        c.atoms.reduce(
-          (itemAcc, a) => itemAcc + (a.practice_items?.length || 0),
-          0,
-        ),
-      0,
-    );
-
-    expect(totalAtoms).toBeGreaterThanOrEqual(34);
-    expect(totalItems).toBeGreaterThanOrEqual(68);
+  it("keeps the 13 retired Gymnasium 8 school cells out of the bundle", () => {
+    const cellIds = listBundledCells().map((c) => c.tile_id);
+    for (const retiredId of retiredGym8Cells) {
+      expect(cellIds).not.toContain(retiredId);
+      const file = `de-by-${retiredId.slice("de-by:".length)}-kvt.json`;
+      expect(
+        existsSync(join(__dirname, "../fixtures/legacy", file)),
+        file,
+      ).toBe(true);
+    }
   });
 });

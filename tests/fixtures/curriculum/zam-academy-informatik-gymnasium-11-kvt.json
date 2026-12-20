@@ -1,0 +1,2040 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:informatik-gymnasium-11",
+  "version": "2026.12.3",
+  "title": "Informatik 11 Gymnasium (ZAM Academy)",
+  "description": "Informatik und spät beginnende Informatik nach LehrplanPLUS Bayern. Interaktive Werkstätten und Aufgaben auf zwei Niveaus.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/informatik/ntg",
+      "checked": "2026-12-06",
+      "label": "LehrplanPLUS Bayern · Informatik 11 (NTG)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/informatik/mug_swg_sg",
+      "checked": "2026-12-06",
+      "label": "LehrplanPLUS Bayern · spät beginnende Informatik 11"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M95N4CQ64YBJ81AZF13PRVYM",
+      "atom_uri": "urn:zam:atom:01M95N4CQ64YBJ81AZF13PRVYM",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-graphen",
+      "title": "Graph und Adjazenzmatrix",
+      "domain": "informatik/graphen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-graphen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "graphen",
+          "topic_title": "Graphen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Graphen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ6TFR16F9PRRGR88PT",
+          "slug": "inf11-graphen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Zelle beschreibt die gerichtete Kante A → B?",
+          "concept": "Zeile A, Spalte B",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-graphen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zeile A, Spalte B",
+              "Zeile B, Spalte A"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ69KEQJNPMG528Y2CR",
+          "slug": "inf11-graphen-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum ist eine gerichtete Matrix mit A → B, aber ohne B → A, nicht symmetrisch?",
+          "concept": "Die gespiegelten Einträge unterscheiden sich.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-graphen",
+          "sample_solution": "Zeile A und Spalte B zeigen eine Kante. In Zeile B und Spalte A fehlt die Kante. Symmetrie verlangt gleiche Einträge an diesen beiden Stellen."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ6DYXCGQGBXEFCNGH4",
+      "atom_uri": "urn:zam:atom:01M95N4CQ6DYXCGQGBXEFCNGH4",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-breitensuche",
+      "title": "Breitensuche",
+      "domain": "informatik/graphen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-breitensuche",
+      "prerequisites": [
+        {
+          "atom_id": "01M95N4CQ64YBJ81AZF13PRVYM"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "graphen",
+          "topic_title": "Graphen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Graphen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ6QNVEWTJRMCQVWTCK",
+          "slug": "inf11-breitensuche-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Datenstruktur bestimmt die Reihenfolge der Breitensuche?",
+          "concept": "Eine FIFO-Warteschlange",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-breitensuche",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine FIFO-Warteschlange",
+              "Ein LIFO-Stapel"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ64FFD3AWBD3FQTCS6",
+          "slug": "inf11-breitensuche-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum markiert eine Breitensuche einen Knoten beim Einreihen?",
+          "concept": "Damit derselbe Knoten nicht mehrfach eingereiht wird.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-breitensuche",
+          "sample_solution": "B und C können denselben Nachbarn D finden. Sobald B den Knoten einreiht, sieht C die Markierung und reiht D nicht erneut ein."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ6R15FC2PY6QNKF9MS",
+      "atom_uri": "urn:zam:atom:01M95N4CQ6R15FC2PY6QNKF9MS",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-dijkstra",
+      "title": "Kürzeste Wege mit Dijkstra",
+      "domain": "informatik/graphen",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-dijkstra",
+      "prerequisites": [
+        {
+          "atom_id": "01M95N4CQ64YBJ81AZF13PRVYM"
+        },
+        {
+          "atom_id": "01M95N4CQ6DYXCGQGBXEFCNGH4"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "graphen",
+          "topic_title": "Graphen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb1",
+          "topic_title": "Graphen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ6XJMPTXEJWYM2H63N",
+          "slug": "inf11-dijkstra-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Kantengewichte braucht Dijkstra für seine Korrektheitsgarantie?",
+          "concept": "Durchgehend nichtnegative Kantengewichte",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-dijkstra",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durchgehend nichtnegative Kantengewichte",
+              "Durchgehend nichtpositive Kantengewichte"
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GBA0000000000000000J03"
+          ]
+        },
+        {
+          "id": "01M95N4CQ6941EZKWY9ZDK4RKW",
+          "slug": "inf11-dijkstra-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "B steht bei Distanz 7. D steht bei 4, D → B kostet 1. Was wird bei der Relaxation gespeichert?",
+          "concept": "Distanz 5 für B und D als Vorgänger.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-dijkstra",
+          "sample_solution": "Die Alternative über D kostet 4 + 1 = 5. Sie verbessert 7, deshalb werden Distanz und Vorgänger für B gemeinsam ersetzt."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ6XK34WHQQ3KKVM5MS",
+      "atom_uri": "urn:zam:atom:01M95N4CQ6XK34WHQQ3KKVM5MS",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-variablen",
+      "title": "Variablen und Bedingungen",
+      "domain": "informatik/algorithmik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-variablen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "algorithmik",
+          "topic_title": "Algorithmik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "HG",
+          "topic_code": "lb1",
+          "topic_title": "Algorithmik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SG",
+          "topic_code": "lb1",
+          "topic_title": "Algorithmik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "MuG",
+          "topic_code": "lb1",
+          "topic_title": "Algorithmik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SWG",
+          "topic_code": "lb1",
+          "topic_title": "Algorithmik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ6D1JQSWS68YH4PYHD",
+          "slug": "inf11-variablen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welchen Datentyp liefert eine Bedingung wie n > 4?",
+          "concept": "Wahrheitswert",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-variablen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wahrheitswert",
+              "Zeichenkette"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ6J2MSNYBZS0H45YD1",
+          "slug": "inf11-variablen-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Eine Variable n ist 5. Beschreibe n = n + 2.",
+          "concept": "Berechne zuerst 5 + 2 und speichere 7 in n.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-variablen",
+          "sample_solution": "Die rechte Seite verwendet den alten Wert. Erst nach der Addition wird der bisherige Wert der Variablen durch 7 ersetzt."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ6TVV3T7B8H297T2NA",
+      "atom_uri": "urn:zam:atom:01M95N4CQ6TVV3T7B8H297T2NA",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-schleifen",
+      "title": "Wiederholungen",
+      "domain": "informatik/algorithmik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-schleifen",
+      "prerequisites": [
+        {
+          "atom_id": "01M95N4CQ6XK34WHQQ3KKVM5MS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "algorithmik",
+          "topic_title": "Algorithmik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "HG",
+          "topic_code": "lb1",
+          "topic_title": "Algorithmik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SG",
+          "topic_code": "lb1",
+          "topic_title": "Algorithmik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "MuG",
+          "topic_code": "lb1",
+          "topic_title": "Algorithmik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SWG",
+          "topic_code": "lb1",
+          "topic_title": "Algorithmik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ6RETMD6H16MWPRSC0",
+          "slug": "inf11-schleifen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann prüft while die Bedingung zum ersten Mal?",
+          "concept": "Vor dem ersten Durchlauf",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-schleifen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vor dem ersten Durchlauf",
+              "Nach dem ersten Durchlauf"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ6331WP4ZW3705EDGG",
+          "slug": "inf11-schleifen-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum läuft eine Schleife mit n = 3 und while (n > 0) mit n = n + 1 unbegrenzt weiter?",
+          "concept": "n wächst und bleibt positiv.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-schleifen",
+          "sample_solution": "Die Bedingung ist beim Start wahr. Jede Wiederholung erhöht n, sodass kein Durchlauf den Zustand herstellt, bei dem die Bedingung falsch wäre."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ6ZNFYNQ6STJFA2HNY",
+      "atom_uri": "urn:zam:atom:01M95N4CQ6ZNFYNQ6STJFA2HNY",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-funktionen",
+      "title": "Funktionen und Testfälle",
+      "domain": "informatik/algorithmik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-funktionen",
+      "prerequisites": [
+        {
+          "atom_id": "01M95N4CQ6XK34WHQQ3KKVM5MS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "algorithmik",
+          "topic_title": "Algorithmik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "HG",
+          "topic_code": "lb1",
+          "topic_title": "Algorithmik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SG",
+          "topic_code": "lb1",
+          "topic_title": "Algorithmik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "MuG",
+          "topic_code": "lb1",
+          "topic_title": "Algorithmik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SWG",
+          "topic_code": "lb1",
+          "topic_title": "Algorithmik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ6E0HZPNNJBGSGBPEF",
+          "slug": "inf11-funktionen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was übergibt return an die aufrufende Stelle?",
+          "concept": "Den Rückgabewert",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-funktionen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Rückgabewert",
+              "Den Namen des Parameters"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ6KC4S8A67CV805SAQ",
+          "slug": "inf11-funktionen-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Mit welchen drei Eingaben prüfst du eine ganzzahlige Zutrittsgrenze ab 16?",
+          "concept": "15, 16 und 17 mit Sollwerten falsch, wahr und wahr.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-funktionen",
+          "sample_solution": "Die Werte liegen unmittelbar unter, genau auf und über der Grenze. Der Wert 16 unterscheidet insbesondere die beabsichtigte Regel ab 16 von der fehlerhaften Regel über 16."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ6XR1XZ5W5S5B91S9E",
+      "atom_uri": "urn:zam:atom:01M95N4CQ6XR1XZ5W5S5B91S9E",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-listen",
+      "title": "Listen durchsuchen und sortieren",
+      "domain": "informatik/algorithmik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-listen",
+      "prerequisites": [
+        {
+          "atom_id": "01M95N4CQ6TVV3T7B8H297T2NA"
+        },
+        {
+          "atom_id": "01M95N4CQ6ZNFYNQ6STJFA2HNY"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "algorithmik",
+          "topic_title": "Algorithmik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "HG",
+          "topic_code": "lb1",
+          "topic_title": "Algorithmik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SG",
+          "topic_code": "lb1",
+          "topic_title": "Algorithmik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "MuG",
+          "topic_code": "lb1",
+          "topic_title": "Algorithmik",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SWG",
+          "topic_code": "lb1",
+          "topic_title": "Algorithmik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ67932PR8ZBZX22323",
+          "slug": "inf11-listen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was ist ein geeigneter Startwert für die Maximumsuche in einer nichtleeren Liste?",
+          "concept": "Der erste vorhandene Wert",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-listen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der erste vorhandene Wert",
+              "Immer die Zahl 0"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ6C3D33V5G2PCQ74FG",
+          "slug": "inf11-listen-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum scheitert der Startwert 0 für die Maximumsuche in [−8, −3, −5]?",
+          "concept": "0 kommt nicht in der Liste vor und ist größer als alle Einträge.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-listen",
+          "sample_solution": "Kein Eintrag kann den anfänglichen Wert 0 übertreffen. Beginne mit −8, aktualisiere auf −3 und behalte −3 beim Vergleich mit −5."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ6M5N9ZQ9X3TDB2CZT",
+      "atom_uri": "urn:zam:atom:01M95N4CQ6M5N9ZQ9X3TDB2CZT",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-codierung",
+      "title": "Information codieren und prüfen",
+      "domain": "informatik/codierung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-codierung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "codierung",
+          "topic_title": "Codierung und Verschlüsselung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "HG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "MuG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SWG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ6Q1TH8SNMXXHM8DG6",
+          "slug": "inf11-codierung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was prüft die GTIN-Prüfziffer?",
+          "concept": "Ob die Ziffern zur Prüfregel passen",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-codierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ob die Ziffern zur Prüfregel passen",
+              "Ob das Produkt tatsächlich echt ist"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ629HRFQFSM44RVAHP",
+          "slug": "inf11-codierung-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Die gewichtete Nutzsumme einer GTIN beträgt 68. Welche Prüfziffer passt und warum?",
+          "concept": "2, denn 68 + 2 ergibt 70.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-codierung",
+          "sample_solution": "Die letzte Ziffer ergänzt die gewichtete Summe zu einem Vielfachen von 10. Das kleinste nichtnegative Ergänzungsstück von 68 bis zu einem solchen Wert ist 2."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ6A657EZ679AASS15C",
+      "atom_uri": "urn:zam:atom:01M95N4CQ6A657EZ679AASS15C",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-zahlensysteme",
+      "title": "Binär und hexadezimal rechnen",
+      "domain": "informatik/codierung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-zahlensysteme",
+      "prerequisites": [
+        {
+          "atom_id": "01M95N4CQ6M5N9ZQ9X3TDB2CZT"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "codierung",
+          "topic_title": "Codierung und Verschlüsselung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "HG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "MuG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SWG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ6K40N6D3R4ZN319Z2",
+          "slug": "inf11-zahlensysteme-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie vielen Bits entspricht eine Hexziffer?",
+          "concept": "Vier Bits",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-zahlensysteme",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vier Bits",
+              "Acht Bits"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ6KP6H73CJ5JA6N97W",
+          "slug": "inf11-zahlensysteme-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wandle 0010 1101 in Hex und Dezimal um.",
+          "concept": "Hex 2D; dezimal 45.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-zahlensysteme",
+          "sample_solution": "Die Bits 0010 ergeben 2 und 1101 ergeben 13, also D. Der Dezimalwert beträgt 2 · 16 + 13, insgesamt 45."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ66TAPR57VE8MMPW5Y",
+      "atom_uri": "urn:zam:atom:01M95N4CQ66TAPR57VE8MMPW5Y",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-caesar",
+      "title": "Caesar-Verschlüsselung",
+      "domain": "informatik/codierung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-caesar",
+      "prerequisites": [
+        {
+          "atom_id": "01M95N4CQ6M5N9ZQ9X3TDB2CZT"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "codierung",
+          "topic_title": "Codierung und Verschlüsselung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "HG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "MuG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SWG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ60CGEBC4GDWRE40HK",
+          "slug": "inf11-caesar-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie entschlüsselst du mit Caesar-Schlüssel k?",
+          "concept": "Ziehe k modulo 26 ab.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-caesar",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ziehe k modulo 26 ab.",
+              "Addiere k modulo 26."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ6ABS28747JC1NK4ZB",
+          "slug": "inf11-caesar-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum bietet Caesar mit A bis Z keinen geeigneten Schutz für vertrauliche Dateien?",
+          "concept": "Der Schlüsselraum hat nur 26 verschiedene Verschiebungen.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-caesar",
+          "sample_solution": "Es gibt genau 26 Reste modulo 26 einschließlich 0. Schlüssel mit demselben Rest ergeben denselben Geheimtext; ein langer Text vergrößert den Schlüsselraum deshalb nicht."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ6FYFRH35RKMJ7AXEK",
+      "atom_uri": "urn:zam:atom:01M95N4CQ6FYFRH35RKMJ7AXEK",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-signaturen",
+      "title": "Schlüssel, Signatur und Zertifikat",
+      "domain": "informatik/codierung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-signaturen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "codierung",
+          "topic_title": "Codierung und Verschlüsselung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "HG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "MuG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SWG",
+          "topic_code": "lb2",
+          "topic_title": "Codierung und Verschlüsselung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ61JD1P4C7KEG0HHCZ",
+          "slug": "inf11-signaturen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche zwei Schutzziele stützt eine gültige digitale Signatur bei geprüfter Schlüsselzuordnung?",
+          "concept": "Authentizität und Integrität",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-signaturen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Authentizität und Integrität",
+              "Nur Vertraulichkeit (Geheimhaltung)"
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GC90000000000000000J03"
+          ]
+        },
+        {
+          "id": "01M95N4CQ62G339F3NCSN5MVWB",
+          "slug": "inf11-signaturen-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Eine Datei besteht die Signaturprüfung mit einem unbekannten Schlüssel. Warum reicht das nicht zum Nachweis der Absenderin?",
+          "concept": "Der öffentliche Schlüssel muss vertrauenswürdig der Absenderin zugeordnet sein.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-signaturen",
+          "sample_solution": "Die Signaturprüfung bezieht sich auf den verwendeten Schlüssel. Prüfe zusätzlich die Identitätsbindung, etwa anhand eines dafür vertrauenswürdigen und gültigen Zertifikats."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ6HMSF8YKMPDT3AHFC",
+      "atom_uri": "urn:zam:atom:01M95N4CQ6HMSF8YKMPDT3AHFC",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-adressen",
+      "title": "Adressen auf dem Weg durchs Internet",
+      "domain": "informatik/netzwerke",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-adressen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "netzwerke",
+          "topic_title": "Kommunikation in Netzwerken, Internet"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Kommunikation in Netzwerken, Internet",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "HG",
+          "topic_code": "lb3",
+          "topic_title": "Kommunikation in Netzwerken, Internet",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SG",
+          "topic_code": "lb3",
+          "topic_title": "Kommunikation in Netzwerken, Internet",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "MuG",
+          "topic_code": "lb3",
+          "topic_title": "Kommunikation in Netzwerken, Internet",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SWG",
+          "topic_code": "lb3",
+          "topic_title": "Kommunikation in Netzwerken, Internet",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ6HT2QPP6BVBJG97QR",
+          "slug": "inf11-adressen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wozu dient DNS beim Aufruf einer Website?",
+          "concept": "Einen Namen in eine IP-Adresse auflösen",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-adressen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einen Namen in eine IP-Adresse auflösen",
+              "Die MAC-Adresse des entfernten Geräts routen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ6K2WZB3TCFZACWZ3Q",
+          "slug": "inf11-adressen-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum verwendet der erste Ethernet-Rahmen zum entfernten Server die MAC des lokalen Routers?",
+          "concept": "Der Router ist das nächste Ziel auf dem lokalen Teilstück.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-adressen",
+          "sample_solution": "Die IP-Adresse bezeichnet weiterhin das entfernte Ziel. Auf dem aktuellen Netzabschnitt kann der Rahmen zunächst nur dem lokalen Router zugestellt werden."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ6Q2SX5BK45G0AB2PJ",
+      "atom_uri": "urn:zam:atom:01M95N4CQ6Q2SX5BK45G0AB2PJ",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-schichten",
+      "title": "Ein Paket durch vier Schichten",
+      "domain": "informatik/netzwerke",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-schichten",
+      "prerequisites": [
+        {
+          "atom_id": "01M95N4CQ6HMSF8YKMPDT3AHFC"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "netzwerke",
+          "topic_title": "Kommunikation in Netzwerken, Internet"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Kommunikation in Netzwerken, Internet",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "HG",
+          "topic_code": "lb3",
+          "topic_title": "Kommunikation in Netzwerken, Internet",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SG",
+          "topic_code": "lb3",
+          "topic_title": "Kommunikation in Netzwerken, Internet",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "MuG",
+          "topic_code": "lb3",
+          "topic_title": "Kommunikation in Netzwerken, Internet",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SWG",
+          "topic_code": "lb3",
+          "topic_title": "Kommunikation in Netzwerken, Internet",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ6SG8XKJZWGK5AFP0R",
+          "slug": "inf11-schichten-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Zu welcher Schicht gehört die IP-Weiterleitung eines Routers?",
+          "concept": "Zur Vermittlungsschicht",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-schichten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zur Vermittlungsschicht",
+              "Zur Anwendungsschicht"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ684MQK7RRCS4YR622",
+          "slug": "inf11-schichten-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Beschreibe die Verpackung einer HTTP-Anfrage im vereinfachten TCP/IP-Ethernet-Modell.",
+          "concept": "TCP transportiert die Daten in IP-Paketen, die lokal in Ethernet-Rahmen stecken.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-schichten",
+          "sample_solution": "HTTP definiert die Anwendungsnachricht. TCP liefert den geordneten Strom, IP vermittelt seine Pakete zwischen Netzen und der Rahmen trägt das IP-Paket auf dem lokalen Abschnitt."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ6ERM9DM72GFYSMD3H",
+      "atom_uri": "urn:zam:atom:01M95N4CQ6ERM9DM72GFYSMD3H",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-web-datenschutz",
+      "title": "Webanfrage, Cookies und Datenschutz",
+      "domain": "informatik/netzwerke",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-web-datenschutz",
+      "prerequisites": [
+        {
+          "atom_id": "01M95N4CQ6Q2SX5BK45G0AB2PJ"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "netzwerke",
+          "topic_title": "Kommunikation in Netzwerken, Internet"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Kommunikation in Netzwerken, Internet",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "HG",
+          "topic_code": "lb3",
+          "topic_title": "Kommunikation in Netzwerken, Internet",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SG",
+          "topic_code": "lb3",
+          "topic_title": "Kommunikation in Netzwerken, Internet",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "MuG",
+          "topic_code": "lb3",
+          "topic_title": "Kommunikation in Netzwerken, Internet",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SWG",
+          "topic_code": "lb3",
+          "topic_title": "Kommunikation in Netzwerken, Internet",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ6CJ4X1JDFCXSC4D83",
+          "slug": "inf11-web-datenschutz-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wer startet eine typische Webanfrage?",
+          "concept": "Der Client",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-web-datenschutz",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Client",
+              "Der Server"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ64DRF2A2GRW39DGNG",
+          "slug": "inf11-web-datenschutz-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum kann eine Fahrplanauskunft ohne dauerhaften Standortzugriff auskommen?",
+          "concept": "Start, Ziel und Zeit reichen für die Berechnung.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-web-datenschutz",
+          "sample_solution": "Der Browser kann eine eingetippte Startstation übermitteln. Eine dauerhafte Freigabe offenbart zusätzliche Informationen, die der Dienst für diese Anfrage nicht benötigt."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ61HPVJH52HH9XB6DD",
+      "atom_uri": "urn:zam:atom:01M95N4CQ61HPVJH52HH9XB6DD",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-http-client",
+      "title": "Einen einfachen HTTP-Client schreiben",
+      "domain": "informatik/netzwerke",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-http-client",
+      "prerequisites": [
+        {
+          "atom_id": "01M95N4CQ6ERM9DM72GFYSMD3H"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "netzwerke",
+          "topic_title": "Kommunikation in Netzwerken, Internet"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb3",
+          "topic_title": "Kommunikation in Netzwerken, Internet",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ665TCVT1N11A5QSQ9",
+          "slug": "inf11-http-client-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet HTTP 404 für einen einfachen Client?",
+          "concept": "Der Server findet die Ressource nicht.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-http-client",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Server findet die Ressource nicht.",
+              "Der Client hat vom Server überhaupt keine Antwort erhalten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ64EMT417F0YDPZR79",
+          "slug": "inf11-http-client-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheidet der HTTP-Client 404 und eine fehlgeschlagene Verbindung?",
+          "concept": "404 ist ein Antwortstatus. Eine fehlende Verbindung löst den Fehlerzweig aus.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-http-client",
+          "sample_solution": "Bei 404 liefert fetch ein Antwortobjekt mit Status 404; dabei ist response.ok gleich false. Bei einem Verbindungsfehler wird das Versprechen verworfen; dann gibt es keinen HTTP-Status der erwarteten Anfrage."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ60JY9NBPM63R3ZQ2S",
+      "atom_uri": "urn:zam:atom:01M95N4CQ60JY9NBPM63R3ZQ2S",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-ki-verfahren",
+      "title": "Was nennen wir künstliche Intelligenz?",
+      "domain": "informatik/ki",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-ki-verfahren",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "ki",
+          "topic_title": "Künstliche Intelligenz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "HG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "MuG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SWG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ62FZ4ZF50PTNNRECG",
+          "slug": "inf11-ki-verfahren-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Woran erkennst du überwachtes Lernen?",
+          "concept": "Trainingsbeispiele haben bekannte Zielwerte.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-ki-verfahren",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Trainingsbeispiele haben bekannte Zielwerte.",
+              "Es gibt keine Zielwerte für Trainingsbeispiele."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ6M86S6FHQ1HJYEGN0",
+          "slug": "inf11-ki-verfahren-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Worin unterscheiden sich ein regelbasierter und ein aus Beispielen gelernter Nachrichtenfilter?",
+          "concept": "Der eine nutzt vorgegebene Regeln, der andere leitet Entscheidungen aus Beispielen ab.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-ki-verfahren",
+          "sample_solution": "Eine Regel kann ein fest definiertes Wort prüfen. Ein lernendes Verfahren kann aus beschrifteten Nachrichten mehrere Merkmale für die Zuordnung nutzen."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ640EP4VN3W3CDASJN",
+      "atom_uri": "urn:zam:atom:01M95N4CQ640EP4VN3W3CDASJN",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-knn",
+      "title": "Die k nächsten Nachbarn",
+      "domain": "informatik/ki",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-knn",
+      "prerequisites": [
+        {
+          "atom_id": "01M95N4CQ60JY9NBPM63R3ZQ2S"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "ki",
+          "topic_title": "Künstliche Intelligenz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "HG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "MuG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SWG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ65W2PVXBYKFTNH25D",
+          "slug": "inf11-knn-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet k bei den k nächsten Nachbarn?",
+          "concept": "Die Zahl der berücksichtigten Nachbarn",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-knn",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Zahl der berücksichtigten Nachbarn",
+              "Der quadrierte Abstand zum nächsten Punkt"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ6D8R88NK65P7P3ETR",
+          "slug": "inf11-knn-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Für k = 1 gewinnt A, für k = 3 gewinnt B. Wie kann das passieren?",
+          "concept": "Das nächste Beispiel ist A, zwei der nächsten drei sind B.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-knn",
+          "sample_solution": "Bei k = 1 entscheidet ein Beispiel allein. Bei k = 3 stimmen alle drei Beispiele ab, sodass die beiden Beispiele der Klasse B die Mehrheitsentscheidung ändern."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ6KJFQEVN7D8N3R46N",
+      "atom_uri": "urn:zam:atom:01M95N4CQ6KJFQEVN7D8N3R46N",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-trainingsdaten",
+      "title": "Trainingsdaten und Testdaten",
+      "domain": "informatik/ki",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-trainingsdaten",
+      "prerequisites": [
+        {
+          "atom_id": "01M95N4CQ640EP4VN3W3CDASJN"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "ki",
+          "topic_title": "Künstliche Intelligenz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "HG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "MuG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SWG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ6P8ESJHRJ145FX5GP",
+          "slug": "inf11-trainingsdaten-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Daten prüfen die Qualität am Ende unabhängig?",
+          "concept": "Die zuvor unangetasteten Testdaten",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-trainingsdaten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die zuvor unangetasteten Testdaten",
+              "Die zum Einstellen des Modells verwendeten Daten"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ688GWMZJ2BC66A89J",
+          "slug": "inf11-trainingsdaten-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Insgesamt sind 90 von 100 Vorhersagen richtig. Bei Nacht sind es 1 von 10. Was folgt für eine Nachtanwendung?",
+          "concept": "Die Gesamtquote überschätzt die gezeigte Qualität bei Nacht.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-trainingsdaten",
+          "sample_solution": "Der Gesamttest enthält vorwiegend andere Fälle. Für die spätere Umgebung ist die Nachtgruppe wichtig; dort sind in diesem Test neun von zehn Vorhersagen falsch."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ67JD679AZRE0BB6P8",
+      "atom_uri": "urn:zam:atom:01M95N4CQ67JD679AZRE0BB6P8",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-perzeptron",
+      "title": "Perzeptron und Delta-Lernregel",
+      "domain": "informatik/ki",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-perzeptron",
+      "prerequisites": [
+        {
+          "atom_id": "01M95N4CQ60JY9NBPM63R3ZQ2S"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "ki",
+          "topic_title": "Künstliche Intelligenz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "HG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "MuG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SWG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ6S0AQ6B9BXB97CXZ5",
+          "slug": "inf11-perzeptron-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bewirkt ein Lernschritt, wenn Soll und Ist übereinstimmen?",
+          "concept": "Keine Änderung an Gewichten oder Bias",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-perzeptron",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Keine Änderung an Gewichten oder Bias",
+              "Alle Gewichte werden erhöht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ6NNE6VRD1RT5PVRHY",
+          "slug": "inf11-perzeptron-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Ein Neuron hat w = (1, 2), x = (1, 1) und b = −2. Die Schwelle ist 0. Was gibt es aus?",
+          "concept": "1, denn die gewichtete Summe ist 1.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-perzeptron",
+          "sample_solution": "Multipliziere jeden Eingang mit seinem Gewicht und addiere alles mit dem Bias: 1 · 1 + 1 · 2 − 2 ergibt 1. Die Summe ist nichtnegativ."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ6BM7NZ85T12WYSB66",
+      "atom_uri": "urn:zam:atom:01M95N4CQ6BM7NZ85T12WYSB66",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-ki-entscheidung",
+      "title": "KI-Vorschläge beurteilen",
+      "domain": "informatik/ki",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-ki-entscheidung",
+      "prerequisites": [
+        {
+          "atom_id": "01M95N4CQ6KJFQEVN7D8N3R46N"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "ki",
+          "topic_title": "Künstliche Intelligenz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "HG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "MuG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "SWG",
+          "topic_code": "lb4",
+          "topic_title": "Künstliche Intelligenz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ6RAB8KP0C010W3C7J",
+          "slug": "inf11-ki-entscheidung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was macht KI-Entscheidungen für Betroffene korrigierbar?",
+          "concept": "Ein Einspruchsweg zu einer zuständigen Person",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-ki-entscheidung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Einspruchsweg zu einer zuständigen Person",
+              "Eine längere automatisch erzeugte Begründung"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ6571FJSQPTN2D05G5",
+          "slug": "inf11-ki-entscheidung-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie begrenzt eine Lehrkraft das Risiko falsch geschriebener Fachbegriffe in automatisch erzeugten Untertiteln?",
+          "concept": "Wichtige Stellen am Ton prüfen und Fachbegriffe korrigieren.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-ki-entscheidung",
+          "sample_solution": "Die Lehrkraft gleicht die betreffenden Stellen mit dem gesprochenen Text ab. Anschließend korrigiert sie abweichende Fachbegriffe, bevor die Lernenden die Untertitel verwenden."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ6VZ5AC6V8JTH9ZN9D",
+      "atom_uri": "urn:zam:atom:01M95N4CQ6VZ5AC6V8JTH9ZN9D",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-projekt-modell",
+      "title": "Campuswege modellieren",
+      "domain": "informatik/vertiefung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-projekt-modell",
+      "prerequisites": [
+        {
+          "atom_id": "01M95N4CQ6R15FC2PY6QNKF9MS"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "vertiefung",
+          "topic_title": "Vertiefung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb5",
+          "topic_title": "Vertiefung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ6FR3DQC7Y2FMQ69K4",
+          "slug": "inf11-projekt-modell-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wann entfernst du Treppenkanten bei der Suche nach einem stufenfreien Weg?",
+          "concept": "Vor der Wegsuche",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-projekt-modell",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vor der Wegsuche",
+              "Erst nach der Wahl des schnellsten Weges"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ6FD48F2DC36YK146E",
+          "slug": "inf11-projekt-modell-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Treppe E–A kostet 2 min, stufenfrei E–H 4 min und H–A 3 min. Welche Strecke ist stufenfrei?",
+          "concept": "E–H–A in 7 min.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-projekt-modell",
+          "sample_solution": "Die Treppe entfällt als unzulässige Kante. Die beiden verbleibenden stufenfreien Kanten ergeben zusammen 4 + 3 = 7 Minuten."
+        }
+      ]
+    },
+    {
+      "id": "01M95N4CQ6SB2EWWWXPK6G101H",
+      "atom_uri": "urn:zam:atom:01M95N4CQ6SB2EWWWXPK6G101H",
+      "namespace": "zam-academy-informatik-gymnasium-11",
+      "slug": "inf11-projekt-test",
+      "title": "Campusnavigation prüfen und erklären",
+      "domain": "informatik/vertiefung",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-projekt-test",
+      "prerequisites": [
+        {
+          "atom_id": "01M95N4CQ6VZ5AC6V8JTH9ZN9D"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "informatik-gymnasium-11",
+          "topic_code": "vertiefung",
+          "topic_title": "Vertiefung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "informatik",
+          "track": "NTG",
+          "topic_code": "lb5",
+          "topic_title": "Vertiefung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M95N4CQ65NN9Z8XDJ6HPC6N9",
+          "slug": "inf11-projekt-test-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was erwartest du bei Start gleich Ziel?",
+          "concept": "Eine Route ohne Kanten mit Distanz 0",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-projekt-test",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Route ohne Kanten mit Distanz 0",
+              "Eine Fehlermeldung wegen Unerreichbarkeit"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M95N4CQ67FZ9E6Z8AHK28605",
+          "slug": "inf11-projekt-test-anwenden",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Womit prüfst du die Fehlermeldung für ein unerreichbares Ziel im Campusplan?",
+          "concept": "Sperre die einzige zulässige Route und vergleiche die Meldung mit der erwarteten Ausgabe.",
+          "source_link": "https://academy.zam-os.org/informatik-gymnasium-11/#lesson=inf11-projekt-test",
+          "sample_solution": "Notiere Karte, Sperrung und Sollmeldung vor dem Lauf. Das Ziel ist danach unerreichbar; die Anwendung soll verständlich erklären, dass kein stufenfreier Weg verfügbar ist."
+        }
+      ]
+    }
+  ]
+}

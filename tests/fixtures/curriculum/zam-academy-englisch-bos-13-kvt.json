@@ -1,0 +1,2999 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:englisch-bos-13",
+	"version": "2026.12.1",
+	"title": "Englisch 13 Berufsoberschule Bayern (alle Ausbildungsrichtungen)",
+	"description": "42 Lernlektionen und 84 Karten zu Englisch 13 an der Berufsoberschule: komplexes Hören, Lesen von Sachtexten und Literatur, fließendes Sprechen und Debattieren, Argumentieren, Textsorten, Sprachmittlung (E–D und D–E), elaborierter Wortschatz, Oberstufengrammatik, Intonation und Ironie, interkulturelle Perspektiven, Text- und Medienarbeit, Wissenschaftspropädeutik sowie gesellschaftliche Herausforderungen, Globalisierung, Sprache, Literatur und aktuelle Ereignisse.",
+	"publisher": "ZAM Academy",
+	"sources": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/bos/13/englisch",
+			"checked": "2026-12-18",
+			"label": "LehrplanPLUS Bayern · Englisch 13 Berufsoberschule"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01MA4MET630CWS2C8RJP2CREHT",
+			"atom_uri": "urn:zam:atom:01MA4MET630CWS2C8RJP2CREHT",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-listening-varieties",
+			"title": "Implicit intentions in varied Englishes",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-listening-varieties",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET63W43QPX6F09PFTHMH",
+					"slug": "ebos13-listening-varieties-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "“On paper the project looks promising. Still, can we see the audit before signing?” What does the speaker want?",
+					"concept": "To postpone approval until the figures can be checked.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"To postpone approval until the figures can be checked.",
+							"To approve now and publish the figures later."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-listening-varieties"
+				},
+				{
+					"id": "01MA4MET63DMZ31TG4SG0W7PSG",
+					"slug": "ebos13-listening-varieties-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a brief listener note for a fellow student explaining how to spot implicit disagreement in fast, unstructured debates.",
+					"concept": "Implizite Sprechabsichten erkennst du an Einschränkungen, Ironie- oder Kontrastsignalen und dem konkreten Vorschlag am Ende, nicht allein an der höflichen Eröffnung.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "In fast debates, speakers rarely begin with a blunt refusal. Listen first for framing phrases such as on paper or to be fair, which often introduce a polite concession before the actual objection. Second, ignore brief background noise and mark missed words instead of stopping. Third, pay close attention to hedging words like though or still and to the concrete action requested at the end, because that usually reveals the speaker’s real intention."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-listening-varieties"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET632Y9KXC5PHW0TDWV4",
+			"atom_uri": "urn:zam:atom:01MA4MET632Y9KXC5PHW0TDWV4",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-listening-speech-film",
+			"title": "Speeches, documentaries and film cues",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-listening-speech-film",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET630CWS2C8RJP2CREHT",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET63Y2KHYEFV7R8ZBPGB",
+					"slug": "ebos13-listening-speech-film-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "A minister promises prosperity. The film cuts to a silent worker folding a retraining leaflet. How can this edit affect viewers?",
+					"concept": "The contrast invites doubt about who will benefit.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The contrast invites doubt about who will benefit.",
+							"The edit confirms that retraining has already raised wages."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-listening-speech-film"
+				},
+				{
+					"id": "01MA4MET63KC0PV2QJF7R1YTWJ",
+					"slug": "ebos13-listening-speech-film-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Outline a short viewing guide for a film club showing how to evaluate bias in a political documentary.",
+					"concept": "Analysiere Hörsehtexte immer im Zusammenspiel von Wortlaut, Bildausschnitt, Schnitt und Tonspur — Widersprüche zwischen Bild und Ton zeigen oft die eigentliche Haltung.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "First, note the documentary’s main claim and check which facts are verified by named sources. Second, watch the editing: notice whether one speaker is framed in bright, wide shots while a critic appears only in brief close-ups or dim rooms. Third, listen to the soundtrack and ambient noise, because sombre music or sudden silence can steer emotional judgement without adding evidence. Finally, ask which perspective is missing from the screen."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-listening-speech-film"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET63HW428GQ02B0DRPBS",
+			"atom_uri": "urn:zam:atom:01MA4MET63HW428GQ02B0DRPBS",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-listening-stance",
+			"title": "Read implied attitudes in debate",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-listening-stance",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET632Y9KXC5PHW0TDWV4",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET63SGMQ0F2A2FJMWAPJ",
+					"slug": "ebos13-listening-stance-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "“Nobody opposes safer stations. But whom does the scanner misidentify?” How does the speaker shift the debate?",
+					"concept": "From the goal of safety to the unequal risk of errors.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"From the goal of safety to the unequal risk of errors.",
+							"From the cost of the technology to the speed of scanning."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-listening-stance"
+				},
+				{
+					"id": "01MA4MET63PEB4T26FZ8S76Z50",
+					"slug": "ebos13-listening-stance-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "A researcher objects that face scanners at stations may misidentify some groups more often than others. As transit manager, acknowledge the risk, defend a limited use case and ask a follow-up question.",
+					"concept": "Achte in Debatten auf das Reframing: Wer die Leitfrage verschiebt, bestimmt, welche Werte und Belege überhaupt als relevant gelten.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Thank you for raising the accuracy issue, Dr Ortiz. We agree that independent audits must be published before full rollout. However, during major public events our staff face verified security threats where rapid identification can prevent harm. Would you support a narrowly scoped pilot project if the data were deleted automatically after twelve hours and overseen by an independent privacy board?"
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-listening-stance"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET6382GKECYZF03STG6R",
+			"atom_uri": "urn:zam:atom:01MA4MET6382GKECYZF03STG6R",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-reading-nonfiction",
+			"title": "Evaluate complex non-fiction as a source",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-reading-nonfiction",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET63HW428GQ02B0DRPBS",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET63W14VF6NP0KWWYVNX",
+					"slug": "ebos13-reading-nonfiction-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Two cities grow equally fast, but rents rise only in the city that sold its public housing. Which claim does this comparison challenge?",
+					"concept": "Growth inevitably drives up rents.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Growth inevitably drives up rents.",
+							"Housing policy can influence affordability."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-reading-nonfiction"
+				},
+				{
+					"id": "01MA4MET64FBBGHM87EH18XDF9",
+					"slug": "ebos13-reading-nonfiction-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "An article links the displacement of essential workers to sales of public housing. It mentions comparative studies but names no cities or dates. Explain how you could use the argument in an essay and which evidence you would seek.",
+					"concept": "Ein komplexer Sachtext ist nur dann eine starke Quelle, wenn du These, Vergleichsbeleg, sprachliche Wertung und Geltungsgrenze sauber auseinanderhältst.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "This passage is useful in an essay on social inequality because it links housing access for key workers directly to municipal ownership policies rather than treating high rents as natural. However, the excerpt refers generally to comparative studies without naming specific cities, dates or statistical margins. Before citing it as firm evidence, I would locate the underlying municipal data, check whether construction costs differed between the cities and compare tenant-protection laws. That way the passage serves as an analytical framework rather than an unverified proof."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-reading-nonfiction"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET647Y9S3A141SKDQAVP",
+			"atom_uri": "urn:zam:atom:01MA4MET647Y9S3A141SKDQAVP",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-reading-literature",
+			"title": "Analyse a complex literary passage",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-reading-literature",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET6382GKECYZF03STG6R",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET64EMX5NMQVDJ13A1R7",
+					"slug": "ebos13-reading-literature-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "A grandfather says nothing against a move abroad but places a spare house key beside a compass. What might this pairing suggest?",
+					"concept": "A wish to keep a route home open.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A wish to keep a route home open.",
+							"A demand that the traveller cancel the move."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-reading-literature"
+				},
+				{
+					"id": "01MA4MET64EFFEEPS7AJ5WT7TY",
+					"slug": "ebos13-reading-literature-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "A retired sailor points his compass towards the kitchen and leaves a spare key beside it when his grandchild wins a fellowship in Toronto. Analyse how these gestures connect migration and belonging.",
+					"concept": "Deute literarische Stellen nie bloß über das Gesagte: Erzählperspektive, wiederkehrende Symbole und stumme Handlungen tragen oft den eigentlichen Konflikt.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Rather than staging an open argument about leaving home, the excerpt portrays migration as a quiet negotiation between mobility and roots. The grandfather’s past at sea links his own history to the narrator’s academic move to Toronto, suggesting that movement across borders can echo across generations. At the same time, redirecting the compass toward the kitchen shows that home is defined through everyday care rather than fixed geography. By leaving the spare key without demanding promises, the older generation respects the narrator’s independence while keeping belonging open. Literature thus captures emotional tensions that statistical migration reports cannot measure."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-reading-literature"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET649WCH5A6N8Q4B36AA",
+			"atom_uri": "urn:zam:atom:01MA4MET649WCH5A6N8Q4B36AA",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-speaking-spontaneous",
+			"title": "Speak fluently on political and social issues",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-speaking-spontaneous",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET647Y9S3A141SKDQAVP",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET645NS1TVVQ6B3J4G1Q",
+					"slug": "ebos13-speaking-spontaneous-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "A town plans cheaper buses financed by parking fees. How can you open a debate by stating a position and acknowledging shopkeepers’ concerns?",
+					"concept": "I support lower fares, provided we test the impact on local shops first.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"I support lower fares, provided we test the impact on local shops first.",
+							"Before I give my view, let me list the different bus routes."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-speaking-spontaneous"
+				},
+				{
+					"id": "01MA4MET648JFNXR9339H7YA54",
+					"slug": "ebos13-speaking-spontaneous-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "At the town forum, an apprentice asks why the council should cut fares when the first bus arrives at 6:10 and the early shift starts at 6:00. Respond as a former trainee. Weigh the cost of an earlier bus against access to work and propose a trial.",
+					"concept": "Spontane Flüssigkeit entsteht durch klare Denkstruktur (Position — Beleg — Abwägung) und flexible Überleitungen, nicht durch auswendig gelernte Sätze.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "You are right to question the timetable. When I was training, missing the handover meant missing the safety briefing too. A free ticket would have made no difference if the first bus arrived ten minutes late. Running an extra service every day could be expensive, especially on quiet routes. Could we move one existing departure forward for six weeks, so the bus reaches the industrial estate at 5:40? I would ask employers to share shift times and the council to check how many passengers lose a connection elsewhere before making the change permanent."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-speaking-spontaneous"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET64KYHYYYE5K261Q1D0",
+			"atom_uri": "urn:zam:atom:01MA4MET64KYHYYYE5K261Q1D0",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-speaking-literary-debate",
+			"title": "Argue in socioeconomic and literary debates",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-speaking-literary-debate",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET649WCH5A6N8Q4B36AA",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET64FJ5AD6ZD0GJ206ZR",
+					"slug": "ebos13-speaking-literary-debate-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Elena waits two months to document discrimination before reporting it. How can a seminar test both the defence and criticism of her delay?",
+					"concept": "Weigh the need for evidence against harm to those affected while she waited.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Weigh the need for evidence against harm to those affected while she waited.",
+							"Judge her decision solely by whether the final report was accurate."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-speaking-literary-debate"
+				},
+				{
+					"id": "01MA4MET64XGDAE9KTCK1ZQ7E6",
+					"slug": "ebos13-speaking-literary-debate-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Elena discovers discrimination in a public agency. She waits two months to gather evidence while the harm continues. Connect her dilemma to whistleblowing and propose an institutional safeguard.",
+					"concept": "Überzeugendes Diskutieren verbindet Vorredner-Bezug, klares Kriterium und Text- oder Sachbeleg — in politischen wie in literarischen Streitfragen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Elena’s dilemma mirrors modern whistleblowing debates in public institutions and technology firms. Employees who witness harmful practices often face a choice between immediate disclosure, which risks legal retaliation and weak evidence, and delayed reporting, which prolongs harm to the public. Legal protection frameworks such as independent reporting offices exist precisely to narrow that gap. Discussing the novel therefore helps us ask not only what individuals ought to risk, but what institutional safeguards society must provide."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-speaking-literary-debate"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET64EE6CMJ91NTNEET4P",
+			"atom_uri": "urn:zam:atom:01MA4MET64EE6CMJ91NTNEET4P",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-speaking-paraphrase",
+			"title": "Bridge abstract gaps with paraphrase",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-speaking-paraphrase",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET64KYHYYYE5K261Q1D0",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET64H5NVBQCW5F50B5GW",
+					"slug": "ebos13-speaking-paraphrase-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "You forget “liability” in a formal debate. Which paraphrase preserves its legal meaning?",
+					"concept": "Legal responsibility for damage.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Legal responsibility for damage.",
+							"A personal feeling of regret about damage."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-speaking-paraphrase"
+				},
+				{
+					"id": "01MA4MET64HTMQ5Q7SZR4YCHTS",
+					"slug": "ebos13-speaking-paraphrase-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Rewrite the following bumpy sentence with false friends into natural, formal English: The actual politics must control the concurrency of global firms to protect our sympathy for democracy.",
+					"concept": "Fehlt ein abstraktes Fachwort, umschreibe es über Oberbegriff, Funktion oder Gegensatz im Zielregister — niemals durch Abbruch oder falsche wörtliche Übersetzung.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Current policymakers must regulate competition among multinational corporations to preserve public trust in democracy."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-speaking-paraphrase"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET64X1DZ11CJYSJ9ZDHJ",
+			"atom_uri": "urn:zam:atom:01MA4MET64X1DZ11CJYSJ9ZDHJ",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-writing-argument",
+			"title": "Develop a nuanced argumentative essay",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-writing-argument",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET64EE6CMJ91NTNEET4P",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET647TGW8M4F9KPE2F61",
+					"slug": "ebos13-writing-argument-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How can you address a privacy objection fairly in a paragraph supporting digital voting?",
+					"concept": "Explain the risk and assess whether a specific safeguard would reduce it.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Explain the risk and assess whether a specific safeguard would reduce it.",
+							"Acknowledge the objection briefly and change the subject to turnout."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-writing-argument"
+				},
+				{
+					"id": "01MA4MET648HVWV7P2WRS9QTE9",
+					"slug": "ebos13-writing-argument-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Draft a concise introduction and conclusion (three sentences each) framing an essay on whether digital voting should replace paper ballots.",
+					"concept": "Starke argumentative Absätze nehmen die stärkste Gegenthese ernst, wägen Folgen begründet ab und lenken den Fokus sprachlich präzise zum eigenen Urteil.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Introduction: As public services move online, many citizens ask whether elections should follow suit through digital voting. Proponents promise higher turnout and faster counts, whereas security experts warn against invisible manipulation at scale. Evaluating both accessibility and verifiability shows why online voting should remain a narrow supplement rather than a full replacement for paper ballots. Conclusion: Ultimately, democratic legitimacy depends not only on convenience, but on whether losing candidates and ordinary voters can audit the result themselves. Paper ballots are slower to process, yet their physical trail makes large-scale tampering vastly harder to hide. Strengthening postal voting and accessible polling stations therefore offers a safer path to higher participation."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-writing-argument"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET64AXRPHXMXVDY7KZDC",
+			"atom_uri": "urn:zam:atom:01MA4MET64AXRPHXMXVDY7KZDC",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-writing-discontinuous",
+			"title": "Analyse cartoons, images and statistics",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-writing-discontinuous",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET64X1DZ11CJYSJ9ZDHJ",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET64XJFB03H7NMV2DA2E",
+					"slug": "ebos13-writing-discontinuous-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "A survey finds that young adults use short videos most for news but trust them least. What can you conclude?",
+					"concept": "Frequent use can coexist with low trust.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Frequent use can coexist with low trust.",
+							"Low trust causes frequent use."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-writing-discontinuous"
+				},
+				{
+					"id": "01MA4MET64HB9N5YS3NAG36V7X",
+					"slug": "ebos13-writing-discontinuous-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Suppose an editorial cartoon shows a voter drinking from a firehose labelled Breaking Feeds while an untouched library book sits behind a locked gate. Analyse its message and evaluate one limitation in five sentences.",
+					"concept": "Trenne bei Karikaturen und Statistiken Beschreibung, Analyse und kritische Bewertung — und prüfe immer Fußnoten, Bezugsgrößen und fehlende Variablen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The cartoon depicts a voter overwhelmed by a high-pressure firehose labelled Breaking Feeds while a library book remains locked away in the background. Through visual exaggeration, the firehose symbolises relentless, unfiltered information streams that flood attention without leaving time for verification. Conversely, the locked book implies that slower, vetted knowledge is harder to access, perhaps due to paywalls or shrinking public funding. The cartoonist criticises an information culture that confuses speed with understanding. Yet the image simplifies the issue by portraying audiences as purely passive, ignoring readers who actively cross-check digital news with reliable sources."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-writing-discontinuous"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET64PMF8BPB37A6ZF35B",
+			"atom_uri": "urn:zam:atom:01MA4MET64PMF8BPB37A6ZF35B",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-writing-inquiry",
+			"title": "Write formal inquiries to international bodies",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-writing-inquiry",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET64AXRPHXMXVDY7KZDC",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET649JZPXWW2CKWXF41K",
+					"slug": "ebos13-writing-inquiry-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which salutation and sign-off pair follows formal British convention when no recipient name is known?",
+					"concept": "Dear Sir or Madam — Yours faithfully",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Dear Sir or Madam — Yours faithfully",
+							"Dear Sir or Madam — Best wishes"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-writing-inquiry"
+				},
+				{
+					"id": "01MA4MET640RDS434T8A14SHRP",
+					"slug": "ebos13-writing-inquiry-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Draft a brief formal follow-up email to Ms Anna Patel at an international NGO politely confirming an online interview time and asking permission to quote her answers in your school dossier.",
+					"concept": "Eine überzeugende formelle Anfrage nennt im ersten Satz den Zweck, stellt konkrete, beantwortbare Fragen und hält Anrede, Register und Grußformel konsistent.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Subject: Confirmation of interview and permission to quote\n\nDear Ms Patel,\n\nThank you very much for agreeing to speak with me regarding your organisation’s migration research. I am writing to confirm our online interview on Thursday, 14 January, at 15:00 CET.\n\nTo ensure accurate academic citation in my grade 13 dossier, I would like to ask whether I may quote your responses directly and verify any direct quotations with you prior to submission. Please let me know if you prefer your statements to be cited anonymously instead.\n\nI look forward to speaking with you.\n\nYours sincerely,\nLukas Weber"
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-writing-inquiry"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET642D3DFVVDAWEDD5FV",
+			"atom_uri": "urn:zam:atom:01MA4MET642D3DFVVDAWEDD5FV",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-writing-role-biography",
+			"title": "Compose a literary role biography",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-writing-role-biography",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET64PMF8BPB37A6ZF35B",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET64AAZCPKJ0W1GT17ZX",
+					"slug": "ebos13-writing-role-biography-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What makes a literary role biography convincing?",
+					"concept": "It adopts the character’s voice while staying faithful to every clue in the text.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It adopts the character’s voice while staying faithful to every clue in the text.",
+							"It contradicts the drama by turning Samuel into a careless young tourist."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-writing-role-biography"
+				},
+				{
+					"id": "01MA4MET64QM4X00J8HBXKAE3M",
+					"slug": "ebos13-writing-role-biography-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Samuel, an archivist whose father lost a boatyard in a storm, is ordered to hide flood reports. He locks the cabinet but makes a second copy. How could a first-person biography use imagery and a shift in tone to convey this conflict?",
+					"concept": "Gute Rollenbiografien sprechen glaubwürdig aus der Figur heraus, ankern in konkreten Textdetails und machen innere Konflikte über Erinnerungen und Wendepunkte spürbar.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "In the role biography, Samuel’s voice uses restrained, concrete imagery such as ledgers and paper memory to reflect his professional identity as a cautious archivist. Linking his father’s 1998 loss directly to the mayor’s demand explains why his hesitation is rooted in personal trauma rather than abstract politics. The shift from wanting to obey to hiding the second copy mirrors the exact tension in the stage direction where he both locks the cabinet and duplicates the file. This keeps creative interpretation firmly anchored in textual evidence."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-writing-role-biography"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET64W3H4WV736TCXSWPN",
+			"atom_uri": "urn:zam:atom:01MA4MET64W3H4WV736TCXSWPN",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-mediation-oral",
+			"title": "Mediate effortlessly in meetings and panels",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-mediation-oral",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET642D3DFVVDAWEDD5FV",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET64ZYR25A0HZPA30JPM",
+					"slug": "ebos13-mediation-oral-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Mediate “Wir begrüßen verbindliche Regeln für Konzerne, sofern kleine Zulieferer Beratung erhalten.” Which version retains the condition?",
+					"concept": "We support binding rules for large companies provided small suppliers receive advice.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"We support binding rules for large companies provided small suppliers receive advice.",
+							"We support voluntary rules for small suppliers and advice for large companies."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-mediation-oral"
+				},
+				{
+					"id": "01MA4MET64K7W6K2VY2EPC36H0",
+					"slug": "ebos13-mediation-oral-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Der britische Moderator antwortet: We fully agree on shared audits — could German chambers co-fund a regional help desk with British importers? Formuliere mündlich und schriftlich deine kurze deutsche Sprachmittlung für die deutsche Referentin.",
+					"concept": "Gute mündliche Sprachmittlung verdichtet den Kern, erklärt Institutionen funktional und bewahrt Bedingungen und Warnungen neutral ohne wörtliches Übersetzen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Der britische Moderator stimmt dem Vorschlag gemeinsamer Prüfverfahren ausdrücklich zu. Er fragt konkret zurück, ob deutsche Kammern zusammen mit britischen Importeuren eine regionale Beratungsstelle mitfinanzieren könnten."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-mediation-oral"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET648MXYZM21Q8KCKND8",
+			"atom_uri": "urn:zam:atom:01MA4MET648MXYZM21Q8KCKND8",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-mediation-en-de",
+			"title": "Mediate complex English media into German",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-mediation-en-de",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET64W3H4WV736TCXSWPN",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET64K32J6TH5H8SDNPTG",
+					"slug": "ebos13-mediation-en-de-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "„Mobile clinics cut travel time, but staff shortages persist.“ Welche Sprachmittlung erhält die Einschränkung?",
+					"concept": "Mobile Praxen verkürzen die Fahrtzeit, doch es fehlt weiterhin Personal.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Mobile Praxen verkürzen die Fahrtzeit, doch es fehlt weiterhin Personal.",
+							"Dank mobiler Praxen entfallen lange Fahrten und der Personalmangel lässt nach."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-mediation-en-de"
+				},
+				{
+					"id": "01MA4MET647M7RN2PFCKV73N8S",
+					"slug": "ebos13-mediation-en-de-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Ein schottischer Modellversuch ergänzt Dorfpraxen durch mobile Diagnostik und Videosprechstunden. Breitband und Personal fehlen vielerorts. Empfiehl einem bayerischen Gemeinderat in drei Sätzen, was er übernehmen und worauf er achten sollte.",
+					"concept": "Wähle für die Sprachmittlung Englisch–Deutsch gezielt nach Leitfrage und Adressat aus, übertrage Zusammenhänge in natürliches Deutsch und bewahre Vorbehalte wie Erfolge gleichermaßen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Aus dem schottischen Modell lässt sich übernehmen, bestehende Anlaufstellen vor Ort durch mobile Diagnostik und telemedizinische Klinik-Anbindung zu ergänzen, statt sie komplett abzubauen. Entscheidend für die Akzeptanz älterer Bürgerinnen und Bürger ist jedoch, analoge Kontaktwege wie das Telefon verbindlich beizubehalten. Zudem ersetzt Technik allein keine langfristige Personalplanung, weshalb Fördermaßnahmen für dauerhafte medizinische Fachkräfte von Beginn an eingeplant werden müssen."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-mediation-en-de"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET6459MEH1W0KF337ZB7",
+			"atom_uri": "urn:zam:atom:01MA4MET6459MEH1W0KF337ZB7",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-mediation-de-en",
+			"title": "Mediate German articles into cohesive English",
+			"domain": "englisch/skills",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-mediation-de-en",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET648MXYZM21Q8KCKND8",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "skills",
+					"topic_title": "Listen, read, speak, write, mediate"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET646DSWG9AMK4V3W710",
+					"slug": "ebos13-mediation-de-en-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which rendering best mediates Anerkennung ausländischer Berufsabschlüsse into natural English?",
+					"concept": "the formal recognition of foreign vocational qualifications",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"the formal recognition of foreign vocational qualifications",
+							"the knowing-again of outlandish job-closings"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-mediation-de-en"
+				},
+				{
+					"id": "01MA4MET64NM36X73R1CMP416Q",
+					"slug": "ebos13-mediation-de-en-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Ein Betrieb bietet Begleitung zur Erstberatung und Schichtübergaben passend zum Sprachkurs. Die Gemeinde listet befristete Wohnungen ohne Garantie. Unterlagen und Anfahrt zur Frühschicht sind vor Vertragsabschluss zu klären. Write a friendly email of 60–80 words conveying this to an Australian apprentice.",
+					"concept": "Löse bei der Mediation D–E deutsche Schachtel- und Nomenketten in klare englische Sätze auf, wähle die Informationen passend zum Adressaten und sichere Kohäsion durch saubere Übergänge.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The firm can arrange for a colleague to join you at your first advice session, and shift handovers leave time for language classes. Ask the advice centre which documents you need before signing. The council lists temporary rentals, but a place is not guaranteed. Once you have an address in mind, check whether you can get to work in time for the early shift."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-mediation-de-en"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET64PN7YY9TM446SN8EH",
+			"atom_uri": "urn:zam:atom:01MA4MET64PN7YY9TM446SN8EH",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-vocab-elaborate",
+			"title": "Deploy elaborate vocabulary with intent",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-vocab-elaborate",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET64JPZZZJ6EK9BV9Z1D",
+					"slug": "ebos13-vocab-elaborate-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why is erode public trust more precise than hurt trust in an analytical essay?",
+					"concept": "It captures a gradual weakening in an appropriate formal collocation.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It captures a gradual weakening in an appropriate formal collocation.",
+							"It means trust vanishes instantaneously after a single event."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-vocab-elaborate"
+				},
+				{
+					"id": "01MA4MET64F9D57A3T3XCQDW0E",
+					"slug": "ebos13-vocab-elaborate-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Explain in four sentences how replacing neutral verbs with emotionally loaded ones (e.g. claim vs. reveal, surge vs. increase) alters a newspaper article’s stance.",
+					"concept": "Elaborierter Wortschatz überzeugt durch treffsichere Verben, echte Kollokationen und stimmiges Register — nicht durch künstliche Wortlänge.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Word choice signals stance even before an author states an explicit opinion. Writing that a report claims a figure casts doubt on its reliability, whereas writing that it reveals a pattern treats the finding as established fact. Similarly, describing a five-per-cent change as a surge creates urgency and alarm, while calling it a modest increase frames the same data calmly. Recognising connotation and register therefore helps readers separate verifiable data from editorial framing."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-vocab-elaborate"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET64K4KZZ0KM66BSBM7X",
+			"atom_uri": "urn:zam:atom:01MA4MET64K4KZZ0KM66BSBM7X",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-vocab-political-literary",
+			"title": "Expand political and literary lexis",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-vocab-political-literary",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET64PN7YY9TM446SN8EH",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET64WF7K09MSVV4KFB6V",
+					"slug": "ebos13-vocab-political-literary-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "In literary analysis, what is a foil?",
+					"concept": "A contrasting character whose traits highlight qualities of the protagonist.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A contrasting character whose traits highlight qualities of the protagonist.",
+							"A decorative metallic cover used on hardcover novels."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-vocab-political-literary"
+				},
+				{
+					"id": "01MA4MET644GJT2VT8DCWMR3W2",
+					"slug": "ebos13-vocab-political-literary-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a five-sentence mini-analysis explaining how a political novel can use a foil and deliberate ambiguity to critique authoritarian power.",
+					"concept": "Verknüpfe politisches und literarisches Fachvokabular gezielt mit funktionalen Analyseverben — so bleiben deine Deutungen in beiden Prüfungsbereichen präzise.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "In a political novel, an author can critique authoritarian power more subtly than a pamphlet by pairing the protagonist with a pragmatic foil. Whereas the protagonist hesitates before signing a loyalty oath, the foil embraces promotion without asking questions, juxtaposing moral doubt with opportunism. Rather than ending with a neat moral lesson, the narrative relies on deliberate ambiguity that leaves readers questioning whether compromise ever protects freedom. This structural tension invites debate about individual accountability under political pressure. Literary devices thus become analytical tools for exploring civic responsibility."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-vocab-political-literary"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET64JXAYV4AT4XFPBKXH",
+			"atom_uri": "urn:zam:atom:01MA4MET64JXAYV4AT4XFPBKXH",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-grammar-participles",
+			"title": "Condense ideas with participle clauses",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-grammar-participles",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET64K4KZZ0KM66BSBM7X",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET647GMGCB8EBHD515F3",
+					"slug": "ebos13-grammar-participles-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence avoids a dangling participle?",
+					"concept": "Having compared both forecasts, the committee revised its budget.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Having compared both forecasts, the committee revised its budget.",
+							"Having compared both forecasts, the budget was revised quickly."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-grammar-participles"
+				},
+				{
+					"id": "01MA4MET655BB7TCBSMJPH39SS",
+					"slug": "ebos13-grammar-participles-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Fix two dangling participles and explain each fix in one sentence: A) Driving past the border fence, the signs looked intimidating. B) Having finished the novel, the ending remained ambiguous to the class.",
+					"concept": "Nutze -ing für aktiv, die dritte Form für passiv und having + dritte Form für Vorzeitigkeit — und prüfe immer, ob Hauptsatzsubjekt und Partizipsubjekt übereinstimmen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A) Driving past the border fence, we found the signs intimidating. Fix: We, not the signs, were driving past the fence, so we must be the main-clause subject. B) Having finished the novel, the class still found the ending ambiguous. Fix: The class, not the ending, finished the novel, so both clauses now share the same subject."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-grammar-participles"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET65N06PKB93NM2VPJ5S",
+			"atom_uri": "urn:zam:atom:01MA4MET65N06PKB93NM2VPJ5S",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-grammar-inversion-cleft",
+			"title": "Shift focus with inversion and cleft sentences",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-grammar-inversion-cleft",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET64JXAYV4AT4XFPBKXH",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET65ADG0P7JKYPG83RTC",
+					"slug": "ebos13-grammar-inversion-cleft-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which sentence applies negative inversion grammatically correctly?",
+					"concept": "Rarely have international treaties addressed digital privacy so directly.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Rarely have international treaties addressed digital privacy so directly.",
+							"Rarely international treaties have addressed digital privacy so directly."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-grammar-inversion-cleft"
+				},
+				{
+					"id": "01MA4MET65AJR5TEB0K7A44X3S",
+					"slug": "ebos13-grammar-inversion-cleft-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a four-sentence closing paragraph for a speech on press freedom that uses exactly one inversion and one cleft sentence without sounding repetitive.",
+					"concept": "Nach vorangestellten negativen Adverbialen steht Hilfsverb vor Subjekt; cleft sentences heben genau den einen Punkt hervor, der deine Argumentation trägt.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A free press is never effortless to maintain, especially when digital platforms reward outrage over accuracy. Yet rarely have citizens needed independent verification more urgently than in an era of synthetic media. It is patient investigative reporting, not viral rumours, that equips voters to hold power to account. Protecting public-interest journalism is therefore an investment in democracy itself."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-grammar-inversion-cleft"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET65RAFEQD64CYS4D1T1",
+			"atom_uri": "urn:zam:atom:01MA4MET65RAFEQD64CYS4D1T1",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-grammar-hedging-modality",
+			"title": "Calibrate claims with modality and hedging",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-grammar-hedging-modality",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET65N06PKB93NM2VPJ5S",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET65GQVRR9RA0QG6HG9J",
+					"slug": "ebos13-grammar-hedging-modality-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why does hedging strengthen an academic argument?",
+					"concept": "It aligns the strength of the claim with the actual scope of the evidence.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It aligns the strength of the claim with the actual scope of the evidence.",
+							"It hides the writer’s opinion so the reader never knows what is argued."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-grammar-hedging-modality"
+				},
+				{
+					"id": "01MA4MET65CVZ4XZBD8DVNPE7F",
+					"slug": "ebos13-grammar-hedging-modality-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a four-sentence evaluation of a bold headline — AI Tutors Will Replace All Teachers by 2035 — showing where stronger evidence would be needed before moving beyond cautious hedging.",
+					"concept": "Stimme Modalverben und Adverbien immer auf die Beleglage ab: Hypothese vorsichtig absichern, Trend ausgewogen benennen, absolute Aussagen nur bei sicherem Beleg nutzen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The headline makes a categorical prediction that goes far beyond current educational evidence. While adaptive software can clearly support individual drill and immediate feedback, teaching also involves social guidance, ethical judgement and classroom moderation that algorithms cannot replicate. A more defensible claim would state that AI tools are likely to reshape teachers’ workflows rather than replace the profession altogether. Before predicting full replacement, researchers would need longitudinal evidence showing comparable student well-being and critical-thinking gains without human mentors."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-grammar-hedging-modality"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET65M63W0V3DWAXJYDYS",
+			"atom_uri": "urn:zam:atom:01MA4MET65M63W0V3DWAXJYDYS",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-grammar-cohesion-nominal",
+			"title": "Link abstract arguments through nominalisation",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-grammar-cohesion-nominal",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET65RAFEQD64CYS4D1T1",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET656Q1C8854EDS52APQ",
+					"slug": "ebos13-grammar-cohesion-nominal-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "“Factories closed. This industrial decline prompted migration.” How does the second sentence create cohesion?",
+					"concept": "It turns the earlier event into a noun phrase that leads into its effect.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It turns the earlier event into a noun phrase that leads into its effect.",
+							"It introduces a separate cause unrelated to factory closures."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-grammar-cohesion-nominal"
+				},
+				{
+					"id": "01MA4MET65KG8WKAYJC6F731KK",
+					"slug": "ebos13-grammar-cohesion-nominal-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Unpack the overly nominalised sentence into clearer, active academic English while preserving cohesion: The implementation of the utilisation of algorithmic grading led to the emergence of widespread student dissatisfaction and the reduction of trust.",
+					"concept": "Bündle einen vorangegangenen Gedanken mit Verweiswort und abstraktem Nomen (this shift, such reluctance), um komplexe Ursachenketten flüssig zu verknüpfen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "When the school introduced algorithmic grading, widespread dissatisfaction emerged among students. This rollout noticeably weakened trust between learners and staff."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-grammar-cohesion-nominal"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET65JWB6T77BNYV01NE6",
+			"atom_uri": "urn:zam:atom:01MA4MET65JWB6T77BNYV01NE6",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-intonation-rhetoric",
+			"title": "Use intonation for persuasive presenting",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-intonation-rhetoric",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET65M63W0V3DWAXJYDYS",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET655Q8SSB6CXWPNEGPG",
+					"slug": "ebos13-intonation-rhetoric-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "In the list shared data, transparent quotas, and joint maintenance, why does the pitch fall only on maintenance?",
+					"concept": "Falling intonation signals that the list is complete and leads into the main verb.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Falling intonation signals that the list is complete and leads into the main verb.",
+							"Falling intonation means the speaker forgot the fourth item."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-intonation-rhetoric"
+				},
+				{
+					"id": "01MA4MET65VC2N7FYG369T5AQS",
+					"slug": "ebos13-intonation-rhetoric-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Explain in four sentences how you adjust your intonation when moving from reading a statistical slide to handling a sceptical audience question.",
+					"concept": "Gliedere lange englische Sätze durch kurze Pausen, setze kontrastive Betonung auf Schlüsselwörter und schließe Kernthesen mit sicher fallender Satzmelodie ab.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "When presenting data from a slide, I slow down slightly, pause before key figures and use falling intonation to state each confirmed number clearly. When a sceptical audience member asks a question, I avoid a defensive high pitch and begin with a calm, steady tone to acknowledge the point. I then use contrastive stress gently to separate what we agree on from where our views differ. Finally, a clear falling tone on my concluding sentence signals confidence and invites the next question."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-intonation-rhetoric"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET65M34FXFNXMZZ1QJBK",
+			"atom_uri": "urn:zam:atom:01MA4MET65M34FXFNXMZZ1QJBK",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-intonation-irony-tone",
+			"title": "Decode irony and emotionally marked language",
+			"domain": "englisch/language",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-intonation-irony-tone",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET65JWB6T77BNYV01NE6",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "language",
+					"topic_title": "Words, grammar and voice"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET65DRMRAPG29EQFWK7S",
+					"slug": "ebos13-intonation-irony-tone-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Which stylistic device does Arthur use when calling freezing rain a touch damp?",
+					"concept": "Understatement",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Understatement",
+							"Hyperbole"
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-intonation-irony-tone"
+				},
+				{
+					"id": "01MA4MET65PFXSXYE30N5QZ69Q",
+					"slug": "ebos13-intonation-irony-tone-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "After a fourth data breach, an advocate says, “Truly inspiring. What remarkable consistency.” Draft a three-sentence response for the company that acknowledges the criticism and offers a verifiable next step.",
+					"concept": "Ironie, Untertreibung und Erstaunen entschlüsselst du über den Widerspruch zwischen Wortlaut, Kontext und Tonfall — nicht über isolierte Einzelwörter.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Your frustration is completely understandable, and repeating reassuring slogans after four incidents is clearly not enough. We take responsibility for those failures and have commissioned an independent security audit whose findings will be published next month. Our focus now is earning back trust through verifiable fixes rather than promises."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-intonation-irony-tone"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET6542ACZEXR4SCYJ4WW",
+			"atom_uri": "urn:zam:atom:01MA4MET6542ACZEXR4SCYJ4WW",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-culture-empathy",
+			"title": "Reflect on cultural diversity without prejudice",
+			"domain": "englisch/intercultural",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-culture-empathy",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "intercultural",
+					"topic_title": "Meet other cultures"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET65AKSP3DPVWS7RMPXX",
+					"slug": "ebos13-culture-empathy-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "A mentor says “You might want to revise slide three” and expects a change. The trainee hears an optional suggestion. Why did communication fail?",
+					"concept": "The two speakers interpreted the force of the indirect request differently.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The two speakers interpreted the force of the indirect request differently.",
+							"The mentor explicitly withdrew the request to change the slide."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-culture-empathy"
+				},
+				{
+					"id": "01MA4MET651TAXZE851Q0BQ989",
+					"slug": "ebos13-culture-empathy-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Your supervisor says “You might want to check the figures” shortly before a client meeting. Draft a short exchange that clarifies the urgency, agrees who will check what and avoids cultural assumptions. Then explain why your reply helps.",
+					"concept": "Trenne in interkulturellen Begegnungen Beobachtung von vorschneller Deutung und kläre Erwartungen im Gespräch, statt sie aus der eigenen Norm abzuleiten.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Supervisor: You might want to check the figures.\nTrainee: Thanks for flagging that. Do you need the totals checked before the client arrives, or should I bring a correction to our review tomorrow?\nSupervisor: Before the meeting, please. I will check the unit prices.\nTrainee: I will compare the totals with the invoices and send you the revised sheet by two.\n\nThe trainee treats the hint as a possible request and offers two concrete timings. Both speakers can now check their understanding without attributing anyone’s tone to their nationality."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-culture-empathy"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET65TB1P94WDDDHNR0FT",
+			"atom_uri": "urn:zam:atom:01MA4MET65TB1P94WDDDHNR0FT",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-culture-perspectives",
+			"title": "Contrast global views and question your own lens",
+			"domain": "englisch/intercultural",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-culture-perspectives",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET6542ACZEXR4SCYJ4WW",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "intercultural",
+					"topic_title": "Meet other cultures"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET655S90YZ5VQK3GJQY8",
+					"slug": "ebos13-culture-perspectives-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "One group fears censorship, another fears unchecked hate speech. How can you identify common ground without assuming agreement on policy?",
+					"concept": "Ask how each group wants to protect democratic participation.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ask how each group wants to protect democratic participation.",
+							"Conclude that both groups support the same limits on speech."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-culture-perspectives"
+				},
+				{
+					"id": "01MA4MET65FWJ617V128F2AQBC",
+					"slug": "ebos13-culture-perspectives-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Compare how a European industrial region and an exporting country with fewer resources might view carbon border tariffs. Identify a common goal, question one assumption and propose a compromise.",
+					"concept": "Ein tragfähiger Kulturvergleich fragt zuerst nach gemeinsamen Zielen und historischen Erfahrungen — und hinterfragt die eigene Selbstverständlichkeit genauso kritisch wie die fremde.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "A carbon border tariff can appear fair from a European perspective because it prevents firms from bypassing domestic climate rules by relocating production abroad. From the viewpoint of a developing exporting country, however, the same tariff may feel like a unilateral trade barrier imposed by wealthier economies that historically emitted far more carbon. Both sides may endorse climate action in principle while disagreeing sharply on who bears the transition cost. Questioning the European framing shows that environmental rules can unintentionally deepen global inequality unless paired with technology transfer and fair transition funding. Comparing both lenses therefore clarifies why global economic agreements require negotiated compensation rather than one-sided standards."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-culture-perspectives"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET65TAJ796WWRE9Z3GTS",
+			"atom_uri": "urn:zam:atom:01MA4MET65TAJ796WWRE9Z3GTS",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-culture-navigation",
+			"title": "Anticipate and resolve intercultural friction",
+			"domain": "englisch/intercultural",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-culture-navigation",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET65TB1P94WDDDHNR0FT",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "intercultural",
+					"topic_title": "Meet other cultures"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET65X96VK2VSSNCVRM5N",
+					"slug": "ebos13-culture-navigation-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "After sharp criticism, a colleague says quietly, “Perhaps we could revisit this tomorrow.” How can you check what they mean?",
+					"concept": "Ask whether a pause and a joint review would help.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ask whether a pause and a joint review would help.",
+							"Assume the colleague accepts all proposed cuts."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-culture-navigation"
+				},
+				{
+					"id": "01MA4MET65TY1F38KKHW0V5P4E",
+					"slug": "ebos13-culture-navigation-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write three preventive communication tips (one to two sentences each) for a new international student project so teams anticipate friction before it happens.",
+					"concept": "Antizipiere heikle Punkte durch sachlich-kooperative Formulierungen — und repariere Reibung sofort über Absichtsklärung, Rückfrage und gemeinsames Weiterarbeiten.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "1) Agree on feedback norms in the first meeting: clarify whether the group prefers direct written comments or brief spoken check-ins before major edits. 2) Frame critique around shared criteria and numbers rather than personal judgement, using phrases such as Could we check how this fits our ceiling? 3) Summarise decisions and next steps in two lines at the end of every call so polite indirectness is never misread as agreement."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-culture-navigation"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET656ZRYJPQVXCASF57Y",
+			"atom_uri": "urn:zam:atom:01MA4MET656ZRYJPQVXCASF57Y",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-text-structure",
+			"title": "Map complex argument structures with tools",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-text-structure",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET658C1S7D39WCMQAA9D",
+					"slug": "ebos13-text-structure-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "In “The policy works, with one important caveat”, what does caveat signal?",
+					"concept": "A qualification that limits the claim.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A qualification that limits the claim.",
+							"An example that confirms the claim without reservation."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-text-structure"
+				},
+				{
+					"id": "01MA4MET65V5FACPMZR5ED72H0",
+					"slug": "ebos13-text-structure-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "How would you distinguish the overall argument from detailed evidence when listening to a recorded 15-minute interview about climate litigation? Include a strategy for unfamiliar terms.",
+					"concept": "Trenne beim Erschließen komplexer Texte Globalstruktur von Detailbeleg, schlage vor allem strukturtragende Schlüsselwörter im Wörterbuch nach und halte die Argumentationsschritte als Randraster fest.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "With a 15-minute podcast, I first listen for global orientation: who the guests are, what central controversy they debate and where the host shifts subtopics. During a second pass, I log timestamps beside four columns — claim, caveat, example and response — so I can relocate complex details quickly. Because I cannot pause a live broadcast to consult a dictionary, I jot down unfamiliar anchor words phonetically and verify their exact meaning and register afterwards. This keeps global comprehension intact while securing precise evidence for later writing."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-text-structure"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET65QMQKVPGFAT9RDDVV",
+			"atom_uri": "urn:zam:atom:01MA4MET65QMQKVPGFAT9RDDVV",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-outline-solutions",
+			"title": "Rank arguments and draft own solutions",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-outline-solutions",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET656ZRYJPQVXCASF57Y",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET65AA5887S4PXJJWDGZ",
+					"slug": "ebos13-outline-solutions-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why should you rank arguments before drafting a complex argumentative text?",
+					"concept": "To group overlapping points, place the strongest evidence strategically and avoid repetitive prose.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"To group overlapping points, place the strongest evidence strategically and avoid repetitive prose.",
+							"To delete every counter-argument so the essay stays completely one-sided."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-outline-solutions"
+				},
+				{
+					"id": "01MA4MET65BWCMHTT7BRH9442A",
+					"slug": "ebos13-outline-solutions-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Plan a four-part argument on balancing affordable housing for young families with accessible care for older people. Include a thesis, competing pressures, a critique and a solution.",
+					"concept": "Verwandle Brainstorming über drei Schritte in eine echte Arbeitsgrundlage: Punkte bündeln, nach Gewicht und Gegenperspektive ordnen und einen eigenen Lösungsansatz vorplanen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "1. Introduction: Demographic ageing and urban housing pressure -> Thesis: Cities should avoid pitting generations against each other by investing in mixed-generation neighbourhoods.\n2. Competing pressures: a) Younger families face rising rents and scarce starter flats; b) Older residents need step-free flats, nearby clinics and protection from isolation.\n3. Critical reflection of single-track fixes: Building isolated retirement parks or subsidising only large suburban houses deepens segregation and strains municipal transit.\n4. Own solution: Offer financial incentives for older single-occupant households to downsize into accessible flats within the same district, freeing larger apartments for families while co-locating childcare and community care hubs."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-outline-solutions"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET65CKQ0VJYNRW2H0031",
+			"atom_uri": "urn:zam:atom:01MA4MET65CKQ0VJYNRW2H0031",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-argumentative-synthesis",
+			"title": "Write coherent multiperspective arguments",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-argumentative-synthesis",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET65QMQKVPGFAT9RDDVV",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET65W1RF1VFBP0C4HBE2",
+					"slug": "ebos13-argumentative-synthesis-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How can a critic of automated recruitment avoid a straw-man argument?",
+					"concept": "Explain the employer’s need to process applications before assessing the risks for candidates.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Explain the employer’s need to process applications before assessing the risks for candidates.",
+							"Assume employers use software because they want to exclude qualified candidates."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-argumentative-synthesis"
+				},
+				{
+					"id": "01MA4MET65MTT77XEZ4EY0X22A",
+					"slug": "ebos13-argumentative-synthesis-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Revise this one-sided statement for a staff newsletter in four or five sentences. “Software rejects good apprentices. Ban it now.” Include the views of recruitment staff and applicants returning to education after work, then propose a safeguard.",
+					"concept": "Kohärente multiperspektivische Texte vermeiden Zerrbilder der Gegenseite, verknüpfen Absätze gedanklich und leiten ihren Lösungsansatz direkt aus dem analysierten Zielkonflikt ab.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "When hundreds of people apply for apprenticeships, a screening tool can help recruitment staff identify missing documents quickly. Yet a rigid filter may treat years spent working between qualifications as a gap in education. A candidate who managed a busy workshop could lose the chance to demonstrate precisely the skills the employer needs. The firm should allow applicants to explain their employment history and ask a trained reviewer to reconsider a rejection."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-argumentative-synthesis"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET6507M2CCBGWJEH6G88",
+			"atom_uri": "urn:zam:atom:01MA4MET6507M2CCBGWJEH6G88",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-research-verify",
+			"title": "Filter and cross-check analogue and digital research",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-research-verify",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET65CKQ0VJYNRW2H0031",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "texts-media",
+					"topic_title": "Read, watch and argue"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET656D7VKN9994KT3T9P",
+					"slug": "ebos13-research-verify-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is lateral reading when checking an online statistic?",
+					"concept": "Leave the page to verify the publisher and trace the figure to its original dataset.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Leave the page to verify the publisher and trace the figure to its original dataset.",
+							"Read every paragraph on the same page in order."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-research-verify"
+				},
+				{
+					"id": "01MA4MET65JGAG424WK783W2P1",
+					"slug": "ebos13-research-verify-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Design a four-step search and filter checklist (in English) for a group researching current debates on demographic change in Japan, Germany and Australia.",
+					"concept": "Kombiniere analoge Grundlagenwerke mit geprüften Primärdaten, verifiziere Behauptungen durch laterales Lesen und filtere konsequent alles heraus, was keinen Beleg oder Bezug zur Leitfrage trägt.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "1) Define exact English search terms and narrow the question (e.g. ageing workforce, dependency ratio, eldercare policy) before opening a browser. 2) Start with one analogue reference book or library database for definitions, then pull current national figures from official statistical agencies or UN Ageing reports. 3) Cross-check any striking media claim via lateral reading against the primary statistical release and note sample dates and definitions. 4) Filter notes into a three-country comparison table, discarding anecdotes or outdated figures that do not support the specific policy question."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-research-verify"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET65QWKW96SV50FY7YWP",
+			"atom_uri": "urn:zam:atom:01MA4MET65QWKW96SV50FY7YWP",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-methods-lexis-register",
+			"title": "Acquire registers through independent lexis tools",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-methods-lexis-register",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "methods",
+					"topic_title": "Learn and research on your own"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET65CK575QKMNM372GR5",
+					"slug": "ebos13-methods-lexis-register-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why does recording collocations and register contrasts outperform a bare German–English word pair?",
+					"concept": "It shows how the word combines grammatically and which tone fits a given text type.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It shows how the word combines grammatically and which tone fits a given text type.",
+							"It eliminates the need to check spelling or pronunciation."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-methods-lexis-register"
+				},
+				{
+					"id": "01MA4MET654T3KXD4XTCYFBGZN",
+					"slug": "ebos13-methods-lexis-register-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write four sentences explaining how you use word-formation cues (prefixes/suffixes) and a monolingual dictionary differently when preparing for a reading exam versus a writing exam.",
+					"concept": "Lerne Oberstufenwortschatz nicht als isolierte Vokabeln, sondern mit einsprachiger Definition, Kollokation, Registerkontrast und eigenem Beispielsatz.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "For reading comprehension, I rely on prefixes, suffixes and surrounding clauses to infer unfamiliar words quickly without breaking momentum — for instance, recognising dis- and -ment in disenfranchisement before checking only decisive terms. For essay writing, however, passive recognition is not enough, so I consult a monolingual dictionary for exact prepositions, collocations and register labels. I also note antonym pairs and noun–verb shifts so I can vary my syntax naturally without repeating the same root. Adapting the tool to the task makes vocabulary study both faster and more accurate."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-methods-lexis-register"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET65AT0C0P1107D3RBR0",
+			"atom_uri": "urn:zam:atom:01MA4MET65AT0C0P1107D3RBR0",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-methods-self-collective",
+			"title": "Optimise individual and collective learning",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-methods-self-collective",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET65QWKW96SV50FY7YWP",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "methods",
+					"topic_title": "Learn and research on your own"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET653JP99YK3RJ27AHHE",
+					"slug": "ebos13-methods-self-collective-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "In the SQ3R method, why does Recite come before Review?",
+					"concept": "Recalling main points in your own words reveals real comprehension gaps before final revision.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Recalling main points in your own words reveals real comprehension gaps before final revision.",
+							"Reciting means reading the original paragraph aloud word for word without thinking."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-methods-self-collective"
+				},
+				{
+					"id": "01MA4MET6582JACJE2Q3VRTDV7",
+					"slug": "ebos13-methods-self-collective-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Explain in four sentences how you would evaluate and adjust a study plan that looks neat on paper but leaves you still making the same grammar mistakes in timed essays.",
+					"concept": "Wirksame Selbstorganisation verbindet realistische Zeitblöcke, aktive Abrufstrategien (wie SQ3R und Mindmapping) und verbindliches, kriteriengeleitetes Peer-Feedback in der Lerngruppe.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "If the same grammar errors persist despite regular study, the plan probably relies too heavily on passive rereading rather than active retrieval under realistic time limits. First, I would audit my last two essays to isolate the top two error patterns — such as dangling participles or missing articles — instead of reviewing every grammar chapter equally. Second, I would add a dedicated five-minute proofreading checkpoint at the end of every timed practice draft focused exclusively on those two patterns. Finally, I would ask a study partner to check only those targeted features so progress becomes measurable over two weeks."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-methods-self-collective"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET65FYSB123XEFTYVJB9",
+			"atom_uri": "urn:zam:atom:01MA4MET65FYSB123XEFTYVJB9",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-methods-propaedeutics",
+			"title": "Judge source provenance and cite formally",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-methods-propaedeutics",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET65AT0C0P1107D3RBR0",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "methods",
+					"topic_title": "Learn and research on your own"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET65C8D2NWK5B7EQF3FR",
+					"slug": "ebos13-methods-propaedeutics-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why is a paraphrase without a source reference still considered plagiarism?",
+					"concept": "Because borrowing another author’s argument or data without credit hides its origin.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Because borrowing another author’s argument or data without credit hides its origin.",
+							"Because academic papers are only allowed to contain direct quotations."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-methods-propaedeutics"
+				},
+				{
+					"id": "01MA4MET65WF1MP90PSSEFX5Q1",
+					"slug": "ebos13-methods-propaedeutics-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Compare two potential sources for a paper on youth employment in four sentences: a sponsored blog post by a private recruitment app versus a peer-reviewed labour-economics report with published methodology.",
+					"concept": "Prüfe Herkunft, Interesse, Methodik und Aktualität jeder Quelle — und belege sowohl direkte Zitate als auch eigene Paraphrasen einheitlich und vollständig.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "While the recruitment app’s blog may reflect current employer trends, its commercial purpose creates a strong incentive to highlight findings that market its own platform, and it rarely discloses sample size or selection bias. By contrast, a peer-reviewed labour-economics report undergoes independent expert scrutiny and documents its dataset, definitions and statistical limits transparently. In an academic dossier, I would therefore treat the peer-reviewed report as primary evidence for structural claims. If I referenced the sponsored blog at all, I would explicitly label it as an industry perspective rather than neutral proof."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-methods-propaedeutics"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET65D67G30153V208524",
+			"atom_uri": "urn:zam:atom:01MA4MET65D67G30153V208524",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-methods-presentation-qa",
+			"title": "Deliver media-backed talks and master Q&A",
+			"domain": "englisch/methods",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-methods-presentation-qa",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET65FYSB123XEFTYVJB9",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "methods",
+					"topic_title": "Learn and research on your own"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET65R0Q90KAFS2CWGQC3",
+					"slug": "ebos13-methods-presentation-qa-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "How should you respond in Q&A if you do not know a specific statistic an audience member asks for?",
+					"concept": "Acknowledge the gap honestly, explain what your sources do show and state where the figure could be checked.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Acknowledge the gap honestly, explain what your sources do show and state where the figure could be checked.",
+							"Invent a plausible-sounding percentage so you appear confident."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-methods-presentation-qa"
+				},
+				{
+					"id": "01MA4MET65CJ9P7RGR0BJEN2ZQ",
+					"slug": "ebos13-methods-presentation-qa-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "After a talk about surveillance and privacy in Europe someone asks, “Do these examples apply to countries with different legal traditions?” Give a four-sentence answer that acknowledges the limits of your evidence.",
+					"concept": "Nutze Folien und Handouts als sparsame visuelle Stütze statt als Leseskript, führe das Publikum mit klarem Signposting und reagiere auf Nachfragen ruhig, strukturiert und ehrlich.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Thank you — that is a crucial question about scope. My case studies came primarily from European privacy law, so the exact court procedures do not transfer automatically to every legal system. However, the underlying tension between effective policing and protection against state overreach appears across many democracies, including the United States and Australia, even when courts balance it differently. Comparing how another legal tradition handles judicial oversight would be an excellent next step beyond today’s focus."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-methods-presentation-qa"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET65YKSQZZPMB4AGP8Z3",
+			"atom_uri": "urn:zam:atom:01MA4MET65YKSQZZPMB4AGP8Z3",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-topic-demographics-gender",
+			"title": "Demographic change and gender issues",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-demographics-gender",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "topics",
+					"topic_title": "Global challenges, language and literature"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET65HR7ME2CAJTSJ9CBK",
+					"slug": "ebos13-topic-demographics-gender-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Equal cuts in working hours occur in 24% of couples with flexible shifts and day care and 12% of those without. Which statement fits these figures?",
+					"concept": "Equal cuts are twice as common in the first group.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Equal cuts are twice as common in the first group.",
+							"The difference between groups is 12 per cent of the lower rate."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-demographics-gender"
+				},
+				{
+					"id": "01MA4MET65QCSJMM2G8ZZ2KQJM",
+					"slug": "ebos13-topic-demographics-gender-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a concise five-sentence comment proposing two concrete measures (one municipal, one workplace-based) to support intergenerational fairness without deepening gender gaps.",
+					"concept": "Vergleiche gleich definierte Gruppen. Ein Zusammenhang zwischen Arbeitszeiten und Sorgearbeit lässt offen, welchen Einfluss Einkommen und Pflegebedarf haben.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Addressing an ageing society fairly requires sharing both financial and practical care duties across genders and generations. At the municipal level, expanding reliable neighbourhood day-care centres for older residents alongside childcare facilities prevents families from choosing between a job and a relative’s well-being. At the workplace level, paid short-term care leave and non-penalised flexible schedules for all employees encourage fathers and sons — not only women — to take on care responsibilities. Pairing public services with inclusive workplace norms strengthens labour participation today while safeguarding dignity in old age. Demographic change thus becomes a design challenge rather than an unavoidable divide."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-demographics-gender"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET65NGT4R6RZCRGHKA5A",
+			"atom_uri": "urn:zam:atom:01MA4MET65NGT4R6RZCRGHKA5A",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-topic-inequality",
+			"title": "Social inequality and opportunity gaps",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-inequality",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET65YKSQZZPMB4AGP8Z3",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "topics",
+					"topic_title": "Global challenges, language and literature"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET653KCWSP9AY4ESWESE",
+					"slug": "ebos13-topic-inequality-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why can unpaid internships limit social mobility?",
+					"concept": "Applicants who cannot forgo wages may miss a route into the profession.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Applicants who cannot forgo wages may miss a route into the profession.",
+							"Unpaid work always counts less than paid work towards a qualification."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-inequality"
+				},
+				{
+					"id": "01MA4MET65K530J9JVYQ979BNW",
+					"slug": "ebos13-topic-inequality-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Discuss in a six-sentence argumentative paragraph whether banning unpaid internships and expanding needs-based vocational grants is an effective step toward fairer opportunity.",
+					"concept": "Analysiere soziale Ungleichheit mehrdimensional (Bildung, Wohnen, Vermögen, Netzwerke) und unterscheide klar zwischen gerechten Startchancen und wirtschaftlicher Leistungsanreiz-Debatte.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Requiring fair pay for internships and expanding needs-based grants for students and apprentices directly targets one of the clearest bottlenecks in social mobility. When entry-level placements are unpaid, industries quietly filter applicants by family wealth rather than competence, narrowing both fairness and talent pools. Small businesses and non-profit organisations may reasonably argue that mandatory internship wages strain tight budgets. To prevent a drop in available placements, public training funds could co-finance stipends for smaller hosts while large corporations cover costs themselves. Although grants alone cannot fix unequal school funding or housing markets, removing unpaid gatekeeping is a practical, high-impact reform. It aligns everyday career entry far more closely with genuine equality of opportunity."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-inequality"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET659KCCCMBFK2H6F7PY",
+			"atom_uri": "urn:zam:atom:01MA4MET659KCCCMBFK2H6F7PY",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-topic-values-science",
+			"title": "Freedom vs. security, science and ethics",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-values-science",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET65NGT4R6RZCRGHKA5A",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "topics",
+					"topic_title": "Global challenges, language and literature"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET65KGCGV4YBJD22W3F0",
+					"slug": "ebos13-topic-values-science-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "A hospital proposes sharing patient records for research without consulting patients. Which values are in tension?",
+					"concept": "Potential public benefit and individual control over personal data.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Potential public benefit and individual control over personal data.",
+							"Equal pay and access to vocational training."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-values-science"
+				},
+				{
+					"id": "01MA4MET65NKR70F28D6Z1BSES",
+					"slug": "ebos13-topic-values-science-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Discuss whether automatic screening of private messages to prevent attacks is proportionate. Weigh security against privacy and consider an alternative in five sentences.",
+					"concept": "Bei echten Wertekonflikten (Freiheit vs. Sicherheit, Forschung vs. Ethik) entscheidet nicht eine Parole, sondern Verhältnismäßigkeit, informierte Einwilligung und unabhängige Kontrolle.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Scanning encrypted private messages illustrates the sharp tension between preventing severe crime and preserving confidential communication for millions of law-abiding citizens. Proponents rightly emphasise that investigators face real barriers when violent networks exploit end-to-end encryption. However, weakening encryption for everyone creates technical backdoors that hostile actors can also exploit and subjects entire populations to warrantless suspicion. Under the principle of proportionality, democratic states should preserve strong encryption while funding targeted, court-authorised investigations against specific suspects. Security measures that abolish basic privacy ultimately undermine the very free society they aim to defend."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-values-science"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET656BM8FGZ2AZ2BAAGB",
+			"atom_uri": "urn:zam:atom:01MA4MET656BM8FGZ2AZ2BAAGB",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-topic-globalisation-conflicts",
+			"title": "International relations, conflicts and terrorism",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-globalisation-conflicts",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET659KCCCMBFK2H6F7PY",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "topics",
+					"topic_title": "Global challenges, language and literature"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET65510RFM7P5X0CFFQW",
+					"slug": "ebos13-topic-globalisation-conflicts-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why can collective punishment undermine efforts to prevent political violence?",
+					"concept": "It can deepen grievances and weaken trust in public institutions.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It can deepen grievances and weaken trust in public institutions.",
+							"It resolves grievances by separating responsibility from individual actions."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-globalisation-conflicts"
+				},
+				{
+					"id": "01MA4MET65ER3HNYNK5X2GKNFA",
+					"slug": "ebos13-topic-globalisation-conflicts-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Discuss in five sentences one strength and one weakness of multilateral institutions such as the United Nations in resolving international conflicts today.",
+					"concept": "Nachhaltige Sicherheit in internationalen Konflikten und gegen Terrorismus verbindet rechtsstaatliche Gefahrenabwehr mit multilateraler Kooperation und langfristiger Ursachenprävention.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Multilateral institutions such as the United Nations remain indispensable because they provide a permanent diplomatic forum, shared humanitarian coordination and recognised international law even during acute crises. Through peacekeeping, mediation and cross-border treaties, they help prevent regional disputes from spiralling unchecked and give smaller states a formal voice. At the same time, their effectiveness is sharply constrained whenever permanent members of the Security Council block binding resolutions through vetoes or ignore rulings selectively. This gap between universal principles and power politics can breed public cynicism toward global diplomacy. Nevertheless, reforming and strengthening multilateral rules remains far more reliable than retreating into unchecked unilateral rivalry."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-globalisation-conflicts"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET65FRJ9S05QVEKKZA6T",
+			"atom_uri": "urn:zam:atom:01MA4MET65FRJ9S05QVEKKZA6T",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-topic-migration",
+			"title": "Causes and narratives of migration",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-migration",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET656BM8FGZ2AZ2BAAGB",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "topics",
+					"topic_title": "Global challenges, language and literature"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET65TWRZGCMA2SSVG9AS",
+					"slug": "ebos13-topic-migration-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why can dividing migration motives into “economic” and “environmental” be misleading?",
+					"concept": "A drought may undermine a livelihood and force a family to seek work elsewhere.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A drought may undermine a livelihood and force a family to seek work elsewhere.",
+							"Environmental changes affect destinations but never the reasons for leaving."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-migration"
+				},
+				{
+					"id": "01MA4MET6594620N38XBEF4PP4",
+					"slug": "ebos13-topic-migration-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a four-sentence media critique explaining why calling migration a flood or tidal wave distorts public debate, and suggest two neutral analytical alternatives.",
+					"concept": "Unterscheide präzise zwischen rechtlichen Kategorien, vielschichtigen Ursachen (Konflikt, Klima, Wirtschaft, Demografie) und sprachlichen Angstmetaphern in der Migrationsdebatte.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Describing human movement as a flood or tidal wave imports natural-disaster imagery into a political debate, portraying diverse individuals as a faceless, destructive force beyond policy control. Such metaphors trigger immediate fear rather than helping citizens distinguish between refugees seeking protection, seasonal workers and international students. Replacing disaster language with precise terms like regional displacement, asylum applications or labour inflows keeps both scale and human agency visible. Clear terminology is therefore the starting point for fair and workable policy discussion."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-migration"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET66MBJT2XEDQX297YQD",
+			"atom_uri": "urn:zam:atom:01MA4MET66MBJT2XEDQX297YQD",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-topic-language-power",
+			"title": "Language, power, manipulation and change",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-language-power",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET65FRJ9S05QVEKKZA6T",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "topics",
+					"topic_title": "Global challenges, language and literature"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET66DBRJ0SE7PA548ZS5",
+					"slug": "ebos13-topic-language-power-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Why is informal language among peers insufficient evidence of declining language skills?",
+					"concept": "Speakers may switch to a formal register when addressing a different audience.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Speakers may switch to a formal register when addressing a different audience.",
+							"All informal expressions are also appropriate in an academic essay."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-language-power"
+				},
+				{
+					"id": "01MA4MET661DWM71BQ7J8WJVWM",
+					"slug": "ebos13-topic-language-power-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Discuss in five sentences both a benefit and a risk of English serving as the dominant global lingua franca for linguistic diversity.",
+					"concept": "Entlarve Euphemismen und Framing als Machtmittel — und beurteile Jugendsprache sowie globale Sprachenvielfalt nach Registerbewusstsein und Teilhabe statt nach pauschaler Verfallsklage.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "English functioning as a global lingua franca offers clear practical advantages: researchers, diplomats and students from different continents can exchange findings, collaborate online and access open knowledge without costly translation delays. Yet linguistic dominance also carries cultural and social risks. When prestige, academic publishing and digital interfaces concentrate in a single language, smaller regional and indigenous languages lose institutional support and younger speakers may abandon them. Moreover, native speakers of standard English enjoy an unspoken structural advantage in international negotiations over non-native peers. Protecting linguistic diversity therefore requires treating English as a shared bridge rather than a replacement for multilingual education and local languages."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-language-power"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET661GNX5P28CS3SJGCF",
+			"atom_uri": "urn:zam:atom:01MA4MET661GNX5P28CS3SJGCF",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-topic-literature-novel",
+			"title": "Work with a full-length literary text",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-literature-novel",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET66MBJT2XEDQX297YQD",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "topics",
+					"topic_title": "Global challenges, language and literature"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET66HYM39QM9640VJSQ2",
+					"slug": "ebos13-topic-literature-novel-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Nadia trusts an automated archive until she sees it erase local warnings. She then publishes the original accounts. What character arc does this suggest?",
+					"concept": "She moves from trust in efficiency to defending voices excluded by the system.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"She moves from trust in efficiency to defending voices excluded by the system.",
+							"She becomes convinced that standardisation protects every local voice."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-literature-novel"
+				},
+				{
+					"id": "01MA4MET66W2JJ83CRY3AM69Q0",
+					"slug": "ebos13-topic-literature-novel-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Write a four-sentence study guide explaining how to keep a reading log for your own class novel so you can cite scenes accurately in an Abitur essay.",
+					"concept": "Erschließe eine literarische Ganzschrift über ihre Langzeitlinien: Figurenentwicklung, wiederkehrende Leitmotive, Wendepunkte und die Verbindung zu gesellschaftlichen Grundfragen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "While reading a full-length novel in class, keep a concise three-column reading log updated after every chapter rather than relying on memory weeks later. Record key turning points with exact page numbers in the first column, shifts in character relationships or beliefs in the second, and recurring symbols or themes linked to BOS 13 topics in the third. At the end of each act or part, add two short verbatim quotations that crystallise a character’s voice or central conflict. This compact log turns a 300-page book into an immediately usable analytical map."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-literature-novel"
+				}
+			]
+		},
+		{
+			"id": "01MA4MET663TKT57WA2W0X9AVS",
+			"atom_uri": "urn:zam:atom:01MA4MET663TKT57WA2W0X9AVS",
+			"namespace": "zam-academy-englisch-bos-13",
+			"slug": "ebos13-topic-current-cultures",
+			"title": "Current events across Anglophone cultures",
+			"domain": "englisch/topics",
+			"reduction": "formal",
+			"typical_age_min": 17,
+			"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-current-cultures",
+			"prerequisites": [
+				{
+					"atom_id": "01MA4MET661GNX5P28CS3SJGCF",
+					"type": "soft",
+					"rationale": "Baut auf einer früheren Lektion dieser Etappe auf."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-bos-13",
+					"topic_code": "topics",
+					"topic_title": "Global challenges, language and literature"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "bos",
+					"grade": 13,
+					"subject": "englisch",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01MA4MET664QXFCEET81TC422Z",
+					"slug": "ebos13-topic-current-cultures-check",
+					"language": "en",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "What is the main advantage of following a current event across UK, US and Australian sources simultaneously?",
+					"concept": "It exposes how different institutions, geographies and media framings shape debate around the same global issue.",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It exposes how different institutions, geographies and media framings shape debate around the same global issue.",
+							"It guarantees that all three countries use identical political terminology and policies."
+						],
+						"correct_index": 0
+					},
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-current-cultures"
+				},
+				{
+					"id": "01MA4MET66BJY8NDMF32B7V5S9",
+					"slug": "ebos13-topic-current-cultures-apply",
+					"language": "en",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Outline a four-step weekly current-events routine (in English) for your final year at BOS so you stay informed on Anglophone news using official portals and reliable media without relying on memorised outdated numbers.",
+					"concept": "Verfolge aktuelle Ereignisse über seriöse Quellen aus mehreren englischsprachigen Kulturräumen (UK, USA, Australien), um institutionelle Kontexte, Sprachvarietäten und Perspektiven bewusst zu vergleichen.",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "1) Pick one major current topic each week — such as AI governance, housing or regional security — and read one main report from BBC News alongside primary statements or datasets on GOV.UK, USAGov or the Australian Bureau of Statistics (ABS). 2) Note three country-specific institutional terms or regional idioms (e.g. devolution, bipartisan bill, bushfire mitigation) in a dedicated vocabulary log with exact dates. 3) Compare which actors each outlet quotes first and which regional consequence it prioritises, avoiding unverified social-media summaries. 4) Summarise the issue in five spoken or written sentences using fresh, dated figures rather than relying on outdated statistics from memory."
+						}
+					],
+					"source_link": "https://academy.zam-os.org/englisch-bos-13/#lesson=ebos13-topic-current-cultures"
+				}
+			]
+		}
+	]
+}

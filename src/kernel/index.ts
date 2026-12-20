@@ -182,6 +182,7 @@ export {
   ISLAND_GAP,
   isBuiltInLensKind,
   islandDrift,
+  isSchoolPlace,
   LEBEN_LENS,
   LENSES,
   LensEditError,
@@ -479,13 +480,67 @@ export {
   TOPIC_SOURCE_PREFIX,
 } from "./import/topic-import.js";
 export {
+  ACADEMY_GRADE_CROSS,
+  ACADEMY_OTHER_BUCKET,
+  ACADEMY_SCHOOL_INDEPENDENT,
+  type AcademyBereichTile,
+  type AcademyCellBase,
+  type AcademyCellFacet,
+  type AcademyFilter,
+  type AcademyGradeFilter,
+  type AcademyGradeTile,
+  type AcademySchoolOption,
+  type AcademySubjectSchoolBadge,
+  type AcademySubjectTile,
+  type AcademyTaxonomy,
+  type AcademyTileHint,
+  buildAcademyBereichTiles,
+  buildAcademyFacet,
+  buildAcademyGradeTiles,
+  buildAcademySchoolOptions,
+  buildAcademySubjectTiles,
+  DEFAULT_ACADEMY_TAXONOMY,
+  enrichAcademyCells,
+  filterAcademyCells,
+  formatAcademyGrades,
+  sortAcademyCellsForDisplay,
+  taxonomyFromIndex,
+} from "./library/academy-browse.js";
+export {
   ACADEMY_ORIGIN,
+  type AcademyBereich,
   type AcademyCatalog,
   type AcademyCatalogEntry,
+  type AcademyCatalogSource,
+  type AcademyFach,
+  type AcademyFachverbund,
+  type AcademyIndex,
+  type AcademyPackageMeta,
+  type AcademySchool,
+  academyAppSlug,
   academyUrl,
   bundleStandsIn,
+  countUserAcademyAppCards,
+  type ParseAcademyIndexOptions,
   parseAcademyCatalog,
+  parseAcademyIndex,
+  providerOrigin,
+  userHoldsAcademyAppCards,
 } from "./library/academy-catalog.js";
+export {
+  ACADEMY_PROVIDER_FILE,
+  type AcademyProvider,
+  type AcademyProviderAuth,
+  type AcademyProviderIdentity,
+  assertAcademyProviderOrigin,
+  isGuid,
+  parseAcademyProvider,
+  providerFeedbackUrl,
+  providerTokenScope,
+  reservedProviderIds,
+  tileInNamespace,
+  ZAM_ACADEMY_PREFIX,
+} from "./library/academy-provider.js";
 export {
   countAnswerPoints,
   MAX_SCORED_BLOOM_LEVEL,
@@ -509,6 +564,7 @@ export type {
   BundledCellInfo,
   BundledCellStatus,
   CurriculumScope,
+  EnrolBundledCellProgress,
   ReconcileBundledTilesOptions,
   ReconcileBundledTilesResult,
 } from "./library/bundled-cells.js";
@@ -517,6 +573,7 @@ export {
   BUNDLED_TILES,
   type BundledTile,
   bundledCellInfoForTile,
+  collectAcademyCards,
   type EnrolBundledCellOptions,
   enrolBundledCell,
   findBundledCellsForScope,
@@ -524,6 +581,8 @@ export {
   getBundledCellEnrolment,
   getBundledCellsWithStatus,
   getBundledCellTile,
+  hasNonAcademyCurriculumCells,
+  installedAcademyCells,
   installedTileVersion,
   isBundledCellInstalled,
   listBundledCells,
@@ -598,17 +657,31 @@ export {
   liftDollarMath,
   looksLikeMath,
 } from "./library/dollar-lift.js";
+export {
+  type EnrolInstalledTileResult,
+  enrolInstalledTile,
+  hasInstalledProviderOrigin,
+  type InstalledProviderTile,
+  isProviderTileId,
+  listInstalledProviderTiles,
+  providerTileForItem,
+} from "./library/installed-tiles.js";
+export { applyPendingItemReplacements } from "./library/item-replacements.js";
 export type {
   InstallKvtOptions,
   InstallKvtResult,
   KvtAtom,
   KvtPracticeItem,
+  KvtProgress,
+  KvtRetiredCurriculumBinding,
   KvtRetiredItem,
   KvtTile,
+  MaterialiseKvtOptions,
   MaterialiseKvtResult,
 } from "./library/kvt-attach.js";
 export {
   ATOM_ID_PATTERN,
+  hasPendingCurriculumRetirements,
   installKvtTile,
   kvtItemPlainTexts,
   materialiseKvtCards,
@@ -735,6 +808,7 @@ export type {
   UpdateCardInput,
 } from "./models/card.js";
 export {
+  cardTopicTitle,
   deleteCardForUser,
   detachCardForUser,
   ensureCard,
@@ -850,6 +924,26 @@ export {
   setSetting,
   settingScopeOf,
 } from "./models/settings.js";
+export type {
+  CloseSubtaskInput,
+  HandOverSubtaskInput,
+  PlanSubtaskInput,
+  PlanSubtasksInput,
+  Subtask,
+  SubtaskCheck,
+  SubtaskHelp,
+  SubtaskKind,
+  SubtaskOwner,
+  SubtaskState,
+} from "./models/subtask.js";
+export {
+  closeSubtask,
+  handOverSubtask,
+  listSubtasks,
+  MAX_SUBTASKS,
+  planSubtasks,
+  SubtaskRuleError,
+} from "./models/subtask.js";
 export type {
   BloomLevel,
   ConfirmFoundationsResult,
@@ -1093,6 +1187,8 @@ export {
   uiObservationTimeSpan,
 } from "./observation/ui-observer-synthesis.js";
 export type {
+  ApplyDirectRatingInput,
+  ApplyDirectRatingResult,
   ExecuteReviewActionInput,
   RecordAssistedStepInput,
   RecordAssistedStepResult,
@@ -1100,6 +1196,7 @@ export type {
   ReviewActionType,
 } from "./recall/actions.js";
 export {
+  applyDirectRating,
   executeReviewAction,
   recordAssistedStep,
 } from "./recall/actions.js";
@@ -1211,7 +1308,11 @@ export {
   VOICE_ENGINE_PREFERENCES,
 } from "./recall/voice-review.js";
 export type { CascadeBlockResult, UnblockResult } from "./scheduler/blocker.js";
-export { cascadeBlock, unblockReady } from "./scheduler/blocker.js";
+export {
+  cascadeBlock,
+  lockLearnerRatings,
+  unblockReady,
+} from "./scheduler/blocker.js";
 export type {
   AnswerFormat,
   TapCeilingResult,
@@ -1259,10 +1360,12 @@ export type {
   ReviewQueue,
   ReviewQueueItem,
   ReviewQueueOptions,
+  SessionOffer,
 } from "./scheduler/queue.js";
 export {
   buildReviewQueue,
   cardTextFields,
+  getSessionOffer,
   parseReviewFastCheck,
   presentFastCheck,
   TIER1_FIRST_RULE,
@@ -1350,6 +1453,16 @@ export {
   setOsSecretStoreForTests,
   unregisterSecretBackend,
 } from "./secrets/index.js";
+export {
+  type ConfirmedAcademyProvider,
+  confirmedProvider,
+  confirmProvider,
+  listConfirmedProviders,
+  type ProviderChangedField,
+  providerChange,
+  removeConfirmedProvider,
+  reviewSuppressedOrigins,
+} from "./system/academy-providers.js";
 export {
   confirmEndpoint,
   confirmedEndpointFor,

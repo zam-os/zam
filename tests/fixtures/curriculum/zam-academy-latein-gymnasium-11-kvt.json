@@ -1,0 +1,3344 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:latein-gymnasium-11",
+  "version": "2026.12.1",
+  "title": "Latein 11 Gymnasium · 1./2. Fremdsprache (ZAM Academy)",
+  "description": "Originallektüre zu Politik in Krisenzeiten (Sallust, Ciceros Philippicae), Ovids Metamorphosen, antiker und humanistischer Philosophie (Cicero, Erasmus), Wortschatz, Formen- und Satzlehre sowie Methodik. 41 Lektionen mit 123 verknüpften ZAM-Karten nach LehrplanPLUS Bayern.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/latein",
+      "label": "LehrplanPLUS · Latein 11 Gymnasium",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/sall.1.html",
+      "label": "Sallust · Bellum Catilinae (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/cat1.shtml",
+      "label": "Cicero · In Catilinam 1 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/phil1.shtml",
+      "label": "Cicero · Philippica 1 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/phil2.shtml",
+      "label": "Cicero · Philippica 2 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/phil3.shtml",
+      "label": "Cicero · Philippica 3 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/phil4.shtml",
+      "label": "Cicero · Philippica 4 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/fam10.shtml",
+      "label": "Cicero · Epistulae ad familiares 10 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/fam12.shtml",
+      "label": "Cicero · Epistulae ad familiares 12 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://en.wikisource.org/wiki/Julius_Caesar_(1919)_Yale/Text/Act_III",
+      "label": "William Shakespeare · Julius Caesar, Act III (Wikisource)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_The_Death_of_Caesar_-_Walters_37884.jpg",
+      "label": "Jean-Léon Gérôme · The Death of Caesar (Wikimedia Commons)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/ovid/ovid.met1.shtml",
+      "label": "Ovid · Metamorphoses, Buch 1 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+      "label": "Ovid · Metamorphoses, Buch 3 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/ovid/ovid.met4.shtml",
+      "label": "Ovid · Metamorphoses, Buch 4 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/ovid/ovid.met8.shtml",
+      "label": "Ovid · Metamorphoses, Buch 8 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+      "label": "Ovid · Metamorphoses, Buch 10 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/ovid/ovid.met15.shtml",
+      "label": "Ovid · Metamorphoses, Buch 15 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://projekt-gutenberg.org/authors/ovid/books/metamorphosen/chapter/37",
+      "label": "Ovid · Metamorphosen, Dädalus in der Übertragung von Voß (Projekt Gutenberg-DE)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_de_Oude_-_De_val_van_Icarus.jpg",
+      "label": "Pieter Bruegel d. Ä. · Landschaft mit dem Sturz des Ikarus (Wikimedia Commons)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/tusc1.shtml",
+      "label": "Cicero · Tusculanae disputationes, Buch 1 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/tusc5.shtml",
+      "label": "Cicero · Tusculanae disputationes, Buch 5 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/nd1.shtml",
+      "label": "Cicero · De natura deorum, Buch 1 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/cicero/fin1.shtml",
+      "label": "Cicero · De finibus, Buch 1 (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://www.thelatinlibrary.com/erasmus/moriae.shtml",
+      "label": "Erasmus von Rotterdam · Moriae encomium (The Latin Library)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg",
+      "label": "Jacques-Louis David · Der Tod des Sokrates (Wikimedia Commons)",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+      "label": "Raffael · Die Schule von Athen (Wikimedia Commons)",
+      "checked": "2026-12-06"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4QP",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4QP",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-sallust-prooemium",
+      "title": "Sallust schreibt über die Krise",
+      "domain": "latein/politik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-prooemium",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "politik",
+          "topic_title": "Politik in Krisenzeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Politik in Krisenzeiten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4QQ",
+          "slug": "l11-sallust-prooemium-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie trennt Sallust im Proömium des Bellum Catilinae die Kräfte des Menschen?",
+          "concept": "Geist (animus) zur Führung, Körper (corpus) zum Dienst",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-prooemium",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Geist (animus) zur Führung, Körper (corpus) zum Dienst",
+              "Körper zur Politik, Geist nur zum Handwerk"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4QR",
+          "slug": "l11-sallust-prooemium-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum wählt Sallust für seine Geschichtsschreibung das Verfahren carptim (in ausgewählten Einzeldarstellungen)?",
+          "concept": "Weil er den Stoff nach Erinnerungswürdigkeit auswählt und durch seinen Rückzug frei von Hoffnung, Furcht und Parteigeist (a spe, metu, partibus) urteilen will.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-prooemium",
+          "sample_solution": "Weil er den Stoff nach Erinnerungswürdigkeit auswählt und durch seinen Rückzug frei von Hoffnung, Furcht und Parteigeist (a spe, metu, partibus) urteilen will."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4QS",
+          "slug": "l11-sallust-prooemium-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Weshalb nennt Sallust Ruhm aus Reichtum und Schönheit flüchtig (fluxa atque fragilis) und setzt ihnen virtus entgegen?",
+          "concept": "Äußerer Besitz und Gestalt vergehen mit der Zeit, während geistig-moralische Tatkraft (virtus) ein bleibendes Andenken über die kurze Lebensspanne hinaus stiftet.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-prooemium",
+          "sample_solution": "Äußerer Besitz und Gestalt vergehen mit der Zeit, während geistig-moralische Tatkraft (virtus) ein bleibendes Andenken über die kurze Lebensspanne hinaus stiftet."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4QT",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4QT",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-sallust-catilina",
+      "title": "Porträt des Catilina",
+      "domain": "latein/politik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-catilina",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4QP",
+          "type": "soft",
+          "rationale": "Baut auf „Sallust schreibt über die Krise“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "politik",
+          "topic_title": "Politik in Krisenzeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Politik in Krisenzeiten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4QV",
+          "slug": "l11-sallust-catilina-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Durch welches vierwortige Paradoxon fasst Sallust in Cat. 5,4 Catilinas Gier und Verschwendung zusammen?",
+          "concept": "alieni adpetens, sui profusus",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-catilina",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "alieni adpetens, sui profusus",
+              "sine ira et studio"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4QW",
+          "slug": "l11-sallust-catilina-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Mischung aus Stärken und Lastern kennzeichnet Sallusts Catilina-Porträt in Cat. 5,1–6?",
+          "concept": "Sallust verbindet außerordentliche körperliche Ausdauer (gegen Hunger, Kälte, Schlaf) und Redegabe mit einem verdorbenen Charakter (ingenium malum pravumque), Maßlosigkeit und wenig Weisheit.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-catilina",
+          "sample_solution": "Sallust verbindet außerordentliche körperliche Ausdauer (gegen Hunger, Kälte, Schlaf) und Redegabe mit einem verdorbenen Charakter (ingenium malum pravumque), Maßlosigkeit und wenig Weisheit."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4QX",
+          "slug": "l11-sallust-catilina-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche historische Erfahrung nennt Sallust in Cat. 5,6 als Auslöser für Catilinas Machtstreben (regnum)?",
+          "concept": "Die Alleinherrschaft L. Sullas zeigte Catilina, dass sich in einer sittlich korrupten Bürgerschaft die Macht im Staat gewaltsam an sich reißen ließ.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-catilina",
+          "sample_solution": "Die Alleinherrschaft L. Sullas zeigte Catilina, dass sich in einer sittlich korrupten Bürgerschaft die Macht im Staat gewaltsam an sich reißen ließ."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4QY",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4QY",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-sallust-verfall",
+      "title": "Der Wendepunkt 146 v. Chr.",
+      "domain": "latein/politik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-verfall",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4QT",
+          "type": "soft",
+          "rationale": "Baut auf „Porträt des Catilina“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "politik",
+          "topic_title": "Politik in Krisenzeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Politik in Krisenzeiten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4QZ",
+          "slug": "l11-sallust-verfall-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Jahr und Ereignis markiert bei Sallust (Cat. 10,1) den Wendepunkt vom moralischen Aufstieg zum Verfall Roms?",
+          "concept": "146 v. Chr. · die völlige Zerstörung Karthagos",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-verfall",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "146 v. Chr. · die völlige Zerstörung Karthagos",
+              "44 v. Chr. · die Ermordung Caesars an den Iden des März"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4R0",
+          "slug": "l11-sallust-verfall-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche zwei Hauptlaster treiben nach Sallusts Krisenmodell den Verfall der römischen Republik voran?",
+          "concept": "Ambitio (ehrgeiziger Machthunger nach außen hin mit Heuchelei) und avaritia (maßlose Geldgier, die Treue und Rechtschaffenheit zerstört und alles käuflich macht).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-verfall",
+          "sample_solution": "Ambitio (ehrgeiziger Machthunger nach außen hin mit Heuchelei) und avaritia (maßlose Geldgier, die Treue und Rechtschaffenheit zerstört und alles käuflich macht)."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4R1",
+          "slug": "l11-sallust-verfall-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie wirkt sich laut Sallust (Cat. 11,4–6) Sullas Rückkehr aus Asien auf Sitten und Disziplin des Heeres aus?",
+          "concept": "Nachsichtige Führung in üppigen Landschaften und reiche Beute gewöhnten die Soldaten an Luxus, Raub und Missachtung von Tempeln sowie Mitbürgern.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-verfall",
+          "sample_solution": "Nachsichtige Führung in üppigen Landschaften und reiche Beute gewöhnten die Soldaten an Luxus, Raub und Missachtung von Tempeln sowie Mitbürgern."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4R2",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4R2",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-sallust-stil",
+      "title": "Brevitas und Inconcinnitas",
+      "domain": "latein/politik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-stil",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4QY",
+          "type": "soft",
+          "rationale": "Baut auf „Der Wendepunkt 146 v. Chr.“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "politik",
+          "topic_title": "Politik in Krisenzeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Politik in Krisenzeiten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4R3",
+          "slug": "l11-sallust-stil-check",
+          "replaces": [
+            "01K8GBE0000000000000000J01"
+          ],
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches stilistische Merkmal prägt Sallusts Geschichtsschreibung im Gegensatz zu Ciceros wohlgerundeten Satzperioden (Concinnitas)?",
+          "concept": "Brevitas und Inconcinnitas",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-stil",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Brevitas und Inconcinnitas",
+              "gleichförmige Perioden voller Füllwörter und klangvoller Parallelismen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4R4",
+          "slug": "l11-sallust-stil-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Wirkung erzielt Sallust durch historische Infinitive, Asyndeta und Archaismen wie maxumus statt maximus?",
+          "concept": "Kürze (brevitas) und brüchige Reihungen beschleunigen die Handlung und erzeugen Ernst, während altertümliche Schreibweisen an altrömische Strenge erinnern und sich scharf von der Gegenwart abheben.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-stil",
+          "sample_solution": "Kürze (brevitas) und brüchige Reihungen beschleunigen die Handlung und erzeugen Ernst, während altertümliche Schreibweisen an altrömische Strenge erinnern und sich scharf von der Gegenwart abheben."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4R5",
+          "slug": "l11-sallust-stil-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Woran erkennt man im Satzbau die bewusste Inconcinnitas bei Sallust (Cat. 10–11)?",
+          "concept": "Sallust wechselt gezielt zwischen unerwarteten Kasusformen, verschiedenen Nebensatzanschlüssen oder Substantiv und Infinitiv auf engstem Raum, statt symmetrische Paare zu bauen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-stil",
+          "sample_solution": "Sallust wechselt gezielt zwischen unerwarteten Kasusformen, verschiedenen Nebensatzanschlüssen oder Substantiv und Infinitiv auf engstem Raum, statt symmetrische Paare zu bauen."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4R6",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4R6",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-sallust-caesar-cato",
+      "title": "Caesar und Cato im Senat",
+      "domain": "latein/politik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-caesar-cato",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4R2",
+          "type": "soft",
+          "rationale": "Baut auf „Brevitas und Inconcinnitas“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "politik",
+          "topic_title": "Politik in Krisenzeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Politik in Krisenzeiten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4R7",
+          "slug": "l11-sallust-caesar-cato-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie nennt man den literarischen Charaktervergleich zweier bedeutender Personen, wie ihn Sallust in Cat. 54 zwischen Caesar und Cato gestaltet?",
+          "concept": "Synkrisis",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-caesar-cato",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Synkrisis",
+              "Ekphrasis"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4R8",
+          "slug": "l11-sallust-caesar-cato-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Auf welche Tugenden stützen Caesar und Cato in Cat. 54 jeweils ihren Ruhm?",
+          "concept": "Caesar wird durch Freigebigkeit, Milde und rastlose Einsatzbereitschaft für Freunde (mansuetudo, misericordia) groß; Cato gewinnt Würde durch unbestechliche Lebensstrenge, Selbstbeherrschung und Pflichttreue (severitas, integritas).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-caesar-cato",
+          "sample_solution": "Caesar wird durch Freigebigkeit, Milde und rastlose Einsatzbereitschaft für Freunde (mansuetudo, misericordia) groß; Cato gewinnt Würde durch unbestechliche Lebensstrenge, Selbstbeherrschung und Pflichttreue (severitas, integritas)."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4R9",
+          "slug": "l11-sallust-caesar-cato-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Kernaussage enthält das berühmte Cato-Fazit „esse quam videri bonus malebat“ (Cat. 54,6)?",
+          "concept": "Cato strebte danach, innerlich wirklich rechtschaffen zu sein statt nur um Beifall zu werben; paradoxerweise folgte ihm gerade dadurch umso größerer Ruhm.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-sallust-caesar-cato",
+          "sample_solution": "Cato strebte danach, innerlich wirklich rechtschaffen zu sein statt nur um Beifall zu werben; paradoxerweise folgte ihm gerade dadurch umso größerer Ruhm."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4RA",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4RA",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-catilina-vergleich",
+      "title": "Catilina bei Sallust und Cicero",
+      "domain": "latein/politik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-catilina-vergleich",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4R6",
+          "type": "soft",
+          "rationale": "Baut auf „Caesar und Cato im Senat“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "politik",
+          "topic_title": "Politik in Krisenzeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Politik in Krisenzeiten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4RB",
+          "slug": "l11-catilina-vergleich-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "In welcher literarischen Situation hält Cicero die Erste Catilinarische Rede vom 8. November 63 v. Chr.?",
+          "concept": "als amtierender Konsul mitten in der Senatssitzung vor dem anwesenden Catilina",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-catilina-vergleich",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "als amtierender Konsul mitten in der Senatssitzung vor dem anwesenden Catilina",
+              "zwanzig Jahre später im ruhigen Rückblick als Privatmann auf seinem Landgut"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4RC",
+          "slug": "l11-catilina-vergleich-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie unterscheiden sich Ciceros Rede (Cat. 1,1–2) und Sallusts Geschichtswerk beim selben Thema der Verschwörung?",
+          "concept": "Cicero appelliert direkt in der akuten Gefahr mit rhetorischen Fragen („Quo usque tandem …“) und isoliert Catilina; Sallust ordnet den Fall rückblickend als Symptom eines tieferen Gesellschaftsverfalls ein.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-catilina-vergleich",
+          "sample_solution": "Cicero appelliert direkt in der akuten Gefahr mit rhetorischen Fragen („Quo usque tandem …“) und isoliert Catilina; Sallust ordnet den Fall rückblickend als Symptom eines tieferen Gesellschaftsverfalls ein."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4RD",
+          "slug": "l11-catilina-vergleich-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum legt Sallust Catilina selbst Anklänge an Ciceros „Quo usque tandem patiemini“ (Cat. 20,9) in den Mund?",
+          "concept": "Sallust zeigt durch das intertextuelle Echo, wie politische Kampfbegriffe (libertas, Ausbeutung, Geduldsgrenze) von entgegengesetzten Seiten für sich beansprucht werden.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-catilina-vergleich",
+          "sample_solution": "Sallust zeigt durch das intertextuelle Echo, wie politische Kampfbegriffe (libertas, Ausbeutung, Geduldsgrenze) von entgegengesetzten Seiten für sich beansprucht werden."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4RE",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4RE",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-cicero-phil-krise",
+      "title": "Nach den Iden des März",
+      "domain": "latein/politik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-cicero-phil-krise",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4RA",
+          "type": "soft",
+          "rationale": "Baut auf „Catilina bei Sallust und Cicero“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "politik",
+          "topic_title": "Politik in Krisenzeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Politik in Krisenzeiten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4RF",
+          "slug": "l11-cicero-phil-krise-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches politische Prinzip vertrat Cicero zwei Tage nach Caesars Ermordung am 17. März 44 v. Chr. im Tellustempel?",
+          "concept": "eine Amnestie nach athenischem Vorbild (Vergessen der Bürgerkriegszwietracht)",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-cicero-phil-krise",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "eine Amnestie nach athenischem Vorbild (Vergessen der Bürgerkriegszwietracht)",
+              "die sofortige Hinrichtung aller Anhänger Caesars durch ein Sondergericht"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4RG",
+          "slug": "l11-cicero-phil-krise-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum nannte Cicero seine vierzehn Reden gegen Marcus Antonius (44/43 v. Chr.) „Philippicae“?",
+          "concept": "In bewusster Nachfolge des Griechen Demosthenes, der Athen einst vor dem Makedonenkönig Philipp II. gewarnt hatte, prangert Cicero Antonius als Todfeind der Republik an.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-cicero-phil-krise",
+          "sample_solution": "In bewusster Nachfolge des Griechen Demosthenes, der Athen einst vor dem Makedonenkönig Philipp II. gewarnt hatte, prangert Cicero Antonius als Todfeind der Republik an."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4RH",
+          "slug": "l11-cicero-phil-krise-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wodurch scheiterte in Ciceros 1. Philippica die anfängliche Hoffnung auf eine friedliche Zusammenarbeit mit Antonius?",
+          "concept": "Ab dem 1. Juni 44 v. Chr. umging Antonius den Senat, stützte sich auf Veteranen und gefälschte Caesar-Notizen und drohte abwesenden Senatoren Gewalt an.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-cicero-phil-krise",
+          "sample_solution": "Ab dem 1. Juni 44 v. Chr. umging Antonius den Senat, stützte sich auf Veteranen und gefälschte Caesar-Notizen und drohte abwesenden Senatoren Gewalt an."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4RJ",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4RJ",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-cicero-phil-tyrann",
+      "title": "Ich fürchte deine Schwerter nicht",
+      "domain": "latein/politik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-cicero-phil-tyrann",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4RE",
+          "type": "soft",
+          "rationale": "Baut auf „Nach den Iden des März“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "politik",
+          "topic_title": "Politik in Krisenzeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Politik in Krisenzeiten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4RK",
+          "slug": "l11-cicero-phil-tyrann-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie rechtfertigt Cicero in der 2. Philippica (2,118 f.) seine unnachgiebige Haltung gegenüber Marcus Antonius?",
+          "concept": "Er hat schon als junger Konsul die Republik verteidigt und wird sie als Greis nicht im Stich lassen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-cicero-phil-tyrann",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er hat schon als junger Konsul die Republik verteidigt und wird sie als Greis nicht im Stich lassen.",
+              "Er hofft auf ein gemeinsames Konsulat mit Antonius in Gallien."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4RM",
+          "slug": "l11-cicero-phil-tyrann-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche beiden Bitten richtet Cicero am Schluss der 2. Philippica an das Schicksal?",
+          "concept": "Er wünscht sich erstens, im Tod ein freies römisches Volk zu hinterlassen, und zweitens, dass es jedem Bürger genau so ergehe, wie er sich um den Staat verdient gemacht hat.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-cicero-phil-tyrann",
+          "sample_solution": "Er wünscht sich erstens, im Tod ein freies römisches Volk zu hinterlassen, und zweitens, dass es jedem Bürger genau so ergehe, wie er sich um den Staat verdient gemacht hat."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4RN",
+          "slug": "l11-cicero-phil-tyrann-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Weshalb konnte die besonders scharfe 2. Philippica nicht mündlich im Senat gehalten werden?",
+          "concept": "Die politische Sicherheitslage in Rom ließ keinen offenen Schlagabtausch mit dem bewaffneten Konsul Antonius zu; Cicero veröffentlichte die Rede im Herbst 44 v. Chr. als politische Flugschrift.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-cicero-phil-tyrann",
+          "sample_solution": "Die politische Sicherheitslage in Rom ließ keinen offenen Schlagabtausch mit dem bewaffneten Konsul Antonius zu; Cicero veröffentlichte die Rede im Herbst 44 v. Chr. als politische Flugschrift."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4RP",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4RP",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-cicero-phil-libertas",
+      "title": "Freiheit statt Knechtschaft",
+      "domain": "latein/politik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-cicero-phil-libertas",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4RJ",
+          "type": "soft",
+          "rationale": "Baut auf „Ich fürchte deine Schwerter nicht“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "politik",
+          "topic_title": "Politik in Krisenzeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Politik in Krisenzeiten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4RQ",
+          "slug": "l11-cicero-phil-libertas-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welchen römischen Rechtsbegriff wendet Cicero in Phil. 4,1 auf Antonius an, obwohl dieser formal noch Konsul war?",
+          "concept": "hostis iudicatus (der Sache nach bereits zum Staatsfeind erklärt)",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-cicero-phil-libertas",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "hostis iudicatus (der Sache nach bereits zum Staatsfeind erklärt)",
+              "pater patriae (Vater des Vaterlandes)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4RR",
+          "slug": "l11-cicero-phil-libertas-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie stützt Cicero in Phil. 3,35 f. seine These, dass Rom keine Knechtschaft (servitus) unter Antonius dulden dürfe?",
+          "concept": "Er verweist auf den eigenen Freiheitsanspruch Roms als Schutzmacht der Welt (ad decus et ad libertatem nati sumus) und zieht sogar ehrenhaftes Sterben einem unwürdigen Leben in Unfreiheit vor.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-cicero-phil-libertas",
+          "sample_solution": "Er verweist auf den eigenen Freiheitsanspruch Roms als Schutzmacht der Welt (ad decus et ad libertatem nati sumus) und zieht sogar ehrenhaftes Sterben einem unwürdigen Leben in Unfreiheit vor."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4RS",
+          "slug": "l11-cicero-phil-libertas-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum hält Cicero am 20. Dezember 44 v. Chr. erst die 3. Philippica im Senat und danach die 4. Philippica vor der Volksversammlung?",
+          "concept": "Senat und Volk bilden die zwei Säulen republikanischer Legitimation: Nach dem Senatsbeschluss zugunsten Octavians und D. Brutus’ sichert Cicero vor den Quiriten die breite Zustimmung der Bürger.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-cicero-phil-libertas",
+          "sample_solution": "Senat und Volk bilden die zwei Säulen republikanischer Legitimation: Nach dem Senatsbeschluss zugunsten Octavians und D. Brutus’ sichert Cicero vor den Quiriten die breite Zustimmung der Bürger."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4RT",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4RT",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-cicero-phil-briefe",
+      "title": "Rede auf dem Forum, Brief im Verborgenen",
+      "domain": "latein/politik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-cicero-phil-briefe",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4RP",
+          "type": "soft",
+          "rationale": "Baut auf „Freiheit statt Knechtschaft“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "politik",
+          "topic_title": "Politik in Krisenzeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Politik in Krisenzeiten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4RV",
+          "slug": "l11-cicero-phil-briefe-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Worin liegt der historische Quellenwert von Ciceros Privatbriefen an Trebonius und Cassius (Fam. 10,28; 12,10) neben den Philippischen Reden?",
+          "concept": "Sie zeigen ungefilterte Zweifel, Enttäuschungen und Lageeinschätzungen hinter der öffentlichen Zuversicht.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-cicero-phil-briefe",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie zeigen ungefilterte Zweifel, Enttäuschungen und Lageeinschätzungen hinter der öffentlichen Zuversicht.",
+              "Sie dienen nur als Stilübungen für angehende Dichter ohne historischen Inhalt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4RW",
+          "slug": "l11-cicero-phil-briefe-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welches Risiko offenbart Cicero seinem Korrespondenten Trebonius in Fam. 10,28 rückblickend über die Iden des März?",
+          "concept": "Indem die Caesarmörder Antonius verschonten („Übriggebliebene vom Festmahl“), blieb der gefährlichste Gegenspieler am Leben und gefährdete später das gesamte Befreiungswerk.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-cicero-phil-briefe",
+          "sample_solution": "Indem die Caesarmörder Antonius verschonten („Übriggebliebene vom Festmahl“), blieb der gefährlichste Gegenspieler am Leben und gefährdete später das gesamte Befreiungswerk."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4RX",
+          "slug": "l11-cicero-phil-briefe-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie stellt Cicero ein und dieselbe politische Lage in Rede und Brief jeweils dar?",
+          "concept": "In den Reden beschwört er volle Einmütigkeit von Senat, Volk und Heer; im Brief benennt er offen Furchtsame, Neider und unsichere Truppenlagen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-cicero-phil-briefe",
+          "sample_solution": "In den Reden beschwört er volle Einmütigkeit von Senat, Volk und Heer; im Brief benennt er offen Furchtsame, Neider und unsichere Truppenlagen."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4RY",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4RY",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-politik-manipulation",
+      "title": "Sprache als politische Waffe",
+      "domain": "latein/politik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-politik-manipulation",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4RT",
+          "type": "soft",
+          "rationale": "Baut auf „Rede auf dem Forum, Brief im Verborgenen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "politik",
+          "topic_title": "Politik in Krisenzeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Politik in Krisenzeiten",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4RZ",
+          "slug": "l11-politik-manipulation-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche rhetorische Figur bestimmt Antonius’ Leichenrede bei Shakespeare („For Brutus is an honourable man“) als verdecktes Gegenargument?",
+          "concept": "antiphrastische Ironie",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-politik-manipulation",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "antiphrastische Ironie",
+              "nüchterne juristische Beweisaufnahme"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4S0",
+          "slug": "l11-politik-manipulation-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie nutzt Cicero in Phil. 3,4 das Motiv des Schreckens von Brundisium als politisches Argument?",
+          "concept": "Durch drastische Schilderung des Bürgerbluts und des Hasses auf das Volk lenkt er das Publikum weg von nüchternen Rechtsfragen hin zu moralischer Empörung und Handlungsdruck.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-politik-manipulation",
+          "sample_solution": "Durch drastische Schilderung des Bürgerbluts und des Hasses auf das Volk lenkt er das Publikum weg von nüchternen Rechtsfragen hin zu moralischer Empörung und Handlungsdruck."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4S1",
+          "slug": "l11-politik-manipulation-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Gemeinsamkeiten zeigen antike Krisenrhetorik und moderne politische Kommunikation im Netz?",
+          "concept": "Beide arbeiten mit emotionaler Polarisierung, Zuspitzung auf einzelne Retter oder Bedrohungen, selektiver Wiederholung von Schlagworten und Appellen an kollektive Angst oder Stolz.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-politik-manipulation",
+          "sample_solution": "Beide arbeiten mit emotionaler Polarisierung, Zuspitzung auf einzelne Retter oder Bedrohungen, selektiver Wiederholung von Schlagworten und Appellen an kollektive Angst oder Stolz."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4S2",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4S2",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-politik-rezeption",
+      "title": "Nachwirkung: Caesar, Cicero und die Bühne",
+      "domain": "latein/politik",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-politik-rezeption",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4RY",
+          "type": "soft",
+          "rationale": "Baut auf „Sprache als politische Waffe“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "politik",
+          "topic_title": "Politik in Krisenzeiten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.1",
+          "topic_title": "Politik in Krisenzeiten",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4S3",
+          "slug": "l11-politik-rezeption-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie deutet Jean-Léon Gérômes Gemälde „The Death of Caesar“ (1859–1867) die Tat der Verschwörer bildnerisch?",
+          "concept": "Er zeigt nicht den triumphalen Sieg der Freiheit, sondern verlassene Leere in der Halle um den gefallenen Caesar.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-politik-rezeption",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er zeigt nicht den triumphalen Sieg der Freiheit, sondern verlassene Leere in der Halle um den gefallenen Caesar.",
+              "Er feiert die Verschwörer auf einem Siegeswagen vor jubelnden Bürgern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4S4",
+          "slug": "l11-politik-rezeption-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche bittere Bilanz zieht Sallust am Ende des Bellum Catilinae (Cat. 61,7) nach der Schlacht bei Pistoria?",
+          "concept": "Selbst das siegreiche römische Heer errang keinen freudigen oder unblutigen Sieg, weil unter den eigenen Toten und Verwundeten auch Bekannte und Mitbürger lagen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-politik-rezeption",
+          "sample_solution": "Selbst das siegreiche römische Heer errang keinen freudigen oder unblutigen Sieg, weil unter den eigenen Toten und Verwundeten auch Bekannte und Mitbürger lagen."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4S5",
+          "slug": "l11-politik-rezeption-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum kehrt Shakespeares Antonius in „Julius Caesar“ die Stimmung des Volkes gegen Brutus um, ohne ihn offen zu beschimpfen?",
+          "concept": "Indem er sachliche Gegenbeispiele (Caesars Wohltaten, sein Mitgefühl, die dreimalige Ablehnung der Krone) gegen die wiederholte Formel „ehrenwerter Mann“ setzt, zerstört er Brutus’ Glaubwürdigkeit.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-politik-rezeption",
+          "sample_solution": "Indem er sachliche Gegenbeispiele (Caesars Wohltaten, sein Mitgefühl, die dreimalige Ablehnung der Krone) gegen die wiederholte Formel „ehrenwerter Mann“ setzt, zerstört er Brutus’ Glaubwürdigkeit."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4S6",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4S6",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-ovid-prooemium",
+      "title": "Programm eines Verwandlungsepos",
+      "domain": "latein/mythos",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-prooemium",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "mythos",
+          "topic_title": "Mythos – Verwandlung und Spiel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Mythos – Verwandlung und Spiel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4S7",
+          "slug": "l11-ovid-prooemium-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Mit welchem zweigeteilten lateinischen Ausdruck bezeichnet Ovid in Met. 1,4 sein gesamtes Erzählprojekt über 15 Bücher?",
+          "concept": "carmen perpetuum",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-prooemium",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "carmen perpetuum",
+              "opus incertum"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4S8",
+          "slug": "l11-ovid-prooemium-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche vier Bausteine verdichtet Ovid bereits in den ersten vier Versen der Metamorphosen (Met. 1,1–4)?",
+          "concept": "Thema (in neue Körper verwandelte Gestalten), Götteranruf an die Urheber der Verwandlungen (di, coeptis adspirate), Versmaß (daktylischer Hexameter) und zeitliche Spannweite vom Weltbeginn bis in seine eigene Gegenwart.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-prooemium",
+          "sample_solution": "Thema (in neue Körper verwandelte Gestalten), Götteranruf an die Urheber der Verwandlungen (di, coeptis adspirate), Versmaß (daktylischer Hexameter) und zeitliche Spannweite vom Weltbeginn bis in seine eigene Gegenwart."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4S9",
+          "slug": "l11-ovid-prooemium-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie bricht Ovid bereits im zweiten Vers mit der feierlichen Haltung klassischer Heldenepen wie der Aeneis?",
+          "concept": "Statt einen einzelnen Helden oder die Musen ernsthaft um ein großes nationales Epos zu bitten, nennt er die eigenen Götter spielerisch Mittäter des Wandels („nam vos mutastis et illas“) und zielt auf fortlaufendes Staunen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-prooemium",
+          "sample_solution": "Statt einen einzelnen Helden oder die Musen ernsthaft um ein großes nationales Epos zu bitten, nennt er die eigenen Götter spielerisch Mittäter des Wandels („nam vos mutastis et illas“) und zielt auf fortlaufendes Staunen."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4SA",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4SA",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-ovid-zeitalter",
+      "title": "Weltalter im Übergang der Zeiten",
+      "domain": "latein/mythos",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-zeitalter",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4S6",
+          "type": "soft",
+          "rationale": "Baut auf „Programm eines Verwandlungsepos“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "mythos",
+          "topic_title": "Mythos – Verwandlung und Spiel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Mythos – Verwandlung und Spiel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4SB",
+          "slug": "l11-ovid-zeitalter-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche beiden Charakteristika trennen in Ovid, Met. 1,89–90 das Goldene Zeitalter von allen späteren Epochen?",
+          "concept": "Treue und Recht (fides rectumque) werden freiwillig ohne Gesetz und Strafe geübt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-zeitalter",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Treue und Recht (fides rectumque) werden freiwillig ohne Gesetz und Strafe geübt.",
+              "Es herrschten strenge Schriftgesetze, eiserne Stadtmauern und Flottenfahrten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4SC",
+          "slug": "l11-ovid-zeitalter-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie verknüpft Ovid im Weltaltermythos (Met. 1) Technik, Privatbesitz und Krieg zu einer absteigenden Kette?",
+          "concept": "Mit Seefahrt, Vermessung des einst gemeinsamen Bodens (limitibus) und Bergbau nach Eisen und Gold schwindet die Unbefangenheit, bis im Eisernen Zeitalter Gewalt und Gier herrschen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-zeitalter",
+          "sample_solution": "Mit Seefahrt, Vermessung des einst gemeinsamen Bodens (limitibus) und Bergbau nach Eisen und Gold schwindet die Unbefangenheit, bis im Eisernen Zeitalter Gewalt und Gier herrschen."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4SD",
+          "slug": "l11-ovid-zeitalter-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welcher zeitgeschichtliche Spannungsbogen zwischen Republik und augusteischem Prinzipat spiegelt sich in Ovids Zeitaltermythos?",
+          "concept": "Während Augustus offiziell ein neues Goldenes Zeitalter des Friedens ausrief, erinnert Ovids Dekadenzerzählung schmerzhaft an jüngste Bürgerkriege, Besitzkämpfe und Zerrüttung von Bindungen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-zeitalter",
+          "sample_solution": "Während Augustus offiziell ein neues Goldenes Zeitalter des Friedens ausrief, erinnert Ovids Dekadenzerzählung schmerzhaft an jüngste Bürgerkriege, Besitzkämpfe und Zerrüttung von Bindungen."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4SE",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4SE",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-ovid-daphne",
+      "title": "Apollon und Daphne",
+      "domain": "latein/mythos",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-daphne",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4SA",
+          "type": "soft",
+          "rationale": "Baut auf „Weltalter im Übergang der Zeiten“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "mythos",
+          "topic_title": "Mythos – Verwandlung und Spiel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Mythos – Verwandlung und Spiel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4SF",
+          "slug": "l11-ovid-daphne-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wodurch löst Amor bei Ovid (Met. 1,468–471) den gegensätzlichen Drang zwischen Apollo und Daphne aus?",
+          "concept": "zwei verschiedene Pfeile: ein goldener, spitzer Pfeil für Liebe und ein bleierner, stumpfer Pfeil zur Abwehr",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-daphne",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "zwei verschiedene Pfeile: ein goldener, spitzer Pfeil für Liebe und ein bleierner, stumpfer Pfeil zur Abwehr",
+              "einen Zaubertrank des Flussgottes Peneios"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4SG",
+          "slug": "l11-ovid-daphne-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie gestaltet Ovid sprachlich und spielerisch Apollos Überheblichkeit gegenüber Amor vor der Verfolgung?",
+          "concept": "Nach dem Sieg über den Drachen Python verspottet der erhabene Gott Apollo den kleinen Bogenschützen Amor und wird prompt selbst zur hilflos werbenden Gestalt – eine klare Entthronung epischen Ernstes.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-daphne",
+          "sample_solution": "Nach dem Sieg über den Drachen Python verspottet der erhabene Gott Apollo den kleinen Bogenschützen Amor und wird prompt selbst zur hilflos werbenden Gestalt – eine klare Entthronung epischen Ernstes."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4SH",
+          "slug": "l11-ovid-daphne-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie bildet der Text von Met. 1,548–552 Daphnes Verwandlung in den Lorbeerbaum (laurus) schrittweise ab?",
+          "concept": "Eine präzise Reihe verwandelt Glied für Glied (Brust → Rinde, Haare → Laub, Arme → Äste, Füße → Wurzeln, Gesicht → Wipfel), sodass im Baum Gestalt und Symbol Apollos weiterleben.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-daphne",
+          "sample_solution": "Eine präzise Reihe verwandelt Glied für Glied (Brust → Rinde, Haare → Laub, Arme → Äste, Füße → Wurzeln, Gesicht → Wipfel), sodass im Baum Gestalt und Symbol Apollos weiterleben."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4SJ",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4SJ",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-ovid-narziss",
+      "title": "Narziss im Spiegel des Wassers",
+      "domain": "latein/mythos",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-narziss",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4SE",
+          "type": "soft",
+          "rationale": "Baut auf „Apollon und Daphne“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "mythos",
+          "topic_title": "Mythos – Verwandlung und Spiel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Mythos – Verwandlung und Spiel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4SK",
+          "slug": "l11-ovid-narziss-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welchen paradoxen Spruch gibt der blinde Seher Teiresias über das Leben des jungen Narziss in Met. 3,348?",
+          "concept": "„si se non noverit“ („wenn er sich selbst nicht erkennt“)",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-narziss",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "„si se non noverit“ („wenn er sich selbst nicht erkennt“)",
+              "„si aquam non biberit“ („wenn er kein Wasser trinkt“)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4SM",
+          "slug": "l11-ovid-narziss-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie steigert Ovid in Met. 3,466 das Scheitern des Narziss in einem vierwortigen Oxymoron?",
+          "concept": "Mit „inopem me copia fecit“ („Gerade die Fülle hat mich arm gemacht“): Weil das geliebte Bild unmittelbar in ihm selbst liegt, macht ihn die volle Nähe zur Unerfüllbarkeit völlig machtlos.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-narziss",
+          "sample_solution": "Mit „inopem me copia fecit“ („Gerade die Fülle hat mich arm gemacht“): Weil das geliebte Bild unmittelbar in ihm selbst liegt, macht ihn die volle Nähe zur Unerfüllbarkeit völlig machtlos."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4SN",
+          "slug": "l11-ovid-narziss-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Worin zeigt Echo bei Ovid (Met. 3,356–369) die tragikomische Dopplung der Unmöglichkeit wahrer Begegnung?",
+          "concept": "Durch Junos Strafe kann Echo kein eigenes Wort beginnen, sondern nur Schlussworte fremder Sätze zurückwerfen – wie die Wasseroberfläche bei Narziss nur das Eigene spiegelt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-narziss",
+          "sample_solution": "Durch Junos Strafe kann Echo kein eigenes Wort beginnen, sondern nur Schlussworte fremder Sätze zurückwerfen – wie die Wasseroberfläche bei Narziss nur das Eigene spiegelt."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4SP",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4SP",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-ovid-pyramus",
+      "title": "Binnenerzählung: Pyramus und Thisbe",
+      "domain": "latein/mythos",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-pyramus",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4SJ",
+          "type": "soft",
+          "rationale": "Baut auf „Narziss im Spiegel des Wassers“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "mythos",
+          "topic_title": "Mythos – Verwandlung und Spiel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Mythos – Verwandlung und Spiel",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4SQ",
+          "slug": "l11-ovid-pyramus-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie verknüpft Ovid im 4. Buch die Erzählung von Pyramus und Thisbe mit der Hauptebene der Metamorphosen?",
+          "concept": "als Binnenerzählung einer der drei Minyastöchter während der Arbeit am Webstuhl",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-pyramus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "als Binnenerzählung einer der drei Minyastöchter während der Arbeit am Webstuhl",
+              "als Inschrift auf einer Triumphsäule in Rom"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4SR",
+          "slug": "l11-ovid-pyramus-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Verwandlung steht am Schluss der Erzählung von Pyramus und Thisbe (Met. 4,158–166)?",
+          "concept": "Das Blut der beiden tragisch Liebenden färbt die zuvor weißen Früchte des Maulbeerbaums (morum) dauerhaft dunkelrot als bleibendes Denkmal ihres Todes.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-pyramus",
+          "sample_solution": "Das Blut der beiden tragisch Liebenden färbt die zuvor weißen Früchte des Maulbeerbaums (morum) dauerhaft dunkelrot als bleibendes Denkmal ihres Todes."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4SS",
+          "slug": "l11-ovid-pyramus-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum nutzt Ovid für die Liebesgeschichte aus Babylon eine ununterbrochene Kette von Missverständnissen?",
+          "concept": "Eine von einer Löwin blutig gerissene Hülle (amictus) lässt Pyramus an Thisbes Tod glauben; seine Verzweiflungstat führt dann zur ebenso fatalen Entscheidung Thisbes – Liebe und Übereilung greifen tödlich ineinander.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-pyramus",
+          "sample_solution": "Eine von einer Löwin blutig gerissene Hülle (amictus) lässt Pyramus an Thisbes Tod glauben; seine Verzweiflungstat führt dann zur ebenso fatalen Entscheidung Thisbes – Liebe und Übereilung greifen tödlich ineinander."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4ST",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4ST",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-ovid-daedalus",
+      "title": "Daedalus und Icarus: Die Kunst des Fliegens",
+      "domain": "latein/mythos",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-daedalus",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4SP",
+          "type": "soft",
+          "rationale": "Baut auf „Binnenerzählung: Pyramus und Thisbe“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "mythos",
+          "topic_title": "Mythos – Verwandlung und Spiel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Mythos – Verwandlung und Spiel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4SV",
+          "slug": "l11-ovid-daedalus-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Grundregel schärft Daedalus seinem Sohn Icarus vor dem Abflug in Met. 8,203–206 ein?",
+          "concept": "„medio ut limite curras“ / „inter utrumque vola“ (die mittlere Bahn zwischen Wasser und Sonne halten)",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-daedalus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "„medio ut limite curras“ / „inter utrumque vola“ (die mittlere Bahn zwischen Wasser und Sonne halten)",
+              "so hoch wie möglich an den Fixsternen Orion und Bootes entlangfliegen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4SW",
+          "slug": "l11-ovid-daedalus-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Worauf verweist Ovids Ausdruck „ignotas animum dimittit in artes / naturamque novat“ (Met. 8,188 f.)?",
+          "concept": "Der Mensch überschreitet mittels schöpferischer Technik (Flügelbau nach dem Vorbild einer Hirtenflöte) seine körperlichen Grenzen, doch jede Grenzüberschreitung birgt Gefahr bis zum Absturz.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-daedalus",
+          "sample_solution": "Der Mensch überschreitet mittels schöpferischer Technik (Flügelbau nach dem Vorbild einer Hirtenflöte) seine körperlichen Grenzen, doch jede Grenzüberschreitung birgt Gefahr bis zum Absturz."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4SX",
+          "slug": "l11-ovid-daedalus-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie deutet das Gemälde aus dem Umkreis Pieter Bruegels d. Ä. („Landschaft mit dem Sturz des Ikarus“, um 1558) die mythologische Katastrophe um?",
+          "concept": "Statt Ikarus ins Zentrum zu rücken, zeigt das Werk Pflüger, Hirten und Angler mitten in ihrem Alltag, während am unteren rechten Bildrand nur noch zwei kleine Beine lautlos im Meer versinken.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-daedalus",
+          "sample_solution": "Statt Ikarus ins Zentrum zu rücken, zeigt das Werk Pflüger, Hirten und Angler mitten in ihrem Alltag, während am unteren rechten Bildrand nur noch zwei kleine Beine lautlos im Meer versinken."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4SY",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4SY",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-ovid-orpheus",
+      "title": "Orpheus und Eurydice",
+      "domain": "latein/mythos",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-orpheus",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4ST",
+          "type": "soft",
+          "rationale": "Baut auf „Daedalus und Icarus: Die Kunst des Fliegens“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "mythos",
+          "topic_title": "Mythos – Verwandlung und Spiel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Mythos – Verwandlung und Spiel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4SZ",
+          "slug": "l11-ovid-orpheus-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Unter welcher einzigen Bedingung erlauben die Unterweltsgötter in Met. 10,50–52 Orpheus die Rückkehr mit Eurydike?",
+          "concept": "Er darf sich nicht umschauen (ne flectat retro sua lumina), bevor er die Unterwelt verlassen hat.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-orpheus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er darf sich nicht umschauen (ne flectat retro sua lumina), bevor er die Unterwelt verlassen hat.",
+              "Er muss drei Tage lang auf seiner Leier im Tartarus spielen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4T0",
+          "slug": "l11-ovid-orpheus-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welches Mittel verhilft Orpheus in Met. 10 überhaupt erst zum Zugang und Gehör bei Persephone und Hades?",
+          "concept": "Sein kunstvoller Gesang zur Leier, der sogar die Schatten weinen und Sisyphos wie Tantalos innehalten lässt – eine Macht der Dichtung und Musik, die erst durch eigene Sorge und Ungeduld scheitert.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-orpheus",
+          "sample_solution": "Sein kunstvoller Gesang zur Leier, der sogar die Schatten weinen und Sisyphos wie Tantalos innehalten lässt – eine Macht der Dichtung und Musik, die erst durch eigene Sorge und Ungeduld scheitert."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4T1",
+          "slug": "l11-ovid-orpheus-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Bedeutung gewann der Orpheus-Mythos in der europäischen Musikgeschichte seit der Renaissance?",
+          "concept": "Als Sinnbild für die erschütternde Macht der Musik stand Orpheus im Zentrum der ersten erhaltenen Opern (u. a. Monteverdis L’Orfeo 1607 und Glucks Orfeo ed Euridice 1762).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-orpheus",
+          "sample_solution": "Als Sinnbild für die erschütternde Macht der Musik stand Orpheus im Zentrum der ersten erhaltenen Opern (u. a. Monteverdis L’Orfeo 1607 und Glucks Orfeo ed Euridice 1762)."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4T2",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4T2",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-ovid-pythagoras",
+      "title": "Alles wandelt sich – nichts vergeht",
+      "domain": "latein/mythos",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-pythagoras",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4SY",
+          "type": "soft",
+          "rationale": "Baut auf „Orpheus und Eurydice“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "mythos",
+          "topic_title": "Mythos – Verwandlung und Spiel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Mythos – Verwandlung und Spiel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4T3",
+          "slug": "l11-ovid-pythagoras-check",
+          "replaces": [
+            "01K8GDB0000000000000000J01"
+          ],
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Motto aus der Pythagoras-Rede in Ovids Metamorphosen (Buch 15) fasst das Thema des gesamten Werks zusammen?",
+          "concept": "Omnia mutantur, nihil interit",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-pythagoras",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Omnia mutantur, nihil interit",
+              "Carpe diem, quam minimum credula postero"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4T4",
+          "slug": "l11-ovid-pythagoras-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum setzt Ovid im Epilog (Met. 15,871–879) sein Werk höher als Zorn des Iuppiter, Feuer, Eisen und fressende Zeit?",
+          "concept": "Während der vergängliche Körper zerfällt, überdauert sein unzerstörbarer „besserer Teil“ (parte tamen meliore mei) überall dort, wo das Epos gelesen wird: „vivam“ (ich werde weiterleben).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-pythagoras",
+          "sample_solution": "Während der vergängliche Körper zerfällt, überdauert sein unzerstörbarer „besserer Teil“ (parte tamen meliore mei) überall dort, wo das Epos gelesen wird: „vivam“ (ich werde weiterleben)."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4T5",
+          "slug": "l11-ovid-pythagoras-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Funktion übernimmt die Rede des Pythagoras (Met. 15) innerhalb des Übergangs vom Mythos zu Rom und zur Gegenwart?",
+          "concept": "Sie deutet unaufhörlichen Gestaltwandel (Elemente, Jahreszeiten, Aufstieg und Fall von Weltreichen) philosophisch als Weltgesetz und legitimiert damit indirekt auch den Aufstieg Roms.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-pythagoras",
+          "sample_solution": "Sie deutet unaufhörlichen Gestaltwandel (Elemente, Jahreszeiten, Aufstieg und Fall von Weltreichen) philosophisch als Weltgesetz und legitimiert damit indirekt auch den Aufstieg Roms."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4T6",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4T6",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-ovid-hexameter",
+      "title": "Daktylischer Hexameter im Detail",
+      "domain": "latein/mythos",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-hexameter",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4T2",
+          "type": "soft",
+          "rationale": "Baut auf „Alles wandelt sich – nichts vergeht“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "mythos",
+          "topic_title": "Mythos – Verwandlung und Spiel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Mythos – Verwandlung und Spiel",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4T7",
+          "slug": "l11-ovid-hexameter-check",
+          "replaces": [
+            "01K8GDB0000000000000000J03"
+          ],
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher Versfuß bildet in einem regulären daktylischen Hexameter fast immer den fünften Fuß?",
+          "concept": "ein Daktylus (— ◡ ◡)",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-hexameter",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ein Daktylus (— ◡ ◡)",
+              "ein Anapäst (◡ ◡ —)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4T8",
+          "slug": "l11-ovid-hexameter-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wann spricht man im lateinischen Hexameter von einer Positionslänge, und wann von einer Elision?",
+          "concept": "Positionslänge entsteht, wenn auf einen kurzen Vokal mindestens zwei Konsonanten folgen (wie mundi); Elision liegt vor, wenn ein auslautender Vokal (oder -m) vor vokalischem Anlaut beim Sprechen entfällt (primaqu(e) ab).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-hexameter",
+          "sample_solution": "Positionslänge entsteht, wenn auf einen kurzen Vokal mindestens zwei Konsonanten folgen (wie mundi); Elision liegt vor, wenn ein auslautender Vokal (oder -m) vor vokalischem Anlaut beim Sprechen entfällt (primaqu(e) ab)."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4T9",
+          "slug": "l11-ovid-hexameter-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie wirkt die Verteilung von Daktylen und Spondeen samt Penthemimeres im Eingangsvers Met. 1,1?",
+          "concept": "Zwei rasche Daktylen führen hin zur Hauptzäsur nach dem dritten Halb-Fuß (animūs ‖); danach verlangsamen schwere Spondeen (mū-tātās) den Fluss und lenken Gewicht auf das Programmwort formas.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-hexameter",
+          "sample_solution": "Zwei rasche Daktylen führen hin zur Hauptzäsur nach dem dritten Halb-Fuß (animūs ‖); danach verlangsamen schwere Spondeen (mū-tātās) den Fluss und lenken Gewicht auf das Programmwort formas."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4TA",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4TA",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-ovid-uebersetzungen",
+      "title": "Übersetzungsvergleich: Ovid auf Deutsch",
+      "domain": "latein/mythos",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-uebersetzungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4T6",
+          "type": "soft",
+          "rationale": "Baut auf „Daktylischer Hexameter im Detail“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "mythos",
+          "topic_title": "Mythos – Verwandlung und Spiel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Mythos – Verwandlung und Spiel",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4TB",
+          "slug": "l11-ovid-uebersetzungen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche Eigenart prägt Johann Heinrich Voß’ klassische Metamorphosen-Übersetzung im Vergleich zu einer modernen Prosaübertragung?",
+          "concept": "Voß bildet das antike Versmaß der daktylischen Hexameter im Deutschen nach.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-uebersetzungen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Voß bildet das antike Versmaß der daktylischen Hexameter im Deutschen nach.",
+              "Voß verzichtet vollständig auf Verben und reiht nur Stichwörter."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4TC",
+          "slug": "l11-ovid-uebersetzungen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welchen Preis zahlt eine metrisch gebundene Versübersetzung gegenüber dem lateinischen Original?",
+          "concept": "Um deutsche Daktylen zu füllen, muss sie oft Wortstellungen verfremden („wenn gesenkter du hinfährst“) oder einzelne Zusätze wie „rechts, noch links“ einfügen, die im Latein nicht stehen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-uebersetzungen",
+          "sample_solution": "Um deutsche Daktylen zu füllen, muss sie oft Wortstellungen verfremden („wenn gesenkter du hinfährst“) oder einzelne Zusätze wie „rechts, noch links“ einfügen, die im Latein nicht stehen."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4TD",
+          "slug": "l11-ovid-uebersetzungen-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie nutzt man eine zweisprachige Ausgabe methodisch sauber für eine Einzelstelle?",
+          "concept": "Die deutsche Spalte erschließt den Handlungsrahmen vor und nach der Textstelle; Konstruktionen, Stilmittel und Wortwahl der Klausurstelle prüft man dagegen konsequent am lateinischen Text.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-uebersetzungen",
+          "sample_solution": "Die deutsche Spalte erschließt den Handlungsrahmen vor und nach der Textstelle; Konstruktionen, Stilmittel und Wortwahl der Klausurstelle prüft man dagegen konsequent am lateinischen Text."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4TE",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4TE",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-ovid-rezeption",
+      "title": "Verwandlungen bis in die Gegenwart",
+      "domain": "latein/mythos",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-rezeption",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4TA",
+          "type": "soft",
+          "rationale": "Baut auf „Übersetzungsvergleich: Ovid auf Deutsch“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "mythos",
+          "topic_title": "Mythos – Verwandlung und Spiel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.2",
+          "topic_title": "Mythos – Verwandlung und Spiel",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4TF",
+          "slug": "l11-ovid-rezeption-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Auf welche konkrete Prophezeiung am Schluss der Metamorphosen verweisen heutige Rezeptionsbeispiele in Literatur, Musik und Bildender Kunst?",
+          "concept": "auf Ovids Schlusswort „vivam“ (dass er durch die Lektüre weltweit fortlebe)",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-rezeption",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "auf Ovids Schlusswort „vivam“ (dass er durch die Lektüre weltweit fortlebe)",
+              "auf eine geheime Gesetzessammlung von Sulla"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4TG",
+          "slug": "l11-ovid-rezeption-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum eignen sich gerade Ovids Verwandlungsmythen bis in die Gegenwart als Ausgangspunkt moderner Deutungen?",
+          "concept": "Ihre Figuren (Narziss, Daedalus, Orpheus, Daphne) verdichten zeitlose menschliche Erfahrungen wie Selbstbezogenheit, Technikgier, Verlust und Grenzüberschreitung in offenen Bildern.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-rezeption",
+          "sample_solution": "Ihre Figuren (Narziss, Daedalus, Orpheus, Daphne) verdichten zeitlose menschliche Erfahrungen wie Selbstbezogenheit, Technikgier, Verlust und Grenzüberschreitung in offenen Bildern."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4TH",
+          "slug": "l11-ovid-rezeption-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Worauf sollte eine kreative oder mediale Rezeption eines Ovid-Mythos (z. B. Dialog oder Ausstellungsskizze) fachlich achten?",
+          "concept": "Sie überträgt Konflikt und Motive in ein neues Medium (Film, Comic, Szene, Debatte), bleibt aber im Kern an konkreten Textsignalen der Vorlage überprüfbar.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-ovid-rezeption",
+          "sample_solution": "Sie überträgt Konflikt und Motive in ein neues Medium (Film, Comic, Szene, Debatte), bleibt aber im Kern an konkreten Textsignalen der Vorlage überprüfbar."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4TJ",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4TJ",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-phil-anfang",
+      "title": "Vom Staunen zum Namen Philosophie",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-anfang",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "denken",
+          "topic_title": "Denken – ein Schlüssel zur Welt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Denken – ein Schlüssel zur Welt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4TK",
+          "slug": "l11-phil-anfang-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welchen lateinischen Ausdruck nennt Cicero in Tusc. 5,9 als wörtliche Erklärung für griechisch philosophus?",
+          "concept": "sapientiae studiosus („nach Weisheit Strebender“)",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-anfang",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "sapientiae studiosus („nach Weisheit Strebender“)",
+              "rerum dominus („Herrscher über alle Dinge“)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4TM",
+          "slug": "l11-phil-anfang-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie deutet Pythagoras im Gespräch mit Fürst Leon von Phlius das Wesen des Philosophen anhand des Festmarkt-Gleichnisses?",
+          "concept": "Von drei Besuchergruppen suchen die ersten Ruhm (Wettkämpfer) und die zweiten Gewinn (Händler); die Philosophen gleichen den wenigen Zuschauern (visendi causa), die zweckfrei die Natur verstehen wollen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-anfang",
+          "sample_solution": "Von drei Besuchergruppen suchen die ersten Ruhm (Wettkämpfer) und die zweiten Gewinn (Händler); die Philosophen gleichen den wenigen Zuschauern (visendi causa), die zweckfrei die Natur verstehen wollen."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4TN",
+          "slug": "l11-phil-anfang-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welchen Umbruch vollzieht Thales von Milet laut Cicero, De natura deorum 1,25 im Denken?",
+          "concept": "Statt Göttermythen zu erzählen, sucht er als Erster vernünftig nach einem gemeinsamen Urprinzip (initium rerum) aller Dinge und bestimmt das Wasser (aquam) samt einem ordnenden Geist (mens) als Grundlage.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-anfang",
+          "sample_solution": "Statt Göttermythen zu erzählen, sucht er als Erster vernünftig nach einem gemeinsamen Urprinzip (initium rerum) aller Dinge und bestimmt das Wasser (aquam) samt einem ordnenden Geist (mens) als Grundlage."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4TP",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4TP",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-phil-sokrates",
+      "title": "Sokrates holt die Philosophie vom Himmel",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-sokrates",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4TJ",
+          "type": "soft",
+          "rationale": "Baut auf „Vom Staunen zum Namen Philosophie“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "denken",
+          "topic_title": "Denken – ein Schlüssel zur Welt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Denken – ein Schlüssel zur Welt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4TQ",
+          "slug": "l11-phil-sokrates-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie beschreibt Cicero in Tusc. 5,10 die geschichtliche Leistung des Sokrates für die Philosophie?",
+          "concept": "Er holte die Philosophie vom Himmel herab in die Städte und Häuser zu den Fragen des menschlichen Lebens.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-sokrates",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er holte die Philosophie vom Himmel herab in die Städte und Häuser zu den Fragen des menschlichen Lebens.",
+              "Er verbot jede Beschäftigung mit ethischen Fragen und widmete sich allein der Geometrie."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4TR",
+          "slug": "l11-phil-sokrates-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wodurch erschüttert Sokrates nach dem Tod des Tyrannen Archelaos in Ciceros Dialog die Meinung des Gesprächspartners über Glück?",
+          "concept": "Macht und Reichtum machen ohne Wissen um sittliche Charakterbildung (virtus / recta eruditio) niemanden wirklich glücklich; Unrecht zu tun wiegt nach Sokrates schwerer als Unrecht zu erleiden.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-sokrates",
+          "sample_solution": "Macht und Reichtum machen ohne Wissen um sittliche Charakterbildung (virtus / recta eruditio) niemanden wirklich glücklich; Unrecht zu tun wiegt nach Sokrates schwerer als Unrecht zu erleiden."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4TS",
+          "slug": "l11-phil-sokrates-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Weshalb fragt die sokratische Gesprächsmethode im Alltag („de vita et moribus“) beharrlich nach Definitionen?",
+          "concept": "Durch prüfende Rückfragen deckt Sokrates Scheinwissen auf und zwingt sein Gegenüber dazu, Vorstellungen über Gerechtigkeit, Mut oder Gutes vor der Vernunft zu verantworten.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-sokrates",
+          "sample_solution": "Durch prüfende Rückfragen deckt Sokrates Scheinwissen auf und zwingt sein Gegenüber dazu, Vorstellungen über Gerechtigkeit, Mut oder Gutes vor der Vernunft zu verantworten."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4TT",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4TT",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-phil-sokrates-tod",
+      "title": "Gelassenheit im Angesicht des Todes",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-sokrates-tod",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4TP",
+          "type": "soft",
+          "rationale": "Baut auf „Sokrates holt die Philosophie vom Himmel“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "denken",
+          "topic_title": "Denken – ein Schlüssel zur Welt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Denken – ein Schlüssel zur Welt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4TV",
+          "slug": "l11-phil-sokrates-tod-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Auf welche klare logische Alternative stützt Sokrates in Cicero, Tusc. 1,97–99 seine Furchtlosigkeit vor dem Tod?",
+          "concept": "Entweder nimmt der Tod jedes Empfinden (wie ein traumloser tiefer Schlaf) oder die Seele wandert an einen Ort gerechter Gesprächspartner.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-sokrates-tod",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Entweder nimmt der Tod jedes Empfinden (wie ein traumloser tiefer Schlaf) oder die Seele wandert an einen Ort gerechter Gesprächspartner.",
+              "Entweder befreien ihn seine Freunde mit Gold aus dem Kerker oder er kehrt als Herrscher nach Sparta zurück."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4TW",
+          "slug": "l11-phil-sokrates-tod-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche Haltung beweist Sokrates im Schlusswort von Tusc. 1,99 gegenüber seinen Anklägern?",
+          "concept": "Ohne Zorn verzeiht er ihnen mit dem Hinweis, dass einem guten Menschen weder im Leben noch im Tod etwas wahrhaft Böses geschehen könne.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-sokrates-tod",
+          "sample_solution": "Ohne Zorn verzeiht er ihnen mit dem Hinweis, dass einem guten Menschen weder im Leben noch im Tod etwas wahrhaft Böses geschehen könne."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4TX",
+          "slug": "l11-phil-sokrates-tod-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie interpretiert Jacques-Louis David 1787 in „Der Tod des Sokrates“ diese stoisch-sokratische Haltung?",
+          "concept": "Während Schüler verzweifeln, greift Sokrates ruhigen Blicks nach dem Schierlingsbecher und weist aufrecht nach oben als Zeichen seiner unerschütterten geistigen Überzeugung.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-sokrates-tod",
+          "sample_solution": "Während Schüler verzweifeln, greift Sokrates ruhigen Blicks nach dem Schierlingsbecher und weist aufrecht nach oben als Zeichen seiner unerschütterten geistigen Überzeugung."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4TY",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4TY",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-phil-diogenes",
+      "title": "Diogenes in der Sonne",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-diogenes",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4TT",
+          "type": "soft",
+          "rationale": "Baut auf „Gelassenheit im Angesicht des Todes“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "denken",
+          "topic_title": "Denken – ein Schlüssel zur Welt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Denken – ein Schlüssel zur Welt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4TZ",
+          "slug": "l11-phil-diogenes-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welcher philosophischen Richtung gehörte Diogenes von Sinope an, der nach eigener Aussage nur ein Fass (dolium) bewohnte?",
+          "concept": "Kynismus",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-diogenes",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kynismus",
+              "Epikureismus"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4V0",
+          "slug": "l11-phil-diogenes-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Was entgegnet Diogenes dem Welteroberer Alexander dem Großen laut Cicero, Tusc. 5,92 auf dessen Angebot eines beliebigen Wunsches?",
+          "concept": "„nunc quidem paululum a sole [recede]“ („Geh mir jetzt ein klein wenig aus der Sonne!“) – damit demaskiert er den König als jemanden, der nicht einmal geben kann, was schon frei zur Verfügung steht.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-diogenes",
+          "sample_solution": "„nunc quidem paululum a sole [recede]“ („Geh mir jetzt ein klein wenig aus der Sonne!“) – damit demaskiert er den König als jemanden, der nicht einmal geben kann, was schon frei zur Verfügung steht."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4V1",
+          "slug": "l11-phil-diogenes-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie begründet der kynische Lebensstil bei Diogenes seine innere Unabhängigkeit (Autarkie)?",
+          "concept": "Wer möglichst wenige künstliche Bedürfnisse braucht, hängt weder von Besitz noch von Mächtigen ab und bewahrt gerade in Armut volle Redefreiheit.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-diogenes",
+          "sample_solution": "Wer möglichst wenige künstliche Bedürfnisse braucht, hängt weder von Besitz noch von Mächtigen ab und bewahrt gerade in Armut volle Redefreiheit."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4V2",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4V2",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-phil-schulen",
+      "title": "Schulen der Antike und ihre Wege",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-schulen",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4TY",
+          "type": "soft",
+          "rationale": "Baut auf „Diogenes in der Sonne“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "denken",
+          "topic_title": "Denken – ein Schlüssel zur Welt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Denken – ein Schlüssel zur Welt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4V3",
+          "slug": "l11-phil-schulen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie heißt die Schule Zenons von Kition, die lehrt, dass allein sittliche Tugend (virtus) für ein glückliches Leben genügt?",
+          "concept": "Stoa",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-schulen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Stoa",
+              "Garten (Kepos) Epikurs"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4V4",
+          "slug": "l11-phil-schulen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Worin unterscheiden sich nach Cicero Epikurs Lustlehre (De fin. 1,42) und die stoische Auffassung vom höchsten Gut (Tusc. 5)?",
+          "concept": "Epikur bestimmt ein ruhiges, schmerzfreies Leben voller maßvoller Lust (voluptas) als höchstes Ziel und ordnet Tugenden ihr unter; die Stoa hält allein virtus ohne Rücksicht auf äußeres Leid für entscheidend.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-schulen",
+          "sample_solution": "Epikur bestimmt ein ruhiges, schmerzfreies Leben voller maßvoller Lust (voluptas) als höchstes Ziel und ordnet Tugenden ihr unter; die Stoa hält allein virtus ohne Rücksicht auf äußeres Leid für entscheidend."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4V5",
+          "slug": "l11-phil-schulen-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum preist Cicero die Philosophie in Tusc. 5,5 als „o vitae philosophia dux“ und Schöpferin von Städten und Gesetzen?",
+          "concept": "Nach Cicero ordnet erst philosophische Vernunft das rohe Dasein zu Gemeinschaft, Sprache, Gesetzen und Maß – deshalb ist ein einziger vernünftig gelebter Tag besser als eine lange Existenz im Unrecht.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-schulen",
+          "sample_solution": "Nach Cicero ordnet erst philosophische Vernunft das rohe Dasein zu Gemeinschaft, Sprache, Gesetzen und Maß – deshalb ist ein einziger vernünftig gelebter Tag besser als eine lange Existenz im Unrecht."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4V6",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4V6",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-phil-cicero-vermittler",
+      "title": "Cicero übersetzt das Denken nach Rom",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-cicero-vermittler",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4V2",
+          "type": "soft",
+          "rationale": "Baut auf „Schulen der Antike und ihre Wege“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "denken",
+          "topic_title": "Denken – ein Schlüssel zur Welt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Denken – ein Schlüssel zur Welt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4V7",
+          "slug": "l11-phil-cicero-vermittler-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche sprachliche Behauptung verteidigt Cicero in De finibus 1,10 gegen gebildete Römer, die lieber Griechisch lasen?",
+          "concept": "Latein sei keineswegs ärmer als das Griechische, sondern bisweilen sogar noch wortreicher (locupletiorem).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-cicero-vermittler",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Latein sei keineswegs ärmer als das Griechische, sondern bisweilen sogar noch wortreicher (locupletiorem).",
+              "Griechische Philosophie dürfe grundsätzlich niemals ins Lateinische übersetzt werden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4V8",
+          "slug": "l11-phil-cicero-vermittler-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie schuf Cicero in seinen späten Schriften (45–44 v. Chr.) eine eigene lateinische Fachsprache für Philosophie?",
+          "concept": "Er prägte Lehnübersetzungen aus vorhandenen Stämmen (z. B. qualitas, humanitas, beatitas), grenzte Bedeutungsfelder neu ab (ratio, virtus, officium) und verband Strenge mit dialogischer Lesbarkeit.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-cicero-vermittler",
+          "sample_solution": "Er prägte Lehnübersetzungen aus vorhandenen Stämmen (z. B. qualitas, humanitas, beatitas), grenzte Bedeutungsfelder neu ab (ratio, virtus, officium) und verband Strenge mit dialogischer Lesbarkeit."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4V9",
+          "slug": "l11-phil-cicero-vermittler-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum gilt Ciceros Übersetzungsleistung als Grundlage europäischer Bildungssprachen?",
+          "concept": "Begriffe wie Moral, Qualität, Individuum, Humanität oder Theorie-Praxis-Debatten gelangten erst über Ciceros lateinische Begriffsarbeit ins mittelalterliche Gelehrtenlatein und in unsere modernen Sprachen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-cicero-vermittler",
+          "sample_solution": "Begriffe wie Moral, Qualität, Individuum, Humanität oder Theorie-Praxis-Debatten gelangten erst über Ciceros lateinische Begriffsarbeit ins mittelalterliche Gelehrtenlatein und in unsere modernen Sprachen."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4VA",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4VA",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-phil-erasmus",
+      "title": "Erasmus spottet über weltfremde Weise",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-erasmus",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4V6",
+          "type": "soft",
+          "rationale": "Baut auf „Cicero übersetzt das Denken nach Rom“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "denken",
+          "topic_title": "Denken – ein Schlüssel zur Welt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Denken – ein Schlüssel zur Welt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4VB",
+          "slug": "l11-phil-erasmus-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Durch welche rhetorische Erzählmaske kritisiert Erasmus von Rotterdam 1509/1511 weltfremde Gelehrsamkeit im „Moriae encomium“?",
+          "concept": "Die personifizierte Torheit (Stultitia) hält eine satirische Lobrede auf sich selbst.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-erasmus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die personifizierte Torheit (Stultitia) hält eine satirische Lobrede auf sich selbst.",
+              "Cicero erscheint im Traum als strenger Kriegsrichter über die Dichter."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4VC",
+          "slug": "l11-phil-erasmus-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welchen Vorwurf formuliert Stultitia bei Erasmus ironisch gegen den Denker Sokrates und den Staatsmann Cato?",
+          "concept": "Sie wirft weltfremden „Weisen“ vor, vor lauter Theorie über Wolken und Ideen an den Anforderungen der gemeinsamen Lebenswirklichkeit (vita communis) und politischer Klugheit zu scheitern.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-erasmus",
+          "sample_solution": "Sie wirft weltfremden „Weisen“ vor, vor lauter Theorie über Wolken und Ideen an den Anforderungen der gemeinsamen Lebenswirklichkeit (vita communis) und politischer Klugheit zu scheitern."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4VD",
+          "slug": "l11-phil-erasmus-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie verbindet das neulateinische Lob der Torheit antike Zitate mit der humanistischen Bildungskritik seiner Gegenwart?",
+          "concept": "Erasmus nutzt Ciceros und Platos eigene Figuren (Sokrates, Platons Philosophenkönige), um dogmatischen Hochmut seiner Zeitgenossen mit lachender Selbstprüfung aufzubrechen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-erasmus",
+          "sample_solution": "Erasmus nutzt Ciceros und Platos eigene Figuren (Sokrates, Platons Philosophenkönige), um dogmatischen Hochmut seiner Zeitgenossen mit lachender Selbstprüfung aufzubrechen."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4VE",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4VE",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-phil-rezeption",
+      "title": "Die Schule von Athen im Bild",
+      "domain": "latein/denken",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-rezeption",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4VA",
+          "type": "soft",
+          "rationale": "Baut auf „Erasmus spottet über weltfremde Weise“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "denken",
+          "topic_title": "Denken – ein Schlüssel zur Welt"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb1.3",
+          "topic_title": "Denken – ein Schlüssel zur Welt",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4VF",
+          "slug": "l11-phil-rezeption-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche beiden Philosophen stehen im Zentrum von Raffaels Fresko „Die Schule von Athen“ mit gegensätzlichen Handgesten?",
+          "concept": "Platon (weist zum Himmel der Ideen) und Aristoteles (deutet waagerecht auf die empirische Erde)",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-rezeption",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Platon (weist zum Himmel der Ideen) und Aristoteles (deutet waagerecht auf die empirische Erde)",
+              "Thales und Julius Caesar mit Schwert und Schriftrolle"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4VG",
+          "slug": "l11-phil-rezeption-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie gruppiert Raffael in seinem Vatikan-Fresko verschiedene antike Denkrichtungen zu einem sichtbaren Dialog?",
+          "concept": "Links diskutiert Sokrates im Gesprächskreis, rechts messen Euklid und Gelehrte Figuren mit dem Zirkel, und mitten auf der Treppe liegt vereinzelt Diogenes – Philosophie erscheint als gemeinsamer Raum unterschiedlicher Schulen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-rezeption",
+          "sample_solution": "Links diskutiert Sokrates im Gesprächskreis, rechts messen Euklid und Gelehrte Figuren mit dem Zirkel, und mitten auf der Treppe liegt vereinzelt Diogenes – Philosophie erscheint als gemeinsamer Raum unterschiedlicher Schulen."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4VH",
+          "slug": "l11-phil-rezeption-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Worin zeigt das Zusammenspiel von Tusc. 5,10 (Sokrates) und Raffaels Gemälde die Einheit von Wissen und Alltag?",
+          "concept": "Während Platon und Aristoteles die Polarität zwischen Ideal und Erfahrung verkörpern, erinnert die lebendige Menschenmenge ringsum daran, dass Erkenntnis ins reale menschliche Miteinander gehört.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-phil-rezeption",
+          "sample_solution": "Während Platon und Aristoteles die Polarität zwischen Ideal und Erfahrung verkörpern, erinnert die lebendige Menschenmenge ringsum daran, dass Erkenntnis ins reale menschliche Miteinander gehört."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4VJ",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4VJ",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-woerter-politik-mythos",
+      "title": "Lektürewortschatz: Politik, Mythos, Denken",
+      "domain": "latein/woerter",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-woerter-politik-mythos",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "woerter",
+          "topic_title": "Wortschatz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb2.1",
+          "topic_title": "Wortschatz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4VK",
+          "slug": "l11-woerter-politik-mythos-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Gegensatzpaar bezeichnet bei Sallust (Cat. 10,4) den Kern des Sittenverfalls anstelle von Treue (fides) und Rechtschaffenheit (probitas)?",
+          "concept": "superbia und crudelitas (Hochmut und Grausamkeit) unter Herrschaft der avaritia",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-woerter-politik-mythos",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "superbia und crudelitas (Hochmut und Grausamkeit) unter Herrschaft der avaritia",
+              "pietas und modestia (Frömmigkeit und Bescheidenheit)"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4VM",
+          "slug": "l11-woerter-politik-mythos-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie hilft das Denken in Wortfamilien beim Wechsel zwischen Sallust, Ovid und Cicero?",
+          "concept": "Wörter desselben Stamms wie mutare / mutatio oder fides / perfidia / fidelis erschließen rasch ganze Satzfelder und lassen Querverbindungen zwischen Politik, Epos und Ethik erkennen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-woerter-politik-mythos",
+          "sample_solution": "Wörter desselben Stamms wie mutare / mutatio oder fides / perfidia / fidelis erschließen rasch ganze Satzfelder und lassen Querverbindungen zwischen Politik, Epos und Ethik erkennen."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4VN",
+          "slug": "l11-woerter-politik-mythos-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie verschiebt sich die Bedeutung des Kernworts virtus von Sallusts Historie hin zu Ciceros Philosophie?",
+          "concept": "Bei Sallust steht die bewährte politische und militärische Tatkraft im Mittelpunkt, während Cicero unter virtus vor allem die vernunftgeleitete innere Charakterstärke und sittliche Standhaftigkeit fasst.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-woerter-politik-mythos",
+          "sample_solution": "Bei Sallust steht die bewährte politische und militärische Tatkraft im Mittelpunkt, während Cicero unter virtus vor allem die vernunftgeleitete innere Charakterstärke und sittliche Standhaftigkeit fasst."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4VP",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4VP",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-woerter-kontext",
+      "title": "Mehrdeutige Wörter im Kontext klären",
+      "domain": "latein/woerter",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-woerter-kontext",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4VJ",
+          "type": "soft",
+          "rationale": "Baut auf „Lektürewortschatz: Politik, Mythos, Denken“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "woerter",
+          "topic_title": "Wortschatz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb2.1",
+          "topic_title": "Wortschatz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4VQ",
+          "slug": "l11-woerter-kontext-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was bedeutet der Ausdruck „pacis ratio“ im Kontext von Ciceros rhetorischer Frage in Phil. 4,14 („quae potest esse cum eo ratio“)?",
+          "concept": "Möglichkeit bzw. vernünftige Grundlage eines Friedens",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-woerter-kontext",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Möglichkeit bzw. vernünftige Grundlage eines Friedens",
+              "schriftlicher Rechenbericht des Schatzmeisters"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4VR",
+          "slug": "l11-woerter-kontext-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum legt erst der Blick auf syntaktische Partner im Satz die exakte Übersetzung von Wörtern wie res, consilium oder ars fest?",
+          "concept": "Polyseme Vokabeln entfalten ihren Sinn durch Genitive, Appositionen oder Gegensätze – etwa senatum, id est orbis terrae consilium („Staatsrat“) oder ignotas artes („technische Erfindungen“) bei Daedalus.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-woerter-kontext",
+          "sample_solution": "Polyseme Vokabeln entfalten ihren Sinn durch Genitive, Appositionen oder Gegensätze – etwa senatum, id est orbis terrae consilium („Staatsrat“) oder ignotas artes („technische Erfindungen“) bei Daedalus."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4VS",
+          "slug": "l11-woerter-kontext-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie unterscheidet sich „non ex re, sed ex commodo“ bei Sallust (Cat. 10,5) von einer wörtlichen Einzelwort-Suche?",
+          "concept": "Im Gegensatzpaar steht ex re für sachliche, innere Gründe gegenüber eigennützigem Vorteil (ex commodo); ein mechanisches „aus einer Sache“ verfehlte den sozialen Sinn.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-woerter-kontext",
+          "sample_solution": "Im Gegensatzpaar steht ex re für sachliche, innere Gründe gegenüber eigennützigem Vorteil (ex commodo); ein mechanisches „aus einer Sache“ verfehlte den sozialen Sinn."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4VT",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4VT",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-woerter-wendungen",
+      "title": "Wendungen wörtlich und idiomatisch",
+      "domain": "latein/woerter",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-woerter-wendungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4VP",
+          "type": "soft",
+          "rationale": "Baut auf „Mehrdeutige Wörter im Kontext klären“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "woerter",
+          "topic_title": "Wortschatz"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb2.1",
+          "topic_title": "Wortschatz",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4VV",
+          "slug": "l11-woerter-wendungen-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie übersetzt man Ciceros politische Wendung „potestas ad sanitatem redeundi“ (Fam. 12,10) idiomatisch richtig ins Deutsche?",
+          "concept": "Gelegenheit, wieder zur Vernunft zu kommen / einzulenken",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-woerter-wendungen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gelegenheit, wieder zur Vernunft zu kommen / einzulenken",
+              "Erlaubnis, ein öffentliches Krankenhaus aufzusuchen"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4VW",
+          "slug": "l11-woerter-wendungen-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "In welchem Arbeitsschritt vermeidet man bei festen lateinischen Wendungen hölzerne Wort-für-Wort-Übersetzungen?",
+          "concept": "Man klärt zuerst das zugrunde liegende Bild wörtlich (z. B. ad caelum ferre = zum Himmel tragen) und prüft dann, ob das Deutsche dasselbe Bild kennt (letzte Hand anlegen) oder eine eigene Wendung verlangt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-woerter-wendungen",
+          "sample_solution": "Man klärt zuerst das zugrunde liegende Bild wörtlich (z. B. ad caelum ferre = zum Himmel tragen) und prüft dann, ob das Deutsche dasselbe Bild kennt (letzte Hand anlegen) oder eine eigene Wendung verlangt."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4VX",
+          "slug": "l11-woerter-wendungen-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum wählt Ovid bei Ikarus’ Absturz die Wendung „remigio carere“ (Met. 8,228)?",
+          "concept": "Er überträgt ein Bild aus der Seefahrt („ohne Ruderwerk sein“) auf die geschmolzenen Flügel und macht damit die Hilflosigkeit in der Luft anschaulich.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-woerter-wendungen",
+          "sample_solution": "Er überträgt ein Bild aus der Seefahrt („ohne Ruderwerk sein“) auf die geschmolzenen Flügel und macht damit die Hilflosigkeit in der Luft anschaulich."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4VY",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4VY",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-formen-besonderheiten",
+      "title": "Lektüretypische Formen und Besonderheiten",
+      "domain": "latein/satz",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-formen-besonderheiten",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "satz",
+          "topic_title": "Formen- und Satzlehre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb2.2",
+          "topic_title": "Formen- und Satzlehre",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4VZ",
+          "slug": "l11-formen-besonderheiten-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie heißt die grammatische Erscheinung bei Sallust, wenn Infinitive wie festinare oder parare neben einem Subjekt im Nominativ das Hauptprädikat bilden?",
+          "concept": "Historischer Infinitiv",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-formen-besonderheiten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Historischer Infinitiv",
+              "Supinum auf -um"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4W0",
+          "slug": "l11-formen-besonderheiten-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welche drei typischen Abweichungen vom Schulstandard zeigen Sallust (Cat. 6,5) und Ovid (Met. 1 und 8)?",
+          "concept": "Lautlich-graphische Archaismen (-und- statt -end- wie accipiundis, Akk. Pl. -is statt -es), poetische Verbformen (-ere statt -erunt, Synkopen wie mutastis) sowie griechische Endungen wie Creten.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-formen-besonderheiten",
+          "sample_solution": "Lautlich-graphische Archaismen (-und- statt -end- wie accipiundis, Akk. Pl. -is statt -es), poetische Verbformen (-ere statt -erunt, Synkopen wie mutastis) sowie griechische Endungen wie Creten."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4W1",
+          "slug": "l11-formen-besonderheiten-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum verwendet Ovid im Hexameter gezielt Formen wie mutastis statt mutavistis oder dixere statt dixerunt?",
+          "concept": "Verkürzte Perfektformen und archaische Endungen helfen dem Dichter, schwierige Verbformen reibungslos in das feste Wechselmuster aus Längen und Kürzen einzufügen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-formen-besonderheiten",
+          "sample_solution": "Verkürzte Perfektformen und archaische Endungen helfen dem Dichter, schwierige Verbformen reibungslos in das feste Wechselmuster aus Längen und Kürzen einzufügen."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4W2",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4W2",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-satz-perioden",
+      "title": "Satzperioden hierarchisch zerlegen",
+      "domain": "latein/satz",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-satz-perioden",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4VY",
+          "type": "soft",
+          "rationale": "Baut auf „Lektüretypische Formen und Besonderheiten“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "satz",
+          "topic_title": "Formen- und Satzlehre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb2.2",
+          "topic_title": "Formen- und Satzlehre",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4W3",
+          "slug": "l11-satz-perioden-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wozu dient bei einer langen lateinischen Satzperiode die Einrück- oder Klammerschreibweise nach Ebenen?",
+          "concept": "Sie trennt übergeordneten Hauptsatz (Ebene 0) sauber von eingeschobenen und untergeordneten Nebensätzen sowie AcI-Gruppen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-satz-perioden",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie trennt übergeordneten Hauptsatz (Ebene 0) sauber von eingeschobenen und untergeordneten Nebensätzen sowie AcI-Gruppen.",
+              "Sie ordnet alle Wörter streng alphabetisch vor der Übersetzung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4W4",
+          "slug": "l11-satz-perioden-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie findet man in einer unterbrochenen Periode wie Cicero, Phil. 3,1 („Serius omnino … convocati sumus“) das Gerüst des Hauptsatzes?",
+          "concept": "Man klammert Konnektoren mit ihrem finiten Verb zuerst ein (quam postulabat, quod flagitabam, quippe cum viderem); übrig bleibt das tragende Hauptsatzprädikat convocati sumus samt Subjekt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-satz-perioden",
+          "sample_solution": "Man klammert Konnektoren mit ihrem finiten Verb zuerst ein (quam postulabat, quod flagitabam, quippe cum viderem); übrig bleibt das tragende Hauptsatzprädikat convocati sumus samt Subjekt."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4W5",
+          "slug": "l11-satz-perioden-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Worauf muss man beim Übersetzen achten, wenn ein Relativsatz mitten in einen vorangestellten Nebensatz eingeschoben ist (wie in Phil. 1,1)?",
+          "concept": "Im Deutschen muss der Nebensatzrahmen (z. B. mit Verbendstellung) entweder bis nach dem Relativsatz geschlossen bleiben oder der Relativsatz wird hinter das finite Verb ausgeklammert.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-satz-perioden",
+          "sample_solution": "Im Deutschen muss der Nebensatzrahmen (z. B. mit Verbendstellung) entweder bis nach dem Relativsatz geschlossen bleiben oder der Relativsatz wird hinter das finite Verb ausgeklammert."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4W6",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4W6",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-satz-sprachvergleich",
+      "title": "Sprachvergleich: Latein und Deutsch",
+      "domain": "latein/satz",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-satz-sprachvergleich",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4W2",
+          "type": "soft",
+          "rationale": "Baut auf „Satzperioden hierarchisch zerlegen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "satz",
+          "topic_title": "Formen- und Satzlehre"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb2.2",
+          "topic_title": "Formen- und Satzlehre",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4W7",
+          "slug": "l11-satz-sprachvergleich-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Warum darf ein lateinischer Satzbeginn mit Relativpronomen nach einem Punkt (z. B. „Qui nisi …“ in Phil. 3,5) im Deutschen nicht mit „Welcher …“ beginnen?",
+          "concept": "Weil der relative Satzanschluss im Deutschen wie ein Demonstrativ- oder Personalpronomen („Und wenn dieser …“) aufgelöst werden muss.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-satz-sprachvergleich",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weil der relative Satzanschluss im Deutschen wie ein Demonstrativ- oder Personalpronomen („Und wenn dieser …“) aufgelöst werden muss.",
+              "Weil Relativpronomina im Deutschen niemals im Nominativ stehen dürfen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4W8",
+          "slug": "l11-satz-sprachvergleich-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie gibt das Deutsche einen lateinischen irrealen AcI der Form „rem publicam interituram fuisse“ (Phil. 3,5) korrekt wieder?",
+          "concept": "Da das Deutsche keinen eigenen irrealen Infinitiv der Vergangenheit besitzt, übersetzt man ihn mit dem Konjunktiv Plusquamperfekt Aktiv („dass der Staat zugrunde gegangen wäre“).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-satz-sprachvergleich",
+          "sample_solution": "Da das Deutsche keinen eigenen irrealen Infinitiv der Vergangenheit besitzt, übersetzt man ihn mit dem Konjunktiv Plusquamperfekt Aktiv („dass der Staat zugrunde gegangen wäre“)."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4W9",
+          "slug": "l11-satz-sprachvergleich-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Welche Umformungen verlangt ein Partizipium coniunctum wie „pastor baculo … innixus arator“ im Sprachvergleich?",
+          "concept": "Da lange vorangestellte Partizipgruppen im Deutschen sperrig wirken, löst man sie meist in einen nachgestellten Relativsatz („der sich auf einen Stab stützt“) oder einen Adverbialsatz auf.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-satz-sprachvergleich",
+          "sample_solution": "Da lange vorangestellte Partizipgruppen im Deutschen sperrig wirken, löst man sie meist in einen nachgestellten Relativsatz („der sich auf einen Stab stützt“) oder einen Adverbialsatz auf."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4WA",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4WA",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-methode-kursorisch",
+      "title": "Kursorisch lesen und Texte erschließen",
+      "domain": "latein/methode",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-methode-kursorisch",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "methode",
+          "topic_title": "Methodik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4WB",
+          "slug": "l11-methode-kursorisch-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welches Ziel verfolgt das kursorische Lesen vor der detaillierten Satz-für-Satz-Konstruktion eines lateinischen Textes?",
+          "concept": "Über W-Fragen, Eigennamen und Signalwörter ein sicheres Überblicksverständnis von Thema, Akteuren und Textgliederung zu gewinnen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-methode-kursorisch",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Über W-Fragen, Eigennamen und Signalwörter ein sicheres Überblicksverständnis von Thema, Akteuren und Textgliederung zu gewinnen.",
+              "Jedes Wort zuerst einzeln ohne Satzbau im Wörterbuch nachzuschlagen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4WC",
+          "slug": "l11-methode-kursorisch-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "An welchen drei Wortgruppen orientiert man sich beim kursorischen ersten Durchgang durch Cicero, Phil. 4,4 besonders?",
+          "concept": "An Eigennamen und Orten (Caesar, Antonius, Suessa, Brundisium), Wert- und Gefühlsgegensätzen (exitium/odium gegen salus/praesidium) sowie Gliederungssignalen wie rhetorischen Fragen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-methode-kursorisch",
+          "sample_solution": "An Eigennamen und Orten (Caesar, Antonius, Suessa, Brundisium), Wert- und Gefühlsgegensätzen (exitium/odium gegen salus/praesidium) sowie Gliederungssignalen wie rhetorischen Fragen."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4WD",
+          "slug": "l11-methode-kursorisch-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Weshalb erleichtert ein vorab erkanntes Strukturschema (z. B. These – Beleg – Appell) die anschließende Detailübersetzung?",
+          "concept": "Wenn Sinnrichtung und Sprecherabsicht eines Abschnitts feststehen, lassen sich mehrdeutige Formen und Bezüge schwieriger Nebensätze deutlich sicherer auflösen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-methode-kursorisch",
+          "sample_solution": "Wenn Sinnrichtung und Sprecherabsicht eines Abschnitts feststehen, lassen sich mehrdeutige Formen und Bezüge schwieriger Nebensätze deutlich sicherer auflösen."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4WE",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4WE",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-methode-woerterbuch",
+      "title": "Wörterbuch, Grammatik und Wissenssicherung",
+      "domain": "latein/methode",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-methode-woerterbuch",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4WA",
+          "type": "soft",
+          "rationale": "Baut auf „Kursorisch lesen und Texte erschließen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "methode",
+          "topic_title": "Methodik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb2.1",
+          "topic_title": "Wortschatz",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb2.2",
+          "topic_title": "Formen- und Satzlehre",
+          "exam_relevant": true
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4WF",
+          "slug": "l11-methode-woerterbuch-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welchen häufigen Fehler vermeidet man bei Sallust, Cat. 11,3 („neque copia neque inopia minuitur“), wenn man neben dem Online-Treffer das Satzumfeld prüft?",
+          "concept": "Man verwechselt Singular copia („Überfluss“) nicht mit dem Plural copiae („Truppen“).",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-methode-woerterbuch",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Man verwechselt Singular copia („Überfluss“) nicht mit dem Plural copiae („Truppen“).",
+              "Man übersetzt minuitur einfach als „es schneit“."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4WG",
+          "slug": "l11-methode-woerterbuch-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Warum reicht beim Deponens nititur (Cat. 11,2) oder bei propius virtutem ein flüchtiger Blick auf den ersten Suchtreffer nicht aus?",
+          "concept": "Verwechselbare Stämme (nitor „streben“ vs. niteo „glänzen“) und Rektionen (propius + Akkusativ) erschließt erst der Vergleich von Stammformen, Kasuspartnern und der Systemgrammatik.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-methode-woerterbuch",
+          "sample_solution": "Verwechselbare Stämme (nitor „streben“ vs. niteo „glänzen“) und Rektionen (propius + Akkusativ) erschließt erst der Vergleich von Stammformen, Kasuspartnern und der Systemgrammatik."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4WH",
+          "slug": "l11-methode-woerterbuch-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie sichert man beobachtete Grammatik- und Wortschatzphänomene eigenverantwortlich bis in die Oberstufe?",
+          "concept": "Indem man neue Regeln sofort im Grammatiksystem verortet, mit einem eigenen Lektüresatz belegt und in wiederkehrenden Erinnerungskarten aktiv wiederholt.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-methode-woerterbuch",
+          "sample_solution": "Indem man neue Regeln sofort im Grammatiksystem verortet, mit einem eigenen Lektüresatz belegt und in wiederkehrenden Erinnerungskarten aktiv wiederholt."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4WJ",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4WJ",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-methode-uebersetzung-kreativ",
+      "title": "Übersetzungen vergleichen und kreativ deuten",
+      "domain": "latein/methode",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-methode-uebersetzung-kreativ",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4WE",
+          "type": "soft",
+          "rationale": "Baut auf „Wörterbuch, Grammatik und Wissenssicherung“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "methode",
+          "topic_title": "Methodik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4WK",
+          "slug": "l11-methode-uebersetzung-kreativ-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Was leistet eine zweisprachige Ausgabe sinnvoll bei der Lektüre längerer Werke wie Ovids Metamorphosen?",
+          "concept": "Sie hilft, über ausgelassene Passagen hinweg größere Handlungszusammenhänge zu erfassen und Übersetzungsentscheidungen zu vergleichen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-methode-uebersetzung-kreativ",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie hilft, über ausgelassene Passagen hinweg größere Handlungszusammenhänge zu erfassen und Übersetzungsentscheidungen zu vergleichen.",
+              "Sie ersetzt beim Klausurtext das Erkennen von Subjekt, Prädikat und Verbformen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4WM",
+          "slug": "l11-methode-uebersetzung-kreativ-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Wie lassen sich Kriterien für den Vergleich einer eigenen Arbeitsübersetzung mit Johann Heinrich Voß’ Hexameterfassung formulieren?",
+          "concept": "Man prüft erstens grammatische Genauigkeit (kein Weglassen von Vorausdeutungen wie non iterum repetenda), zweitens Stil- und Bildtreue sowie drittens Gewinn oder Verfremdung durch metrische Zwänge.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-methode-uebersetzung-kreativ",
+          "sample_solution": "Man prüft erstens grammatische Genauigkeit (kein Weglassen von Vorausdeutungen wie non iterum repetenda), zweitens Stil- und Bildtreue sowie drittens Gewinn oder Verfremdung durch metrische Zwänge."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4WN",
+          "slug": "l11-methode-uebersetzung-kreativ-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Worin liegt der Reiz produktiver und digitaler Rezeptionsaufgaben zu einem lateinischen Originaltext?",
+          "concept": "Die Lernenden müssen Haltung, Spannungsbogen und Schlüsselbegriffe der antiken Vorlage genau verstanden haben, um sie stimmig in moderne Formate (Dialog, Audio-Clip, Bildcollage) zu übertragen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-methode-uebersetzung-kreativ",
+          "sample_solution": "Die Lernenden müssen Haltung, Spannungsbogen und Schlüsselbegriffe der antiken Vorlage genau verstanden haben, um sie stimmig in moderne Formate (Dialog, Audio-Clip, Bildcollage) zu übertragen."
+        }
+      ]
+    },
+    {
+      "id": "01M96H9MWVGW6HV046WKGTS4WP",
+      "atom_uri": "urn:zam:atom:01M96H9MWVGW6HV046WKGTS4WP",
+      "namespace": "zam-academy-latein-gymnasium-11",
+      "slug": "l11-methode-wissenschaftswoche",
+      "title": "Wissenschaftswoche: Recherchieren und planen",
+      "domain": "latein/methode",
+      "reduction": "formal",
+      "typical_age_min": 16,
+      "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-methode-wissenschaftswoche",
+      "prerequisites": [
+        {
+          "atom_id": "01M96H9MWVGW6HV046WKGTS4WJ",
+          "type": "soft",
+          "rationale": "Baut auf „Übersetzungen vergleichen und kreativ deuten“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "latein-gymnasium-11",
+          "topic_code": "methode",
+          "topic_title": "Methodik"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 11,
+          "subject": "latein",
+          "topic_code": "lb3",
+          "topic_title": "Methodik",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4WQ",
+          "slug": "l11-methode-wissenschaftswoche-check",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Welche drei Kriterien muss eine digitale Quelle bei der Recherche für die Wissenschaftswoche vor dem Zitieren erfüllen?",
+          "concept": "klare Urheberschaft/Institution, prüfbarer Primärbeleg (genaue Textstelle) und Bestätigung durch eine zweite unabhängige Fachquelle",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-methode-wissenschaftswoche",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "klare Urheberschaft/Institution, prüfbarer Primärbeleg (genaue Textstelle) und Bestätigung durch eine zweite unabhängige Fachquelle",
+              "möglichst hoher Suchmaschinenrang, bunte Gestaltung und fehlende Fußnoten"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4WR",
+          "slug": "l11-methode-wissenschaftswoche-recall",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question": "Welches Spannungsfeld aus Cicero, Tusc. 5,10 eignet sich als fächerübergreifendes Thema für die Wissenschaftswoche?",
+          "concept": "Der Übergang von reiner Natur- und Zahlenforschung (numeri motusque) zur ethischen Frage nach menschlichem Handeln (de vita et moribus), übertragbar auf moderne Technik- und Wissenschaftsethik.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-methode-wissenschaftswoche",
+          "sample_solution": "Der Übergang von reiner Natur- und Zahlenforschung (numeri motusque) zur ethischen Frage nach menschlichem Handeln (de vita et moribus), übertragbar auf moderne Technik- und Wissenschaftsethik."
+        },
+        {
+          "id": "01M96H9MWVGW6HV046WKGTS4WS",
+          "slug": "l11-methode-wissenschaftswoche-apply",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie verbindet ein Teamprojekt gute Arbeitsteilung und anschauliche Präsentation in der Wissenschaftswoche?",
+          "concept": "Frühe Meilensteine mit Quellen-Gegencheck im Team verhindern Textlücken, während fokussierte Visualisierungen mit Originalbeleg statt Textwüsten den späteren freien Vortrag im Unterricht stützen.",
+          "source_link": "https://academy.zam-os.org/latein-gymnasium-11/#lesson=l11-methode-wissenschaftswoche",
+          "sample_solution": "Frühe Meilensteine mit Quellen-Gegencheck im Team verhindern Textlücken, während fokussierte Visualisierungen mit Originalbeleg statt Textwüsten den späteren freien Vortrag im Unterricht stützen."
+        }
+      ]
+    }
+  ]
+}

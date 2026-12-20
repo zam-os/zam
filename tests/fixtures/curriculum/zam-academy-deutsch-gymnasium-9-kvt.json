@@ -1,0 +1,3090 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:deutsch-gymnasium-9",
+	"version": "2026.11.2",
+	"title": "Deutsch 9 Gymnasium (ZAM Academy)",
+	"description": "49 Lektionen und 99 Wiederholungsfragen für Deutsch in Jahrgangsstufe 9 am Gymnasium in Bayern, einschließlich des Profilbereichs am Musischen Gymnasium.",
+	"publisher": "ZAM Academy",
+	"sources": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/deutsch",
+			"label": "LehrplanPLUS · Deutsch 9, Gymnasium",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/",
+			"label": "Amtliches Regelwerk · Rat für deutsche Rechtschreibung",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://grammis.ids-mannheim.de/rechtschreibung/6202",
+			"label": "Amtliches Regelwerk 2024 · § 72 Komma bei Zusätzen",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Vor_dem_Gesetz",
+			"label": "Franz Kafka · Vor dem Gesetz (1915) · Wikisource",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Die_schlesischen_Weber",
+			"label": "Heinrich Heine · Die schlesischen Weber (1847) · Wikisource",
+			"checked": "2026-11-30"
+		},
+		{
+			"uri": "https://de.wikisource.org/wiki/Die_armen_Weber",
+			"label": "Heinrich Heine · Die armen Weber (Erstdruck 1844) · Wikisource",
+			"checked": "2026-11-30"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01M8PRS9FXVFQPEFXZEN68NYZ6",
+			"atom_uri": "urn:zam:atom:01M8PRS9FXVFQPEFXZEN68NYZ6",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-zuhoeren-rueckmeldung",
+			"title": "Einem Fachreferat zuhören und Rückmeldung geben",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-zuhoeren-rueckmeldung",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9FY20KSHQV84TS6QEA2",
+					"slug": "d9-zuhoeren-rueckmeldung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welches Gesprächsverhalten entspricht den Anforderungen einer demokratischen Diskussion?",
+					"concept": "Ausreden lassen und Gegenpositionen korrekt wiedergeben",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-zuhoeren-rueckmeldung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ausreden lassen und Gegenpositionen korrekt wiedergeben",
+							"Die eigene Position möglichst oft wiederholen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9FZGK6ASY9J75T7T65Y",
+					"slug": "d9-zuhoeren-rueckmeldung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie baust du eine konstruktive Rückmeldung zu einem Referat auf?",
+					"concept": "Gelungene Stelle, unklare Stelle, Vorschlag",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-zuhoeren-rueckmeldung",
+					"sample_solution": "Nenne zuerst eine Stelle, die gelungen ist, und warum. Benenne dann konkret, was unklar blieb, etwa einen Fachbegriff. Schließe mit einem umsetzbaren Vorschlag, zum Beispiel einem Foto oder einem Schaubild."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9G0D65QTMCAAWM083FA",
+			"atom_uri": "urn:zam:atom:01M8PRS9G0D65QTMCAAWM083FA",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-hoertext-zusammenfassen",
+			"title": "Einen gesprochenen Text zusammenfassen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-hoertext-zusammenfassen",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9G18ZNTD7JZ8HAQRQJ0",
+					"slug": "d9-hoertext-zusammenfassen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was hältst du bei einem strittigen Hörbeitrag vor deiner eigenen Stellungnahme fest?",
+					"concept": "Die Positionen und den Hauptgrund jeder Seite",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-hoertext-zusammenfassen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Positionen und den Hauptgrund jeder Seite",
+							"Nur die Position, der du zustimmst"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9G22KAFN7N08QY2069V",
+					"slug": "d9-hoertext-zusammenfassen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was lässt du beim Zusammenfassen eines Hörtextes weg?",
+					"concept": "Beispiele, Wiederholungen und Füllwörter",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-hoertext-zusammenfassen",
+					"sample_solution": "Eine Zusammenfassung gibt nur Thema, Kernaussagen und Ergebnis wieder, im Präsens und mit eigenen Worten. Beispiele, Wiederholungen und Füllwörter tragen nichts Wesentliches bei."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9G399SVCMHKZ5293SFY",
+			"atom_uri": "urn:zam:atom:01M8PRS9G399SVCMHKZ5293SFY",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-interpretierend-vortragen",
+			"title": "Texte interpretierend vortragen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-interpretierend-vortragen",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9G404CNSK3GGEXH6BXM",
+					"slug": "d9-interpretierend-vortragen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was macht ein interpretierender Vortrag hörbar?",
+					"concept": "Wie die vortragende Person den Text deutet",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-interpretierend-vortragen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Wie die vortragende Person den Text deutet",
+							"Wie schnell die vortragende Person lesen kann"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9G5RYXBH3YF64Q8J0JA",
+					"slug": "d9-interpretierend-vortragen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was markierst du in einem Text, bevor du ihn interpretierend vorträgst?",
+					"concept": "Pausen, Betonungen und Tempowechsel",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-interpretierend-vortragen",
+					"sample_solution": "Ein senkrechter Strich markiert eine Pause, Unterstreichen ein betontes Wort und ein Pfeil einen Tempowechsel. Jede Markierung folgt deiner Deutung, etwa der wachsenden Anklage im Kehrreim von Heines Weberlied."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9G69V1GWZ6XPBBF5A2F",
+			"atom_uri": "urn:zam:atom:01M8PRS9G69V1GWZ6XPBBF5A2F",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-praesentieren",
+			"title": "Präsentieren: Sprechformen und Medien gezielt einsetzen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-praesentieren",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9G7W3Z9YNB7ERD6Y0HA",
+					"slug": "d9-praesentieren-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was gehört auf eine Präsentationsfolie?",
+					"concept": "Eine Kernaussage mit wenigen Stichpunkten",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-praesentieren",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Eine Kernaussage mit wenigen Stichpunkten",
+							"Der vollständige Vortragstext"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9G8XYV35096SCVA9YDP",
+					"slug": "d9-praesentieren-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Sprechform eignet sich für den Einstieg eines Referats, um Interesse zu wecken?",
+					"concept": "Die erzählende, zum Beispiel ein kurzes Erlebnis",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-praesentieren",
+					"sample_solution": "Ein kurzes Erlebnis zum Thema weckt Neugier. Danach informiert der Hauptteil sachlich, und der Schluss kann argumentierend Stellung beziehen."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9G9CTJJKBW2FCF0GP4K",
+			"atom_uri": "urn:zam:atom:01M8PRS9G9CTJJKBW2FCF0GP4K",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-rhetorik-stimme",
+			"title": "Rhetorische Mittel sach- und adressatengerecht einsetzen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-rhetorik-stimme",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9G69V1GWZ6XPBBF5A2F",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9GAYC2T8RXRPS4R5V99",
+					"slug": "d9-rhetorik-stimme-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie heißt die Wiederholung desselben Wortes am Anfang aufeinanderfolgender Sätze?",
+					"concept": "Anapher",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-rhetorik-stimme",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Anapher",
+							"Klimax"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9GBF2Y2X6EWA8HKA7R4",
+					"slug": "d9-rhetorik-stimme-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was ist eine Klimax?",
+					"concept": "Eine schrittweise Steigerung bis zum stärksten Ausdruck",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-rhetorik-stimme",
+					"sample_solution": "Bei einer Klimax folgen Ausdrücke aufeinander, die sich steigern, zum Beispiel „lästig, teuer, eine Schande“. Im Vortrag verstärkt eine kurze Pause vor dem Höhepunkt die Wirkung."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9GC06CJ3TEVJZDC3S09",
+			"atom_uri": "urn:zam:atom:01M8PRS9GC06CJ3TEVJZDC3S09",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-gespraeche-steuern",
+			"title": "Kommunikationsprobleme erkennen und Gespräche steuern",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-gespraeche-steuern",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9GDAG64ASB72QJBCPCS",
+					"slug": "d9-gespraeche-steuern-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wodurch entsteht nach dem Sender-Empfänger-Modell häufig ein Missverständnis?",
+					"concept": "Sender und Empfänger verwenden nicht denselben Code",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-gespraeche-steuern",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sender und Empfänger verwenden nicht denselben Code",
+							"Nur durch einen technisch gestörten Kanal"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9GE19ZK9XTVVV98T5H3",
+					"slug": "d9-gespraeche-steuern-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was sprichst du an, wenn jemand im Gespräch dauernd unterbricht?",
+					"concept": "Das Verhalten, nicht die Person",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-gespraeche-steuern",
+					"sample_solution": "Sage zum Beispiel „Lass Jana bitte ausreden“ statt „Du bist rücksichtslos“. So bleibt das Gespräch sachlich, und die Person kann ihr Verhalten ändern, ohne bloßgestellt zu werden."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9GF6EWWMQAJ8SQVF18Y",
+			"atom_uri": "urn:zam:atom:01M8PRS9GF6EWWMQAJ8SQVF18Y",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-bewerbungsgespraech",
+			"title": "Im Vorstellungsgespräch sicher reagieren",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-bewerbungsgespraech",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9GGH68N0P0F8369X1S1",
+					"slug": "d9-bewerbungsgespraech-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welches Sprachregister wählst du im Vorstellungsgespräch?",
+					"concept": "Gepflegte Standardsprache mit Sie-Anrede",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-bewerbungsgespraech",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Gepflegte Standardsprache mit Sie-Anrede",
+							"Umgangssprache wie unter Freunden"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9GH26S9KM2K2WCF8DK6",
+					"slug": "d9-bewerbungsgespraech-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie reagierst du im Vorstellungsgespräch sachlich auf einen kritischen Einwand?",
+					"concept": "Den Einwand aufgreifen und eine Lösung nennen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-bewerbungsgespraech",
+					"sample_solution": "Greife den Einwand mit eigenen Worten auf, zum Beispiel „Ein Beginn um sieben Uhr ist für mich machbar“, und nenne dann eine konkrete Lösung: „Ich nehme den Bus um halb sieben.“"
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9GJXX5KKK0P29ZA6FD5",
+			"atom_uri": "urn:zam:atom:01M8PRS9GJXX5KKK0P29ZA6FD5",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-debatte",
+			"title": "Eine Debatte vorbereiten, führen und mitschreiben",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-debatte",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9GC06CJ3TEVJZDC3S09",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9GKTS64Y7CAV6RNAGJN",
+					"slug": "d9-debatte-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie formulierst du die Streitfrage einer Debatte?",
+					"concept": "Als Entscheidungsfrage, die man mit Ja oder Nein beantwortet",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-debatte",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Als Entscheidungsfrage, die man mit Ja oder Nein beantwortet",
+							"Als offene W-Frage"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9GMRH071BHTCV0E83VM",
+					"slug": "d9-debatte-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was hält eine strukturierte Debattenmitschrift unter den Argumenten fest?",
+					"concept": "Die Einigung und die offenen Fragen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-debatte",
+					"sample_solution": "Darüber stehen die Pro- und Contra-Argumente getrennt, in Stichworten und mit Namen. Darunter notierst du, worauf sich die Gruppe geeinigt hat und welche Fragen offen sind; so lässt sich das Ergebnis fair zusammenfassen."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9GNDVV7CRHNDXJTQNC7",
+			"atom_uri": "urn:zam:atom:01M8PRS9GNDVV7CRHNDXJTQNC7",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-szenisch-spielen",
+			"title": "Mit Standbild und Rolleninterview eine Szene verstehen",
+			"domain": "deutsch/sprechen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-szenisch-spielen",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprechen",
+					"topic_title": "Sprechen und Zuhören"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb1",
+					"topic_title": "Sprechen und Zuhören"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9GPPZD9QC31NT90Z9SZ",
+					"slug": "d9-szenisch-spielen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was zeigt ein Standbild über die Figuren einer Szene?",
+					"concept": "Ihre Beziehung durch Abstand, Haltung, Blick und Höhe",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-szenisch-spielen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ihre Beziehung durch Abstand, Haltung, Blick und Höhe",
+							"Den genauen Wortlaut ihrer Dialoge"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9GQX9EWR26QREDW337X",
+					"slug": "d9-szenisch-spielen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was spricht beim Hilfs-Ich die Person hinter einer Figur aus?",
+					"concept": "Was die Figur in diesem Moment denkt oder fühlt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-szenisch-spielen",
+					"sample_solution": "Beim Hilfs-Ich tritt jemand hinter eine Figur im Standbild und spricht in der Ich-Form ihre Gedanken aus. Die Aussage muss zum Text passen, etwa die Frage des Mannes, warum niemand sonst gekommen ist."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9GRE9AG2556PC1MNHXA",
+			"atom_uri": "urn:zam:atom:01M8PRS9GRE9AG2556PC1MNHXA",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-lektuere-ganzschrift",
+			"title": "Eine Ganzschrift im Medienverbund erschließen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-lektuere-ganzschrift",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9GS76QC1M0Q3CW1Y8VR",
+					"slug": "d9-lektuere-ganzschrift-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was hältst du nach jedem Leseabschnitt einer Ganzschrift fest?",
+					"concept": "Handlung, Veränderung einer Figur und eine offene Frage",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-lektuere-ganzschrift",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Handlung, Veränderung einer Figur und eine offene Frage",
+							"Nur die Seitenzahl, bis zu der du gelesen hast"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9GT78XWTK0QPBGRE49P",
+					"slug": "d9-lektuere-ganzschrift-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was ergänzt du beim Lesen einer Graphic Novel zwischen zwei Panels selbst?",
+					"concept": "Was in der Lücke zwischen den Bildern geschieht",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-lektuere-ganzschrift",
+					"sample_solution": "Zwischen zwei Panels liegt eine Lücke, in der Zeit vergeht oder sich der Ort ändert. Leserinnen und Leser verbinden die Bilder selbst zu einer zusammenhängenden Handlung."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9GV52YXVT6GF0YSN1QY",
+			"atom_uri": "urn:zam:atom:01M8PRS9GV52YXVT6GF0YSN1QY",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-lesestrategien",
+			"title": "Die passende Lesestrategie wählen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-lesestrategien",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9GW90G53AAAKP0FVDAS",
+					"slug": "d9-lesestrategien-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Lesestrategie wählst du, um eine einzelne Angabe wie eine Abfahrtszeit zu finden?",
+					"concept": "Punktuelles Lesen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-lesestrategien",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Punktuelles Lesen",
+							"Sequenzielles Lesen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9GXDZ8AMTDFVNA00NHS",
+					"slug": "d9-lesestrategien-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was bedeutet diagonales Lesen?",
+					"concept": "Einen Text überfliegen, um zu entscheiden, ob er wichtig ist",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-lesestrategien",
+					"sample_solution": "Beim diagonalen Lesen gleitet der Blick schnell über Überschriften, Hervorhebungen und Absatzanfänge. So entscheidest du, ob sich genaues Lesen lohnt, zum Beispiel bei Suchtreffern."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9GYP3EDBWFPFS6ET23R",
+			"atom_uri": "urn:zam:atom:01M8PRS9GYP3EDBWFPFS6ET23R",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-kontext-historizitaet",
+			"title": "Zeitbezug und Zusatzinformationen für das Verständnis nutzen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-kontext-historizitaet",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9GZBB1CKSF3XJN3CQ2C",
+					"slug": "d9-kontext-historizitaet-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was gilt für Zusatzinformationen zur Entstehungszeit eines literarischen Textes?",
+					"concept": "Sie vertiefen das Verständnis, ersetzen aber nicht den Textbeleg",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-kontext-historizitaet",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie vertiefen das Verständnis, ersetzen aber nicht den Textbeleg",
+							"Sie ersetzen die Untersuchung des Textes"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9H0D818ZDEMTNFMERNA",
+					"slug": "d9-kontext-historizitaet-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was heißt es, die Historizität eines Textes zu erkennen?",
+					"concept": "Zu sehen, dass er auf seine Entstehungszeit bezogen ist",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-kontext-historizitaet",
+					"sample_solution": "Ein Text antwortet auf Fragen und Ereignisse seiner Zeit. Heines Weberlied bezieht sich auf den Aufstand von 1844 und kehrt den Wahlspruch „Mit Gott für König und Vaterland“ um; ohne diesen Zeitbezug bleibt ein Teil seiner Wirkung verborgen."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9H10Y118MN8877ZFS8G",
+			"atom_uri": "urn:zam:atom:01M8PRS9H10Y118MN8877ZFS8G",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-figuren-grundfragen",
+			"title": "Denkweisen von Figuren reflektieren",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-figuren-grundfragen",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9GNDVV7CRHNDXJTQNC7",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9H2XZDCRK4SZGMKBYFA",
+					"slug": "d9-figuren-grundfragen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Warum betritt der Mann vom Lande in Kafkas „Vor dem Gesetz“ das offene Tor nicht?",
+					"concept": "Er wartet auf die Erlaubnis des Türhüters",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-figuren-grundfragen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Er wartet auf die Erlaubnis des Türhüters",
+							"Das Tor ist verschlossen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9H3TYD542RJAE8PHT26",
+					"slug": "d9-figuren-grundfragen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Woran zeigt sich in „Vor dem Gesetz“, dass das Hindernis auch im Mann selbst liegt?",
+					"concept": "Trotz des offenen Tors folgt er der Warnung und wartet auf Erlaubnis",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-figuren-grundfragen",
+					"sample_solution": "Der Türhüter tritt beiseite und fordert ihn sogar auf, es trotz des Verbots zu versuchen. Der Mann entscheidet sich trotzdem zu warten. Daraus lässt sich die Grundfrage ableiten, wie viel Macht wir Autoritäten über unser Handeln geben."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9H41Y9K1E911DVX6C0A",
+			"atom_uri": "urn:zam:atom:01M8PRS9H41Y9K1E911DVX6C0A",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-erzaehler-fiktion",
+			"title": "Erzähler und Fiktion unterscheiden",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-erzaehler-fiktion",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9H5R17Q880SKEJK4KM3",
+					"slug": "d9-erzaehler-fiktion-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Warum kannst du den Ich-Erzähler einer fiktionalen Geschichte von der Autorin unterscheiden?",
+					"concept": "Der Erzähler ist eine erfundene Instanz im Text",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-erzaehler-fiktion",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Der Erzähler ist eine erfundene Instanz im Text",
+							"Erzählungen handeln nie von eigenen Erlebnissen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9H6M815M7WB6R7XWFDF",
+					"slug": "d9-erzaehler-fiktion-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Woran erkennst du, dass ein Er-Erzähler in mehrere Figuren hineinsehen kann?",
+					"concept": "Er gibt die Gedanken und Gefühle mehrerer Figuren wieder",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-erzaehler-fiktion",
+					"sample_solution": "Ein Erzähler außerhalb der Handlung, der zum Beispiel weiß, dass Lena an den Zettel denkt und ihr Vater nur an die Kisten, hat Innensicht in beide Figuren. Ein Ich-Erzähler kennt dagegen nur sein eigenes Inneres."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9H7PFXPMMMYGBK26NS0",
+			"atom_uri": "urn:zam:atom:01M8PRS9H7PFXPMMMYGBK26NS0",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-erlebte-rede",
+			"title": "Innerer Monolog und erlebte Rede",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-erlebte-rede",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9H41Y9K1E911DVX6C0A",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9H831ESYQWJJRCSG5GQ",
+					"slug": "d9-erlebte-rede-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "In welcher grammatischen Person stehen die Gedanken einer Figur in der erlebten Rede?",
+					"concept": "In der dritten Person",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-erlebte-rede",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"In der dritten Person",
+							"In der ersten Person"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9H9M9J4WBV8EZWS11K3",
+					"slug": "d9-erlebte-rede-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was unterscheidet den inneren Monolog von der erlebten Rede?",
+					"concept": "Er steht in der ersten Person",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-erlebte-rede",
+					"sample_solution": "Im inneren Monolog sagt die Figur „ich“: „Wer weiß, dass ich hier bin?“ Die erlebte Rede gibt denselben Gedanken in der dritten Person wieder. Meist steht der Monolog außerdem im Präsens, die erlebte Rede im Präteritum."
+				},
+				{
+					"id": "01M8PVMFR7TSRYN0FT330VP3VG",
+					"slug": "d9-erlebte-rede-redeeinleitung",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was unterscheidet die erlebte Rede vom Gedankenbericht?",
+					"concept": "Ihr fehlt eine Redeeinleitung wie „sie dachte“",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-erlebte-rede",
+					"sample_solution": "Der Gedankenbericht fasst zusammen: „Lena fragte sich, ob sie den Zettel zeigen sollte.“ Die erlebte Rede lässt die Einleitung weg und gibt den Gedanken unmittelbar wieder: „Sollte sie den Zettel zeigen?“"
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9HA2FG11JMVZHYZX7Q2",
+			"atom_uri": "urn:zam:atom:01M8PRS9HA2FG11JMVZHYZX7Q2",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-handlung-motivierung",
+			"title": "Handlung und Motivierung in einer Kurzgeschichte untersuchen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-handlung-motivierung",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9HBPZZHBNPM0E435NFY",
+					"slug": "d9-handlung-motivierung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was erklärt die Motivierung einer Handlung?",
+					"concept": "Warum etwas in der Handlung geschieht",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-handlung-motivierung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Warum etwas in der Handlung geschieht",
+							"Wo die Handlung spielt"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9HCA6WG5QTZC5WJ4DAT",
+					"slug": "d9-handlung-motivierung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche vier Stationen hat das typische Handlungsschema einer Kurzgeschichte?",
+					"concept": "Unvermittelter Einstieg, Alltagssituation, Wendepunkt, offener Schluss",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-handlung-motivierung",
+					"sample_solution": "Kurzgeschichten beginnen oft ohne Einleitung mitten im Geschehen, zeigen eine Alltagssituation, spitzen sie in einem Wendepunkt zu und enden offen, sodass die Leserin die Folgen selbst bedenkt."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9HD7FEGNQRSCZ14136D",
+			"atom_uri": "urn:zam:atom:01M8PRS9HD7FEGNQRSCZ14136D",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-drama-konflikt",
+			"title": "Konflikt und Figurenkonstellation im Drama",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-drama-konflikt",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9GNDVV7CRHNDXJTQNC7",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9HEV0W8PS5QRRX4EVXJ",
+					"slug": "d9-drama-konflikt-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Woraus entsteht die Handlung eines Dramas?",
+					"concept": "Aus einem Konflikt zwischen unvereinbaren Zielen von Figuren",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-drama-konflikt",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Aus einem Konflikt zwischen unvereinbaren Zielen von Figuren",
+							"Aus der Beschreibung des Bühnenbilds"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9HF1BJ0NMZ8TJ4HKAXT",
+					"slug": "d9-drama-konflikt-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was zeigt eine Figurenkonstellation?",
+					"concept": "Wie die Figuren zueinander stehen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-drama-konflikt",
+					"sample_solution": "Die Figurenkonstellation ordnet die Figuren als Verbündete, Gegenspieler oder Vermittler. In „Die Wahl“ stehen Ronja und Malik im Konflikt, Elif vermittelt, und Herr Lenz beeinflusst Malik von außen."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9HG02VEYF419BRYDKE7",
+			"atom_uri": "urn:zam:atom:01M8PRS9HG02VEYF419BRYDKE7",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-lyrik-zusammenwirken",
+			"title": "Sprachliche und formale Mittel im Gedicht zusammen deuten",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-lyrik-zusammenwirken",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9GYP3EDBWFPFS6ET23R",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9HHGSQFF2J3WQJW8S1W",
+					"slug": "d9-lyrik-zusammenwirken-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche drei Schritte hat eine vollständige Beschreibung eines Gestaltungsmittels?",
+					"concept": "Mittel benennen, Textstelle zitieren, Wirkung erklären",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-lyrik-zusammenwirken",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Mittel benennen, Textstelle zitieren, Wirkung erklären",
+							"Mittel benennen, zählen und auflisten"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9HJMWJCFCH3MK8SZE2J",
+					"slug": "d9-lyrik-zusammenwirken-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was ist ein Kehrreim?",
+					"concept": "Eine regelmäßig wiederkehrende Textpassage, oft am Ende einer Strophe",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-lyrik-zusammenwirken",
+					"sample_solution": "Der Kehrreim, auch Refrain genannt, wiederholt sich regelmäßig, etwa „Wir weben, wir weben!“ bei Heine. Er gliedert das Gedicht und kann wie ein Arbeitsgeräusch oder eine wachsende Drohung wirken."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9HKWS22H8V0CHT7HDE9",
+			"atom_uri": "urn:zam:atom:01M8PRS9HKWS22H8V0CHT7HDE9",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-buchbewertung",
+			"title": "Buchbewertungen prüfen und eigene Urteile begründen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-buchbewertung",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9GRE9AG2556PC1MNHXA",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9HMPWYG10XBHX1NVXTJ",
+					"slug": "d9-buchbewertung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was macht ein literarisches Werturteil nachvollziehbar?",
+					"concept": "Ein Kriterium mit Beleg aus dem Text",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-buchbewertung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ein Kriterium mit Beleg aus dem Text",
+							"Möglichst viele Ausrufezeichen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9HNGVK850C0TRKYG3ZP",
+					"slug": "d9-buchbewertung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Worauf achtest du bei einer Buchbewertung in digitalen Medien außer auf den Inhalt?",
+					"concept": "Wer bewertet und ob Werbung dahintersteht",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-buchbewertung",
+					"sample_solution": "Ein Hinweis wie „Anzeige“ zeigt, dass ein Verlag die Bewertung unterstützt. Prüfe deshalb, wer urteilt, welche Interessen es gibt und ob das Urteil Kriterien nennt."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9HPMB0PVRFYB792CGD5",
+			"atom_uri": "urn:zam:atom:01M8PRS9HPMB0PVRFYB792CGD5",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-produktiv-gestalten",
+			"title": "Produktiv mit einem literarischen Text umgehen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-produktiv-gestalten",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9HA2FG11JMVZHYZX7Q2",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9HQM4HJ9TQF1Q1QXAV5",
+					"slug": "d9-produktiv-gestalten-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist bei einer produktiven Schreibaufgabe zu einem literarischen Text entscheidend?",
+					"concept": "Die Gestaltung passt zur Vorlage",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-produktiv-gestalten",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Gestaltung passt zur Vorlage",
+							"Die Handlung wird möglichst überraschend verändert"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9HRQYABR8AYD6Y312XF",
+					"slug": "d9-produktiv-gestalten-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was ist eine Leerstelle in einem literarischen Text?",
+					"concept": "Etwas Wichtiges, das der Text nicht ausspricht",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-produktiv-gestalten",
+					"sample_solution": "Leerstellen sind Lücken, die Leserinnen und Leser selbst füllen, etwa die Gedanken der Mutter beim Lesen des Briefs. Eine produktive Aufgabe füllt sie mit Details, die sich aus dem Text ableiten lassen."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9HSYQYZDXTZS5HYJMNQ",
+			"atom_uri": "urn:zam:atom:01M8PRS9HSYQYZDXTZS5HYJMNQ",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-kommentar-untersuchen",
+			"title": "Einen Kommentar untersuchen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-kommentar-untersuchen",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9HTT0AG7KJBV4ZP70EK",
+					"slug": "d9-kommentar-untersuchen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist die Kernaussage eines Kommentars?",
+					"concept": "Die Position, die der Verfasser vertritt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-kommentar-untersuchen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Position, die der Verfasser vertritt",
+							"Der Anlass, über den berichtet wird"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9HVJTRFJCAKFP7JDHSR",
+					"slug": "d9-kommentar-untersuchen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Funktion hat eine Einräumung wie „Natürlich müssen Lieferwagen halten dürfen“ in einem Kommentar?",
+					"concept": "Sie nimmt einen Einwand auf und schwächt ihn mit einer Lösung ab",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-kommentar-untersuchen",
+					"sample_solution": "Mit „natürlich“ gibt der Verfasser der Gegenseite teilweise recht. Indem er gleich eine Lösung anbietet, nimmt er dem Einwand die Kraft und wirkt fair."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9HW8HQHRC2T0CA8EQG8",
+			"atom_uri": "urn:zam:atom:01M8PRS9HW8HQHRC2T0CA8EQG8",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-argumentqualitaet",
+			"title": "Die Qualität von Argumenten beurteilen",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-argumentqualitaet",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9HSYQYZDXTZS5HYJMNQ",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9HXQ1NGGKV1SE09EJRS",
+					"slug": "d9-argumentqualitaet-check",
+					"replaces": [
+						"01K8G9H0000000000000000J01"
+					],
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welcher Argumenttyp stützt eine These mit dem Urteil anerkannter Fachleute?",
+					"concept": "Autoritätsargument",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-argumentqualitaet",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Autoritätsargument",
+							"Normatives Argument"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9HYK89JG8C5WQQGK0EV",
+					"slug": "d9-argumentqualitaet-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was prüfst du, um ein Autoritätsargument zu beurteilen?",
+					"concept": "Ob die Autorität für die Frage zuständig und unabhängig ist",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-argumentqualitaet",
+					"sample_solution": "Ein Fitnesstrainer, der für einen Hersteller wirbt, ist für die Gesundheit von Jugendlichen weder zuständig noch unabhängig. Kinderärztinnen und Kinderärzte sind dagegen Fachleute für genau diese Frage."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9HZD2878ECDR42R3NX7",
+			"atom_uri": "urn:zam:atom:01M8PRS9HZD2878ECDR42R3NX7",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-webtexte-pruefen",
+			"title": "Webseiten untersuchen: Hypertext und Verlässlichkeit",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-webtexte-pruefen",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9GV52YXVT6GF0YSN1QY",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9J038FNEX02HGKDNJ87",
+					"slug": "d9-webtexte-pruefen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wo findest du auf einer deutschen Webseite, wer sie betreibt?",
+					"concept": "Im Impressum",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-webtexte-pruefen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Im Impressum",
+							"In der Suchleiste"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9J1D8RV6FDHX0NQ5ZQ3",
+					"slug": "d9-webtexte-pruefen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was kennzeichnet einen Hypertext?",
+					"concept": "Links verbinden Seiten, sodass es keinen festen Leseweg gibt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-webtexte-pruefen",
+					"sample_solution": "Ein Hypertext besteht aus vernetzten Seiten. Leserinnen und Leser wählen ihren Weg über Menüs und Links selbst; deshalb notiert man den Weg zu einer Information."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9J2D1J445KQDP1S2FTE",
+			"atom_uri": "urn:zam:atom:01M8PRS9J2D1J445KQDP1S2FTE",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-verfilmung-deutet",
+			"title": "Wie Film und Hörspiel eine Vorlage deuten",
+			"domain": "deutsch/lesen",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-verfilmung-deutet",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9HA2FG11JMVZHYZX7Q2",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "lesen",
+					"topic_title": "Lesen und Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb2",
+					"topic_title": "Lesen – mit Texten und weiteren Medien umgehen"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9J36Z478N94QVBHJ5XC",
+					"slug": "d9-verfilmung-deutet-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Wirkung hat eine Großaufnahme im Film?",
+					"concept": "Sie macht Gefühle im Gesicht einer Figur sichtbar",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-verfilmung-deutet",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie macht Gefühle im Gesicht einer Figur sichtbar",
+							"Sie zeigt den ganzen Raum"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9J4QK2RY7XCTEM313W8",
+					"slug": "d9-verfilmung-deutet-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Warum ist jede Verfilmung eine Deutung ihrer Vorlage?",
+					"concept": "Sie muss entscheiden, was der Text offenlässt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-verfilmung-deutet",
+					"sample_solution": "Bild, Stimme, Musik und Schnitt legen fest, was der Text nur andeutet, etwa wie die Mutter blickt oder wie lange die Stille dauert. Damit wählt die Verfilmung eine Lesart aus."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9J5SS2E839KH66B7FDC",
+			"atom_uri": "urn:zam:atom:01M8PRS9J5SS2E839KH66B7FDC",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-kommentar-schreiben",
+			"title": "Einen Kommentar schreiben: Grundformen kombinieren",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-kommentar-schreiben",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9HSYQYZDXTZS5HYJMNQ",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9J6YG892TCB140XNRD4",
+					"slug": "d9-kommentar-schreiben-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Aufgabe hat ein erzählender Einstieg in einem Kommentar?",
+					"concept": "Er macht das Problem an einer Szene anschaulich",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-kommentar-schreiben",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Er macht das Problem an einer Szene anschaulich",
+							"Er ersetzt die Begründung der Position"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9J716ZAK4C9YYSZ88DQ",
+					"slug": "d9-kommentar-schreiben-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Grundformen des Schreibens kombiniert ein Kommentar typischerweise?",
+					"concept": "Erzählen oder Schildern, Informieren und Argumentieren",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-kommentar-schreiben",
+					"sample_solution": "Ein kurzer erzählender Einstieg zeigt das Problem, ein informierender Teil nennt den Sachverhalt, und der argumentierende Hauptteil begründet die Position bis zum Fazit."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9J8RG60MKT872E371GF",
+			"atom_uri": "urn:zam:atom:01M8PRS9J8RG60MKT872E371GF",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-stilmittel-schreiben",
+			"title": "Sprachliche Mittel beim Schreiben gezielt einsetzen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-stilmittel-schreiben",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9G9CTJJKBW2FCF0GP4K",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9J9YWPKJA6JS36R0PAK",
+					"slug": "d9-stilmittel-schreiben-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Wirkung hat ein Wechsel ins Präsens am Höhepunkt einer Erzählung?",
+					"concept": "Er rückt das Geschehen unmittelbar nah heran",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-stilmittel-schreiben",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Er rückt das Geschehen unmittelbar nah heran",
+							"Er zeigt, dass die Handlung in der Zukunft spielt"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9JAYQE05QKRJ0JHFFQF",
+					"slug": "d9-stilmittel-schreiben-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was ist eine Hyperbel?",
+					"concept": "Eine starke Übertreibung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-stilmittel-schreiben",
+					"sample_solution": "Eine Hyperbel übertreibt bewusst, etwa „Ich habe tausendmal gewartet“. Sie macht ein Gefühl drastisch deutlich und passt in eine Erzählung oder Glosse, aber nicht in einen sachlichen Bericht."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9JBGDSQ8R1XCRDY0QXR",
+			"atom_uri": "urn:zam:atom:01M8PRS9JBGDSQ8R1XCRDY0QXR",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-zitieren-belegen",
+			"title": "Material und Zitate richtig in eigene Texte einbauen",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-zitieren-belegen",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9JC84T7TXMQKY1B7D4D",
+					"slug": "d9-zitieren-belegen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie kennzeichnest du eine Auslassung in einem Zitat?",
+					"concept": "Mit drei Punkten in eckigen Klammern",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-zitieren-belegen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Mit drei Punkten in eckigen Klammern",
+							"Mit einem Gedankenstrich"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9JD1EK4G2S82Y6573ZA",
+					"slug": "d9-zitieren-belegen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was kennzeichnest du in einem Zitat außer Auslassungen mit eckigen Klammern?",
+					"concept": "Eigene Änderungen, etwa an einem Buchstaben oder einer Endung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-zitieren-belegen",
+					"sample_solution": "Änderst du beim Einbauen eines Zitats einen Buchstaben oder eine Endung, steht die Änderung in eckigen Klammern, zum Beispiel „[v]iele Jugendliche“ statt „Viele Jugendliche“. So bleibt erkennbar, was im Original steht."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9JE3CD9D34TZMCBJEF0",
+			"atom_uri": "urn:zam:atom:01M8PRS9JE3CD9D34TZMCBJEF0",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-ideen-entfaltung",
+			"title": "Ideen sammeln, ordnen und thematisch entfalten",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-ideen-entfaltung",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9JFVVKWRM2FA0M5XKGQ",
+					"slug": "d9-ideen-entfaltung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche thematische Entfaltung hat eine Erörterung?",
+					"concept": "Argumentativ",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-ideen-entfaltung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Argumentativ",
+							"Narrativ"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9JG2AYZ02173943417G",
+					"slug": "d9-ideen-entfaltung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was bedeutet explikative thematische Entfaltung?",
+					"concept": "Das Thema wird erklärend über Ursache und Wirkung entwickelt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-ideen-entfaltung",
+					"sample_solution": "Ein explikativer Text erklärt, warum etwas so ist, zum Beispiel warum ausreichendes Trinken die Konzentration fördert. Narrativ entfaltet man in zeitlicher Folge, deskriptiv beschreibend und argumentativ mit These und Argumenten."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9JHPTMH0K21PP4TRZPJ",
+			"atom_uri": "urn:zam:atom:01M8PRS9JHPTMH0K21PP4TRZPJ",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-informieren-material",
+			"title": "Mit Material informieren und Begriffe erklären",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-informieren-material",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9JBGDSQ8R1XCRDY0QXR",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9JJYC18YY2R4KBJCYK0",
+					"slug": "d9-informieren-material-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was gehört nicht in einen informierenden Text?",
+					"concept": "Die eigene Meinung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-informieren-material",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die eigene Meinung",
+							"Die Erklärung von Fachbegriffen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9JKWSQ0J1YQEY3Z9DMJ",
+					"slug": "d9-informieren-material-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was nennst du, wenn du eine Zahl aus einer Grafik wiedergibst?",
+					"concept": "Die Bezugsgröße: was wann bei wem gezählt wurde",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-informieren-material",
+					"sample_solution": "Die Zahl 30 allein sagt nichts. Erst „30 weggeworfene Pausenbrote am Freitag der Umfragewoche in den Klassen 5 bis 10“ macht die Angabe verständlich und überprüfbar."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9JM6RRV8S1YQ0NGP7RJ",
+			"atom_uri": "urn:zam:atom:01M8PRS9JM6RRV8S1YQ0NGP7RJ",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-literarischen-text-deuten",
+			"title": "Über einen literarischen Text informieren und ihn deuten",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-literarischen-text-deuten",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9H10Y118MN8877ZFS8G",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9JNXM3SBJFNNVBQ65B4",
+					"slug": "d9-literarischen-text-deuten-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist eine Deutungshypothese?",
+					"concept": "Eine begründete Vermutung über die Aussage des ganzen Textes",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-literarischen-text-deuten",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Eine begründete Vermutung über die Aussage des ganzen Textes",
+							"Eine knappe Zusammenfassung der Handlung"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9JPK00K9HTJRD0HZFJX",
+					"slug": "d9-literarischen-text-deuten-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Angaben enthält der Basissatz einer Textuntersuchung?",
+					"concept": "Autor, Titel, Textsorte, Erscheinungsjahr und Thema",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-literarischen-text-deuten",
+					"sample_solution": "Zum Beispiel: „In Franz Kafkas Parabel ‚Vor dem Gesetz‘ aus dem Jahr 1915 geht es um einen Mann, der sein Leben lang vergeblich auf den Eintritt in das Gesetz wartet.“ Der Basissatz informiert knapp, bevor die Untersuchung beginnt."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9JQ3SPXJ4T5PVPAHSTG",
+			"atom_uri": "urn:zam:atom:01M8PRS9JQ3SPXJ4T5PVPAHSTG",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-eroertern-material",
+			"title": "Materialgestützt erörtern: Einleitung, Belege und Schluss",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-eroertern-material",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9HW8HQHRC2T0CA8EQG8",
+					"type": "soft"
+				},
+				{
+					"atom_id": "01M8PRS9JBGDSQ8R1XCRDY0QXR",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9JRWYTAHKC1BKW73ENG",
+					"slug": "d9-eroertern-material-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was gehört nicht in den Schluss einer Erörterung?",
+					"concept": "Ein neues Argument",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-eroertern-material",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ein neues Argument",
+							"Die Gewichtung der Argumente"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9JS5759Y2GDZFGFS18X",
+					"slug": "d9-eroertern-material-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Womit endet die Einleitung einer Erörterung?",
+					"concept": "Mit der Frage, die erörtert wird",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-eroertern-material",
+					"sample_solution": "Die Einleitung führt über einen Anlass, etwa eine Umfrage oder ein Ereignis, zum Thema hin und mündet in die Erörterungsfrage. So wissen die Leser, worauf der Hauptteil antwortet."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9JT9B2EAJJVPZH11NPC",
+			"atom_uri": "urn:zam:atom:01M8PRS9JT9B2EAJJVPZH11NPC",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-gegenargumente-entkraeften",
+			"title": "Auf Gegenargumente eingehen und sie entkräften",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-gegenargumente-entkraeften",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9JQ3SPXJ4T5PVPAHSTG",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9JVEPDMVX2SAKME5Q76",
+					"slug": "d9-gegenargumente-entkraeften-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Satzverbindung eignet sich, um ein Gegenargument einzuräumen und zu entkräften?",
+					"concept": "Zwar …, doch …",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-gegenargumente-entkraeften",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Zwar …, doch …",
+							"Weil …, deshalb …"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9JWSVC32Z1YAME9T2NB",
+					"slug": "d9-gegenargumente-entkraeften-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was ist beim Entkräften eines Gegenarguments kein zulässiges Mittel?",
+					"concept": "Ein persönlicher Angriff auf die Gegenseite",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-gegenargumente-entkraeften",
+					"sample_solution": "Wer die Person angreift statt ihr Argument, widerlegt nichts. Zulässig sind Hinweise, dass eine Annahme nicht stimmt, die Folge kleiner ist, eine Lösung existiert oder ein anderes Argument schwerer wiegt."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9JXKNW3080F8P4QQZY0",
+			"atom_uri": "urn:zam:atom:01M8PRS9JXKNW3080F8P4QQZY0",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-eroerterung-gliedern",
+			"title": "Eine Erörterung linear, antithetisch oder nach Sachgebieten gliedern",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-eroerterung-gliedern",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9JT9B2EAJJVPZH11NPC",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9JYSZQQAMFQ40HGGBHM",
+					"slug": "d9-eroerterung-gliedern-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie ordnest du nach dem Sanduhr-Prinzip die Argumente deiner eigenen Seite?",
+					"concept": "Vom schwächsten zum stärksten",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-eroerterung-gliedern",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Vom schwächsten zum stärksten",
+							"Vom stärksten zum schwächsten"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9JZ284JT65XP69AEPDH",
+					"slug": "d9-eroerterung-gliedern-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was unterscheidet eine antithetische von einer linearen Erörterung?",
+					"concept": "Sie stellt Argumente für und gegen eine Position gegenüber",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-eroerterung-gliedern",
+					"sample_solution": "Die lineare Erörterung führt nur Argumente für eine Position aus. Die antithetische wägt Pro und Contra ab, in Blöcken nach dem Sanduhr-Prinzip oder im Wechsel nach dem Pingpong-Prinzip, und endet mit einem begründeten Urteil."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9K0VX7QG3X9W2F8EDSX",
+			"atom_uri": "urn:zam:atom:01M8PRS9K0VX7QG3X9W2F8EDSX",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-textlogik-pruefen",
+			"title": "Texte auf Textlogik prüfen und überarbeiten",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-textlogik-pruefen",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9K17DAX7N78760B9VC5",
+					"slug": "d9-textlogik-pruefen-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was prüfst du, wenn du einen Text auf Textlogik überarbeitest?",
+					"concept": "Ob die Gedanken nachvollziehbar zusammenhängen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-textlogik-pruefen",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ob die Gedanken nachvollziehbar zusammenhängen",
+							"Ob alle Wörter richtig geschrieben sind"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9K21KC20H55ZRZGM53S",
+					"slug": "d9-textlogik-pruefen-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Warum ist „Jedoch ist Übung wichtig, deshalb sollte der freie Tag eingeführt werden“ unlogisch?",
+					"concept": "Das „deshalb“ leitet eine Folgerung ein, die aus dem Satz nicht folgt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-textlogik-pruefen",
+					"sample_solution": "Aus der Wichtigkeit regelmäßiger Übung folgt eher ein Einwand gegen den freien Tag. Logisch wäre: „Zwar ist regelmäßige Übung wichtig, doch an vier Tagen bleibt genug Zeit dafür.“"
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9K3RTDH3V2D4PJ703D9",
+			"atom_uri": "urn:zam:atom:01M8PRS9K3RTDH3V2D4PJ703D9",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-digital-im-team",
+			"title": "Im Team und mit digitalen Werkzeugen überarbeiten",
+			"domain": "deutsch/schreiben",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-digital-im-team",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9K0VX7QG3X9W2F8EDSX",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "schreiben",
+					"topic_title": "Schreiben"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb3",
+					"topic_title": "Schreiben"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9K4TGX6R4B68ARZERF6",
+					"slug": "d9-digital-im-team-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Funktion macht Änderungen anderer in einem Textdokument sichtbar, sodass du sie annehmen oder ablehnen kannst?",
+					"concept": "Änderungen nachverfolgen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-digital-im-team",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Änderungen nachverfolgen",
+							"Rechtschreibprüfung"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9K5BQW8RWAY9BNB17WS",
+					"slug": "d9-digital-im-team-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wer entscheidet in einer Schreibkonferenz, welche Vorschläge umgesetzt werden?",
+					"concept": "Die Verfasserin oder der Verfasser des Textes",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-digital-im-team",
+					"sample_solution": "Die anderen geben Rückmeldung mit Lob, Fragen und Vorschlägen. Die Person, die den Text geschrieben hat, prüft sie und entscheidet selbst, was sie ändert."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9K6C48A6RRZZMXNKXAF",
+			"atom_uri": "urn:zam:atom:01M8PRS9K6C48A6RRZZMXNKXAF",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-klischees-diskriminierung",
+			"title": "Sprachliche Klischees und diskriminierenden Sprachgebrauch erkennen",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-klischees-diskriminierung",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9K711XSHFM7MEQJ4JQN",
+					"slug": "d9-klischees-diskriminierung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist ein sprachliches Klischee?",
+					"concept": "Eine vereinfachende Wendung, die eine ganze Gruppe auf ein Merkmal festlegt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-klischees-diskriminierung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Eine vereinfachende Wendung, die eine ganze Gruppe auf ein Merkmal festlegt",
+							"Ein Fachbegriff aus der Wissenschaft"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9K86KKR8FSZ2MZ18H9Y",
+					"slug": "d9-klischees-diskriminierung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wann ist ein Sprachgebrauch diskriminierend?",
+					"concept": "Wenn er Menschen wegen eines Merkmals abwertet oder ausgrenzt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-klischees-diskriminierung",
+					"sample_solution": "Diskriminierend ist es zum Beispiel, jemanden wegen Herkunft, Geschlecht, Behinderung oder Aussehen abzuwerten. Die Abwertung steckt oft im Beiklang eines Wortes oder in einer Verallgemeinerung wie „die Neuen checken eh nix“."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9K9EMJJ1N8MJQN3NV1M",
+			"atom_uri": "urn:zam:atom:01M8PRS9K9EMJJ1N8MJQN3NV1M",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-manipulation-sprache",
+			"title": "Manipulation durch Sprache durchschauen",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-manipulation-sprache",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9GC06CJ3TEVJZDC3S09",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9KA3F2HDHFYC5XR6V3D",
+					"slug": "d9-manipulation-sprache-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Seite einer Nachricht versteckt Manipulation häufig hinter scheinbar sachlicher Information?",
+					"concept": "Den Appell",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-manipulation-sprache",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Den Appell",
+							"Die Selbstkundgabe"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9KBJ6TCEJFPVBZGKQZQ",
+					"slug": "d9-manipulation-sprache-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche vier Seiten hat eine Nachricht nach Schulz von Thun?",
+					"concept": "Sachinhalt, Selbstkundgabe, Beziehung, Appell",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-manipulation-sprache",
+					"sample_solution": "Jede Nachricht informiert über eine Sache, zeigt etwas über den Sender, drückt eine Beziehung zum Empfänger aus und will ihn zu etwas bewegen. Bei Manipulation steht ein versteckter Appell im Vordergrund."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9KC89E7DFD14144TB8E",
+			"atom_uri": "urn:zam:atom:01M8PRS9KC89E7DFD14144TB8E",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-naehe-distanz",
+			"title": "Konzeptionell und medial mündlich oder schriftlich",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-naehe-distanz",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9KDJ7PTP8JE31SVS06P",
+					"slug": "d9-naehe-distanz-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie ist eine typische Chatnachricht unter Freunden einzuordnen?",
+					"concept": "Medial schriftlich, konzeptionell mündlich",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-naehe-distanz",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Medial schriftlich, konzeptionell mündlich",
+							"Medial mündlich, konzeptionell schriftlich"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9KECDYNZD2KDK1MAT0Y",
+					"slug": "d9-naehe-distanz-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Ist eine vorgelesene Radiomeldung konzeptionell mündlich oder konzeptionell schriftlich?",
+					"concept": "Konzeptionell schriftlich",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-naehe-distanz",
+					"sample_solution": "Die Meldung wird gesprochen, ist also medial mündlich. Sie ist aber geplant, vollständig und genau formuliert: Sprache der Distanz und damit konzeptionell schriftlich."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9KFY98BD02WG8ZEZSZP",
+			"atom_uri": "urn:zam:atom:01M8PRS9KFY98BD02WG8ZEZSZP",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-distanz-wertung",
+			"title": "Mittel der Distanzierung und Wertung untersuchen",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-distanz-wertung",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9HSYQYZDXTZS5HYJMNQ",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9KGERGA2KZPSEXJK7G8",
+					"slug": "d9-distanz-wertung-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welches Wort distanziert den Schreiber von einer fremden Behauptung?",
+					"concept": "angeblich",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-distanz-wertung",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"angeblich",
+							"tatsächlich"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9KHGC7ZDN5VB32Y7NGG",
+					"slug": "d9-distanz-wertung-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Funktion hat der Konjunktiv in „Der Verein teilte mit, das Flutlicht sei fertig“?",
+					"concept": "Er zeigt, dass die Aussage vom Verein stammt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-distanz-wertung",
+					"sample_solution": "Der Konjunktiv der indirekten Rede kennzeichnet eine fremde Aussage. Der Schreiber gibt sie wieder, ohne sich für ihre Wahrheit zu verbürgen; so bleibt ein Bericht neutral."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9KJTXPKJBRK8JMJA2QG",
+			"atom_uri": "urn:zam:atom:01M8PRS9KJTXPKJBRK8JMJA2QG",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-satzbau-textfunktion",
+			"title": "Satzbau und Textzusammenhang: das Vorfeld nutzen",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-satzbau-textfunktion",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9KKQPYBKDTTGG1AEF98",
+					"slug": "d9-satzbau-textfunktion-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was steht im deutschen Aussagesatz an zweiter Stelle?",
+					"concept": "Das finite Verb",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-satzbau-textfunktion",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Das finite Verb",
+							"Das Subjekt"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9KM69XXQSVMAKKZJX0W",
+					"slug": "d9-satzbau-textfunktion-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Information steht für einen flüssigen Textzusammenhang meist im Vorfeld?",
+					"concept": "Bekannte Information, die an den vorigen Satz anknüpft",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-satzbau-textfunktion",
+					"sample_solution": "Im Vorfeld steht der Ausgangspunkt des Satzes. Knüpft er an Bekanntes an, etwa „Der Brief“ nach „Ben fand einen Brief“, folgt das Neue weiter hinten, und der Text liest sich flüssig."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9KNVSCY9VGR8FKCMNCW",
+			"atom_uri": "urn:zam:atom:01M8PRS9KNVSCY9VGR8FKCMNCW",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-redewiedergabe",
+			"title": "Formen der Redewiedergabe sicher verwenden",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-redewiedergabe",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9KFY98BD02WG8ZEZSZP",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9KPY6ZT2MYBE935ARWM",
+					"slug": "d9-redewiedergabe-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welchen Modus wählst du in der indirekten Rede, wenn der Konjunktiv I wie der Indikativ klingt?",
+					"concept": "Den Konjunktiv II",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-redewiedergabe",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Den Konjunktiv II",
+							"Trotzdem den Konjunktiv I"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9KQ2E3NEFFESPCWBPVA",
+					"slug": "d9-redewiedergabe-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche Haltung drückt das redeeinleitende Verb „einräumen“ aus?",
+					"concept": "Ein Zugeständnis an die Gegenseite",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-redewiedergabe",
+					"sample_solution": "Wer etwas einräumt, gibt einen Punkt zu, der eigentlich gegen die eigene Position spricht, etwa: „Der Stadtrat räumte ein, es gebe weniger Parkplätze.“ Neutral wären „sagen“ oder „mitteilen“."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9KR0FH1P3K45A6JJ630",
+			"atom_uri": "urn:zam:atom:01M8PRS9KR0FH1P3K45A6JJ630",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-verdichtung-abstraktion",
+			"title": "Sprachlich verdichten und abstrahieren",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-verdichtung-abstraktion",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9KSR6P91P4W5NP2AC1X",
+					"slug": "d9-verdichtung-abstraktion-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie heißt die verdichtete Form „der seit Jahren überfüllte Ständer“ für „der Ständer, der seit Jahren überfüllt ist“?",
+					"concept": "Partizipialattribut",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-verdichtung-abstraktion",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Partizipialattribut",
+							"Relativsatz"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9KT1YG6YZHRZ0ZA8S8R",
+					"slug": "d9-verdichtung-abstraktion-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wann erschwert der Nominalstil das Verstehen?",
+					"concept": "Wenn viele Nominalisierungen aufeinanderfolgen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-verdichtung-abstraktion",
+					"sample_solution": "Nominalstil ist knapp und sachlich und passt zu Überschriften, Protokollen und Stichpunkten. Folgen aber viele Nominalisierungen aufeinander, müssen die Leser die Handlungen selbst erschließen; dann ist der Verbalstil klarer."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9KVR2M9WYAM60HQTD6M",
+			"atom_uri": "urn:zam:atom:01M8PRS9KVR2M9WYAM60HQTD6M",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-wortschatz-konnotation",
+			"title": "Den Wortschatz erweitern: Wortfeld, Denotation und Konnotation",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-wortschatz-konnotation",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9K6C48A6RRZZMXNKXAF",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9KWGGY8M9ZK14J8GBHV",
+					"slug": "d9-wortschatz-konnotation-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was ist die Konnotation eines Wortes?",
+					"concept": "Sein mitschwingender Beiklang",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-wortschatz-konnotation",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sein mitschwingender Beiklang",
+							"Seine sachliche Grundbedeutung"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9KXWM9SCZAXM6ZXRQ4E",
+					"slug": "d9-wortschatz-konnotation-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was ist ein Wortfeld?",
+					"concept": "Eine Gruppe von Wörtern mit ähnlicher Bedeutung",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-wortschatz-konnotation",
+					"sample_solution": "Zum Wortfeld „gehen“ gehören etwa schlendern, eilen, stapfen und schleichen. Jedes Wort beschreibt die Bewegung genauer; deshalb hilft das Wortfeld beim treffenden Formulieren."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9KYWRQEP1KCJQ3SJXSZ",
+			"atom_uri": "urn:zam:atom:01M8PRS9KYWRQEP1KCJQ3SJXSZ",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-komma-zusaetze",
+			"title": "Kommas bei Zusätzen und Nachträgen setzen",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-komma-zusaetze",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9KZBHZJ5G3EH27DCA2R",
+					"slug": "d9-komma-zusaetze-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Wie grenzt du eine lockere Apposition mitten im Satz ab?",
+					"concept": "Mit einem Komma davor und einem danach",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-komma-zusaetze",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Mit einem Komma davor und einem danach",
+							"Mit einem Komma nur davor"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9M0M7XBYDWZYSQYZ6CT",
+					"slug": "d9-komma-zusaetze-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wann steht vor „und zwar“ ein Komma?",
+					"concept": "Wenn es eine nachgestellte Erläuterung einleitet",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-komma-zusaetze",
+					"sample_solution": "„Wir treffen uns nächste Woche, und zwar am Dienstag.“ Der Zusatz mit „und zwar“ präzisiert einen vollständigen Satz nachträglich und wird deshalb nach dem amtlichen Regelwerk mit Komma abgegrenzt."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9M1JXC097K5YM4KKSQH",
+			"atom_uri": "urn:zam:atom:01M8PRS9M1JXC097K5YM4KKSQH",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-fehlerprofil",
+			"title": "Fehler analysieren und Rechtschreibstrategien gezielt einsetzen",
+			"domain": "deutsch/sprache",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-fehlerprofil",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "sprache",
+					"topic_title": "Sprache und Rechtschreibung"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb4",
+					"topic_title": "Sprachgebrauch und Sprache untersuchen und reflektieren"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9M278SBA6VSW9RZYYK9",
+					"slug": "d9-fehlerprofil-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Mit welcher Probe entscheidest du zwischen „das“ und „dass“?",
+					"concept": "Mit der Ersatzprobe durch „dieses“ oder „welches“",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-fehlerprofil",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Mit der Ersatzprobe durch „dieses“ oder „welches“",
+							"Mit der Silbenprobe"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9M35R3Q2YGFE8WD8JDX",
+					"slug": "d9-fehlerprofil-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Woran erkennst du eine Nominalisierung, die du großschreibst?",
+					"concept": "An einem Begleitwort wie einem Artikel, „beim“ oder „etwas“",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-fehlerprofil",
+					"sample_solution": "Nominalisierte Verben und Adjektive haben oft Begleitwörter wie in „beim Lesen“, „das Gute“ oder „etwas Schönes“. Prüfe, welches Wort die Rolle eines Nomens übernimmt. In „beim schnellen Lesen“ ist es „Lesen“."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9M4JR2GXZR1E3AG931M",
+			"atom_uri": "urn:zam:atom:01M8PRS9M4JR2GXZR1E3AG931M",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-mug-gestalten",
+			"title": "MuG: Einen Gedichtabend fächerverbindend gestalten",
+			"domain": "deutsch/mug",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-mug-gestalten",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9G399SVCMHKZ5293SFY",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "mug",
+					"topic_title": "Profilbereich am MuG"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb5",
+					"topic_title": "Profilbereich am MuG",
+					"track": "MuG"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9M52S5XS7W5NFP2DKG9",
+					"slug": "d9-mug-gestalten-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was legt ihr bei der Planung einer Inszenierung zuerst fest?",
+					"concept": "Die Wirkung, die das Publikum erleben soll",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-mug-gestalten",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die Wirkung, die das Publikum erleben soll",
+							"Die Farbe der Plakate"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9M6D7MGWDT4F0E9M5PJ",
+					"slug": "d9-mug-gestalten-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was heißt fächerverbindendes Gestalten im Profilbereich am Musischen Gymnasium?",
+					"concept": "Deutsch, Musik und Kunst gestalten gemeinsam ein Projekt",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-mug-gestalten",
+					"sample_solution": "Ein Gedichtabend kann Sprechchor, Musik und Bildprojektion verbinden. Jede Entscheidung wird aus dem Text begründet, etwa eine Trommel im Takt des Kehrreims."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9M7TKD9WF12AY540VEF",
+			"atom_uri": "urn:zam:atom:01M8PRS9M7TKD9WF12AY540VEF",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-mug-wort-bild-ton",
+			"title": "MuG: Die Wechselwirkung von Wort, Bild und Ton untersuchen",
+			"domain": "deutsch/mug",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-mug-wort-bild-ton",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9J2D1J445KQDP1S2FTE",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "mug",
+					"topic_title": "Profilbereich am MuG"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb5",
+					"topic_title": "Profilbereich am MuG",
+					"track": "MuG"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9M8ZKC065AKV0EZX8Y1",
+					"slug": "d9-mug-wort-bild-ton-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Welche Wirkung hat es, wenn fröhliche Musik eine traurige Aussage begleitet?",
+					"concept": "Sie erzeugt Irritation oder Ironie",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-mug-wort-bild-ton",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie erzeugt Irritation oder Ironie",
+							"Sie verstärkt die Trauer"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9M9GNG087F76YQV7EER",
+					"slug": "d9-mug-wort-bild-ton-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Welche drei Beziehungen können Wort, Bild und Ton zueinander haben?",
+					"concept": "Sie verstärken, ergänzen oder widersprechen einander",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-mug-wort-bild-ton",
+					"sample_solution": "Verstärken: Alle Ebenen tragen dieselbe Stimmung. Ergänzen: Eine Ebene zeigt, was eine andere offenlässt. Widersprechen: Die Ebenen stehen im Gegensatz und erzeugen Irritation oder Ironie."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9MA4SM412GM2A8PR1FS",
+			"atom_uri": "urn:zam:atom:01M8PRS9MA4SM412GM2A8PR1FS",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-mug-ganzschrift",
+			"title": "MuG: Eine weitere Ganzschrift themenorientiert erschließen",
+			"domain": "deutsch/mug",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-mug-ganzschrift",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9GRE9AG2556PC1MNHXA",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "mug",
+					"topic_title": "Profilbereich am MuG"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb5",
+					"topic_title": "Profilbereich am MuG",
+					"track": "MuG"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9MBES0824FMSXFW7ZVD",
+					"slug": "d9-mug-ganzschrift-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was bedeutet es, eine Ganzschrift themenorientiert zu erschließen?",
+					"concept": "Eine Leitfrage durch das ganze Werk zu verfolgen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-mug-ganzschrift",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Eine Leitfrage durch das ganze Werk zu verfolgen",
+							"Nur das erste Kapitel genau zu lesen"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9MCBSHET0C662TX6KX9",
+					"slug": "d9-mug-ganzschrift-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was hält ein Lektüreportfolio zu einer Leitfrage fest?",
+					"concept": "Stellen mit Fundort, eine kurze Deutung und eigene Fragen",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-mug-ganzschrift",
+					"sample_solution": "Zu jeder Stelle notierst du Seitenzahl oder Minutenangabe, was sie zur Leitfrage beiträgt und welche Frage sie aufwirft. Am Ende vergleichst du die Stellen und beantwortest die Leitfrage begründet."
+				}
+			]
+		},
+		{
+			"id": "01M8PRS9MDVZEZGKKD4V452A51",
+			"atom_uri": "urn:zam:atom:01M8PRS9MDVZEZGKKD4V452A51",
+			"namespace": "zam-academy-deutsch-gymnasium-9",
+			"slug": "d9-mug-literarisch-schreiben",
+			"title": "MuG: Nach Musik, Film oder Text eigene literarische Texte schreiben",
+			"domain": "deutsch/mug",
+			"reduction": "formal",
+			"typical_age_min": 14,
+			"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-mug-literarisch-schreiben",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PRS9HPMB0PVRFYB792CGD5",
+					"type": "soft"
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "deutsch-gymnasium-9",
+					"topic_code": "mug",
+					"topic_title": "Profilbereich am MuG"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "deutsch",
+					"topic_code": "lb5",
+					"topic_title": "Profilbereich am MuG",
+					"track": "MuG"
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRS9MEW9QC7A86M52MWXYC",
+					"slug": "d9-mug-literarisch-schreiben-check",
+					"tier": "tier1_fast",
+					"bloom_level": 2,
+					"question": "Was legst du fest, bevor du nach einer Vorlage einen eigenen literarischen Text schreibst?",
+					"concept": "Ob du Stimmung, Motiv oder Form übernimmst",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-mug-literarisch-schreiben",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ob du Stimmung, Motiv oder Form übernimmst",
+							"Wie viele Wörter die Vorlage hat"
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRS9MF11JX5TTQ7JKJ5VVA",
+					"slug": "d9-mug-literarisch-schreiben-recall",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Wie kann ein Gedicht die wiederkehrende Melodie eines Musikstücks aufnehmen?",
+					"concept": "Mit einem Kehrreim",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-mug-literarisch-schreiben",
+					"sample_solution": "Eine Melodie, die immer wiederkommt, lässt sich als Kehrreim nachbilden, zum Beispiel eine Zeile am Ende jeder Strophe. Den Takt kannst du außerdem in der Länge der Verse aufnehmen."
+				}
+			]
+		}
+	]
+}

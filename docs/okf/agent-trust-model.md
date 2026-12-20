@@ -8,7 +8,7 @@ tags:
   - mcp
   - secrets
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/agent-trust-model.md"
-timestamp: 2026-10-19T16:00:00.000Z
+timestamp: 2026-11-26T06:00:00.000Z
 ---
 
 ZAM treats two things as untrusted: the **agent** that calls its tools, and
@@ -31,6 +31,30 @@ an **allowed root**:
 - the folders the MCP client reports through `roots/list` (the agent app's
   open workspace), and
 - `trustedFolders` in the machine's `~/.zam/config.json`.
+
+A whole allowed Git checkout also includes its registered linked worktrees.
+The resolver checks reciprocal `gitdir`, `.git` and `commondir` records in
+the repository's worktree registry. A copied gitfile alone grants nothing.
+Trusting only a subfolder does not extend to its parent or siblings.
+
+Discovery from a linked checkout adds its registered siblings but not the
+main checkout, which Git does not register; the main checkout counts only
+when the client reports it or the learner trusts it.
+
+Each checkout is its own boundary, including when hosted below `.codex`
+or `.claude`. Hidden files inside that checkout and symlinks escaping it
+remain refused. A derived worktree is reached only by its absolute path: a
+relative path resolves against the directly reported or trusted folders
+alone. Roots are derived afresh, so a newly registered worktree is
+usable without restarting the MCP connection or adding a stored trusted
+folder. No tool argument writes the trust configuration.
+
+Default OKF bundle selection searches only directly reported client folders
+and stored trusted folders, preferring the first that already has `docs/okf`.
+Derived worktrees do not participate in this search. If no direct root has a
+bundle yet, an upsert creates `docs/okf` under the first direct root. Another
+checkout is selected with its explicit `bundle_dir`; a worktree that the
+client reports or the learner trusts directly is itself a default candidate.
 
 A drive root, the home folder or a folder above it is never a root.
 Containment is decided on the real path after symlinks and junctions, so
@@ -81,10 +105,45 @@ content, so it is narrower still.
 - **Integrity.** A cell must match the SHA-256, tile id and version in the
   catalog. The hash binds a cell to its catalog entry; trust in the
   publisher rests on the pinned origin over TLS.
+- **A review never reads it.** `src/cli/review-context.ts` resolves an Academy
+  `source_link` to nothing before any request, for every caller: `get-review`,
+  `get-reviews`, `zam_get_reviews`, answer evaluation and the dynamic question.
+  A card names its lesson in the `#lesson=` fragment, which is never sent, so a
+  fetch could only return the app's frame. The learner opens the link.
 - **Agents never fetch.** No MCP tool and no `STUDIO_BRIDGE_COMMANDS` entry
   reaches the catalog. `zam_bundled_cells_list` and `zam_bundled_cell_enrol`
   read a machine-local cache (`~/.zam/academy`) of the learner's last check,
   and the enrol tool never updates a held cell.
+
+**Private Academy providers** (ADR 2026-11-25) follow the same rules, each on
+its own confirmed origin, plus these:
+
+- **The provider list is a security switch.** It decides where a login token
+  goes, so it lives in `~/.zam/config.json` (`academy.providers`), and only the
+  learner writes it: „Hinzufügen“ in Studio or `zam academy provider add`,
+  with the hash of the provider file they were shown. No MCP tool, no
+  `STUDIO_BRIDGE_COMMANDS` entry and no `setting-set` key writes it. Every
+  entry is checked again on read, and a changed provider file is used only
+  after the learner confirms it again.
+- **The token goes nowhere else.** For an `entra-cli` provider ZAM asks the
+  Azure CLI for a token only after tenant and API are canonical GUIDs, since
+  `az` runs through a shell on Windows, and builds the scope from the API GUID
+  itself. The token travels only as `Authorization` to the confirmed origin,
+  with no redirects, and is never stored or logged. The provider file is read
+  without one.
+- **A provider writes only in its own namespace.** The library binds a
+  provider ID to its confirmed HTTPS origin in `installed_tiles`. The
+  installer verifies that origin and the ownership of atoms, items,
+  `replaces` and `retired_items` in the install transaction. `tile_atoms`
+  records ownership.
+- **Reviews skip its lessons.** The resolver checks confirmed origins and
+  the current library's installed provider origins and item ownership. A
+  member can switch devices or remove a local provider and still review
+  its installed cards without requesting lesson pages.
+- **Report links use a fixed HTTPS origin.** Placeholders go in the path,
+  query or fragment. The learner sees the report host during confirmation.
+- **Agents** see provider cells from the cache for the confirmed ID and origin and the packages
+  the library holds, and enrol only from there (`src/cli/academy/agent-cells.ts`).
 
 **A card's web `source_link`** opens in the system browser only on the
 learner's click, and only for `http:` and `https:`. Its label shows the host
@@ -107,7 +166,8 @@ is itself local or LAN.
   with the options it may not pass (`backup-create --dir`,
   `model-upsert --key-ref`, `model-upsert --confirm-endpoint`). A test fails
   when a command joins the list without an entry. Trusted folders, secrets,
-  pairing, observation and endpoint confirmation stay off the list. A card
+  pairing, observation, endpoint confirmation and Academy providers stay off
+  the list. A card
   write without a source an agent may cite asks the person through the
   host's elicitation form, which the model cannot answer (ADR 2026-10-14,
   Decision 3); without one it is refused.
@@ -185,17 +245,19 @@ before it ships:
 2. A URL from an argument or the library is fetched only through `safeFetch`;
    a model call goes through the model client's endpoint check.
 3. No argument can write a security switch: trusted folders, secret backends,
-   observation, pairing, endpoint confirmation.
+   observation, pairing, endpoint confirmation, Academy providers.
 4. A Studio panel command gets its entry in `STUDIO_BRIDGE_COMMANDS`, with the
    options it must refuse; a pre-approved tool joins the reviewed list only
    if it changes nothing.
 
 # Citations
+- [ADR 2026-11-25 — Private Academy Providers](../adr/2026-11-25-private-academy-providers.md)
 - [ADR 2026-10-19 — ZAM Academy Cells](../adr/2026-10-19-zam-academy-cells.md)
 
 - [ADR 2026-10-14b — Formulas, Images and Spoken Text in Cards](../adr/2026-10-14b-card-formulas-images-and-spoken-text.md)
+- [ADR 2026-10-26 — Registered Worktree Paths](../adr/2026-10-26-registered-worktree-paths.md)
 - [ADR 2026-10-08b — Corporate Deployment Baseline](../adr/2026-10-08b-corporate-deployment-baseline.md)
 - [ADR 2026-10-08 — Observation Without Content](../adr/2026-10-08-skill-learner-observation.md)
 - [ADR 2026-07-30b — Credential Secret Backends](../adr/2026-07-30b-credential-secret-backends.md)
-- Code: `src/kernel/system/trusted-paths.ts`, `src/cli/trusted-folders.ts`, `src/cli/commands/trust.ts`, `src/cli/net/safe-fetch.ts`, `src/cli/adapters/source-reader.ts`, `src/cli/review-context.ts`, `src/kernel/recall/reference-resolver.ts`, `src/cli/okf/io.ts`, `src/cli/okf/bundle.ts`, `src/cli/commands/mcp.ts`, `src/cli/agent-approval.ts`, `src/cli/agent-connect.ts`, `src/copilot-extension/loopback-guard.ts`, `src/kernel/secrets/os-store.ts`, `src/kernel/secrets/backends/os.ts`, `src/kernel/secrets/session-store.ts`, `src/kernel/credentials.ts`, `src/kernel/system/endpoint-confirmation.ts`, `src/cli/llm/model-registry.ts`, `src/cli/llm/client.ts`, `src/cli/llm/capability-probe.ts`, `src/kernel/models/settings.ts`, `desktop/src/mobile-pairing.ts`, `src/cli/academy/catalog-client.ts`, `src/cli/academy/cache.ts`, `src/cli/academy/handlers.ts`, `mobile/src/academy.ts`, `desktop/src/source-link.ts`
-- Tests: `tests/kernel/trusted-paths.test.ts`, `tests/cli/okf-confinement.test.ts`, `tests/cli/trusted-folders.test.ts`, `tests/cli/safe-fetch.test.ts`, `tests/cli/model-endpoint-check.test.ts`, `tests/cli/studio-bridge-review.test.ts`, `tests/cli/agent-approval.test.ts`, `tests/cli/copilot-loopback-guard.test.ts`, `tests/kernel/os-secret-store.test.ts`, `tests/kernel/credentials-os-store.test.ts`, `tests/kernel/bitwarden-session-store.test.ts`, `tests/cli/keys-follow-endpoints.test.ts`, `tests/cli/model-registry.test.ts`, `tests/kernel/secret-masking.test.ts`, `tests/cli/academy.test.ts`, `tests/mobile/academy.test.ts`, `tests/desktop/source-link.test.ts`
+- Code: `src/kernel/system/trusted-paths.ts`, `src/cli/trusted-folders.ts`, `src/cli/commands/trust.ts`, `src/cli/net/safe-fetch.ts`, `src/cli/adapters/source-reader.ts`, `src/cli/review-context.ts`, `src/kernel/recall/reference-resolver.ts`, `src/cli/okf/io.ts`, `src/cli/okf/bundle.ts`, `src/cli/commands/mcp.ts`, `src/cli/agent-approval.ts`, `src/cli/agent-connect.ts`, `src/copilot-extension/loopback-guard.ts`, `src/kernel/secrets/os-store.ts`, `src/kernel/secrets/backends/os.ts`, `src/kernel/secrets/session-store.ts`, `src/kernel/credentials.ts`, `src/kernel/system/endpoint-confirmation.ts`, `src/cli/llm/model-registry.ts`, `src/cli/llm/client.ts`, `src/cli/llm/capability-probe.ts`, `src/kernel/models/settings.ts`, `desktop/src/mobile-pairing.ts`, `src/cli/academy/catalog-client.ts`, `src/cli/academy/cache.ts`, `src/cli/academy/handlers.ts`, `src/cli/academy/provider-client.ts`, `src/cli/academy/provider-handlers.ts`, `src/cli/academy/agent-cells.ts`, `src/kernel/system/academy-providers.ts`, `src/kernel/library/academy-provider.ts`, `src/kernel/library/installed-tiles.ts`, `src/kernel/library/kvt-attach.ts`, `src/cli/db/entra-cli.ts`, `mobile/src/academy.ts`, `desktop/src/source-link.ts`
+- Tests: `tests/kernel/trusted-worktrees.test.ts`, `tests/kernel/trusted-paths.test.ts`, `tests/cli/okf-confinement.test.ts`, `tests/cli/trusted-folders.test.ts`, `tests/cli/safe-fetch.test.ts`, `tests/cli/model-endpoint-check.test.ts`, `tests/cli/studio-bridge-review.test.ts`, `tests/cli/agent-approval.test.ts`, `tests/cli/copilot-loopback-guard.test.ts`, `tests/kernel/os-secret-store.test.ts`, `tests/kernel/credentials-os-store.test.ts`, `tests/kernel/bitwarden-session-store.test.ts`, `tests/cli/keys-follow-endpoints.test.ts`, `tests/cli/model-registry.test.ts`, `tests/kernel/secret-masking.test.ts`, `tests/cli/academy.test.ts`, `tests/cli/academy-provider.test.ts`, `tests/kernel/academy-providers.test.ts`, `tests/kernel/kvt-provider-namespace.test.ts`, `tests/cli/entra-cli.test.ts`, `tests/mobile/academy.test.ts`, `tests/desktop/source-link.test.ts`

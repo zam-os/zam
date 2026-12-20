@@ -1,0 +1,50 @@
+{
+  "status": "approved",
+  "approved": "2026-12-10",
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-12-latein-philosophie-cicero-de-officiis-seneca-stoische-ethik-kvt.json",
+      "tile_id": "de-by:gymnasium-12-latein-philosophie-cicero-de-officiis-seneca-stoische-ethik",
+      "version": "2026.08.1",
+      "sha256": "0b56b3e7ee6160632edbf219222d201fc7cd09d7ab5afbed4434dd196c4505e9",
+      "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-12-latein-philosophie-cicero-de-officiis-seneca-stoische-ethik",
+      "de_by_id": "01K8GCC0000000000000000J01",
+      "category": "A",
+      "academy_slug": "l12-cicero-pflichten-check",
+      "action": "replace",
+      "reason": "Both prompts recall Cicero’s resolution of the apparent conflict between honestum and utile in De officiis III."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-latein-philosophie-cicero-de-officiis-seneca-stoische-ethik",
+      "de_by_id": "01K8GCC0000000000000000J02",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The prompt combines De re publica and a multipart account of duties. State philosophy belongs to the later Grade 13 curriculum, and the Grade 12 ethics lesson covers only part of the old retrieval."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-latein-philosophie-cicero-de-officiis-seneca-stoische-ethik",
+      "de_by_id": "01K8GCC0000000000000000J03",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The new package separates the Stoic theory of living according to nature from Seneca’s concrete ethical examples. The legacy answer also groups apatheia and ataraxia together."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-12-latein-philosophie-cicero-de-officiis-seneca-stoische-ethik",
+      "de_by_id": "01K8GCC0000000000000000J04",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The old synthesis spans Stoic physics, De brevitate vitae, and two letters. The new questions retrieve individual texts and therefore cannot inherit the whole review history."
+    }
+  ],
+  "source": "Thomas in the Codex chat for zam-os/zam-academy#324 on 2026-12-10: „Du darfst danach als Admin mergen. Freigabe für das Mapping erteilt, falls nötig.“ This approval is applied to the single documented Category A match. The three Category C items stay active."
+}

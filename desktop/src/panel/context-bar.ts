@@ -35,6 +35,7 @@
  */
 
 import type { App } from "@modelcontextprotocol/ext-apps";
+import { ErrorCode } from "@modelcontextprotocol/sdk/types.js";
 import { t, tf } from "../i18n.js";
 
 // ── Wire shapes (mirror src/vscode-extension/companion-context.ts) ────────
@@ -376,6 +377,17 @@ export function fallbackContextBarState(
 // bundleable regardless: `@modelcontextprotocol/ext-apps` is already a
 // shared dependency of every one of them, not a new import surface.
 
+const INITIAL_RECALL_QUEUE_TIMEOUT_MS = 10_000;
+
+function isRequestTimeout(error: unknown): boolean {
+  return (
+    typeof error === "object" &&
+    error !== null &&
+    "code" in error &&
+    error.code === ErrorCode.RequestTimeout
+  );
+}
+
 /**
  * Build the one `zam_*` tool-call helper every panel needs. Success answers
  * carry JSON on `content[0].text` (never `structuredContent` — the server's
@@ -386,8 +398,46 @@ export function fallbackContextBarState(
 export function createCallTool(
   app: App,
 ): (name: string, args: Record<string, unknown>) => Promise<unknown> {
+  let receivedToolResult = false;
   return async (name, args) => {
-    const result = await app.callServerTool({ name, arguments: args });
+    const capabilities = app.getHostCapabilities();
+    const serverToolsUnadvertised =
+      capabilities !== undefined && !capabilities.serverTools;
+    const loadsRecallQueue = name === "zam_get_reviews";
+    // The initial queue read doubles as a check for hosts that display the
+    // panel without forwarding calls. A tool result confirms the call path.
+    const options =
+      loadsRecallQueue && serverToolsUnadvertised && !receivedToolResult
+        ? { timeout: INITIAL_RECALL_QUEUE_TIMEOUT_MS }
+        : undefined;
+    let result: Awaited<ReturnType<App["callServerTool"]>>;
+    try {
+      result = await app.callServerTool({ name, arguments: args }, options);
+      receivedToolResult = true;
+    } catch (error) {
+      if (!isRequestTimeout(error)) throw error;
+      const hostInfo = app.getHostVersion();
+      const host =
+        [hostInfo?.name, hostInfo?.version].filter(Boolean).join(" ") ||
+        t("panel_host_unknown");
+      const capabilityNames = Object.keys(capabilities ?? {}).join(", ");
+      const message = tf(
+        serverToolsUnadvertised
+          ? "panel_host_no_server_tools"
+          : "panel_tool_call_timeout",
+        {
+          tool: name,
+          host,
+          capabilities: capabilityNames || t("panel_host_none"),
+        },
+      );
+      const fallback = t(
+        loadsRecallQueue
+          ? "panel_recall_call_fallback"
+          : "panel_tool_call_fallback",
+      );
+      throw new Error(`${message} ${fallback}`, { cause: error });
+    }
     const first = result.content?.[0];
     const text = first && first.type === "text" ? first.text : undefined;
 

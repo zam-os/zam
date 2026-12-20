@@ -8,7 +8,7 @@ tags:
   - surfaces
   - plugins
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/mcp-surfaces.md"
-timestamp: 2026-10-16T09:00:00.000Z
+timestamp: 2026-11-30T19:40:25.356Z
 ---
 
 `zam mcp` starts ZAM's stdio **Model Context Protocol** server. It is the
@@ -68,7 +68,8 @@ locations:
 
 - `plugin.json` declares the package identity and specification version;
 - `skills/zam/SKILL.md` carries host-neutral ZAM workflow instructions using
-  Agent Skills standard frontmatter;
+  Agent Skills standard frontmatter, and `skills/zam-work/SKILL.md` the
+  guided-work flow beside it ([guided-work.md](guided-work.md));
 - `mcp.json` declares the `zam` stdio server and starts
   `node ${PLUGIN_ROOT}/dist/cli/index.js mcp` from `${PLUGIN_ROOT}`.
 
@@ -222,7 +223,14 @@ The model-visible learning tools cover:
   rating contributes at most ten minutes of study time so an abandoned card
   cannot swamp the series (ADR 2026-08-01 Decision 7). Studio and Recall
   already trim distractions on write with the idle-aware clock;
-- token search, registration, and prerequisite linking;
+- token search, registration, and prerequisite linking. `zam_find_tokens`
+  returns each hit's `card` with its `id` when the learner has one, so a
+  rating goes to that card and never enrols the learner through a token id;
+- guided work ([ADR 2026-11-15](../adr/2026-11-15-guided-work-subtasks-and-review.md)):
+  `zam_work_plan`, `zam_work_hand_over` and `zam_work_close` record a
+  session's subtasks, the learner's hand-over and each close. Every answer
+  carries the whole list and the next step as an `instruction`; none writes a
+  card. See [guided-work.md](guided-work.md);
 - companion learner/model context;
 - monitored practice and sampling: `zam_monitor` returns command lines with
   values in secret positions replaced by `[redacted]`, and synthesis
@@ -240,11 +248,31 @@ The model-visible learning tools cover:
 | `zam_okf_catalog` | List articles and conformance problems; `include_log` optionally includes raw `log.md` |
 | `zam_okf_read` | Read one complete article |
 | `zam_okf_audit` | Report Git-backed freshness evidence without writing |
-| `zam_okf_upsert` | Validate and write an article, regenerate `index.md`, and append `log.md` |
+| `zam_okf_upsert` | Validate and write an article, update only its `index.md` row, and add a `log.md` entry in the supported existing format |
 | `zam_okf_read_citation` | Read a repo-contained Markdown citation such as an ADR |
 | `zam_okf_visualize` | Open the searchable reader, article graph, or log |
 | `zam_okf_focused` | Resolve the article currently focused in any connected reader |
 | `zam_okf_import` | Atomically record an agent's finished decomposition as tokens and cards; tokens without a question are parked as drafts (`drafts` in the result) until published |
+
+Upserts maintain only the written article’s index row under its `## <type>`
+heading. An existing row keeps its subgroup when the type is unchanged;
+a changed type moves the row, and new types get a new section. The index’s
+frontmatter, title, introduction, other subgroups and other articles’ wording
+stay intact. Missing or empty indexes use ZAM’s generated layout.
+Index list links may use nested or escaped brackets in their labels and
+optional Markdown link titles. Indentation follows the surrounding list
+context: nested entries remain editable, while indented and fenced code
+examples stay untouched.
+
+Logs keep either ZAM’s `## YYYY-MM-DD` groups with Creation/Update links or
+dated filename bullets such as `- YYYY-MM-DD — file.md: created (note)`.
+Dated bullets retain their bullet marker, date separator, filename code
+quotes and chronological direction. Existing notes and line endings are
+preserved; new entries say `created` or `updated` without copying old notes.
+Repeated writes of the same action on the same day add no duplicate entry.
+Missing or empty logs use ZAM’s date-heading format. A nonempty log without
+a recognized date format receives a dated filename bullet, without adding
+date headings.
 
 ## Bundle resolution and containment
 
@@ -362,6 +390,18 @@ carries the reason a model may call it and the options it may not pass.
 Arbitrary settings, secret-bearing configuration, trusted folders and model
 endpoint confirmation remain excluded (see
 [agent-trust-model.md](agent-trust-model.md)).
+
+## Tool-call timeouts
+
+A host can open a panel and omit the `serverTools` capability. Until
+the panel receives its first tool result, Recall allows 10 seconds for
+its review queue on such a host. Other tool calls use the MCP SDK's
+default timeout, including model feedback and any write.
+
+A timeout reports the tool, the host name and version when available,
+and the advertised capability names. The panel cannot confirm the
+outcome of a timed-out request. ZAM Desktop is the fallback, and
+Recall's queue message also offers `zam learn`.
 
 ## Host-owned placement
 
@@ -629,6 +669,13 @@ A context-bar learner change reloads the persisted mode before the next queue
 is painted, so one learner's preference cannot bleed into another's session.
 
 # Citations
+
+- [ADR 2026-11-15 — Guided Work with Subtasks and Review](../adr/2026-11-15-guided-work-subtasks-and-review.md)
+- Tests: `tests/cli/work-tools.test.ts`, `tests/cli/work-skill.test.ts`, `tests/cli/bridge-relevant-tokens.test.ts`
+- Code: `src/cli/work-handlers.ts`, `skills/zam-work/SKILL.md`
+
+- Code: `src/cli/okf/bundle.ts`, `src/cli/okf/io.ts`
+- Tests: `tests/cli/okf-bundle.test.ts`, `tests/cli/okf-conformance.test.ts`, `tests/cli/okf-confinement.test.ts`
 
 - [ADR 2026-10-14b — Formulas, Images and Spoken Text in Cards](../adr/2026-10-14b-card-formulas-images-and-spoken-text.md)
 - [ADR 2026-10-08b — Corporate Deployment Baseline](../adr/2026-10-08b-corporate-deployment-baseline.md)

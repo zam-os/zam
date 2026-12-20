@@ -1,0 +1,2329 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:biologie-gymnasium-8",
+  "version": "2026.11.2",
+  "title": "Biologie 8 Gymnasium (ZAM Academy)",
+  "description": "Biologie 8 Gymnasium nach LehrplanPLUS Bayern: Erkenntnisgewinnung, Sinne, Nerven und Hormone, Fortpflanzung und Individualentwicklung, Verhalten, Suchtprävention und Ökosysteme unter menschlichem Einfluss.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/biologie",
+      "label": "ISB · LehrplanPLUS Biologie 8",
+      "checked": "2026-11-29"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/nt_gym",
+      "label": "ISB · Natur und Technik 6",
+      "checked": "2026-11-29"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/7/nt_gym",
+      "label": "ISB · Natur und Technik 7",
+      "checked": "2026-11-29"
+    },
+    {
+      "uri": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening/",
+      "label": "WHO · Sicher hören (Englisch)",
+      "checked": "2026-11-29"
+    },
+    {
+      "uri": "https://www.diabinfo.de/fachkreise/apothekerinnen-und-apotheker-sowie-ptas/grundlagen/krankheitsbild-diabetes-mellitus.html",
+      "label": "diabinfo · Diabetes Typ 1 und Typ 2",
+      "checked": "2026-11-29"
+    },
+    {
+      "uri": "https://www.familienplanung.de/schwangerschaft/",
+      "label": "BIÖG · Schwangerschaft",
+      "checked": "2026-11-29"
+    },
+    {
+      "uri": "https://www.familienplanung.de/verhuetung/",
+      "label": "BIÖG · Verhütung",
+      "checked": "2026-11-29"
+    },
+    {
+      "uri": "https://www.liebesleben.de/fuer-alle/sexuell-uebertragbare-infektionen/sti-uebertragungswege/",
+      "label": "LIEBESLEBEN · STI und Übertragungswege",
+      "checked": "2026-11-29"
+    },
+    {
+      "uri": "https://www.hilfe-portal-missbrauch.de/startseite",
+      "label": "Hilfe-Portal Sexueller Missbrauch",
+      "checked": "2026-11-29"
+    },
+    {
+      "uri": "https://www.kenn-dein-limit.de/alkoholverzicht/null-alkohol/",
+      "label": "BIÖG · Null Alkohol – Voll Power",
+      "checked": "2026-11-29"
+    },
+    {
+      "uri": "https://www.umweltbundesamt.de/leistungen-nutzen-renaturierter-fluesse",
+      "label": "Umweltbundesamt · Nutzen renaturierter Flüsse",
+      "checked": "2026-11-29"
+    },
+    {
+      "uri": "https://www.familienplanung.de/kinderwunsch/schwanger-werden/fruchtbarkeit-untersuchungen-bei-der-frau/",
+      "label": "BIÖG · Hormone und Fruchtbarkeit",
+      "checked": "2026-11-29"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M8MFJJYV0EDJ8S2QTPVG07Y6",
+      "atom_uri": "urn:zam:atom:01M8MFJJYV0EDJ8S2QTPVG07Y6",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-forschungsfrage",
+      "title": "Von der Beobachtung zum fairen Versuch",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-forschungsfrage",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb1",
+          "topic_title": "Forschen und beurteilen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb1",
+          "topic_title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYWVR6JG07T8CKFRS04",
+          "slug": "b8-forschungsfrage-hypothese",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist eine biologische Hypothese?",
+          "concept": "Eine begründete, überprüfbare Vermutung.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-forschungsfrage",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine begründete, überprüfbare Vermutung.",
+              "Eine Beobachtung, die ohne Prüfung eine Ursache beweist."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWJBZ6N29YXY2Y3PC7",
+          "slug": "b8-forschungsfrage-kontrolle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bleibt bei einem fairen Vergleich möglichst gleich?",
+          "concept": "Die Bedingungen außer dem gezielt veränderten Faktor.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-forschungsfrage",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bedingungen außer dem gezielt veränderten Faktor.",
+              "Alle Bedingungen außer der Zahl der Beobachtungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWJ41YSHC3MRX8Q088",
+          "slug": "b8-forschungsfrage-auswertung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Zwei Asselverstecke unterscheiden sich gleichzeitig in Licht und Feuchte. Warum ist die Ursache einer unterschiedlichen Verteilung unklar?",
+          "concept": "Beide veränderten Bedingungen könnten die Verteilung erklären.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-forschungsfrage",
+          "sample_solution": "Die Feuchtigkeit und das Licht können beide die Platzwahl beeinflussen. Ein neuer Vergleich verändert nur die Feuchtigkeit und hält das Licht gleich."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYVZ37N1JWTB80YPNEM",
+      "atom_uri": "urn:zam:atom:01M8MFJJYVZ37N1JWTB80YPNEM",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-bestimmen",
+      "title": "Arten bestimmen und draußen beobachten",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-bestimmen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYV0EDJ8S2QTPVG07Y6",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb1",
+          "topic_title": "Forschen und beurteilen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb1",
+          "topic_title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYW2ETGRMX0MRNRAAJA",
+          "slug": "b8-bestimmen-schluessel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Woran orientierst du dich in einem Bestimmungsschlüssel?",
+          "concept": "An einer Folge beobachtbarer Unterscheidungsmerkmale.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-bestimmen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An einer Folge beobachtbarer Unterscheidungsmerkmale.",
+              "An der Häufigkeit des Tiernamens im Buch."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWAVS0220B2RSQYW7M",
+          "slug": "b8-bestimmen-protokoll",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was gehört zu vergleichbaren Beobachtungen in zwei Suchflächen?",
+          "concept": "Gleiche Suchzeit und vergleichbare Fläche.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-bestimmen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gleiche Suchzeit und vergleichbare Fläche.",
+              "Jeweils so lange suchen, bis gleich viele Tiere gefunden sind."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWTJVAAP1R4SCJA0N9",
+          "slug": "b8-bestimmen-zuordnung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Du erkennst Flügeldecken, aber weitere Merkmale sind unklar. Wie formulierst du deinen Fund?",
+          "concept": "Die sichtbaren Merkmale nennen, Käfer als Gruppe angeben und die Art offenlassen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-bestimmen",
+          "sample_solution": "Ich habe sechs Beine und harte Flügeldecken beobachtet. Das spricht für einen Käfer. Für eine sichere Artbestimmung fehlen mir weitere Merkmale."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYVVVD8JYGC2E3NJ6WR",
+      "atom_uri": "urn:zam:atom:01M8MFJJYVVVD8JYGC2E3NJ6WR",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-daten",
+      "title": "Daten zeigen und deuten",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-daten",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYV0EDJ8S2QTPVG07Y6",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb1",
+          "topic_title": "Forschen und beurteilen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb1",
+          "topic_title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYWJDRFRW9RM3AB4ETB",
+          "slug": "b8-daten-zeitverlauf",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Grafik zeigt gut, wie sich ein Messwert über mehrere Tage verändert?",
+          "concept": "Ein Liniendiagramm mit einer Zeitachse.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-daten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Liniendiagramm mit einer Zeitachse.",
+              "Ein Kreisdiagramm mit den Tagen als Anteilen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWQR46AQ3DBYJBRB0A",
+          "slug": "b8-daten-achsen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was muss zu einer gemessenen Größe an der Achse erkennbar sein?",
+          "concept": "Welche Größe dargestellt wird und in welcher Einheit sie gemessen wurde, falls sie eine hat.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-daten",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Welche Größe dargestellt wird und in welcher Einheit sie gemessen wurde, falls sie eine hat.",
+              "Nur die Farbe der Markierung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW3QY9Q9E9KSD0WE53",
+          "slug": "b8-daten-deutung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "In drei gleichen Zeitabschnitten werden 4, 7 und 6 Blütenbesuche gezählt. Was zeigt die Reihe über eine stetige Zunahme?",
+          "concept": "Die Zahl steigt zunächst und fällt dann, also zeigt die Reihe keine stetige Zunahme.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-daten",
+          "sample_solution": "Von 4 auf 7 steigt die Zahl, von 7 auf 6 sinkt sie. Die Reihe zeigt keine stetige Zunahme. Wetter und Sicht können die Beobachtungen mitbeeinflussen."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYV98Z3RA67VT1MN190",
+      "atom_uri": "urn:zam:atom:01M8MFJJYV98Z3RA67VT1MN190",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-modelle-quellen",
+      "title": "Modelle und Quellen prüfen",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-modelle-quellen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYV0EDJ8S2QTPVG07Y6",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M8MFJJYVVVD8JYGC2E3NJ6WR",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb1",
+          "topic_title": "Forschen und beurteilen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb1",
+          "topic_title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYW228C2SB5CMPVMPC9",
+          "slug": "b8-modelle-quellen-modellgrenze",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum ist ein Modell immer auf eine Fragestellung bezogen?",
+          "concept": "Es stellt nur ausgewählte Eigenschaften des Originals dar.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-modelle-quellen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es stellt nur ausgewählte Eigenschaften des Originals dar.",
+              "Es zeigt alle Eigenschaften des Originals im verkleinerten Maßstab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW2QZWW87TQ45VDN6K",
+          "slug": "b8-modelle-quellen-quellenabsicht",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Frage prüft die Absicht einer Quelle?",
+          "concept": "Was möchte die herausgebende Person mit der Darstellung erreichen?",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-modelle-quellen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Was möchte die herausgebende Person mit der Darstellung erreichen?",
+              "Wie viele Bilder stehen neben dem Text?"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWVS7RTEAEST8KJNWW",
+          "slug": "b8-modelle-quellen-nachweis",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Eine Werbung zeigt nach einem Getränk eine kürzere Reaktionszeit. Warum brauchst du einen Vergleich ohne das Getränk?",
+          "concept": "Übung und andere Einflüsse könnten die kürzere Zeit erklären.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-modelle-quellen",
+          "sample_solution": "Die Reaktionszeit kann sich zum Beispiel durch Übung verändern. Ein sonst gleicher Vergleich ohne Getränk hilft, solche Einflüsse von der behaupteten Wirkung zu trennen."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYVPY1KNJZAZT92GRZ8",
+      "atom_uri": "urn:zam:atom:01M8MFJJYVPY1KNJZAZT92GRZ8",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-abwaegen",
+      "title": "Mit Fakten und Werten abwägen",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-abwaegen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYV98Z3RA67VT1MN190",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb1",
+          "topic_title": "Forschen und beurteilen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb1",
+          "topic_title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYW4WXHATW2R9Y1JR6V",
+          "slug": "b8-abwaegen-sachargument",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Satz beschreibt eine überprüfbare Folge?",
+          "concept": "Weiter von der Box entfernt lässt sich ein niedrigerer Schallpegel messen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-abwaegen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weiter von der Box entfernt lässt sich ein niedrigerer Schallpegel messen.",
+              "Bei der Veranstaltung soll Teilhabe besonders wichtig sein."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWBV9G58XC0KT0R34B",
+          "slug": "b8-abwaegen-dimensionen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche drei Perspektiven gehören zur Nachhaltigkeitsabwägung?",
+          "concept": "Ökologische, soziale und wirtschaftliche Folgen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-abwaegen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ökologische, soziale und wirtschaftliche Folgen.",
+              "Lautstärke, Dauer und Abstand als einzige Perspektiven."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWN2DYS9C9K91SJ9PM",
+          "slug": "b8-abwaegen-schulfest",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Begründe einen ruhigen Bereich beim Schulfest mit einer sachlichen Folge und einem Wert.",
+          "concept": "Weniger Schall ermöglicht Teilhabe für Menschen, die empfindlich auf Lärm reagieren.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-abwaegen",
+          "sample_solution": "In einem Bereich abseits der Boxen kann der Schallpegel niedriger sein. Menschen, die Ruhe brauchen, können sich dorthin zurückziehen und trotzdem länger am Fest teilnehmen."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYVVMB6QYFP18083M70",
+      "atom_uri": "urn:zam:atom:01M8MFJJYVVMB6QYFP18083M70",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-reizreaktion",
+      "title": "Vom Reiz zur Reaktion",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-reizreaktion",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb2",
+          "topic_title": "Sinne, Nerven und Hormone"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb2",
+          "topic_title": "Informationsaufnahme, ‑verarbeitung und Reaktion beim Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYWGTE8JBKCFRR2G16S",
+          "slug": "b8-reizreaktion-afferent",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wohin leitet eine afferente Nervenfaser ein Signal?",
+          "concept": "Zum zentralen Nervensystem.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-reizreaktion",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zum zentralen Nervensystem.",
+              "Vom zentralen Nervensystem zum Muskel."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWM6J12CF6THBBEQE4",
+          "slug": "b8-reizreaktion-synapse",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie gelangt ein Signal durch den Spalt einer chemischen Synapse?",
+          "concept": "Botenstoffe werden freigesetzt und binden an Rezeptoren der nächsten Zelle.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-reizreaktion",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Botenstoffe werden freigesetzt und binden an Rezeptoren der nächsten Zelle.",
+              "Der elektrische Impuls läuft im selben Axon durch den Spalt bis zum Muskel weiter."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWFAX8H8GQY0HAFNDD",
+          "slug": "b8-reizreaktion-reflex",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Beschreibe den Signalweg beim Zurückziehen der Hand von einer heißen Fläche.",
+          "concept": "Sinneszelle → afferente Faser → Rückenmark → efferente Faser → Muskel.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-reizreaktion",
+          "sample_solution": "Sinneszellen in der Haut registrieren den Reiz. Afferente Fasern leiten das Signal zum Rückenmark. Nach der Verschaltung leitet eine efferente Faser zum Muskel, der die Hand zurückzieht."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYV0W2D958115FQJC7A",
+      "atom_uri": "urn:zam:atom:01M8MFJJYV0W2D958115FQJC7A",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-auge",
+      "title": "Wie das Auge scharf stellt",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-auge",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYVVMB6QYFP18083M70",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb2",
+          "topic_title": "Sinne, Nerven und Hormone"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb2",
+          "topic_title": "Informationsaufnahme, ‑verarbeitung und Reaktion beim Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYWTT0VXCPCKP4MAA75",
+          "slug": "b8-auge-akkommodation",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie verändert sich die Augenlinse beim Wechsel vom Fern- zum Nahsehen?",
+          "concept": "Sie wird runder und bricht Licht stärker.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-auge",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie wird runder und bricht Licht stärker.",
+              "Sie wird flacher und bricht Licht schwächer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWSC5FFTW6M4EBNGMY",
+          "slug": "b8-auge-weitsicht",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Vor oder hinter der Netzhaut läge bei unkorrigierter Weitsichtigkeit der Brennpunkt ohne Akkommodation?",
+          "concept": "Hinter der Netzhaut.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-auge",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Hinter der Netzhaut.",
+              "Vor der Netzhaut."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW6B1TR9NNXZN9V07Q",
+          "slug": "b8-auge-kurzsicht",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre, wie ein Brillenglas Kurzsichtigkeit beim Blick in die Ferne ausgleichen kann.",
+          "concept": "Ein Zerstreuungsglas verlagert den Brennpunkt von vor der Netzhaut auf die Netzhaut.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-auge",
+          "sample_solution": "Bei Kurzsichtigkeit wäre das Bild vor der Netzhaut scharf. Das Zerstreuungsglas verringert die Gesamtbrechkraft. Der Brennpunkt wandert nach hinten zur Netzhaut."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYVA58MHS1YX9W3QJ8E",
+      "atom_uri": "urn:zam:atom:01M8MFJJYVA58MHS1YX9W3QJ8E",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-wahrnehmung",
+      "title": "Netzhaut und Gehirn",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-wahrnehmung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYV0W2D958115FQJC7A",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb2",
+          "topic_title": "Sinne, Nerven und Hormone"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb2",
+          "topic_title": "Informationsaufnahme, ‑verarbeitung und Reaktion beim Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYW7FYFZR6P5VH2D80E",
+          "slug": "b8-wahrnehmung-zapfen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Sinneszellen vermitteln scharfes Farbsehen bei Tageslicht und sitzen besonders dicht in der Fovea?",
+          "concept": "Die Zapfen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-wahrnehmung",
+          "replaces": [
+            "01K4B7S0000000000000000J01"
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Zapfen.",
+              "Die Stäbchen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWKXR94HQGG0FFDDWS",
+          "slug": "b8-wahrnehmung-staebchen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Sinneszellen helfen besonders beim Hell-Dunkel-Sehen in der Dämmerung?",
+          "concept": "Die Stäbchen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-wahrnehmung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Stäbchen.",
+              "Die Zapfen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWC59GV5HTH2DJ0JZ3",
+          "slug": "b8-wahrnehmung-taeuschung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum können zwei physisch gleich lange Strecken unterschiedlich lang wirken?",
+          "concept": "Der visuelle Kontext beeinflusst die Verarbeitung im Gehirn.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-wahrnehmung",
+          "sample_solution": "Das Gehirn deutet die Strecken mit ihrer Umgebung. Schräge Enden oder andere Vergleichslinien können den Längeneindruck verändern, obwohl die gemessene Länge gleich ist."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYV9DPR1MM9ACVEHF77",
+      "atom_uri": "urn:zam:atom:01M8MFJJYV9DPR1MM9ACVEHF77",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-gehoer",
+      "title": "Vom Schall zum Hören",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-gehoer",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYVVMB6QYFP18083M70",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb2",
+          "topic_title": "Sinne, Nerven und Hormone"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb2",
+          "topic_title": "Informationsaufnahme, ‑verarbeitung und Reaktion beim Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYWAP8SSPX81M68XZSH",
+          "slug": "b8-gehoer-knoechelchen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "In welcher Reihenfolge übertragen die Gehörknöchelchen Schwingungen vom Trommelfell zum ovalen Fenster?",
+          "concept": "Hammer → Amboss → Steigbügel.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-gehoer",
+          "replaces": [
+            "01K4B7S0000000000000000J03"
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Hammer → Amboss → Steigbügel.",
+              "Amboss → Steigbügel → Hammer."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW4PER8DZ7T3787Y39",
+          "slug": "b8-gehoer-haarzellen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wo reagieren Haarzellen auf Bewegungen der Flüssigkeit beim Hören?",
+          "concept": "In der Hörschnecke.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-gehoer",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In der Hörschnecke.",
+              "Im äußeren Gehörgang."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWRHX7ZYMZBG4YGGZZ",
+          "slug": "b8-gehoer-belastung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum helfen Pausen zusätzlich zum Leiserstellen beim Schutz des Gehörs?",
+          "concept": "Leiserstellen senkt den Pegel. Pausen verkürzen die Belastungsdauer.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-gehoer",
+          "sample_solution": "Die Schallbelastung hängt von Höhe und Dauer ab. Leiserstellen verringert den Pegel, und ruhigere Pausen verringern die Zeit, in der lauter Schall auf das Ohr trifft."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYWQADJ60XM94T4RNWD",
+      "atom_uri": "urn:zam:atom:01M8MFJJYWQADJ60XM94T4RNWD",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-hormone",
+      "title": "Hormone und Nervensignale im Vergleich",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-hormone",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYVVMB6QYFP18083M70",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb2",
+          "topic_title": "Sinne, Nerven und Hormone"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb2",
+          "topic_title": "Informationsaufnahme, ‑verarbeitung und Reaktion beim Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYW9N128TQ99GKARWR7",
+          "slug": "b8-hormone-rezeptor",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum reagiert eine Zielzelle auf ein bestimmtes Hormon?",
+          "concept": "Sie besitzt einen passenden Rezeptor.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-hormone",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie besitzt einen passenden Rezeptor.",
+              "Sie liegt an irgendeinem Blutgefäß."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWVMJP4MCE1TF6S9W8",
+          "slug": "b8-hormone-transport",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Weg verteilt viele Hormone im Körper?",
+          "concept": "Der Blutstrom.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-hormone",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Blutstrom.",
+              "Ausschließlich Axone vom Gehirn."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW1XMJPQWPK9Y6556W",
+          "slug": "b8-hormone-vergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche den Weg eines Nervensignals mit dem eines Hormons.",
+          "concept": "Nerven leiten entlang bestimmter Fasern und über Synapsen, Hormone können sich über das Blut verteilen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-hormone",
+          "sample_solution": "Ein Nervensignal läuft rasch über eine bestimmte Faser und wird an einer Synapse lokal übertragen. Ein Hormon kann über das Blut mehrere Organe erreichen und wirkt an passenden Zielzellen."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYWH45V5KXQ7Q9SV350",
+      "atom_uri": "urn:zam:atom:01M8MFJJYWH45V5KXQ7Q9SV350",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-blutzucker",
+      "title": "Wie Insulin und Glukagon den Blutzucker regeln",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-blutzucker",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYWQADJ60XM94T4RNWD",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb2",
+          "topic_title": "Sinne, Nerven und Hormone"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb2",
+          "topic_title": "Informationsaufnahme, ‑verarbeitung und Reaktion beim Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYWW0ZEXJC8CGKST9PF",
+          "slug": "b8-blutzucker-insulin",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Hormon fördert nach einer Mahlzeit die Glukoseaufnahme in Muskelzellen?",
+          "concept": "Insulin.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-blutzucker",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Insulin.",
+              "Glukagon."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWV1K951F9JH9KBWR4",
+          "slug": "b8-blutzucker-glukagon",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Reaktion fördert Glukagon in einer Esspause?",
+          "concept": "Die Leber gibt Glukose ans Blut ab.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-blutzucker",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Leber gibt Glukose ans Blut ab.",
+              "Muskelzellen speichern verstärkt Glukose aus dem Blut."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWJNQA15XVC0NZHCXH",
+          "slug": "b8-blutzucker-diabetes",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Unterscheide die grundlegenden Mechanismen bei Typ-1- und Typ-2-Diabetes.",
+          "concept": "Bei Typ 1 gehen insulinbildende Zellen durch eine Immunreaktion verloren. Bei Typ 2 ist die Insulinwirkung vermindert und die Insulinbildung kann nachlassen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-blutzucker",
+          "sample_solution": "Bei Typ 1 zerstört eine Immunreaktion insulinbildende Zellen. Bei Typ 2 reagieren Körperzellen schlechter auf Insulin, und später kann die Bauchspeicheldrüse zu wenig Insulin abgeben."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYWF3R3M43B9Z2CAWFP",
+      "atom_uri": "urn:zam:atom:01M8MFJJYWF3R3M43B9Z2CAWFP",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-stress",
+      "title": "Was bei Stress im Körper passiert",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-stress",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYWQADJ60XM94T4RNWD",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb2",
+          "topic_title": "Sinne, Nerven und Hormone"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb2",
+          "topic_title": "Informationsaufnahme, ‑verarbeitung und Reaktion beim Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYWZRGYD4FT3177XV2E",
+          "slug": "b8-stress-sympathikus",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Teil des vegetativen Nervensystems unterstützt die schnelle Aktivierung bei akutem Stress?",
+          "concept": "Der Sympathikus.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-stress",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Sympathikus.",
+              "Der Parasympathikus als Erholungssystem."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW4J96JC0YXKTB2EPK",
+          "slug": "b8-stress-adrenalin",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Hormon aus dem Nebennierenmark unterstützt die schnelle Stressreaktion?",
+          "concept": "Adrenalin.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-stress",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Adrenalin.",
+              "Glukagon."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWSCDFVAM4HQ1XK5AT",
+          "slug": "b8-stress-erholung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre, wie Nerven und Hormone vor einem Vortrag zu einem rascheren Herzschlag beitragen können.",
+          "concept": "Der Sympathikus aktiviert den Körper. Adrenalin kann die Reaktion über das Blut unterstützen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-stress",
+          "sample_solution": "Das Gehirn bewertet den Vortrag als herausfordernd. Der Sympathikus wirkt rasch auf das Herz und regt unter anderem die Adrenalinfreisetzung an. Adrenalin gelangt über das Blut zum Herzen."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYWGMYKZZHEKKFGN509",
+      "atom_uri": "urn:zam:atom:01M8MFJJYWGMYKZZHEKKFGN509",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-pubertaet",
+      "title": "Pubertät und Körperbilder",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-pubertaet",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYWQADJ60XM94T4RNWD",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb3",
+          "topic_title": "Körper und Entwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Fortpflanzung und Individualentwicklung des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYW0MXRPPMZCKW8KK40",
+          "slug": "b8-pubertaet-tempo",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie verläuft die Pubertät bei verschiedenen Menschen?",
+          "concept": "Beginn und Tempo können sich unterscheiden.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-pubertaet",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beginn und Tempo können sich unterscheiden.",
+              "Alle körperlichen Veränderungen beginnen bei Gleichaltrigen gleichzeitig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWM7FPTZ74CX1TGGDX",
+          "slug": "b8-pubertaet-medien",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum eignet sich ein ausgewähltes Werbefoto schlecht als Maßstab für die Pubertät?",
+          "concept": "Es kann bearbeitet sein und bildet die Vielfalt der Entwicklung kaum ab.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-pubertaet",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es kann bearbeitet sein und bildet die Vielfalt der Entwicklung kaum ab.",
+              "Es zeigt die durchschnittliche Entwicklung aller Gleichaltrigen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWVF142TFX9EVEDGKY",
+          "slug": "b8-pubertaet-einfluesse",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre, warum Hormone allein die Gefühle in der Pubertät nicht vollständig erklären.",
+          "concept": "Hormone wirken mit, ebenso Erfahrungen, Beziehungen und Umgebung.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-pubertaet",
+          "sample_solution": "Hormonelle Veränderungen können das Erleben mitbeeinflussen. Welche Gefühle jemand erlebt und wie diese Person damit umgeht, hängt auch von individuellen Erfahrungen, Beziehungen und Umfeld ab."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYWQD4P2ZX4V44FXY0S",
+      "atom_uri": "urn:zam:atom:01M8MFJJYWQD4P2ZX4V44FXY0S",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-zyklus",
+      "title": "Der Menstruationszyklus",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-zyklus",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYWGMYKZZHEKKFGN509",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb3",
+          "topic_title": "Körper und Entwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Fortpflanzung und Individualentwicklung des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYWX6G40HX14E8Z8097",
+          "slug": "b8-zyklus-lh",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welcher Hormonschub löst den Eisprung aus?",
+          "concept": "Ein starker Anstieg von LH.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-zyklus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein starker Anstieg von LH.",
+              "Ein starker Abfall von FSH am ersten Blutungstag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW9ZN8M01C3S0BFN61",
+          "slug": "b8-zyklus-progesteron",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Aufgabe hat Progesteron aus dem Gelbkörper nach dem Eisprung?",
+          "concept": "Es unterstützt die Vorbereitung und den Erhalt der Gebärmutterschleimhaut.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-zyklus",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es unterstützt die Vorbereitung und den Erhalt der Gebärmutterschleimhaut.",
+              "Es löst den bereits vergangenen Eisprung aus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW36V1K2Y15EA3P8SJ",
+          "slug": "b8-zyklus-neuerzyklus",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum beginnt eine neue Blutung, wenn sich keine Schwangerschaft entwickelt?",
+          "concept": "Der Gelbkörper bildet sich zurück, Östrogene und Progesteron sinken, und ein Teil der Schleimhaut wird abgestoßen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-zyklus",
+          "sample_solution": "Ohne Schwangerschaft bildet sich der Gelbkörper zurück. Seine Hormonproduktion lässt nach. Der Rückgang der Hormonspiegel führt dazu, dass ein Teil der Gebärmutterschleimhaut abgestoßen wird."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYWGJMVESH1P92CF3E9",
+      "atom_uri": "urn:zam:atom:01M8MFJJYWGJMVESH1P92CF3E9",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-schwangerschaft",
+      "title": "Schwangerschaft und Plazenta",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-schwangerschaft",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYWQD4P2ZX4V44FXY0S",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb3",
+          "topic_title": "Körper und Entwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Fortpflanzung und Individualentwicklung des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYW51317ZK2YNXZQEQJ",
+          "slug": "b8-schwangerschaft-austausch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "In welche Richtung gelangt Sauerstoff über die Plazenta?",
+          "concept": "Aus dem mütterlichen Blut zu den kindlichen Gefäßen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-schwangerschaft",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus dem mütterlichen Blut zu den kindlichen Gefäßen.",
+              "Ausschließlich vom kindlichen ins mütterliche Blut."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW9GD5R4AJS7E558HV",
+          "slug": "b8-schwangerschaft-nabelschnur",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was verbindet die Nabelschnur?",
+          "concept": "Das Kind und die Plazenta.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-schwangerschaft",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Kind und die Plazenta.",
+              "Die Eierstöcke und die Gebärmutter."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWEF8091147GP41KWG",
+          "slug": "b8-schwangerschaft-schutz",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum schützt die Trennung der Blutkreisläufe das Ungeborene nicht vor jedem schädlichen Stoff?",
+          "concept": "Einige Stoffe wie Alkohol können die Austauschfläche passieren.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-schwangerschaft",
+          "sample_solution": "An der Plazenta gibt es eine Austauschfläche. Auch ohne direkte Blutvermischung können kleine Stoffe, darunter Alkohol, zum Kind gelangen und die Entwicklung beeinträchtigen."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYWQER72GKT8R4ZQ5N0",
+      "atom_uri": "urn:zam:atom:01M8MFJJYWQER72GKT8R4ZQ5N0",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-verhuetung",
+      "title": "Verhütung und Familienplanung",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-verhuetung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYWQD4P2ZX4V44FXY0S",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb3",
+          "topic_title": "Körper und Entwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Fortpflanzung und Individualentwicklung des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYWWT1HAVJRB419R45K",
+          "slug": "b8-verhuetung-barriere",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche verglichene Methode bildet eine Barriere und senkt zusätzlich das Risiko vieler STI?",
+          "concept": "Das korrekt verwendete Kondom.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-verhuetung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das korrekt verwendete Kondom.",
+              "Die Kupferspirale."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWZ8FGAVH8Q14XD421",
+          "slug": "b8-verhuetung-wirkung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was hemmen viele hormonelle Pillen?",
+          "concept": "Den Eisprung.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-verhuetung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Eisprung.",
+              "Die Übertragung von Erregern durch Hautkontakt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW8V8907PJSPVD5AV9",
+          "slug": "b8-verhuetung-abwaegen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Vergleiche Kondom und Kupferspirale nach Wirkungsweise und STI-Schutz.",
+          "concept": "Kondom: Barriere und zusätzlicher STI-Schutz. Kupferspirale: Kupfer beeinträchtigt Spermien, kein STI-Schutz.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-verhuetung",
+          "sample_solution": "Ein Kondom hält Spermien mithilfe einer Barriere zurück und kann das Infektionsrisiko senken. Die Kupferspirale wirkt langfristig in der Gebärmutter und beeinträchtigt unter anderem Spermien. Sie schützt nicht vor STI."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYWS8HDGHZZCBF2DZD6",
+      "atom_uri": "urn:zam:atom:01M8MFJJYWS8HDGHZZCBF2DZD6",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-sti",
+      "title": "Sexuell übertragbare Infektionen",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-sti",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYWQER72GKT8R4ZQ5N0",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb3",
+          "topic_title": "Körper und Entwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Fortpflanzung und Individualentwicklung des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYWQ0AN1CP6XHSJW7HH",
+          "slug": "b8-sti-kontakt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wird HIV beim gewöhnlichen Umarmen übertragen?",
+          "concept": "Nein. Dabei fehlt ein Übertragungsweg über infektiöse Körperflüssigkeiten.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-sti",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nein. Dabei fehlt ein Übertragungsweg über infektiöse Körperflüssigkeiten.",
+              "Ja. Gemeinsame Raumnutzung genügt für eine Übertragung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW51DNR6JSY5YD9Q08",
+          "slug": "b8-sti-symptome",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Warum reichen sichtbare Beschwerden zur Abklärung einer STI nicht aus?",
+          "concept": "Manche Infektionen bleiben lange ohne sichtbare Beschwerden.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-sti",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Manche Infektionen bleiben lange ohne sichtbare Beschwerden.",
+              "Alle STI verursachen sofort ein eindeutiges sichtbares Merkmal."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW0SQNE0WH96ETZE5Q",
+          "slug": "b8-sti-hpv",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Erkläre, warum eine Impfung gegen bestimmte HPV-Typen den Schutz durch Barrieren ergänzen kann.",
+          "concept": "HPV kann auch über Hautkontakt außerhalb der Barriere übertragen werden.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-sti",
+          "sample_solution": "Bei HPV können Hautbereiche beteiligt sein, die ein Kondom nicht abdeckt. Die Impfung kann zusätzlich vor vielen relevanten HPV-Typen schützen."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYWGXB11BEMFQ39S2AY",
+      "atom_uri": "urn:zam:atom:01M8MFJJYWGXB11BEMFQ39S2AY",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-selbstbestimmung",
+      "title": "Selbstbestimmung, Grenzen und Medien",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-selbstbestimmung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYWGMYKZZHEKKFGN509",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb3",
+          "topic_title": "Körper und Entwicklung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb3",
+          "topic_title": "Fortpflanzung und Individualentwicklung des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYWJXCWZ6B6A8X622KV",
+          "slug": "b8-selbstbestimmung-zustimmung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was gilt für die Zustimmung in einer Beziehung?",
+          "concept": "Sie ist freiwillig und kann jederzeit zurückgenommen werden.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-selbstbestimmung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie ist freiwillig und kann jederzeit zurückgenommen werden.",
+              "Sie gilt dauerhaft, sobald sie einmal gegeben wurde."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWHCH7X97XCA999CKA",
+          "slug": "b8-selbstbestimmung-chat",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie kannst du bei einer sexualisierten Abwertung im Klassenchat unterstützen?",
+          "concept": "Die betroffene Person ernst nehmen und Unterstützung anbieten, ohne den Beitrag weiterzuleiten.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-selbstbestimmung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die betroffene Person ernst nehmen und Unterstützung anbieten, ohne den Beitrag weiterzuleiten.",
+              "Den Beitrag an andere Gruppen weiterleiten, um Aufmerksamkeit zu schaffen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWACAGCYE99AJYPQ06",
+          "slug": "b8-selbstbestimmung-rollen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum kann ein Video über Beziehungen ein problematisches Rollenbild vermitteln?",
+          "concept": "Es kann Druck oder Kontrolle als normal darstellen und Handlungsmöglichkeiten ausblenden.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-selbstbestimmung",
+          "sample_solution": "Wenn ein Clip Eifersucht als Recht auf Kontrolle zeigt, blendet er die Selbstbestimmung der anderen Person aus. Respektvolle Beziehungen erlauben Grenzen und freie Entscheidungen."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYW1R6XV24R0VCRQM11",
+      "atom_uri": "urn:zam:atom:01M8MFJJYW1R6XV24R0VCRQM11",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-attrappen",
+      "title": "Reize, innere Faktoren und Attrappen",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-attrappen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYV0EDJ8S2QTPVG07Y6",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M8MFJJYVVMB6QYFP18083M70",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb4",
+          "topic_title": "Verhalten und Lernen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb4",
+          "topic_title": "Verhalten – genetisch bedingt und erlernt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYWFQR1HHY4MVJKHGR0",
+          "slug": "b8-attrappen-schluesselreiz",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist ein Schlüsselreiz?",
+          "concept": "Ein wahrnehmbares Merkmal oder eine Kombination, die eine bestimmte Reaktion auslösen kann.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-attrappen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein wahrnehmbares Merkmal oder eine Kombination, die eine bestimmte Reaktion auslösen kann.",
+              "Das Verhalten, das erst nach dem Reiz beobachtet wird."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW6C53FK86MWXN30R9",
+          "slug": "b8-attrappen-bereitschaft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Beispiel ist ein innerer Faktor beim Stichling?",
+          "concept": "Die Bereitschaft, während der Fortpflanzungszeit ein Revier zu verteidigen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-attrappen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bereitschaft, während der Fortpflanzungszeit ein Revier zu verteidigen.",
+              "Die rote Stelle auf der Attrappe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW6KX7FYJJ0WMQ61BN",
+          "slug": "b8-attrappen-vergleich",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie prüfst du, ob rote Farbe die Reaktion auf eine Attrappe beeinflusst?",
+          "concept": "Nur die Bauchfarbe unterscheiden und bei sonst gleichen Bedingungen dieselbe Reaktion zählen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-attrappen",
+          "sample_solution": "Ich vergleiche zwei gleich geformte Attrappen mit gleichem Bewegungsmuster und verschiedener Bauchfarbe. Bei vergleichbarer Revierbereitschaft zähle ich in derselben Zeit die Annäherungen."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYWS31QJ7GY5QM1PHQA",
+      "atom_uri": "urn:zam:atom:01M8MFJJYWS31QJ7GY5QM1PHQA",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-praegung",
+      "title": "Angeborene Anteile, Erfahrung und Prägung",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-praegung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYW1R6XV24R0VCRQM11",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb4",
+          "topic_title": "Verhalten und Lernen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb4",
+          "topic_title": "Verhalten – genetisch bedingt und erlernt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYW7K9VFKHPK3C71FT9",
+          "slug": "b8-praegung-phase",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wann ist Nachfolgeprägung besonders möglich?",
+          "concept": "In einer begrenzten empfindlichen Phase der frühen Entwicklung.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-praegung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In einer begrenzten empfindlichen Phase der frühen Entwicklung.",
+              "Zu jedem Alter unter denselben Bedingungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWQPFQA30VKJX9M9AS",
+          "slug": "b8-praegung-lernen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist bei einer Nachfolgeprägung erworben?",
+          "concept": "Die Bindung an das in der empfindlichen Phase erlebte Objekt.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-praegung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bindung an das in der empfindlichen Phase erlebte Objekt.",
+              "Die genetisch vorbereitete grundsätzliche Bereitschaft zum Folgen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW3Q8031S9WSTNEZXY",
+          "slug": "b8-praegung-daten",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Gruppen folgen nach verschiedenen frühen Erfahrungen bevorzugt ihrem vertrauten Objekt. Was spricht hier für Lernen?",
+          "concept": "Die bevorzugte Wahl ändert sich mit der Erfahrung.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-praegung",
+          "sample_solution": "Die Gruppen können grundsätzlich folgen. Dass sie verschiedene vertraute Objekte bevorzugen, hängt aber davon ab, was sie zuvor erlebt haben."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYWV89FDJ6G8WW5H591",
+      "atom_uri": "urn:zam:atom:01M8MFJJYWV89FDJ6G8WW5H591",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-konditionierung",
+      "title": "Lernen durch Signale und Folgen",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-konditionierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYWS31QJ7GY5QM1PHQA",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb4",
+          "topic_title": "Verhalten und Lernen"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb4",
+          "topic_title": "Verhalten – genetisch bedingt und erlernt",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYWYB7WP6WQTDP9NMW9",
+          "slug": "b8-konditionierung-klassisch",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was wird bei klassischer Konditionierung verknüpft?",
+          "concept": "Zwei Reize, etwa Ton und Futter.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-konditionierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwei Reize, etwa Ton und Futter.",
+              "Eine Handlung mit der auf sie folgenden Belohnung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWK1X1P3VNZZDJX5MY",
+          "slug": "b8-konditionierung-operant",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was verändert bei operanter Konditionierung die Häufigkeit eines Verhaltens?",
+          "concept": "Eine Folge, die vom gezeigten Verhalten abhängt.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-konditionierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Folge, die vom gezeigten Verhalten abhängt.",
+              "Zwei zufällig zeitgleich auftretende Reize ohne Bezug zum Verhalten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWNJ3AD5KTP8PY8QDZ",
+          "slug": "b8-konditionierung-kontrolle",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie könnte eine Kontrollgruppe zeigen, ob der Ton Futter ankündigt und darum eine gelernte Reaktion auslöst?",
+          "concept": "Ton und Futter treten in der Kontrollgruppe unabhängig auf.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-konditionierung",
+          "sample_solution": "In der Testgruppe kündigt der Ton das Futter an. In der Kontrollgruppe treten beide unabhängig auf. Danach vergleiche ich die Reaktion beider Gruppen auf den Ton allein."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYW4DTWDK7ACVCTFCMP",
+      "atom_uri": "urn:zam:atom:01M8MFJJYW4DTWDK7ACVCTFCMP",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-genuss-abhaengigkeit",
+      "title": "Genuss, Gewöhnung und Abhängigkeit",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-genuss-abhaengigkeit",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYVPY1KNJZAZT92GRZ8",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb5",
+          "topic_title": "Sucht und Gesundheit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb5",
+          "topic_title": "Suchtgefahren und Gesundheit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYWFXK7TC0GE5PKN31W",
+          "slug": "b8-genuss-abhaengigkeit-kontrolle",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Merkmal weist auf ein Risiko für Abhängigkeit hin?",
+          "concept": "Wiederholt trotz Vorsatz kaum aufhören können.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-genuss-abhaengigkeit",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wiederholt trotz Vorsatz kaum aufhören können.",
+              "Ein Hobby gern ausüben und wie geplant beenden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW451SPTVGVGGVX4VJ",
+          "slug": "b8-genuss-abhaengigkeit-formen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was kann ein Beispiel für eine stoffgebundene Abhängigkeit sein?",
+          "concept": "Alkoholabhängigkeit.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-genuss-abhaengigkeit",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Alkoholabhängigkeit.",
+              "Problematisches Glücksspiel."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWTR8XPSN4HHEAB6VR",
+          "slug": "b8-genuss-abhaengigkeit-warnzeichen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum reicht die Zahl der Spielstunden nicht aus, um eine Suchtgefährdung zu beurteilen?",
+          "concept": "Kontrolle, Vorrang des Spiels und Fortsetzung trotz Folgen sind entscheidende zusätzliche Hinweise.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-genuss-abhaengigkeit",
+          "sample_solution": "Zwei Personen können gleich lang spielen und sehr unterschiedliche Kontrolle und Folgen erleben. Wiederholtes Scheitern beim Aufhören und versäumte Verpflichtungen sind aussagekräftiger als die Stundenzahl allein."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYWZ3GT7QNPEKG1QRVV",
+      "atom_uri": "urn:zam:atom:01M8MFJJYWZ3GT7QNPEKG1QRVV",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-suchtkreislauf",
+      "title": "Wie sich Suchtverhalten verstärken kann",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-suchtkreislauf",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYW4DTWDK7ACVCTFCMP",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M8MFJJYWV89FDJ6G8WW5H591",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb5",
+          "topic_title": "Sucht und Gesundheit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb5",
+          "topic_title": "Suchtgefahren und Gesundheit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYW683B1DCF6FY0MZ9Y",
+          "slug": "b8-suchtkreislauf-belohnung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wie kann eine kurzfristige Erleichterung ein Muster verstärken?",
+          "concept": "Das Verhalten tritt bei ähnlichen Auslösern eher wieder auf.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-suchtkreislauf",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Verhalten tritt bei ähnlichen Auslösern eher wieder auf.",
+              "Die Erleichterung beseitigt spätere Belastungen dauerhaft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWE80N424YTTC3R4FV",
+          "slug": "b8-suchtkreislauf-folgen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Beispiel beschreibt vor allem eine soziale Folge?",
+          "concept": "Wiederkehrende Konflikte und Rückzug aus Beziehungen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-suchtkreislauf",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wiederkehrende Konflikte und Rückzug aus Beziehungen.",
+              "Eine durch Alkohol geschädigte Leber."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW911EAEE76A0NDGC7",
+          "slug": "b8-suchtkreislauf-rueckkopplung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Wie können spätere Folgen eines Suchtverhaltens zum nächsten Auslöser werden?",
+          "concept": "Konflikte, Kosten oder versäumte Aufgaben erzeugen neuen Stress.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-suchtkreislauf",
+          "sample_solution": "Kurzfristige Erleichterung kann langfristige Probleme hinterlassen. Der dadurch entstehende Stress kann erneutes Verlangen nach Entlastung auslösen und den Kreislauf fortsetzen."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYWCTVAWY6K4MEPXHPE",
+      "atom_uri": "urn:zam:atom:01M8MFJJYWCTVAWY6K4MEPXHPE",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-lebenskompetenzen",
+      "title": "Mit Stress und Gruppendruck umgehen",
+      "domain": "biologie/lb5",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-lebenskompetenzen",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYWZ3GT7QNPEKG1QRVV",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M8MFJJYWF3R3M43B9Z2CAWFP",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb5",
+          "topic_title": "Sucht und Gesundheit"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb5",
+          "topic_title": "Suchtgefahren und Gesundheit",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYW3S3PK63PWTV4V05W",
+          "slug": "b8-lebenskompetenzen-wahrnehmen",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was gehört zur Selbstwahrnehmung?",
+          "concept": "Eigene Gefühle und Grenzen bemerken.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-lebenskompetenzen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eigene Gefühle und Grenzen bemerken.",
+              "Die Entscheidung anderen überlassen, bevor du deine Gefühle prüfst."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWPX757C06TCJBPZG1",
+          "slug": "b8-lebenskompetenzen-rueckhalt",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welches Verhalten zeigt, dass du dir Rückhalt holst?",
+          "concept": "Eine vertraute Person um Begleitung bitten.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-lebenskompetenzen",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine vertraute Person um Begleitung bitten.",
+              "Wegen Gruppendruck entgegen deiner Entscheidung zustimmen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWQZWDP7KJ75EAKEBN",
+          "slug": "b8-lebenskompetenzen-schritte",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Nenne bei Gruppendruck einen Satz für eine klare Grenze und einen möglichen nächsten Schritt.",
+          "concept": "Ablehnen und bei weiterem Druck Rückhalt holen oder die Situation verlassen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-lebenskompetenzen",
+          "sample_solution": "Ich sage: »Nein, das möchte ich nicht.« Wenn der Druck anhält, gehe ich zu einer vertrauten Person oder verlasse mit ihr die Situation."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYW1EAT9YRRQGWKM2WA",
+      "atom_uri": "urn:zam:atom:01M8MFJJYW1EAT9YRRQGWKM2WA",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-sukzession",
+      "title": "Wie sich ein Lebensraum verändert",
+      "domain": "biologie/lb6",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-sukzession",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYVZ37N1JWTB80YPNEM",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb6",
+          "topic_title": "Ökosysteme im Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb6",
+          "topic_title": "Ökosysteme unter dem Einfluss des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYW6K2K2JQ0H7MG45ZB",
+          "slug": "b8-sukzession-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was bedeutet Sukzession?",
+          "concept": "Die Änderung der Zusammensetzung einer Lebensgemeinschaft im Lauf der Zeit.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-sukzession",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Änderung der Zusammensetzung einer Lebensgemeinschaft im Lauf der Zeit.",
+              "Dass dieselben Arten in jedem Lebensraum dauerhaft in gleicher Zahl vorkommen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW2N7PCHPWRNFY8C4Q",
+          "slug": "b8-sukzession-pioniere",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was kann eine Kiesbank nach einem starken Hochwasser wieder offen machen?",
+          "concept": "Wasser kann Bewuchs abtragen und frischen Kies ablagern.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-sukzession",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wasser kann Bewuchs abtragen und frischen Kies ablagern.",
+              "Hochwasser wandelt Kies unmittelbar in einen geschlossenen Wald um."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWZYWPZE32E3YYC9CA",
+          "slug": "b8-sukzession-mahd",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum können nach dem Ende regelmäßiger Mahd auf einer Wiese Sträucher aufkommen?",
+          "concept": "Die Triebe werden seltener entfernt und können unter geeigneten Bedingungen wachsen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-sukzession",
+          "sample_solution": "Bei wiederholter Mahd werden junge Gehölze zurückgeschnitten. Endet sie, können Sträucher aufwachsen, sofern etwa Licht, Boden und Samenangebot passen."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYW7VJ66YZAEXD09849",
+      "atom_uri": "urn:zam:atom:01M8MFJJYW7VJ66YZAEXD09849",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-renaturierung",
+      "title": "Fluss und Aue gestalten",
+      "domain": "biologie/lb6",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-renaturierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYW1EAT9YRRQGWKM2WA",
+          "type": "soft"
+        },
+        {
+          "atom_id": "01M8MFJJYVPY1KNJZAZT92GRZ8",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb6",
+          "topic_title": "Ökosysteme im Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb6",
+          "topic_title": "Ökosysteme unter dem Einfluss des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYWA3QZGCDP5XVAHGNG",
+          "slug": "b8-renaturierung-aue",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was ist eine Flussaue?",
+          "concept": "Ein Bereich am Fluss, der bei Hochwasser zeitweise überschwemmt wird.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-renaturierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Bereich am Fluss, der bei Hochwasser zeitweise überschwemmt wird.",
+              "Der Bereich stromabwärts, der nie mit Wasser in Kontakt kommt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYW33VVP85TEDJ2KX52",
+          "slug": "b8-renaturierung-raum",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Welche Folge kann eine angebundene Aue bei Hochwasser haben?",
+          "concept": "Sie kann zeitweise Wasser aufnehmen und schafft wechselnd feuchte Lebensräume.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-renaturierung",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie kann zeitweise Wasser aufnehmen und schafft wechselnd feuchte Lebensräume.",
+              "Sie verhindert unabhängig vom Gelände jede Überschwemmung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWTAP9QW58C7R4Z7GM",
+          "slug": "b8-renaturierung-entscheidung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Warum sollte eine Gemeinde bei einer Auenöffnung Landwirtschaft und Wohngebiete mit einbeziehen?",
+          "concept": "Der Gewinn an Lebensraum oder Rückhaltefläche kann mit Flächenverlusten und unterschiedlichen Schutzbedürfnissen zusammenfallen.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-renaturierung",
+          "sample_solution": "Eine Aue kann Lebensräume und Überflutungsraum schaffen. Zugleich können Betriebe Fläche verlieren und Häuser an manchen Stellen besonderen Schutz brauchen. Karten und Nutzungsdaten helfen, Varianten abzuwägen."
+        }
+      ]
+    },
+    {
+      "id": "01M8MFJJYWNN6PF0859Q1VS6E7",
+      "atom_uri": "urn:zam:atom:01M8MFJJYWNN6PF0859Q1VS6E7",
+      "namespace": "zam-academy-biologie-gymnasium-8",
+      "slug": "b8-stoffstroeme",
+      "title": "Globale Stoffströme und dein Handlungsspielraum",
+      "domain": "biologie/lb6",
+      "reduction": "formal",
+      "typical_age_min": 13,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-stoffstroeme",
+      "prerequisites": [
+        {
+          "atom_id": "01M8MFJJYW7VJ66YZAEXD09849",
+          "type": "soft"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-8",
+          "topic_code": "lb6",
+          "topic_title": "Ökosysteme im Wandel"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 8,
+          "subject": "biologie",
+          "topic_code": "lb6",
+          "topic_title": "Ökosysteme unter dem Einfluss des Menschen",
+          "exam_relevant": false
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M8MFJJYW71GFQSW7GKXB47KJ",
+          "slug": "b8-stoffstroeme-fussspur",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Was schätzt der ökologische Fußabdruck in seinem Ansatz?",
+          "concept": "Die beanspruchte biologisch produktive Fläche.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-stoffstroeme",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die beanspruchte biologisch produktive Fläche.",
+              "Die exakte Zahl der Beschäftigten in jeder Lieferkette."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWW5R14VG0E00C4NK7",
+          "slug": "b8-stoffstroeme-reparatur",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "question": "Wodurch kann Reparatur den Bedarf an neuen Rohstoffen senken?",
+          "concept": "Ein Gerät bleibt länger nutzbar und ein Neukauf kann sich verschieben.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-stoffstroeme",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Gerät bleibt länger nutzbar und ein Neukauf kann sich verschieben.",
+              "Ein repariertes Gerät benötigt sofort Rohstoffe für ein vollständiges neues Gerät."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M8MFJJYWV0ZRRN6SZNSBW817",
+          "slug": "b8-stoffstroeme-politik",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "question": "Nenne je einen persönlichen und einen politischen Hebel im Stoffstrom eines Smartphones.",
+          "concept": "Längere Nutzung oder Reparatur persönlich, Anforderungen an Reparierbarkeit oder Rücknahme politisch.",
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-stoffstroeme",
+          "sample_solution": "Ich kann ein Gerät pflegen, reparieren oder weitergeben. Politische Regeln können Ersatzteile vorschreiben oder die Rücknahme erleichtern, sodass sich die Wirkung über viele Geräte erstreckt."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-13",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "policy": "A: same atomic retrieval, one successor proposes replaces after approval. B: whole multi-part prompt retained on one dedicated successor. C: split, off-curriculum, time-dependent or corrected; keep-active or propose-retire-after-approval, never replaces.",
+  "note": "Geprüft am 2026-12-13 gegen zam-os/zam auf Commit 215ee0dc470436bc38286b52fad5e5f8630db8d4 (tests/fixtures/curriculum und src/kernel/library/bundled-cells.ts). Für Französisch am Gymnasium gibt es genau eine nach Jahrgangsstufe 13 benannte de-by-Zelle. cell.json erklärt genau das freigegebene replaces für J01 und kein retired_items.",
+  "neighbouring_grade_review": "Die vier Karten dieser Zelle standen in franzoesisch-gymnasium-12/replaces-de-by.json als C keep-active ohne Nachfolger (freigegeben am 2026-12-09). Mit Thomas' Freigabe vom 2026-12-13 führt Französisch 13 die nach Jahrgangsstufe 13 benannte Zelle: J01 geht auf fr13-francophonie-outre-mer-check über, J02 bis J04 bleiben aktiv. Die F12-Zeilen werden in einem eigenen PR auf diese Zuordnung verwiesen, damit keine Karte in zwei Paketen geführt wird. Die gymnasium-12-Zelle zu Banlieue und laïcité bleibt vollständig bei Französisch 12.",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-franzoesisch-francophonie-maghreb-quebec-ben-jelloun-kvt.json",
+      "tile_id": "de-by:gymnasium-13-franzoesisch-francophonie-maghreb-quebec-ben-jelloun",
+      "version": "2026.08.1",
+      "sha256": "87780b3a5c1d3f02e501e82e59bd0fd5712ca71faedb4bf9475c5a3ebff203e4",
+      "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-13-franzoesisch-francophonie-maghreb-quebec-ben-jelloun",
+      "de_by_id": "01K8GDC0000000000000000J01",
+      "de_by_question": "Quel concept littéraire et philosophique émancipateur a été fondé dans les années 1930 par Léopold Sédar Senghor et Aimé Césaire pour affirmer fièrement l'identité et les valeurs culturelles du monde noir face au colonialisme?",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "fr13-francophonie-outre-mer-check",
+      "reason": "Derselbe atomare Abruf: die Bewegung der 1930er Jahre um Senghor und Césaire. Die Lektion fr13-francophonie-outre-mer lehrt die Négritude ausdrücklich im Themengebiet Frankophonie; der Nachfolger übernimmt Frage, concept und binary fast_check bytegleich und ergänzt nur zwei begründete Distraktoren. Von Thomas am 2026-12-13 in PR #344 freigegeben."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-franzoesisch-francophonie-maghreb-quebec-ben-jelloun",
+      "de_by_id": "01K8GDC0000000000000000J02",
+      "de_by_question": "Analysiere den Begriff und die geopolitische Realität der Francophonie: 1. Definition & Organisation (OIF):   * Begriff 1880 geprägt von Onésime Reclus.   * Organisation internationale de la Francophonie (OIF): 88 Mitgliedsstaaten; ca. 320 Millionen Frankophone weltweit (mehr als die Hälfte in Afrik",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Die mehrteilige Synthese bündelt OIF-Mitgliederzahlen, Sprecherzahlen und Anteile, Maghreb, Subsahara-Afrika, Négritude und Québec. Zahlen dieser Art ändern sich; die F13-Lektionen nennen sie bewusst nicht aus dem Gedächtnis. Ein Nachfolger mit der ganzen alten Antwort wäre fachlich nicht haltbar, eine Teilung ist ausgeschlossen."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-franzoesisch-francophonie-maghreb-quebec-ben-jelloun",
+      "de_by_id": "01K8GDC0000000000000000J03",
+      "de_by_question": "Quel prestigieux prix littéraire français a été décerné en 1987 à l'écrivain marocain Tahar Ben Jelloun pour son roman 'La Nuit sacrée' (suite de 'L'Enfant de sable')?",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Der Prix-Goncourt-Abruf zu Tahar Ben Jelloun ist korrekt, aber der Fachlehrplan legt weder Autor noch Werk fest. fr13-roman-nouvelle nennt Ben Jelloun nur als Beispiel; ein eigener Nachfolger würde ein Wahlwerk zur Pflicht machen."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-franzoesisch-francophonie-maghreb-quebec-ben-jelloun",
+      "de_by_id": "01K8GDC0000000000000000J04",
+      "de_by_question": "Analysiere das Meisterwerk 'L'Enfant de sable' (1985) von Tahar Ben Jelloun und das Thema der Interkulturalität: 1. **Die narrative Fabel von *L'Enfant de sable***:   * In einer marokkanischen Familie bringt der Vater nach sieben Töchtern eine achte Tochter zur Welt. Aus Angst vor Schande und Enterb",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Die lange Synthese zu L'Enfant de sable, Patriarchat, Erzählstimmen und Interkulturalität behandelt ein Werk, das der Fachlehrplan nicht festlegt. Ohne vollständigen Werk- und Antwortnachfolger bleibt die Historie ungeteilt aktiv."
+    }
+  ],
+  "source": "Thomas (@Josefczak) hat die Kartenübernahme am 2026-12-13 im Claude-Code-Chat zu zam-os/zam-academy#344 ausdrücklich freigegeben: „Reviews sind fertig. Du darfst danach als Admin mergen. Freigabe für Kartenübernahmen erteilt.“"
+}

@@ -23,6 +23,8 @@ export const SUBJECT_HUES: Readonly<Record<string, number>> = Object.freeze({
   biologie: 100,
   geschichte: 36,
   geographie: 64,
+  "politik-und-gesellschaft": 126,
+  hsu: 84,
   "wirtschaft-recht": 278,
   deutsch: 352,
   englisch: 16,
@@ -32,11 +34,23 @@ export const SUBJECT_HUES: Readonly<Record<string, number>> = Object.freeze({
 
 /** Raw first domain segments that belong to another subject. */
 const SUBJECT_ALIASES: Readonly<Record<string, string>> = Object.freeze({
+  bwl: "wirtschaft-recht",
+  vwl: "wirtschaft-recht",
+  kit: "informatik",
+  politik: "politik-und-gesellschaft",
+  "politik-gesellschaft": "politik-und-gesellschaft",
   bwr: "wirtschaft-recht",
+  pug: "politik-und-gesellschaft",
   wirtschaft: "wirtschaft-recht",
+  wib: "wirtschaft-recht",
+  "englisch-2fs": "englisch",
+  "franzoesisch-2fs": "franzoesisch",
   recht: "wirtschaft-recht",
   wirtschaft_recht: "wirtschaft-recht",
   nut: "biologie",
+  nt: "biologie",
+  gpg: "geschichte",
+  it: "informatik",
 });
 
 /**

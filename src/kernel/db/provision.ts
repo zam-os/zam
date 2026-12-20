@@ -24,6 +24,8 @@ import {
   EMBLEM_TABLES,
   SCHEMA_INDEXES,
   SCHEMA_TABLES,
+  SESSION_SUBTASK_TABLES,
+  TILE_ATOM_TABLES,
 } from "./schema.js";
 import type { Database } from "./types.js";
 
@@ -33,7 +35,7 @@ import type { Database } from "./types.js";
  * never runs on any existing library. `tests/kernel/provision.test.ts` guards
  * the constant against the M-series markers below.
  */
-export const CURRENT_SCHEMA_VERSION = 48;
+export const CURRENT_SCHEMA_VERSION = 52;
 
 const SCHEMA_VERSION_TABLE = "zam_schema_version";
 
@@ -1088,6 +1090,51 @@ export async function runMigrations(db: Database): Promise<void> {
     failed_at    TEXT,
     last_error   TEXT
   )`);
+
+  // M049: subtasks of a guided-work session (ADR 2026-11-15, Decisions 1, 4
+  // and 6) — a piece of work with an owner, beside session_steps, which
+  // stays the record that a token was exercised.
+  await db.exec(SESSION_SUBTASK_TABLES);
+
+  // M050: which tile brought which atom (ADR 2026-11-25, Decisions 5 and 7),
+  // and what a team-library member needs to see an installed tile without
+  // its file. Nothing backfills: a tile gets its rows when it is next
+  // installed or reconciled.
+  await db.exec(TILE_ATOM_TABLES);
+  const tileCols = await columnsOf(db, "installed_tiles");
+  for (const [column, ddl] of [
+    ["title", "TEXT NOT NULL DEFAULT ''"],
+    ["description", "TEXT NOT NULL DEFAULT ''"],
+    ["app_url", "TEXT"],
+    ["preview", "INTEGER NOT NULL DEFAULT 0"],
+  ] as const) {
+    if (!tileCols.includes(column)) {
+      await db.exec(`ALTER TABLE installed_tiles ADD COLUMN ${column} ${ddl}`);
+    }
+  }
+
+  // M051: bind installed private tiles to the provider origin confirmed by
+  // their installer. Pilot tiles can still derive it from their same-origin app URL.
+  if (!tileCols.includes("provider_origin")) {
+    await db.exec(
+      "ALTER TABLE installed_tiles ADD COLUMN provider_origin TEXT",
+    );
+  }
+
+  // M052: retire-with-cell in the approved Wirtschaft und Recht 11 and 13
+  // mappings. These four items leave review even without course enrolment.
+  // Never touch the cards, review logs or the separately mapped successors.
+  const retiredAt = new Date().toISOString();
+  await db
+    .prepare(`UPDATE tokens
+    SET deprecated_at = ?, editorial_state = 'deprecated', updated_at = ?
+    WHERE deprecated_at IS NULL AND editorial_state = 'published' AND (
+      (id = '01K8GBM0000000000000000J02' AND atom_id = '01K8GBM0000000000000000A01') OR
+      (id = '01K8GBM0000000000000000J04' AND atom_id = '01K8GBM0000000000000000A02') OR
+      (id = '01K8GDH0000000000000000J02' AND atom_id = '01K8GDH0000000000000000A01') OR
+      (id = '01K8GDH0000000000000000J04' AND atom_id = '01K8GDH0000000000000000A02')
+    )`)
+    .run(retiredAt, retiredAt);
 }
 
 /**

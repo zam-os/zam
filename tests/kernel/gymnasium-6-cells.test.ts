@@ -1,4 +1,4 @@
-import { mkdtempSync, rmSync } from "node:fs";
+import { existsSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -15,16 +15,22 @@ import {
   openDatabase,
 } from "../../src/kernel/index.js";
 
+// Mathematik 6 moved to zam-academy:mathematik-gymnasium-6, and (from 0.71.0)
+// Natur und Technik 6 Informatik to zam-academy:informatik-gymnasium-6; the
+// superseded school cells are archived in tests/fixtures/legacy/.
 const GYM6_CELL_IDS = [
-  "de-by:gymnasium-6-mathematik-brueche-dezimalbrueche-prozent",
-  "de-by:gymnasium-6-mathematik-flaechen-koerper-prisma",
-  "de-by:gymnasium-6-biologie-saeugetiere-voegel-leichtbau-flug",
-  "de-by:gymnasium-6-biologie-fische-amphibien-reptilien-evolution",
-  "de-by:gymnasium-6-natur-technik-informatik-vektorgrafik-texte",
-  "de-by:gymnasium-6-geschichte-urgeschichte-aegypten-griechenland",
-  "de-by:gymnasium-6-geschichte-rom-imperium-limes-bayern",
   "de-by:gymnasium-6-geographie-europa-raeume-wirtschaft-eu",
-  "de-by:gymnasium-6-englisch-past-tenses-present-perfect-adjectives",
+];
+const RETIRED_GYM6_IDS = [
+  "de-by:gymnasium-6-natur-technik-informatik-vektorgrafik-texte",
+];
+const ACADEMY_GYM6_IDS = [
+  "zam-academy:biologie-gymnasium-6",
+  "zam-academy:deutsch-gymnasium-6",
+  "zam-academy:englisch-gymnasium-6",
+  "zam-academy:geschichte-gymnasium-6",
+  "zam-academy:informatik-gymnasium-6",
+  "zam-academy:mathematik-gymnasium-6",
 ];
 
 describe("Gymnasium Bayern 6 Curriculum Cells (Unterstufe / Orientierungsstufe)", () => {
@@ -43,7 +49,7 @@ describe("Gymnasium Bayern 6 Curriculum Cells (Unterstufe / Orientierungsstufe)"
     rmSync(tempDir, { recursive: true, force: true });
   });
 
-  it("lists all bundled cells including all 9 Gymnasium 6 cells", () => {
+  it("lists all remaining Gymnasium 6 school cells and their Academy courses", () => {
     const cells = listBundledCells();
     expect(cells.length).toBeGreaterThanOrEqual(86);
 
@@ -57,6 +63,12 @@ describe("Gymnasium Bayern 6 Curriculum Cells (Unterstufe / Orientierungsstufe)"
       expect(cell?.atomCount).toBe(4);
       expect(cell?.inScopeAtomIds.length).toBe(4);
     }
+    for (const cellId of ACADEMY_GYM6_IDS) {
+      expect(
+        cells.find((c) => c.id === cellId),
+        `Academy cell ${cellId} should be present`,
+      ).toBeDefined();
+    }
   });
 
   it("finds all Grade 6 Gymnasium cells using findBundledCellsForScope", () => {
@@ -65,8 +77,10 @@ describe("Gymnasium Bayern 6 Curriculum Cells (Unterstufe / Orientierungsstufe)"
       schoolType: "gymnasium",
       grade: 6,
     });
-    expect(gym6Cells.length).toBeGreaterThanOrEqual(9);
-    for (const cellId of GYM6_CELL_IDS) {
+    expect(gym6Cells.length).toBeGreaterThanOrEqual(
+      GYM6_CELL_IDS.length + ACADEMY_GYM6_IDS.length,
+    );
+    for (const cellId of [...GYM6_CELL_IDS, ...ACADEMY_GYM6_IDS]) {
       expect(
         gym6Cells.some((c) => c.id === cellId),
         `findBundledCellsForScope should include ${cellId}`,
@@ -74,65 +88,66 @@ describe("Gymnasium Bayern 6 Curriculum Cells (Unterstufe / Orientierungsstufe)"
     }
   });
 
-  it("installs and enrols cleanly into Mathematik 6 Brüche und Prozentrechnung", async () => {
+  it("no longer bundles or offers the retired school cells", () => {
+    const cells = listBundledCells();
+    const offered = findBundledCellsForScope({
+      provider: "lehrplanplus-bayern",
+      schoolType: "gymnasium",
+      grade: 6,
+    });
+    for (const cellId of RETIRED_GYM6_IDS) {
+      expect(
+        cells.some((c) => c.id === cellId),
+        cellId,
+      ).toBe(false);
+      expect(
+        offered.some((c) => c.id === cellId),
+        cellId,
+      ).toBe(false);
+      const file = `de-by-${cellId.slice("de-by:".length)}-kvt.json`;
+      expect(
+        existsSync(join(__dirname, "../fixtures/legacy", file)),
+        file,
+      ).toBe(true);
+    }
+  });
+
+  it("installs and enrols cleanly into Englisch 6 Past Tenses and Present Perfect", async () => {
     const userId = "01K4TESTUSERGYM60000000001";
-    const cellId =
-      "de-by:gymnasium-6-mathematik-brueche-dezimalbrueche-prozent";
+    const cellId = "zam-academy:englisch-gymnasium-6";
 
     expect(await isBundledCellInstalled(db, cellId)).toBe(false);
 
     const res = await enrolBundledCell(db, userId, cellId);
     expect(res.success).toBe(true);
     expect(res.installed).toBe(true);
-    expect(res.cardsCreated).toBe(8); // 4 atoms * 2 practice items
+    expect(res.cardsCreated).toBe(120);
     expect(res.alreadyEnrolled).toBe(false);
 
     expect(await isBundledCellInstalled(db, cellId)).toBe(true);
     const enrolment = await getBundledCellEnrolment(db, userId, cellId);
     expect(enrolment.installed).toBe(true);
     expect(enrolment.enrolled).toBe(true);
-    expect(enrolment.cardCount).toBe(8);
+    expect(enrolment.cardCount).toBe(120);
   });
 
   it("installs and enrols cleanly into Geschichte 6 Rom und Römer in Bayern", async () => {
     const userId = "01K4TESTUSERGYM60000000002";
-    const cellId = "de-by:gymnasium-6-geschichte-rom-imperium-limes-bayern";
+    const cellId = "zam-academy:geschichte-gymnasium-6";
 
     const res = await enrolBundledCell(db, userId, cellId);
     expect(res.success).toBe(true);
-    expect(res.cardsCreated).toBe(8);
+    expect(res.cardsCreated).toBe(72);
 
     const histAtoms = (await db
       .prepare(
-        "SELECT a.id, a.title, a.slug FROM learning_atoms a WHERE a.namespace LIKE 'geschichte-%'",
+        "SELECT a.id, a.title, a.slug FROM learning_atoms a WHERE a.slug = 'gg6-provinzen-bayern-limes'",
       )
       .all()) as Array<{ id: string; title: string; slug: string }>;
-    expect(histAtoms.length).toBeGreaterThanOrEqual(4);
-    expect(
-      histAtoms.some(
-        (a) => a.slug === "roemer-in-bayern-raetien-noricum-limes-kastelle",
-      ),
-    ).toBe(true);
+    expect(histAtoms).toHaveLength(1);
   });
 
-  it("installs and enrols cleanly into NuT 6 Vektorgrafik und Dokumentenstrukturen", async () => {
-    const userId = "01K4TESTUSERGYM60000000003";
-    const cellId =
-      "de-by:gymnasium-6-natur-technik-informatik-vektorgrafik-texte";
-
-    const res = await enrolBundledCell(db, userId, cellId);
-    expect(res.success).toBe(true);
-    expect(res.cardsCreated).toBe(8);
-
-    const itAtoms = (await db
-      .prepare(
-        "SELECT a.id, a.title, a.slug FROM learning_atoms a WHERE a.namespace LIKE 'informatik-%'",
-      )
-      .all()) as Array<{ id: string; title: string; slug: string }>;
-    expect(itAtoms.length).toBeGreaterThanOrEqual(4);
-  });
-
-  it("supports simultaneous enrolment in ALL 9 Grade 6 Gymnasium cells without conflict", async () => {
+  it("supports simultaneous enrolment in all remaining Grade 6 Gymnasium school cells without conflict", async () => {
     const userId = "01K4TESTUSERALLGYM60000001";
 
     let totalCardsCreated = 0;
@@ -143,12 +158,11 @@ describe("Gymnasium Bayern 6 Curriculum Cells (Unterstufe / Orientierungsstufe)"
       totalCardsCreated += res.cardsCreated;
     }
 
-    // 9 cells * 4 atoms * 2 items = 72 cards
-    expect(totalCardsCreated).toBe(72);
+    expect(totalCardsCreated).toBe(GYM6_CELL_IDS.length * 8);
 
     const statuses = await getBundledCellsWithStatus(db, userId);
     const gym6Statuses = statuses.filter((s) => GYM6_CELL_IDS.includes(s.id));
-    expect(gym6Statuses.length).toBe(9);
+    expect(gym6Statuses.length).toBe(GYM6_CELL_IDS.length);
     for (const status of gym6Statuses) {
       expect(status.installed).toBe(true);
       expect(status.enrolled).toBe(true);

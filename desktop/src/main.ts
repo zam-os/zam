@@ -18,7 +18,17 @@ import {
   rgbCss,
 } from "../../src/kernel/atlas/palette.js";
 import { initContentImportMenu } from "./content-import-menu.js";
-import { webSourceLink } from "./source-link.js";
+import {
+  initAcademyProviderSettings,
+  providerFeedbackRow,
+  refreshProviderLessonHosts,
+  translateAcademyProviderSettings,
+} from "./academy-providers.js";
+import {
+  academyPracticeLink,
+  type WebSourceLink,
+  webSourceLink,
+} from "./source-link.js";
 import {
   applyTopicImportLabels,
   initTopicImportDialog,
@@ -34,8 +44,10 @@ import {
   shouldShowPointCount,
 } from "../../src/kernel/library/answer-points.js";
 import { runBridge, setBridgeTransport } from "./bridge-transport.js";
+import { type AcademyProgressEvent, setAcademyProgressSource } from "./academy-list.js";
 import { attachedMedia, renderCardText } from "./card-text-render.js";
-import { renderQuestionWithTopic } from "./question-topic.js";
+import { cardTopic, renderQuestionWithTopic } from "./question-topic.js";
+import { dueHeadline } from "./due-headline.js";
 import {
   DEFAULT_LOCAL_ENDPOINT_URL,
   DEFAULT_MODEL_ENDPOINT_URL,
@@ -68,13 +80,6 @@ import {
   startStep,
   stepToBlame,
 } from "./boot-progress.js";
-import {
-  closeCurriculumBrowser,
-  initCurriculumWizard,
-  openCurriculumBrowser,
-  setCurriculumWizardModelSetup,
-  setCurriculumWizardOpener,
-} from "./curriculum-wizard.js";
 import { initMobilePairing } from "./mobile-pairing.js";
 import {
   deriveOnboardingChecklist,
@@ -83,6 +88,7 @@ import {
   type OnboardingCloudProvider,
   type OnboardingController,
   type OnboardingEmbeddingStatus,
+  type OnboardingFlowKind,
   type OnboardingPersona,
   type OnboardingWorkspaceStructure,
 } from "./onboarding.js";
@@ -132,16 +138,13 @@ import {
   initLearningContentStudio,
   loadStudioData,
   openCardInEditor,
-  openLearningContentCurriculum,
+  openLearningContentAcademy,
   setLearningContentExternalOpener,
   setLearningContentFilePicker,
   setLearningContentGraphOpener,
   setLearningContentProgressSource,
 } from "./learning-content.js";
-import {
-  setLearningContentCurriculumHost,
-  setLearningContentFolderPicker,
-} from "./learning-content-sources.js";
+import { setLearningContentFolderPicker } from "./learning-content-sources.js";
 import {
   openMaterialImportStart,
   setMaterialImportHost,
@@ -157,6 +160,11 @@ import {
   removePreviewCommand,
   submitRatingCommand,
 } from "./study-card-actions.js";
+import {
+  type ActiveCardNewBudget,
+  type StudySessionSnapshot,
+  createPausedStudySession,
+} from "./study-session-resume.js";
 import {
   type BonusOffer,
   type ImportBonusItem,
@@ -175,7 +183,10 @@ import {
   pullForwardExecuteCommand,
 } from "./study-offers.js";
 import {
+  isAgenticCodingEffective,
+  loadAgenticCodingMode,
   loadSettingsViewMode,
+  saveAgenticCodingMode,
   saveSettingsViewMode,
   type SettingsViewMode,
 } from "./settings-view-mode.js";
@@ -201,6 +212,7 @@ import type {
 import {
   acceptsTypedStudyAnswer,
   type AutoCardFormat,
+  resolveEffectiveStudyLearningMode,
   resolveStudyLearningControlState,
   shouldEvaluateStudyAnswer,
   shouldRequestDynamicStudyQuestion,
@@ -208,8 +220,7 @@ import {
 } from "./study-learning-ui.js";
 
 // Re-exported so any other importer of "./main.js" keeps working unchanged;
-// learning-content.ts and curriculum-wizard.ts now import these directly
-// from bridge-transport.js/i18n.js instead.
+// learning-content.ts now imports these directly from bridge-transport.js/i18n.js.
 export { runBridge, t, tf };
 
 // Installed at module scope — before any DOMContentLoaded handler can fire —
@@ -253,6 +264,10 @@ setLearningContentProgressSource(async (onProgress) => {
   );
   return unlisten;
 });
+
+setAcademyProgressSource(async (onProgress) =>
+  listen<AcademyProgressEvent>("zam://bridge-progress", (event) => onProgress(event.payload)),
+);
 
 // Lern-Karten opens the knowledge atlas, where the 3D graph used to open.
 setLearningContentGraphOpener(() => {
@@ -390,6 +405,16 @@ const DEFAULT_STUDY_LEARNING_SETTINGS: StudyLearningSettings = {
 
 let isLlmEnabled = false;
 let settingsViewMode: SettingsViewMode = "simple";
+let agenticCodingEnabled = false;
+let hasNonAcademyCurriculumCells = true;
+
+function isFreeModeActive(): boolean {
+  return settingsViewMode === "simple";
+}
+
+function isAgenticModeActive(): boolean {
+  return isAgenticCodingEffective(settingsViewMode, agenticCodingEnabled);
+}
 let currentStudyLearningSettings = { ...DEFAULT_STUDY_LEARNING_SETTINGS };
 let studyLearningRequestRevision = 0;
 let studyLearningLoading = false;
@@ -397,7 +422,12 @@ let studyLearningSavePending = false;
 let aiConfigEditorOpen = false;
 let modelRegistry: ModelRow[] = [];
 let editingModelId: string | null = null;
+/** What a session started now would offer: due reviews plus new cards. */
 let totalDue = 0;
+/** Cards past their schedule before workload and atom limits are applied. */
+let dueCardCount = 0;
+let offeredReviews = 0;
+let offeredNewCards = 0;
 let cardsReviewedThisSession = 0;
 /** Ratings submitted this study session (for the end-of-session summary). */
 const sessionRatingTally: {
@@ -542,6 +572,8 @@ interface AgentHarnessListEntry {
   outboundText?: boolean;
   /** True when the outbound adapter accepts local image files (vision/OCR). */
   outboundImage?: boolean;
+  /** True when the adapter accepts PDF attachments or document paths. */
+  outboundFile?: boolean;
   /** Recommended cheap default model id for this harness. */
   defaultModel?: string | null;
 }
@@ -581,10 +613,14 @@ interface BridgeCard {
   title?: string;
   concept: string;
   domain: string;
+  /** The card's curriculum topic for a learner to read; absent or null if none. */
+  topicTitle?: string | null;
   bloomLevel: number;
   state: string;
   dueAt: string;
   sourceLink?: string;
+  /** A private provider's report link for this card (ADR 2026-11-25 D8). */
+  feedbackUrl?: string;
   context?: string;
   media?: BridgeMedia[];
   atomId?: string | null;
@@ -731,6 +767,11 @@ let bonusIgnoredThisSession = false;
 let sessionNewRemaining = 0;
 let sessionExtraNewRemaining = 0;
 let sessionCardsRemaining = 0;
+let activeCardConsumedReview = false;
+let activeCardNewBudget: ActiveCardNewBudget = "none";
+let activeCardRated = false;
+let pausedStudySession: StudySessionSnapshot<AtlasLensKindWire> | null = null;
+let resumeSessionInFlight = false;
 
 const SAFE_REVIEW_MEDIA_TYPES = new Set([
   "image/png",
@@ -917,10 +958,86 @@ function saveThemePreference(theme: ThemePreference): void {
   applyTheme(theme);
 }
 
+function syncAgenticCodingUI(): void {
+  const effective = isAgenticModeActive();
+  const agenticAttr = effective ? "on" : "off";
+  document
+    .getElementById("settings-view")
+    ?.setAttribute("data-agentic-mode", agenticAttr);
+  document
+    .getElementById("app-shell")
+    ?.setAttribute("data-agentic-mode", agenticAttr);
+
+  const toggle = document.getElementById(
+    "toggle-agentic-coding",
+  ) as HTMLInputElement | null;
+  if (toggle) toggle.checked = agenticCodingEnabled;
+  const body = document.getElementById("agentic-coding-body");
+  if (body) body.hidden = !effective;
+}
+
+function enforceFreeModeChrome(freeMode: boolean): void {
+  for (const id of [
+    "btn-content-material-import",
+    "btn-content-topic-import",
+    "btn-import-tab-text",
+    "btn-import-tab-source",
+  ]) {
+    const el = document.getElementById(id);
+    if (el) el.hidden = freeMode;
+  }
+  if (!freeMode) {
+    if (activeChoicePick) renderChoiceResult();
+    return;
+  }
+  const ask = document.getElementById("btn-choice-ask") as HTMLButtonElement | null;
+  if (ask) ask.hidden = true;
+  const dispute = document.getElementById(
+    "btn-choice-dispute",
+  ) as HTMLButtonElement | null;
+  if (dispute) dispute.hidden = true;
+  resetDiscussionUi();
+  void pauseVoiceMode();
+  document.getElementById("voice-controls")?.classList.add("hidden");
+  document.getElementById("voice-unavailable")?.classList.add("hidden");
+  const textActive = document
+    .getElementById("btn-import-tab-text")
+    ?.classList.contains("primary-btn");
+  const sourceActive = document
+    .getElementById("btn-import-tab-source")
+    ?.classList.contains("primary-btn");
+  if (textActive || sourceActive) {
+    document.getElementById("btn-import-tab-library")?.click();
+  }
+}
+
+async function runAgenticRollout(): Promise<void> {
+  const status = document.getElementById("agentic-coding-status");
+  const button = document.getElementById(
+    "btn-agentic-rollout",
+  ) as HTMLButtonElement | null;
+  if (status) status.textContent = t("agentic_coding_rollouting");
+  if (button) button.disabled = true;
+  try {
+    const summary = await repairInstallation();
+    if (status) status.textContent = summary;
+    await Promise.all([
+      loadAgentHarnessStatus(),
+      refreshAgentChecklistSignal(),
+      loadWorkspaceList(),
+    ]);
+  } finally {
+    if (button) button.disabled = false;
+  }
+}
+
 function applySettingsViewMode(mode: SettingsViewMode): void {
   settingsViewMode = mode;
   document
     .getElementById("settings-view")
+    ?.setAttribute("data-settings-mode", mode);
+  document
+    .getElementById("app-shell")
     ?.setAttribute("data-settings-mode", mode);
 
   const simple = document.getElementById(
@@ -944,16 +1061,28 @@ function applySettingsViewMode(mode: SettingsViewMode): void {
         : "settings_mode_advanced_help",
     );
   }
+  syncAgenticCodingUI();
+  enforceFreeModeChrome(simpleActive);
+  if (simpleActive) {
+    setAiStatus(t("status_free_mode"), "green");
+  }
+  renderOnboardingChecklist();
   renderSettingsToc();
 }
 
 function chooseSettingsViewMode(mode: SettingsViewMode): void {
+  const previous = settingsViewMode;
   saveSettingsViewMode(mode);
   applySettingsViewMode(mode);
   if (mode === "advanced") {
+    refreshAiStatus();
+    void refreshVoiceAvailability();
     void loadFoundryLocalStatus();
     void loadLocalVisionStatus();
     void loadLocalEmbeddingStatus();
+    if (previous === "simple" && !isLlmEnabled && onboardingController) {
+      showOnboardingFlow("ai");
+    }
   }
 }
 
@@ -964,12 +1093,36 @@ function initSettingsViewModeControls(): void {
   document
     .getElementById("btn-settings-mode-advanced")
     ?.addEventListener("click", () => chooseSettingsViewMode("advanced"));
+  document
+    .getElementById("btn-open-ai-wizard")
+    ?.addEventListener("click", () => showOnboardingFlow("ai"));
+  document
+    .getElementById("btn-open-agentic-wizard")
+    ?.addEventListener("click", () => showOnboardingFlow("agentic"));
+  document
+    .getElementById("btn-agentic-rollout")
+    ?.addEventListener("click", () => void runAgenticRollout());
+  document
+    .getElementById("toggle-agentic-coding")
+    ?.addEventListener("change", (event) => {
+      const enabled = (event.target as HTMLInputElement).checked;
+      agenticCodingEnabled = enabled;
+      saveAgenticCodingMode(enabled);
+      applySettingsViewMode(settingsViewMode);
+      if (enabled && isAgenticModeActive()) {
+        void runAgenticRollout();
+        if (agentHarnessConfigured !== true && onboardingController) {
+          showOnboardingFlow("agentic");
+        }
+      }
+    });
   initRadioGroupKeyboard(document.getElementById("settings-mode-switcher"));
   applySettingsViewMode(settingsViewMode);
 }
 
 // ── STATIC TRANSLATIONS INITIALIZER ──────────────────────────────────────
 function initializeTranslations() {
+  translateAcademyProviderSettings();
   setNavLabel("nav-dashboard", t("nav_today"));
   setNavLabel("nav-settings", t("nav_settings"));
   setNavLabel("nav-stats", t("nav_stats"));
@@ -1009,7 +1162,7 @@ function initializeTranslations() {
   // Checklist rows resolve their copy at render time — rebuild them so a
   // locale switch never leaves stale-language rows (no-op before bootstrap).
   renderOnboardingChecklist();
-  document.getElementById("btn-start-session")!.textContent = t("btn_start_session");
+  syncPausedSessionUi();
   document.getElementById("lbl-translating")!.textContent = t("lbl_translating");
   document.getElementById("lbl-ai-evaluating")!.textContent = t("lbl_ai_evaluating");
   document.getElementById("lbl-ai-working")!.textContent = t("lbl_ai_working");
@@ -1078,6 +1231,18 @@ function initializeTranslations() {
     t("settings_mode_simple");
   document.getElementById("btn-settings-mode-advanced")!.textContent =
     t("settings_mode_advanced");
+  const aiWizardBtn = document.getElementById("btn-open-ai-wizard");
+  if (aiWizardBtn) aiWizardBtn.textContent = t("settings_open_ai_wizard");
+  const agenticTitle = document.getElementById("lbl-agentic-coding-title");
+  if (agenticTitle) agenticTitle.textContent = t("agentic_coding_title");
+  const agenticAlpha = document.getElementById("lbl-agentic-coding-alpha");
+  if (agenticAlpha) agenticAlpha.textContent = t("agentic_coding_alpha");
+  const agenticHelp = document.getElementById("lbl-agentic-coding-help");
+  if (agenticHelp) agenticHelp.textContent = t("agentic_coding_help");
+  const agenticWizardBtn = document.getElementById("btn-open-agentic-wizard");
+  if (agenticWizardBtn) agenticWizardBtn.textContent = t("agentic_coding_wizard_btn");
+  const agenticRolloutBtn = document.getElementById("btn-agentic-rollout");
+  if (agenticRolloutBtn) agenticRolloutBtn.textContent = t("agentic_coding_rollout_btn");
   applySettingsViewMode(settingsViewMode);
   document.getElementById("lbl-settings-learning-title")!.textContent =
     t("settings_learning_title");
@@ -1309,7 +1474,7 @@ function initializeTranslations() {
     t("btn_run_onboarding");
   document.getElementById("graph-hint")!.textContent = t("graph_hint");
 
-  // Knowledge Context settings and wizard
+  // Knowledge Context settings
   const settingsContextTitle = document.getElementById("lbl-settings-context-title");
   if (settingsContextTitle) settingsContextTitle.textContent = t("settings_context_title");
   const settingsContextHelp = document.getElementById("lbl-settings-context-help");
@@ -1320,13 +1485,6 @@ function initializeTranslations() {
   if (deviceContextSelect) {
     const firstOpt = deviceContextSelect.querySelector("option");
     if (firstOpt) firstOpt.textContent = t("lbl_no_context_default");
-  }
-  const wizardContextLabel = document.getElementById("lbl-wizard-context");
-  if (wizardContextLabel) wizardContextLabel.textContent = t("wizard_context_label");
-  const wizardContextSelect = document.getElementById("wizard-context-select");
-  if (wizardContextSelect) {
-    const firstOpt = wizardContextSelect.querySelector("option");
-    if (firstOpt) firstOpt.textContent = t("lbl_no_context_assignment");
   }
 
   // Learning Content Studio translations
@@ -1460,24 +1618,6 @@ function initializeTranslations() {
   if (btnAcademyOpen) btnAcademyOpen.textContent = t("academy_menu");
   const btnDashboardLibraryTopics = document.getElementById("btn-dashboard-library-topics");
   if (btnDashboardLibraryTopics) btnDashboardLibraryTopics.textContent = t("dashboard_library_topics");
-  const lblCurriculumWizardTitle = document.getElementById("lbl-curriculum-wizard-title");
-  if (lblCurriculumWizardTitle) lblCurriculumWizardTitle.textContent = t("lbl_curriculum_wizard_title");
-  const btnCurriculumWizardBack = document.getElementById("btn-curriculum-wizard-back");
-  if (btnCurriculumWizardBack) btnCurriculumWizardBack.textContent = t("wizard_btn_back");
-  const btnCurriculumWizardNext = document.getElementById("btn-curriculum-wizard-next");
-  if (btnCurriculumWizardNext) btnCurriculumWizardNext.textContent = t("wizard_btn_next");
-  const btnCurriculumWizardCancel = document.getElementById("btn-curriculum-wizard-cancel");
-  if (btnCurriculumWizardCancel) btnCurriculumWizardCancel.textContent = t("lbl_cancel_action");
-  const btnCurriculumWizardResume = document.getElementById("btn-curriculum-wizard-resume");
-  if (btnCurriculumWizardResume) btnCurriculumWizardResume.textContent = t("wizard_btn_resume");
-  const btnCurriculumWizardRestart = document.getElementById("btn-curriculum-wizard-restart");
-  if (btnCurriculumWizardRestart) btnCurriculumWizardRestart.textContent = t("wizard_btn_restart");
-  const lblCurriculumWizardLoading = document.getElementById("lbl-curriculum-wizard-loading");
-  if (lblCurriculumWizardLoading) lblCurriculumWizardLoading.textContent = t("lbl_curriculum_wizard_loading");
-  const lblCurriculumWizardProgressStatus = document.getElementById("lbl-curriculum-wizard-progress-status");
-  if (lblCurriculumWizardProgressStatus) lblCurriculumWizardProgressStatus.textContent = t("lbl_curriculum_wizard_progress_status");
-  const lblCurriculumWizardProgressDetail = document.getElementById("lbl-curriculum-wizard-progress-detail");
-  if (lblCurriculumWizardProgressDetail) lblCurriculumWizardProgressDetail.textContent = t("lbl_curriculum_wizard_progress_detail");
 
   // Split Modal Translations
   const btnContentSplitCard = document.getElementById("btn-content-split-card");
@@ -2080,6 +2220,10 @@ function setAiStatus(label: string, dotClass: "green" | "amber" | "gray"): void 
  * changes) and update the header badge. Non-blocking: shows "starting" first.
  */
 function refreshAiStatus(): void {
+  if (isFreeModeActive()) {
+    setAiStatus(t("status_free_mode"), "green");
+    return;
+  }
   setAiStatus(t("ai_status_starting"), "amber");
   runBridge<{
     usable: boolean;
@@ -2619,8 +2763,15 @@ function studyLearningFallbackMode(): "flash" | "answer_feedback" {
   return isLlmEnabled ? "answer_feedback" : "flash";
 }
 
+function effectiveStudyLearningMode(): StudyLearningMode {
+  return resolveEffectiveStudyLearningMode({
+    freeMode: isFreeModeActive(),
+    learningMode: currentStudyLearningSettings.learningMode,
+  });
+}
+
 function isChoiceOrAutoMode(): boolean {
-  const mode = currentStudyLearningSettings.learningMode;
+  const mode = effectiveStudyLearningMode();
   return mode === "choice" || mode === "auto";
 }
 
@@ -2628,7 +2779,7 @@ function isChoiceOrAutoMode(): boolean {
 function isFlashLearningMode(): boolean {
   return isChoiceOrAutoMode()
     ? activeCardFormat === "flash"
-    : currentStudyLearningSettings.learningMode === "flash";
+    : effectiveStudyLearningMode() === "flash";
 }
 
 function isChoiceCard(): boolean {
@@ -2638,7 +2789,7 @@ function isChoiceCard(): boolean {
 }
 
 function defaultCardFormat(): AutoCardFormat {
-  const mode = currentStudyLearningSettings.learningMode;
+  const mode = effectiveStudyLearningMode();
   return mode === "answer_feedback" || mode === "answer_variation"
     ? "answer"
     : "flash";
@@ -3388,7 +3539,11 @@ async function addAgentHarnessAsModel(
     "--label",
     entry.label,
     "--capabilities",
-    JSON.stringify({ text: true, image: withImage }),
+    JSON.stringify({
+      text: true,
+      image: withImage,
+      file: withImage && outbound.outboundFile === true,
+    }),
   ];
   if (outbound.defaultModel) args.push("--model", outbound.defaultModel);
   try {
@@ -3700,7 +3855,10 @@ function createModelRow(
       void toggleCapability(row, cap, box.checked);
     });
     const text = document.createElement("span");
-    text.textContent = capabilityLabel(cap);
+    text.textContent =
+      cap === "file" && agent
+        ? t("model_cap_agent_file")
+        : capabilityLabel(cap);
     label.append(box, text);
     caps.append(label);
   }
@@ -3760,6 +3918,12 @@ function createModelRow(
   actions.append(upButton, downButton, reprobeButton, editButton, removeButton);
 
   el.append(header, meta, caps, statusChip);
+  if (agent) {
+    const hint = document.createElement("p");
+    hint.className = "ai-provider-meta";
+    hint.textContent = t("model_agent_probe_hint");
+    el.append(hint);
+  }
 
   // Keys follow endpoints (ADR 2026-10-08b D5): a row whose address changed
   // since this device confirmed it gets no key until the learner says so.
@@ -4730,12 +4894,10 @@ function renderDueSummary(): void {
   if (!dueSummaryLoaded) return;
   const headline = document.getElementById("today-due-headline");
   if (headline) {
-    headline.textContent =
-      totalDue === 1
-        ? t("dashboard_due_headline_one")
-        : totalDue > 1
-          ? tf("dashboard_due_headline", { count: totalDue })
-          : t("dashboard_due_none");
+    headline.textContent = dueHeadline(
+      { reviews: offeredReviews, newCards: offeredNewCards },
+      { t, tf },
+    );
   }
   const navCount = document.getElementById("nav-due-count");
   if (navCount) {
@@ -5148,6 +5310,8 @@ async function selectDatabaseUser(userId: string): Promise<void> {
 
   select.disabled = true;
   try {
+    // End the outgoing learner's paused session before changing identity.
+    await discardPausedStudySession();
     const result = await runBridge<{
       success: boolean;
       userId: string;
@@ -5217,6 +5381,7 @@ function refreshSettingsData(): void {
   void loadDatabaseStatus();
   void loadObservationStatus();
   void loadTrustedFolders();
+  void refreshProviderLessonHosts();
   void loadSettingsKnowledgeContext();
   void loadAgentHarnessStatus();
   void loadDynamicQuestionSetting();
@@ -5276,6 +5441,13 @@ function showOnboarding(): void {
   onboardingController.start();
 }
 
+/** Open a specific onboarding / setup wizard flow (`free` | `ai` | `agentic` | `topic`). */
+function showOnboardingFlow(flow: OnboardingFlowKind, stepId?: string): void {
+  if (!onboardingController) return;
+  switchView("onboarding-view");
+  onboardingController.startFlow(flow, stepId);
+}
+
 /** Open the flow directly at one page (e.g. the dashboard checklist). */
 function showOnboardingAt(stepId: string): void {
   if (!onboardingController) return;
@@ -5299,6 +5471,8 @@ function renderOnboardingChecklist(): void {
     agentConfigured: agentHarnessConfigured,
     workspaceStructure: onboardingWorkspaceStructure,
     cardsInDeck: deckCardCount,
+    freeMode: isFreeModeActive(),
+    agenticMode: isAgenticModeActive(),
   });
 
   container.classList.toggle("hidden", items.length === 0);
@@ -5385,23 +5559,11 @@ function switchView(
     true;
 
   if (viewId !== "study-view" && studySessionActive) {
-    // Navigating away must silence the microphone and the speaker.
-    void pauseVoiceMode();
-    evaluationRequestId++;
-    if (revealInProgress) cancelActiveBridgeRequest();
-    revealInProgress = false;
-    learningClock.reset();
-    finishAiWait();
-    finishQuestionWait();
-    hideStudyBusy();
-    closeManageMenu();
-    closeInlineEditor();
-    if (isStudyConfirmOpen()) hideStudyConfirm();
-    activeCard = null;
-    updateReviewControlState();
-    // Leaving study via nav abandons the in-progress card; still close the
+    // Navigating away via nav abandons the in-progress card and closes the
     // backend session so it does not linger. The summary path uses
-    // finishStudySession() and stays on study-view.
+    // finishStudySession() and stays on study-view; jumpToFullEditor() pauses
+    // first via pauseCurrentStudySession().
+    teardownActiveStudyUi();
     void closeUiLearningSession();
   }
   // Leaving the summary screen via nav restores the study shell for next time.
@@ -6279,6 +6441,7 @@ async function loadDashboard() {
       locale: string;
       llm: { enabled: boolean };
       dueSummary: { dueCount: number; domains: string[]; cardsInDeck: number };
+      sessionOffer: { reviews: number; newCards: number };
       activeWorkspaceId?: string;
       workspaceDir?: string;
       onboardingDone?: boolean;
@@ -6289,8 +6452,18 @@ async function loadDashboard() {
       embedding?: OnboardingEmbeddingStatus;
       agentOffers?: OnboardingAgentOffer[];
       workspaceStructure?: OnboardingWorkspaceStructure;
-    }>("desktop-bootstrap");
+      hasNonAcademyCurriculumCells?: boolean;
+    }>("desktop-bootstrap", ["--time-zone", learnerTimeZone()]);
+    const previousDesktopUserId = desktopUserId;
     desktopUserId = settings.userId;
+    if (
+      pausedStudySession &&
+      previousDesktopUserId &&
+      previousDesktopUserId !== desktopUserId
+    ) {
+      pausedStudySession = null;
+      syncPausedSessionUi();
+    }
     setCurrentLocale(settings.locale || "en");
     isLlmEnabled = settings.llm?.enabled || false;
     activeWorkspaceId = settings.activeWorkspaceId ?? activeWorkspaceId;
@@ -6305,6 +6478,8 @@ async function loadDashboard() {
     onboardingAgentOffers = settings.agentOffers ?? onboardingAgentOffers;
     onboardingWorkspaceStructure =
       settings.workspaceStructure ?? onboardingWorkspaceStructure;
+    hasNonAcademyCurriculumCells =
+      settings.hasNonAcademyCurriculumCells ?? hasNonAcademyCurriculumCells;
     dashboardSignalsLoaded = true;
     completeBootStep("settings");
 
@@ -6325,7 +6500,9 @@ async function loadDashboard() {
     }
     void loadWorkspaceList();
     void loadProviderStatus();
-    runAgentAutoConnectOnce();
+    if (isAgenticModeActive()) {
+      runAgentAutoConnectOnce();
+    }
 
     // 2. Vault-backed secrets (e.g. a Turso token in Bitwarden) must resolve
     // before the database is read: the bootstrap above already opens it, and
@@ -6348,7 +6525,10 @@ async function loadDashboard() {
     // command and its nine reads on every dashboard load.
     beginBootStep("cards");
     const dueInfo = settings.dueSummary;
-    totalDue = dueInfo.dueCount;
+    dueCardCount = dueInfo.dueCount;
+    offeredReviews = settings.sessionOffer.reviews;
+    offeredNewCards = settings.sessionOffer.newCards;
+    totalDue = offeredReviews + offeredNewCards;
     deckCardCount = dueInfo.cardsInDeck;
     completeBootStep("cards");
 
@@ -6362,7 +6542,9 @@ async function loadDashboard() {
     renderDueSummary();
     void loadTodayWeek();
 
-    if (totalDue > 0) {
+    // By what is past its schedule, not by the offer: when today's rule holds
+    // everything back, starting still leads to the choice to keep going.
+    if (dueInfo.dueCount > 0) {
       caughtUpEl.classList.add("hidden");
       startBtn.disabled = false;
     } else {
@@ -6374,6 +6556,7 @@ async function loadDashboard() {
       caughtUpEl.classList.remove("hidden");
       startBtn.disabled = true;
     }
+    syncPausedSessionUi();
     void refreshDashboardLibraryTopics();
 
     // Remaining-setup checklist (plan Phase 9): render synchronously from
@@ -6688,6 +6871,9 @@ async function loadNextCard(
   activeCard = null;
   activeAttemptId = null;
   activeAnswerFormat = "recall";
+  activeCardConsumedReview = false;
+  activeCardNewBudget = "none";
+  activeCardRated = false;
   resetChoiceState();
   activePromptQuestion = "";
   updateReviewControlState();
@@ -6722,9 +6908,10 @@ async function loadNextCard(
     renderReviewMedia("answer-media", [], "answer");
     questionText.textContent = "";
     showStudyBusy(
-      isLlmEnabled &&
+      !isFreeModeActive() &&
+        isLlmEnabled &&
         shouldRequestDynamicStudyQuestion(
-          currentStudyLearningSettings.learningMode,
+          effectiveStudyLearningMode(),
           options.dynamicQuestion !== false,
         )
         ? "question"
@@ -6762,14 +6949,15 @@ async function loadNextCard(
       }
     }
     const dynamicQuestionAllowed =
+      !isFreeModeActive() &&
       shouldRequestDynamicStudyQuestion(
-        currentStudyLearningSettings.learningMode,
+        effectiveStudyLearningMode(),
         options.dynamicQuestion !== false,
       );
     if (!dynamicQuestionAllowed) {
       reviewArgs.unshift("--no-dynamic-question");
     }
-    if (isLlmEnabled && dynamicQuestionAllowed) {
+    if (!isFreeModeActive() && isLlmEnabled && dynamicQuestionAllowed) {
       isWaitingForQuestion = true;
       startQuestionWaitTimer();
     }
@@ -6820,7 +7008,7 @@ async function submitAndReveal() {
 
   const textarea = document.getElementById("user-answer-input") as HTMLTextAreaElement;
   const userAnswer = acceptsTypedStudyAnswer(
-    currentStudyLearningSettings.learningMode,
+    effectiveStudyLearningMode(),
     activeCardFormat,
   )
     ? textarea.value.trim()
@@ -6842,11 +7030,11 @@ async function submitAndReveal() {
   let evaluationSuccessful = false;
   let evaluationError = "";
 
-  // Run LLM evaluation if enabled and user wrote an answer
+  // Run LLM evaluation if enabled (outside Free mode) and user wrote an answer
   if (
     shouldEvaluateStudyAnswer({
-      learningMode: currentStudyLearningSettings.learningMode,
-      evaluatorAvailable: isLlmEnabled,
+      learningMode: effectiveStudyLearningMode(),
+      evaluatorAvailable: !isFreeModeActive() && isLlmEnabled,
       answer: userAnswer,
       fastCheck: Boolean(activeCard.fastCheck) && !isChoiceOrAutoMode(),
       autoFormat: activeCardFormat,
@@ -7003,7 +7191,7 @@ function renderReveal(
   };
 
   // 1. Concept Row — as card text when it has formulas or images.
-  addRevealRow("concept", activeCard.concept);
+  addRevealRow("reveal_answer", activeCard.concept);
   if (activeCard.conceptSegments) {
     const conceptVal = revealContentList.querySelector(".reveal-item .reveal-val");
     if (conceptVal) {
@@ -7014,11 +7202,9 @@ function renderReveal(
   }
   renderReviewMedia("answer-media", activeCard.media, "answer");
 
-  // 2. Title Row (human friendly)
-  addRevealRow("title", getDisplayTitle(activeCard));
-
-  // 3. Token Slug Row (technical)
-  addRevealRow("token", activeCard.slug, { code: true });
+  // 2. Title Row (human friendly). The slug is for the card editor, which
+  // shows it: a review is no place for a technical key.
+  addRevealRow("reveal_topic", getDisplayTitle(activeCard));
 
   // 3. Context Row (if any)
   if (activeCard.context) {
@@ -7057,6 +7243,13 @@ function renderReveal(
       codeBox.textContent = resolvedContextContent;
       revealContentList.appendChild(codeBox);
     }
+  }
+
+  // „Fehler melden ↗“ on a private provider's card (ADR 2026-11-25 D8): the
+  // provider's own report link, carrying only tile, item and version, opened
+  // in the system browser on the learner's click.
+  if (activeCard.feedbackUrl) {
+    revealContentList.appendChild(providerFeedbackRow(activeCard.feedbackUrl, (url) => void openUrl(url)));
   }
 
   // Show/hide the static reference answer box based on whether local AI evaluation succeeded.
@@ -7112,7 +7305,7 @@ function setupDiscussionForReveal(
   evaluationSuccessful: boolean,
 ): void {
   resetDiscussionUi();
-  if (!activeCard) return;
+  if (!activeCard || isFreeModeActive()) return;
   const card: DiscussionCardContext = {
     slug: activeCard.slug,
     concept: activeCard.concept,
@@ -7452,6 +7645,11 @@ function updateVoiceButton(): void {
  * the previous answer and must ask again.
  */
 async function refreshVoiceAvailability(): Promise<void> {
+  if (isFreeModeActive()) {
+    document.getElementById("voice-controls")?.classList.add("hidden");
+    document.getElementById("voice-unavailable")?.classList.add("hidden");
+    return;
+  }
   if (voiceProbePending) return;
   voiceProbePending = true;
   try {
@@ -7512,6 +7710,7 @@ async function pauseVoiceMode(): Promise<void> {
 }
 
 function startVoiceMode(): void {
+  if (isFreeModeActive()) return;
   const locale = resolveVoiceLocale(currentLocale);
   updateVoiceButton();
   void voiceController
@@ -7664,6 +7863,14 @@ async function submitRating(ratingVal: number, choiceEvidence?: unknown) {
   const cardId = activeCard.cardId;
   const attemptId = activeAttemptId;
   const responseTimeMs = learningClock.elapsedMs(Date.now());
+  // Voice mode is hands-free: a step that waits for a click would stall it.
+  const practice = voiceController.active
+    ? null
+    : academyPracticeLink(
+        activeCard.sourceLink,
+        ratingVal,
+        t("source_open_lesson"),
+      );
   // Checking in the rating closes the thread (ADR 2026-07-06b).
   resetDiscussionUi();
   // Hide the rated card immediately — leaving it up looks like the press
@@ -7696,8 +7903,13 @@ async function submitRating(ratingVal: number, choiceEvidence?: unknown) {
       const r = ratingVal as 1 | 2 | 3 | 4;
       sessionRatingTally.ratings[r] += 1;
       sessionRatingTally.done += 1;
+      activeCardRated = true;
     }
 
+    if (practice && studySessionActive) {
+      showAcademyPracticeOffer(practice);
+      return;
+    }
     showStudyBusy("next");
     // Load next card or finish
     if (studySessionActive) await loadNextCard();
@@ -7934,7 +8146,7 @@ async function saveInlineEdit(): Promise<void> {
     activePromptQuestion = question.trim();
     renderQuestionWithTopic(
       document.getElementById("question-text")!,
-      activeCard.domain,
+      cardTopic(activeCard),
       activePromptQuestion,
       activeCard.questionSegments,
       { imageSource: cardImageSource },
@@ -7976,6 +8188,162 @@ function toggleManageMenu(): void {
   btn.setAttribute("aria-expanded", String(open));
 }
 
+function teardownActiveStudyUi(): void {
+  void pauseVoiceMode();
+  questionRequestId++;
+  cardLoadInProgress = false;
+  evaluationRequestId++;
+  if (revealInProgress) void cancelActiveBridgeRequest();
+  revealInProgress = false;
+  clearChoiceAdvance();
+  learningClock.reset();
+  finishAiWait();
+  finishQuestionWait();
+  hideStudyBusy();
+  closeManageMenu();
+  closeInlineEditor();
+  if (isStudyConfirmOpen()) hideStudyConfirm();
+  resetDiscussionUi();
+  hideStudyOffer();
+  pendingReviewPayload = null;
+  activeCard = null;
+  activeAttemptId = null;
+  activeCardConsumedReview = false;
+  activeCardNewBudget = "none";
+  activeCardRated = false;
+  updateReviewControlState();
+}
+
+function syncPausedSessionUi(): void {
+  const banner = document.getElementById("content-study-resume-banner");
+  const statusEl = document.getElementById("lbl-content-resume-status");
+  const resumeBtn = document.getElementById(
+    "btn-content-resume-session",
+  ) as HTMLButtonElement | null;
+  const startBtn = document.getElementById(
+    "btn-start-session",
+  ) as HTMLButtonElement | null;
+  const paused = pausedStudySession !== null;
+  if (banner) {
+    banner.classList.toggle("hidden", !paused);
+    banner.hidden = !paused;
+  }
+  if (statusEl) {
+    statusEl.textContent = t("study_paused_status");
+  }
+  if (resumeBtn) {
+    resumeBtn.textContent = t("btn_resume_session");
+    resumeBtn.disabled = resumeSessionInFlight;
+  }
+  if (startBtn) {
+    startBtn.textContent = paused
+      ? t("btn_resume_session")
+      : t("btn_start_session");
+    if (paused) {
+      startBtn.disabled = resumeSessionInFlight;
+    } else if (dueSummaryLoaded) {
+      startBtn.disabled = dueCardCount <= 0;
+    }
+  }
+}
+
+function pauseCurrentStudySession(): void {
+  pausedStudySession = createPausedStudySession({
+    sessionId: zamUiSessionId,
+    startedDue: sessionStartedDue,
+    cardsReviewed: cardsReviewedThisSession,
+    cardsRemaining: sessionCardsRemaining,
+    newRemaining: sessionNewRemaining,
+    extraNewRemaining: sessionExtraNewRemaining,
+    choiceReady: sessionChoiceReady,
+    bonusIgnored: bonusIgnoredThisSession,
+    ratings: sessionRatingTally.ratings,
+    done: sessionRatingTally.done,
+    assessedAtoms: [...assessedAtomsThisSession],
+    atlasRegion: studyAtlasRegion,
+    hasUnratedActiveCard: activeCard !== null && !activeCardRated,
+    consumedReviewSlot: activeCardConsumedReview,
+    consumedNewBudget: activeCardNewBudget,
+  });
+  // Keep the backend session open under pausedStudySession.sessionId so
+  // resuming from the editor or Today preserves the same session, tallies,
+  // workload budgets, and Atlas region context.
+  zamUiSessionId = null;
+  studySessionActive = false;
+  teardownActiveStudyUi();
+  syncPausedSessionUi();
+}
+
+async function discardPausedStudySession(): Promise<void> {
+  const paused = pausedStudySession;
+  pausedStudySession = null;
+  if (paused && zamUiSessionId === paused.sessionId) zamUiSessionId = null;
+  syncPausedSessionUi();
+  if (paused?.sessionId) {
+    try {
+      await runBridge<ZamSessionResponse>("end-session", [
+        "--session",
+        paused.sessionId,
+      ]);
+    } catch (error) {
+      console.warn("Failed to end paused UI learning session", error);
+    }
+  }
+}
+
+async function resumeStudySession(): Promise<void> {
+  const paused = pausedStudySession;
+  if (!paused || resumeSessionInFlight) return;
+  if (!paused.sessionId) {
+    await discardPausedStudySession();
+    return;
+  }
+  const userId = desktopUserId;
+  let resumed = false;
+  resumeSessionInFlight = true;
+  syncPausedSessionUi();
+  try {
+    await loadStudyLearningSettings();
+    // A profile switch can discard the snapshot while settings are loading.
+    if (pausedStudySession !== paused || desktopUserId !== userId) return;
+    prepareStudyViewForSession();
+    sessionStartedDue = paused.startedDue;
+    sessionRatingTally.done = paused.done;
+    sessionRatingTally.ratings = { ...paused.ratings };
+    cardsReviewedThisSession = paused.cardsReviewed;
+    sessionCardsRemaining = paused.cardsRemaining;
+    sessionNewRemaining = paused.newRemaining;
+    sessionExtraNewRemaining = paused.extraNewRemaining;
+    sessionChoiceReady = paused.choiceReady;
+    bonusIgnoredThisSession = paused.bonusIgnored;
+    for (const atomId of paused.assessedAtoms) {
+      assessedAtomsThisSession.add(atomId);
+    }
+    zamUiSessionId = paused.sessionId;
+
+    await ensureUiLearningSession(
+      paused.atlasRegion ? "Atlas region review" : "Desktop learning session",
+    );
+    if (pausedStudySession !== paused || desktopUserId !== userId) return;
+
+    pausedStudySession = null;
+    resumed = true;
+    syncPausedSessionUi();
+    switchView("study-view");
+    studyAtlasRegion = paused.atlasRegion ? { ...paused.atlasRegion } : null;
+    await loadNextCard();
+  } catch (err) {
+    if (resumed && !pausedStudySession && desktopUserId === userId) {
+      pausedStudySession = paused;
+    }
+    syncPausedSessionUi();
+    console.error("Failed to resume study session:", err);
+  } finally {
+    resumeSessionInFlight = false;
+    syncPausedSessionUi();
+  }
+}
+
 async function jumpToFullEditor(): Promise<void> {
   if (
     !activeCard ||
@@ -7988,6 +8356,7 @@ async function jumpToFullEditor(): Promise<void> {
   }
   const slug = activeCard.slug;
   closeManageMenu();
+  pauseCurrentStudySession();
   // skipStudioLoad: openCardInEditor is the sole loader+select for this jump.
   switchView("learning-content-view", { skipStudioLoad: true });
   const found = await openCardInEditor(slug);
@@ -8094,6 +8463,15 @@ async function presentFetchedCard(payload: ReviewPayload): Promise<void> {
   learningClock.start(Date.now());
   activePromptQuestion = payload.prompt.question;
   resolvedContextContent = payload.resolvedContext?.content || null;
+  activeCardConsumedReview = sessionCardsRemaining > 0;
+  activeCardNewBudget =
+    activeCard.state === "new"
+      ? sessionNewRemaining > 0
+        ? "new"
+        : sessionExtraNewRemaining > 0
+          ? "extra_new"
+          : "none"
+      : "none";
   cardsReviewedThisSession++;
   sessionCardsRemaining = Math.max(0, sessionCardsRemaining - 1);
   if (activeCard.state === "new") {
@@ -8110,8 +8488,10 @@ async function presentFetchedCard(payload: ReviewPayload): Promise<void> {
     `${sessionRatingTally.done + 1} / ${totalSessionCards}`;
   renderStudyProgress(sessionRatingTally.done, totalSessionCards);
 
+  // A curriculum topic stands before the question, so the slug stays out.
   const domainBadge = document.getElementById("domain-badge")!;
   domainBadge.textContent = activeCard.domain || "general";
+  domainBadge.hidden = Boolean(activeCard.topicTitle);
 
   const tierBadge = document.getElementById("tier-badge")!;
   tierBadge.hidden = !activeCard.tier;
@@ -8133,7 +8513,7 @@ async function presentFetchedCard(payload: ReviewPayload): Promise<void> {
   document.getElementById("translation-loading")?.classList.add("hidden");
   renderQuestionWithTopic(
     document.getElementById("question-text")!,
-    activeCard.domain,
+    cardTopic(activeCard),
     activePromptQuestion,
     activeCard.questionSegments,
     { imageSource: cardImageSource },
@@ -8225,13 +8605,14 @@ async function resolveActivePresentation(): Promise<void> {
   activeRecallReason = null;
   activeRecallDetail = null;
   activeChoicePick = null;
-  const mode = currentStudyLearningSettings.learningMode;
+  const mode = effectiveStudyLearningMode();
   if (!activeCard || (mode !== "choice" && mode !== "auto")) {
     activeCardFormat = defaultCardFormat();
     return;
   }
   const recallFormat = (): AutoCardFormat =>
     mode === "auto" &&
+    !isFreeModeActive() &&
     isLlmEnabled &&
     currentStudyLearningSettings.autoRecallPin !== "flash"
       ? "answer"
@@ -8417,12 +8798,18 @@ function renderChoiceResult(): void {
 
   const ask = document.getElementById("btn-choice-ask") as HTMLButtonElement;
   ask.textContent = t("choice_ask");
-  ask.hidden = correct || disputed || !isLlmEnabled || discussion.active;
+  ask.hidden =
+    correct || disputed || isFreeModeActive() || !isLlmEnabled || discussion.active;
   const dispute = document.getElementById(
     "btn-choice-dispute",
   ) as HTMLButtonElement;
   dispute.textContent = t("choice_dispute");
-  dispute.hidden = typeof chosen !== "number" || correct || disputed;
+  dispute.hidden =
+    typeof chosen !== "number" ||
+    correct ||
+    disputed ||
+    isFreeModeActive() ||
+    activeChoice.entries[chosen]?.source !== "generated";
   document.getElementById("btn-choice-next")!.textContent = t("choice_next");
   box.classList.remove("hidden");
 }
@@ -8446,7 +8833,7 @@ async function submitChoice(): Promise<void> {
 
 /** "Ask": the follow-up chat, opened with a one-tap starter (Decision 7). */
 function openChoiceDiscussion(): void {
-  if (!activeCard || !activeChoice || !activeChoicePick) return;
+  if (!activeCard || !activeChoice || !activeChoicePick || isFreeModeActive()) return;
   clearChoiceAdvance();
   const answer = choiceAnswerText();
   const chosen =
@@ -8482,7 +8869,15 @@ function openChoiceDiscussion(): void {
 }
 
 function disputeChoice(): void {
-  if (!activeChoicePick || activeChoicePick.chosen === "dont_know") return;
+  if (
+    !activeChoice ||
+    !activeChoicePick ||
+    activeChoicePick.chosen === "dont_know" ||
+    isFreeModeActive() ||
+    activeChoice.entries[activeChoicePick.chosen]?.source !== "generated"
+  ) {
+    return;
+  }
   clearChoiceAdvance();
   activeChoicePick.disputed = true;
   renderChoiceResult();
@@ -8524,6 +8919,7 @@ let modelCapabilityRefresh: Promise<void> | null = null;
  * runtime is expensive, so they keep the manual "Re-check".
  */
 function refreshModelCapabilitiesWhenDue(): Promise<void> {
+  if (isFreeModeActive()) return Promise.resolve();
   modelCapabilityRefresh ??= (async () => {
     const check = await runBridge<ModelRefreshCapabilitiesResponse>(
       "model-refresh-capabilities",
@@ -8549,7 +8945,14 @@ function refreshModelCapabilitiesWhenDue(): Promise<void> {
  * calls never hold up the bridge the card on screen depends on (Decision 6).
  */
 function prepareChoiceOptionsInBackground(): void {
-  if (!isChoiceOrAutoMode() || !isLlmEnabled || choicePrepareInFlight) return;
+  if (
+    isFreeModeActive() ||
+    !isChoiceOrAutoMode() ||
+    !isLlmEnabled ||
+    choicePrepareInFlight
+  ) {
+    return;
+  }
   choicePrepareInFlight = true;
   void invoke<string>("execute_zam_bridge_background", {
     cmd: "choice-prepare",
@@ -8642,6 +9045,34 @@ function renderQuestionPointCount(): void {
           count: countAnswerPoints(activeCard.concept),
         })
       : "";
+}
+
+/**
+ * After a missed Academy card, before the next one (zam-os/zam#438): the
+ * lesson opens in the system browser on this click only; „Weiter“ goes on.
+ */
+function showAcademyPracticeOffer(lesson: WebSourceLink): void {
+  showStudyOffer({
+    title: t("academy_practice_title"),
+    body: t("academy_practice_body"),
+    actions: [
+      {
+        label: t("academy_practice_open"),
+        primary: true,
+        onClick: () => {
+          void openUrl(lesson.href);
+        },
+      },
+      {
+        label: t("academy_practice_next"),
+        onClick: () => {
+          // One load per offer: a double click must not skip a card.
+          if (!studySessionActive || !beginReviewAction()) return;
+          void loadNextCard().finally(endReviewAction);
+        },
+      },
+    ],
+  });
 }
 
 function showPreconditionOffer(precondition: PreconditionOffer): void {
@@ -8987,23 +9418,9 @@ async function finishStudySession(): Promise<void> {
   if (sessionSummaryVisible) return;
   sessionSummaryVisible = true;
   studySessionActive = false;
-  void pauseVoiceMode();
-
-  evaluationRequestId++;
-  if (revealInProgress) cancelActiveBridgeRequest();
-  revealInProgress = false;
-  learningClock.reset();
-  finishAiWait();
-  finishQuestionWait();
-  hideStudyBusy();
-  closeManageMenu();
-  closeInlineEditor();
-  if (isStudyConfirmOpen()) hideStudyConfirm();
-  resetDiscussionUi();
-  hideStudyOffer();
-  pendingReviewPayload = null;
-  activeCard = null;
-  updateReviewControlState();
+  pausedStudySession = null;
+  syncPausedSessionUi();
+  teardownActiveStudyUi();
 
   await closeUiLearningSession();
 
@@ -9044,9 +9461,14 @@ async function openAtlas(): Promise<void> {
     // Import at a place (ADR 2026-10-13, Decision 9).
     importTopic: (place) => openTopicImportDialog(null, { place }),
     importMaterial: (place) => void openMaterialImportStart({ place }),
-    openCurriculumWizard: () => {
-      switchView("learning-content-view");
-      void openLearningContentCurriculum();
+    openAcademy: () => {
+      void openLearningContentAcademy({
+        onEnrolled: () => {
+          if (document.getElementById("atlas-view")?.classList.contains("active")) {
+            void openAtlas();
+          }
+        },
+      });
     },
     // Nachlesen (ADR 2026-10-14, Decision 4): the system browser.
     openExternal: (url) => void openUrl(url),
@@ -9059,6 +9481,7 @@ async function startAtlasRegionReview(
   key: string,
   options: { due: number; practise: number },
 ): Promise<void> {
+  await discardPausedStudySession();
   prepareStudyViewForSession();
   await configureSessionWorkload();
   sessionNewRemaining = 0;
@@ -9189,9 +9612,23 @@ function scheduleBundledTileReconcile(): void {
   }, 20_000);
 }
 
+function handleServerDbReady(): void {
+  // Session IDs belong to one library, even when both use the same learner ID.
+  pausedStudySession = null;
+  zamUiSessionId = null;
+  desktopUserId = null;
+  databaseCurrentUserId = null;
+  syncPausedSessionUi();
+  void loadDatabaseStatus();
+  bootState = restartBoot(bootState);
+  renderBootOverlay();
+  void loadDashboard();
+}
+
 window.addEventListener("DOMContentLoaded", () => {
   applyTheme(loadThemePreference());
   settingsViewMode = loadSettingsViewMode();
+  agenticCodingEnabled = loadAgenticCodingMode();
   // Apply the remembered locale before the first render, so the startup
   // overlay and the chrome behind it speak the learner's language from the
   // outset rather than switching once the bridge answers.
@@ -9203,25 +9640,9 @@ window.addEventListener("DOMContentLoaded", () => {
   wireModelFormDismissal();
   setupLocaleSwitcher();
   initPanel("learning-content", () => initLearningContentStudio());
-  initPanel("curriculum-wizard", () => {
-    initCurriculumWizard();
-    setLearningContentCurriculumHost({
-      open: openCurriculumBrowser,
-      close: closeCurriculumBrowser,
-    });
-    setCurriculumWizardOpener((url) => void openUrl(url));
-    // Text-LLM-offline in the wizard links back to the onboarding model page
-    // instead of dead-ending in an error (ADR 2026-07-24 §7, plan Phase 9).
-    setCurriculumWizardModelSetup(() => showOnboardingAt("model"));
-  });
   initPanel("server-db", () =>
     initServerDbWizard(
-      () => {
-        void loadDatabaseStatus();
-        bootState = restartBoot(bootState);
-        renderBootOverlay();
-        void loadDashboard();
-      },
+      handleServerDbReady,
       { openExternal: (url: string) => void openUrl(url) },
     ),
   );
@@ -9257,6 +9678,10 @@ window.addEventListener("DOMContentLoaded", () => {
       openTopicImportDialog(document.getElementById("btn-content-import-menu")),
     );
   initContentImportMenu();
+  // Private Academy providers (ADR 2026-11-25): their lesson links and the
+  // Settings card; the confirmed hosts are read once at start.
+  initAcademyProviderSettings();
+  void refreshProviderLessonHosts();
   // Empty deck on a library with topics (ADR 2026-10-02): start from them.
   document
     .getElementById("btn-dashboard-library-topics")
@@ -9276,13 +9701,13 @@ window.addEventListener("DOMContentLoaded", () => {
       workspaceDir: activeWorkspaceDir ?? "",
       activeWorkspaceId: activeWorkspaceId ?? "",
       workspaceStructure: onboardingWorkspaceStructure,
+      hasNonAcademyCurriculumCells,
     }),
     openExternal: (url) => void openUrl(url),
-    // Free import stays a modal. The curriculum opens from Quellen → Lehrplan.
+    // Both free import and ZAM Academy open as document-level modals.
     openContentEntry: (entry) => {
-      if (entry === "curriculum") {
-        switchView("learning-content-view");
-        void openLearningContentCurriculum();
+      if (entry === "academy") {
+        void openLearningContentAcademy();
         return;
       }
       document.getElementById("btn-content-import")?.click();
@@ -9299,17 +9724,23 @@ window.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // Load initial dashboard state; then, off the critical path, an overdue
-  // capability check for cloud models.
+  // Load initial dashboard state; then, off the critical path (no-op in Free mode),
+  // an overdue capability check for cloud models.
   void loadDashboard().then(() => refreshModelCapabilitiesWhenDue());
   void refreshGraph3dFeature();
   void loadAppVersion();
-  repairInstallationOnVersionChange();
+  if (isAgenticModeActive()) {
+    repairInstallationOnVersionChange();
+  }
 
 
-  // Start Session Button
+  // Start / Resume Session Buttons
   document.getElementById("btn-start-session")!.addEventListener("click", () => {
     void (async () => {
+      if (pausedStudySession) {
+        await resumeStudySession();
+        return;
+      }
       prepareStudyViewForSession();
       await configureSessionWorkload();
       await loadStudyLearningSettings();
@@ -9318,6 +9749,12 @@ window.addEventListener("DOMContentLoaded", () => {
       await loadNextCard();
     })();
   });
+
+  document
+    .getElementById("btn-content-resume-session")
+    ?.addEventListener("click", () => {
+      void resumeStudySession();
+    });
 
   document.getElementById("nav-dashboard")?.addEventListener("click", () => {
     switchView("dashboard-view");

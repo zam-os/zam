@@ -22,16 +22,18 @@ import {
 // cells were mislabelled grade 9 (the Realschule has no Biologie 9); they
 // moved to zam-academy:biologie-realschule-10 (#16). The algorithms and
 // networks cell split into zam-academy:algorithmen and
-// zam-academy:datennetze (#18); both are IT modules for any grade. Explicit
-// replacements preserve histories; corrected items are retired without
-// transferring mastery. See tests/kernel/zam-academy-*-cell.test.ts.
-const RS9_CELL_IDS = [
-  "de-by:realschule-9-bwr-anlagenkauf-abschreibung-umsatzsteuer",
-  "de-by:realschule-9-wirtschaft-recht-markt-vertraege",
-  "de-by:realschule-9-englisch-grammatik-syntax",
-  "de-by:realschule-9-deutsch-argumentation-eroerterung",
-  "de-by:realschule-9-franzoesisch-imparfait-futur-objektpronomen",
-];
+// zam-academy:datennetze (#18); both are IT modules for any grade. BwR moved
+// to zam-academy:bwr-realschule-9 (#19). Explicit replacements preserve
+// histories; corrected items are retired without transferring mastery.
+// Wirtschaft und Recht 9 moved to zam-academy:wirtschaft-recht-realschule-9
+// (zam-os/zam-academy#27, #29). Deutsch 9 has an Academy cell
+// (zam-os/zam-academy#30, #31) that retires the old partial school cell.
+// Englisch 9 moved to zam-academy:englisch-realschule-9 (#38): three
+// histories move to equal recalls, five old cards retire with their history.
+// See tests/kernel/zam-academy-*-cell.test.ts.
+// Französisch 9 moved to zam-academy:franzoesisch-realschule-9 (zam-os/zam-academy#41):
+// the four old cards retire with their history. No Realschule 9 school cell is left.
+const RS9_CELL_IDS: string[] = [];
 const ACADEMY_RS9_IDS = [
   "zam-academy:physik-realschule-9",
   "zam-academy:sql",
@@ -41,6 +43,11 @@ const ACADEMY_RS9_IDS = [
   "zam-academy:geschichte-realschule-9",
   "zam-academy:algorithmen",
   "zam-academy:datennetze",
+  "zam-academy:bwr-realschule-9",
+  "zam-academy:wirtschaft-recht-realschule-9",
+  "zam-academy:deutsch-realschule-9",
+  "zam-academy:englisch-realschule-9",
+  "zam-academy:franzoesisch-realschule-9",
 ];
 
 describe("Realschule Bayern 9 Curriculum Cells", () => {
@@ -76,8 +83,7 @@ describe("Realschule Bayern 9 Curriculum Cells", () => {
       schoolType: "realschule",
       grade: 9,
     });
-    // Five school cells, the six Academy successors of Physik, SQL,
-    // Mathematik, Chemie, Geographie and Geschichte, and the two IT modules.
+    // The thirteen Academy entries listed above.
     expect(rs9Cells.length).toBeGreaterThanOrEqual(
       RS9_CELL_IDS.length + ACADEMY_RS9_IDS.length,
     );
@@ -89,50 +95,54 @@ describe("Realschule Bayern 9 Curriculum Cells", () => {
     }
   });
 
-  it("installs and enrols cleanly into BwR 9 Umsatzsteuer und AfA", async () => {
+  it("installs and enrols cleanly into the full BwR 9 Academy package", async () => {
     const user = "learner-rs9-bwr";
-    const cellId =
-      "de-by:realschule-9-bwr-anlagenkauf-abschreibung-umsatzsteuer";
+    const cellId = "zam-academy:bwr-realschule-9";
 
     const result = await enrolBundledCell(db, user, cellId);
     expect(result.success).toBe(true);
-    expect(result.cardsCreated).toBe(4); // 2 atoms * 2 items
+    expect(result.cardsCreated).toBe(92);
 
-    const token = await getTokenById(db, "01K4W9A0000000000000000J01");
+    const item = getBundledCellTile(cellId)!
+      .atoms.flatMap((atom) => atom.practice_items)
+      .find((item) => item.slug === "bwr9-gr-vorsteuer-check")!;
+    const token = await getTokenById(db, item.id);
     expect(token).toBeDefined();
     expect(token?.concept).toContain("Forderung");
   });
 
-  it("installs and enrols cleanly into Französisch 9 Imparfait und Objektpronomen", async () => {
+  it("installs and enrols cleanly into the Französisch 9 Academy package", async () => {
     const user = "learner-rs9-fra";
-    const cellId =
-      "de-by:realschule-9-franzoesisch-imparfait-futur-objektpronomen";
+    const cellId = "zam-academy:franzoesisch-realschule-9";
 
     const result = await enrolBundledCell(db, user, cellId);
     expect(result.success).toBe(true);
-    expect(result.cardsCreated).toBe(4); // 2 atoms * 2 items
+    expect(result.cardsCreated).toBe(168);
   });
 
-  it("supports simultaneous enrolment in the remaining Grade 9 school cells without conflict", async () => {
+  it("enrols the Academy successors of all Grade 9 school cells without conflict", async () => {
     const user = "complete-rs9-polymath";
 
     let totalCards = 0;
-    for (const cellId of RS9_CELL_IDS) {
+    for (const cellId of [...RS9_CELL_IDS, ...ACADEMY_RS9_IDS]) {
       const res = await enrolBundledCell(db, user, cellId);
       expect(res.success).toBe(true);
       totalCards += res.cardsCreated;
     }
 
-    const expected = RS9_CELL_IDS.reduce((count, cellId) => {
-      const tile = getBundledCellTile(cellId);
-      return (
-        count +
-        (tile?.atoms.reduce(
-          (items, atom) => items + atom.practice_items.length,
-          0,
-        ) ?? 0)
-      );
-    }, 0);
+    const expected = [...RS9_CELL_IDS, ...ACADEMY_RS9_IDS].reduce(
+      (count, cellId) => {
+        const tile = getBundledCellTile(cellId);
+        return (
+          count +
+          (tile?.atoms.reduce(
+            (items, atom) => items + atom.practice_items.length,
+            0,
+          ) ?? 0)
+        );
+      },
+      0,
+    );
     expect(totalCards).toBe(expected);
 
     const cards = (await db

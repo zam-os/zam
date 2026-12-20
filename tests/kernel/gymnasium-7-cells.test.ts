@@ -1,4 +1,4 @@
-import { mkdtempSync, rmSync } from "node:fs";
+import { existsSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -6,18 +6,20 @@ import {
   type Database,
   enrolBundledCell,
   findBundledCellsForScope,
-  getBundledCell,
   getBundledCellsWithStatus,
   getBundledCellTile,
-  getCard,
   getTokenById,
   listBundledCells,
   openDatabase,
 } from "../../src/kernel/index.js";
 
+// Mathematik 7 moved to zam-academy:mathematik-gymnasium-7; from 0.71.0 the
+// other Grade 7 subjects with an Academy course retire their school cells too.
+// The superseded cells are archived in tests/fixtures/legacy/.
 const GYM7_CELL_IDS = [
-  "de-by:gymnasium-7-mathematik-symmetrie-winkel-dreiecke-kongruenz",
-  "de-by:gymnasium-7-mathematik-rationale-zahlen-gleichungen-prozent",
+  "de-by:gymnasium-7-biologie-sinnesorgane-auge-ohr-nervensystem-skelett",
+];
+const RETIRED_GYM7_IDS = [
   "de-by:gymnasium-7-physik-optik-lichtbrechung-totalreflexion-linsen",
   "de-by:gymnasium-7-physik-mechanik-kraefte-masse-dichte-druck",
   "de-by:gymnasium-7-informatik-objektorientierung-hypertext-datenstrukturen",
@@ -26,9 +28,22 @@ const GYM7_CELL_IDS = [
   "de-by:gymnasium-7-englisch-grammar-present-perfect-modals-conditionals",
   "de-by:gymnasium-7-latein-aci-partizipialkonstruktionen-deklinationen",
   "de-by:gymnasium-7-franzoesisch-passe-compose-relativsaetze-verneinung",
-  "de-by:gymnasium-7-biologie-sinnesorgane-auge-ohr-nervensystem-skelett",
   "de-by:gymnasium-7-geographie-europa-naturraeume-klima-plattentektonik",
   "de-by:gymnasium-7-geschichte-mittelalter-frankenreich-staedte-kreuzzuege-reformation",
+];
+const ACADEMY_GYM7_IDS = [
+  "zam-academy:deutsch-gymnasium-7",
+  "zam-academy:englisch-2fs-gymnasium-7",
+  "zam-academy:englisch-gymnasium-7",
+  "zam-academy:franzoesisch-2fs-gymnasium-7",
+  "zam-academy:franzoesisch-gymnasium-7",
+  "zam-academy:geographie-gymnasium-7",
+  "zam-academy:geschichte-gymnasium-7",
+  "zam-academy:latein-gymnasium-7-l1",
+  "zam-academy:latein-gymnasium-7-l2",
+  "zam-academy:mathematik-gymnasium-7",
+  "zam-academy:nt-gymnasium-7",
+  "zam-academy:physik-gymnasium-7",
 ];
 
 describe("Gymnasium Bayern 7 Curriculum Cells (G9 LehrplanPLUS)", () => {
@@ -47,7 +62,7 @@ describe("Gymnasium Bayern 7 Curriculum Cells (G9 LehrplanPLUS)", () => {
     rmSync(tempDir, { recursive: true, force: true });
   });
 
-  it("lists all bundled cells including all 13 Gymnasium 7 cells", () => {
+  it("lists all remaining Gymnasium 7 school cells and the Academy cells", () => {
     const cells = listBundledCells();
     expect(cells.length).toBeGreaterThanOrEqual(122);
 
@@ -57,6 +72,12 @@ describe("Gymnasium Bayern 7 Curriculum Cells (G9 LehrplanPLUS)", () => {
       expect(cell?.gradeLabel).toContain("Gymnasium");
       expect(cell?.atomCount).toBeGreaterThanOrEqual(2);
     }
+    for (const cellId of ACADEMY_GYM7_IDS) {
+      expect(
+        cells.find((c) => c.id === cellId),
+        `Academy cell ${cellId} must be present`,
+      ).toBeDefined();
+    }
   });
 
   it("finds all Grade 7 Gymnasium cells using findBundledCellsForScope", () => {
@@ -65,8 +86,10 @@ describe("Gymnasium Bayern 7 Curriculum Cells (G9 LehrplanPLUS)", () => {
       schoolType: "gymnasium",
       grade: 7,
     });
-    expect(gym7Cells.length).toBeGreaterThanOrEqual(13);
-    for (const cellId of GYM7_CELL_IDS) {
+    expect(gym7Cells.length).toBeGreaterThanOrEqual(
+      GYM7_CELL_IDS.length + ACADEMY_GYM7_IDS.length,
+    );
+    for (const cellId of [...GYM7_CELL_IDS, ...ACADEMY_GYM7_IDS]) {
       expect(
         gym7Cells.some((c) => c.id === cellId),
         `findBundledCellsForScope should include ${cellId}`,
@@ -74,49 +97,46 @@ describe("Gymnasium Bayern 7 Curriculum Cells (G9 LehrplanPLUS)", () => {
     }
   });
 
-  it("installs and enrols cleanly into Mathematik 7 Symmetrie und Kongruenz", async () => {
+  it("no longer bundles or offers the retired school cells", () => {
+    const cells = listBundledCells();
+    const offered = findBundledCellsForScope({
+      provider: "lehrplanplus-bayern",
+      schoolType: "gymnasium",
+      grade: 7,
+    });
+    for (const cellId of RETIRED_GYM7_IDS) {
+      expect(
+        cells.some((c) => c.id === cellId),
+        cellId,
+      ).toBe(false);
+      expect(
+        offered.some((c) => c.id === cellId),
+        cellId,
+      ).toBe(false);
+      const file = `de-by-${cellId.slice("de-by:".length)}-kvt.json`;
+      expect(
+        existsSync(join(__dirname, "../fixtures/legacy", file)),
+        file,
+      ).toBe(true);
+    }
+  });
+
+  it("installs and enrols cleanly into Academy Mathematik 7 Gymnasium", async () => {
     const user = "learner-gym7-mathe";
-    const cellId =
-      "de-by:gymnasium-7-mathematik-symmetrie-winkel-dreiecke-kongruenz";
+    const cellId = "zam-academy:mathematik-gymnasium-7";
+    const tile = getBundledCellTile(cellId)!;
 
     const res = await enrolBundledCell(db, user, cellId);
     expect(res.success).toBe(true);
-    expect(res.cardsCreated).toBe(8); // 4 atoms * 2 items
+    expect(res.cardsCreated).toBe(132); // 44 atoms * 3 items
 
-    const token = await getTokenById(db, "01K4M7W0000000000000000J03");
+    const firstItem = tile.atoms[0]?.practice_items[0];
+    expect(firstItem).toBeDefined();
+    const token = await getTokenById(db, firstItem!.id);
     expect(token).toBeDefined();
-    expect(token?.concept).toContain("180°");
   });
 
-  it("installs and enrols cleanly into Latein 7 AcI und PC", async () => {
-    const user = "learner-gym7-latein";
-    const cellId =
-      "de-by:gymnasium-7-latein-aci-partizipialkonstruktionen-deklinationen";
-
-    const res = await enrolBundledCell(db, user, cellId);
-    expect(res.success).toBe(true);
-    expect(res.cardsCreated).toBe(4); // 2 atoms * 2 items
-
-    const token = await getTokenById(db, "01K4T7A0000000000000000J01");
-    expect(token).toBeDefined();
-    expect(token?.concept).toContain("Nominativ");
-  });
-
-  it("installs and enrols cleanly into Physik 7 Optik und Brechung", async () => {
-    const user = "learner-gym7-physik";
-    const cellId =
-      "de-by:gymnasium-7-physik-optik-lichtbrechung-totalreflexion-linsen";
-
-    const res = await enrolBundledCell(db, user, cellId);
-    expect(res.success).toBe(true);
-    expect(res.cardsCreated).toBe(4); // 2 atoms * 2 items
-
-    const token = await getTokenById(db, "01K4P7X0000000000000000J03");
-    expect(token).toBeDefined();
-    expect(token?.concept).toContain("optisch DICHTEREN");
-  });
-
-  it("supports simultaneous co-enrolment in ALL 13 Grade 7 Gymnasium cells without conflict", async () => {
+  it("enrols the remaining Grade 7 Gymnasium school cell", async () => {
     const user = "complete-gym7-candidate";
 
     let totalCards = 0;
@@ -126,32 +146,17 @@ describe("Gymnasium Bayern 7 Curriculum Cells (G9 LehrplanPLUS)", () => {
       totalCards += res.cardsCreated;
     }
 
-    // 1 cell (4 atoms) * 8 + 12 cells (2 atoms) * 4 = 8 + 48 = 56 cards
-    // Let's count:
-    // Mathe 1: 4 atoms * 2 = 8
-    // Mathe 2: 2 atoms * 2 = 4
-    // Physik Optik: 2 atoms * 2 = 4
-    // Physik Mech: 2 atoms * 2 = 4
-    // IT: 2 atoms * 2 = 4
-    // D Grammatik: 2 atoms * 2 = 4
-    // D Texte: 2 atoms * 2 = 4
-    // E: 2 atoms * 2 = 4
-    // Latein: 2 atoms * 2 = 4
-    // Französisch: 2 atoms * 2 = 4
-    // Bio: 2 atoms * 2 = 4
-    // Geo: 2 atoms * 2 = 4
-    // Gesch: 2 atoms * 2 = 4
-    // Total = 8 + 12 * 4 = 56 cards
-    expect(totalCards).toBe(56);
+    // One school cell: 2 atoms * 2 items = 4 cards
+    expect(totalCards).toBe(4);
 
     const cards = (await db
       .prepare(`SELECT COUNT(*) as count FROM cards WHERE user_id = ?`)
       .get(user)) as { count: number };
-    expect(cards.count).toBe(56);
+    expect(cards.count).toBe(4);
 
     const statuses = await getBundledCellsWithStatus(db, user);
     const gym7Statuses = statuses.filter((s) => GYM7_CELL_IDS.includes(s.id));
-    expect(gym7Statuses.length).toBe(13);
+    expect(gym7Statuses.length).toBe(GYM7_CELL_IDS.length);
     for (const status of gym7Statuses) {
       expect(status.installed).toBe(true);
       expect(status.enrolled).toBe(true);

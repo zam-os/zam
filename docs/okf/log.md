@@ -1,5 +1,129 @@
 # Log
 
+## 2026-12-20
+
+- **Update** — [Standalone Mobile Libraries](mobile-standalone-libraries.md)
+- **Update** — [Bridge CLI Protocol](bridge-protocol.md)
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-12-19
+
+- **Update** — [Standalone Mobile Libraries](mobile-standalone-libraries.md)
+- **Update** — [Bridge CLI Protocol](bridge-protocol.md)
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-12-18
+
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-12-06
+
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-11-30
+
+- **Update** — [MCP Transport and Surfaces](mcp-surfaces.md)
+
+## 2026-11-28
+
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-11-26
+
+- **Update** — [Token and Card Model](token-card-model.md)
+- **Update** — [Learning Content](learning-content.md)
+- **Update** — [Agent and Library Trust Model](agent-trust-model.md)
+
+## 2026-11-25
+
+- **Update** — [Agent and Library Trust Model](agent-trust-model.md)
+- **Update** — [Learning Content](learning-content.md)
+
+## 2026-11-22
+
+- **Update** — [Learning Content](learning-content.md)
+- **Update** — [Token and Card Model](token-card-model.md)
+- **Update** — [FSRS-6 Scheduling](fsrs-scheduling.md)
+- **Update** — [Standalone Mobile Libraries](mobile-standalone-libraries.md)
+- **Update** — [Bridge CLI Protocol](bridge-protocol.md)
+
+## 2026-11-21
+
+- **Update** — [FSRS-6 Scheduling](fsrs-scheduling.md)
+- **Update** — [Prerequisite Graph and Blocking](prerequisite-blocking.md)
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-11-19
+
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-11-15
+
+- **Update** — [Token and Card Model](token-card-model.md)
+- **Creation** — [Guided Work](guided-work.md)
+- **Update** — [MCP Transport and Surfaces](mcp-surfaces.md)
+
+## 2026-11-14
+
+- **Update** — [Token and Card Model](token-card-model.md)
+- **Update** — [Hands-Free Voice Mode](voice-mode.md)
+
+## 2026-11-13
+
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-11-08
+
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-11-06
+
+- **Update** — [Agent and Library Trust Model](agent-trust-model.md)
+- **Update** — [FSRS-6 Scheduling](fsrs-scheduling.md)
+
+## 2026-11-05
+
+- **Update** — [MCP Transport and Surfaces](mcp-surfaces.md)
+- **Update** — [Learning Cards from Photos and Files](material-import.md)
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-11-04
+
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-10-29
+
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-10-28
+
+- **Update** — [Bridge CLI Protocol](bridge-protocol.md)
+- **Update** — [Learning Cards from Photos and Files](material-import.md)
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-10-27
+
+- **Update** — [Standalone Mobile Libraries](mobile-standalone-libraries.md)
+- **Update** — [Bridge CLI Protocol](bridge-protocol.md)
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-10-26
+
+- **Update** — [Agent and Library Trust Model](agent-trust-model.md)
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-10-25
+
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-10-24
+
+- **Update** — [Token and Card Model](token-card-model.md)
+
+## 2026-10-23
+
+- **Update** — [Token and Card Model](token-card-model.md)
+
 ## 2026-10-21
 
 - **Update** — [Bridge CLI Protocol](bridge-protocol.md)

@@ -1,0 +1,4032 @@
+{
+	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+	"tile_id": "zam-academy:englisch-2fs-gymnasium-9",
+	"version": "2026.12.1",
+	"title": "Englisch 9 Gymnasium (2. Fremdsprache) · ZAM Academy",
+	"description": "English as second foreign language in Bavarian Gymnasium grade 9: discussion and mediation, non-defining and commenting relative clauses, participle clauses, tense survey and indirect speech in all tenses, Australia, New Zealand and London, school systems, careers and applications, literature, film and media literacy.",
+	"publisher": "ZAM Academy",
+	"sources": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/englisch/2-fremdsprache",
+			"label": "ISB · LehrplanPLUS Englisch 9 (2. Fremdsprache)",
+			"checked": "2026-12-03"
+		},
+		{
+			"uri": "https://en.wikipedia.org/wiki/Australia",
+			"label": "Wikipedia · Australia",
+			"checked": "2026-12-03"
+		},
+		{
+			"uri": "https://en.wikipedia.org/wiki/History_of_Australia",
+			"label": "Wikipedia · History of Australia",
+			"checked": "2026-12-03"
+		},
+		{
+			"uri": "https://en.wikipedia.org/wiki/Aboriginal_Australians",
+			"label": "Wikipedia · Aboriginal Australians",
+			"checked": "2026-12-03"
+		},
+		{
+			"uri": "https://en.wikipedia.org/wiki/Commonwealth_of_Nations",
+			"label": "Wikipedia · Commonwealth of Nations",
+			"checked": "2026-12-03"
+		},
+		{
+			"uri": "https://en.wikipedia.org/wiki/New_Zealand",
+			"label": "Wikipedia · New Zealand",
+			"checked": "2026-12-03"
+		},
+		{
+			"uri": "https://en.wikipedia.org/wiki/London",
+			"label": "Wikipedia · London",
+			"checked": "2026-12-03"
+		},
+		{
+			"uri": "https://en.wikipedia.org/wiki/Culture_of_London",
+			"label": "Wikipedia · Culture of London",
+			"checked": "2026-12-03"
+		},
+		{
+			"uri": "https://en.wikipedia.org/wiki/Education_in_the_United_Kingdom",
+			"label": "Wikipedia · Education in the United Kingdom",
+			"checked": "2026-12-03"
+		},
+		{
+			"uri": "https://en.wikipedia.org/wiki/Education_in_the_United_States",
+			"label": "Wikipedia · Education in the United States",
+			"checked": "2026-12-03"
+		},
+		{
+			"uri": "https://www.gov.uk/government/how-government-works",
+			"label": "GOV.UK · How government works",
+			"checked": "2026-12-03"
+		},
+		{
+			"uri": "https://www.usa.gov/branches-of-government",
+			"label": "USAGov · Branches of the U.S. government",
+			"checked": "2026-12-03"
+		}
+	],
+	"atoms": [
+		{
+			"id": "01M8NF4J0P2BKHK5Q85VW9VKBH",
+			"atom_uri": "urn:zam:atom:01M8NF4J0P2BKHK5Q85VW9VKBH",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-podcast-aus",
+			"title": "Aussie Podcast: Listening Down Under",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-podcast-aus",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "talk",
+					"topic_title": "Kommunizieren, Diskutieren & Mitteln"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8Q70TGWW8S2SX2W0WAKJGHN",
+					"slug": "e9s-podcast-aus-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Womit beginnst du beim Hören eines australischen Podcasts, bevor du Details notierst?",
+					"concept": "Erst Gesamtaussage und Stimmung sichern, dann gezielt Details und Absichten heraushören.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-podcast-aus",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Erst Gesamtaussage und Stimmung sichern, dann gezielt Details und Absichten heraushören.",
+							"Du schreibst jedes unbekannte Wort wörtlich mit und suchst erst danach das Thema."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8P0KBFKT47VB7K5MAJJX241",
+					"slug": "e9s-podcast-aus-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Why does Jack check the sea at sunrise?",
+					"concept": "Because currents can change overnight and surprise swimmers.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-podcast-aus",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Because currents can change overnight and surprise swimmers.",
+							"Because the beach opens only at sunrise for surfers."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PXEB4BT750ESZ8ETRAZKD4",
+					"slug": "e9s-podcast-aus-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Formuliere auf Englisch zwei Höraussagen aus dem Podcast neu: Was prüft Jack am Morgen und welchen Rat gibt er Badegästen? Vergleiche danach mit dem Muster.",
+					"concept": "Jack checks the swell and the rips at sunrise because they can change overnight.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-podcast-aus",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Jack checks the swell and the rips at sunrise because they can change overnight. He advises swimmers to stay between the red and yellow flags and to ask a lifesaver when they feel unsure."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8NMHA7Q28ANDKCD6B18MDNG",
+			"atom_uri": "urn:zam:atom:01M8NMHA7Q28ANDKCD6B18MDNG",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-discussion-skills",
+			"title": "Discussion Round: Interrupting Politely",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-discussion-skills",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "talk",
+					"topic_title": "Kommunizieren, Diskutieren & Mitteln"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8QCY493SVZMBPPF24Y296P4",
+					"slug": "e9s-discussion-skills-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie widersprichst du in einer Diskussion höflich, ohne das Gespräch abzuwürgen?",
+					"concept": "Erst kurz rückmelden, dann höflich unterbrechen und deinen Grund mit einem Beispiel anschließen.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-discussion-skills",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Erst kurz rückmelden, dann höflich unterbrechen und deinen Grund mit einem Beispiel anschließen.",
+							"Du fällst der anderen Person ins Wort und wechselst sofort das Thema."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PTN0MN383KZVQG1A19AM6Z",
+					"slug": "e9s-discussion-skills-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: What does Ben do before he disagrees with Mia?",
+					"concept": "He gives a backchannel signal and interrupts politely before naming his worry.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-discussion-skills",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"He gives a backchannel signal and interrupts politely before naming his worry.",
+							"He changes the topic to homework without listening to Mia."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8QAAVKNDJ0927ZSJ4JBMVK4",
+					"slug": "e9s-discussion-skills-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Formuliere auf Englisch einen höflichen Einwand zu der Aussage „Phones always help learning“: Zeige zuerst Verständnis und nenne dann deine Sorge mit einem Beispiel.",
+					"concept": "I see your point, but sorry to interrupt — short videos can also waste a lot of time in class.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-discussion-skills",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "I see your point, but sorry to interrupt — short videos can also waste a lot of time in class. On the other hand, a class blog can make our research useful for everyone."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8P7NWGMZ0JY7Z6GXCYJCHXY",
+			"atom_uri": "urn:zam:atom:01M8P7NWGMZ0JY7Z6GXCYJCHXY",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-commercials-analyse",
+			"title": "Commercials: Selling with Sound and Images",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-commercials-analyse",
+			"prerequisites": [
+				{
+					"atom_id": "01M8NF4J0P2BKHK5Q85VW9VKBH",
+					"type": "hard",
+					"rationale": "Builds on e9s-podcast-aus."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "talk",
+					"topic_title": "Kommunizieren, Diskutieren & Mitteln"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PN10WE404DG6MQZ30YM7MT",
+					"slug": "e9s-commercials-analyse-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche drei Blickpunkte entlarven die Absicht eines Werbespots?",
+					"concept": "Entscheide bei Werbung immer zwischen gezeigtem Gefühl, versprochenem Nutzen und fehlender Information.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-commercials-analyse",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Entscheide bei Werbung immer zwischen gezeigtem Gefühl, versprochenem Nutzen und fehlender Information.",
+							"Nur Laufzeit und Musikstil des Spots entscheiden über seine Absicht."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PDZC5FZ34S4CS7EFJ9WB1P",
+					"slug": "e9s-commercials-analyse-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Welche Verkaufsabsicht verfolgt der Spot vor allem?",
+					"concept": "Er verkauft ein Sommer- und Gemeinschaftsgefühl und drängt mit knapper Zeit zum schnellen Kauf.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-commercials-analyse",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Er verkauft ein Sommer- und Gemeinschaftsgefühl und drängt mit knapper Zeit zum schnellen Kauf.",
+							"Er erklärt ausführlich Preis und Inhaltsstoffe des Getränks."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8NA568EWBBFAW6RW5BZXAFQ",
+					"slug": "e9s-commercials-analyse-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Beschreibe auf Englisch in drei Sätzen, was der Spot zeigt, welches Gefühl er erzeugt und welche Information fehlt. Vergleiche danach mit dem Muster.",
+					"concept": "The spot shows laughing friends at a beach party with music and bikes.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-commercials-analyse",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The spot shows laughing friends at a beach party with music and bikes. It sells a happy summer feeling and a sense of belonging more than product facts. Price and sugar information are missing, and the short offer creates pressure to buy quickly."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8NMDKXTTYZPS4PPF70B4S34",
+			"atom_uri": "urn:zam:atom:01M8NMDKXTTYZPS4PPF70B4S34",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-short-talk-apply",
+			"title": "Short Talk: Internship, School and Surveys",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-short-talk-apply",
+			"prerequisites": [
+				{
+					"atom_id": "01M8NMHA7Q28ANDKCD6B18MDNG",
+					"type": "hard",
+					"rationale": "Builds on e9s-discussion-skills."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "talk",
+					"topic_title": "Kommunizieren, Diskutieren & Mitteln"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8Q7WGFP8B0YKZJ7EMG9NSMC",
+					"slug": "e9s-short-talk-apply-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie ist ein überzeugender Kurzvortrag oder eine Videobewerbung aufgebaut?",
+					"concept": "Baue Vortrag und Videobewerbung aus Einstieg, belegter Erfahrung und begründetem Schluss auf.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-short-talk-apply",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Baue Vortrag und Videobewerbung aus Einstieg, belegter Erfahrung und begründetem Schluss auf.",
+							"Du zählst allgemeine Stärken ohne Beispiel auf und endest ohne Begründung."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PF6HYHSJM9PJRH74FZD0B6",
+					"slug": "e9s-short-talk-apply-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Warum wirkt Noras Videobewerbung überzeugend?",
+					"concept": "Weil sie Erfahrung, Stärken und Wunsch mit passenden Beispielen aus der Schulbibliothek belegt.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-short-talk-apply",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Weil sie Erfahrung, Stärken und Wunsch mit passenden Beispielen aus der Schulbibliothek belegt.",
+							"Weil sie nur ihren Namen und ihr Alter ohne Beispiele nennt."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8Q6M2EG9NPRS3JJB3Q4PBNZ",
+					"slug": "e9s-short-talk-apply-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Formuliere auf Englisch eine kurze Videobewerbung für einen Ferienjob deiner Wahl: Stelle dich vor, nenne eine Erfahrung und begründe deinen Wunsch am Schluss.",
+					"concept": "Hello, I am Ben, fifteen, from Regensburg.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-short-talk-apply",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Hello, I am Ben, fifteen, from Regensburg. I repaired bikes in our school workshop and helped neighbours with small fixes. I am careful and friendly, so I would love to work in your bike shop in August and learn from your team."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8QJWCW4VDC2J4BAQMNEWBCZ",
+			"atom_uri": "urn:zam:atom:01M8QJWCW4VDC2J4BAQMNEWBCZ",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-mediation-everyday",
+			"title": "Mediation in Everyday Life: Tours and Interviews",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-mediation-everyday",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "talk",
+					"topic_title": "Kommunizieren, Diskutieren & Mitteln"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8QN8BY1PC65GE91GF0A2FDZ",
+					"slug": "e9s-mediation-everyday-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was überträgst du bei der mündlichen Sprachmittlung einer Stadtführung vollständig?",
+					"concept": "Übertrage immer situationsbezogen den Sinn und erkläre schwierige Begriffe mit einfachen Worten.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-mediation-everyday",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Übertrage immer situationsbezogen den Sinn und erkläre schwierige Begriffe mit einfachen Worten.",
+							"Du übersetzt jedes Wort einzeln, auch wenn Zeiten und Treffpunkte dabei verloren gehen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PRZ6P5VDWV1486R09GYEF6",
+					"slug": "e9s-mediation-everyday-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Welche Information muss in der englischen Mittlung unbedingt erhalten bleiben?",
+					"concept": "Dauer der Führung, Schließzeit des Museums und Treffpunkt für müde Gäste im Café.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-mediation-everyday",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Dauer der Führung, Schließzeit des Museums und Treffpunkt für müde Gäste im Café.",
+							"Nur der Name der Stadt ohne Zeiten und Orte."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8N1GPC8NDAA9PDNJSTM9PFA",
+					"slug": "e9s-mediation-everyday-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Übertrage die Durchsage mündlich sinngemäß ins Englische: Begrüße die Gäste, nenne Dauer, Schließzeit und den Warteort für müde Gäste.",
+					"concept": "Welcome to Rothenburg! Our guided tour takes about ninety minutes.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-mediation-everyday",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Welcome to Rothenburg! Our guided tour takes about ninety minutes. Afterwards you can visit the town wall on your own, but the crime museum already closes at five today. If you feel tired, you can wait in the café on the market square and we will pick you up there."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8PRM1JR500XHG0VC9CGEZ2E",
+			"atom_uri": "urn:zam:atom:01M8PRM1JR500XHG0VC9CGEZ2E",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-mediation-complex",
+			"title": "Mediation: Australia Blog and School Chart",
+			"domain": "englisch/talk",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-mediation-complex",
+			"prerequisites": [
+				{
+					"atom_id": "01M8QJWCW4VDC2J4BAQMNEWBCZ",
+					"type": "hard",
+					"rationale": "Builds on e9s-mediation-everyday."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "talk",
+					"topic_title": "Kommunizieren, Diskutieren & Mitteln"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8NB3DWB1X9F928EHN733J25",
+					"slug": "e9s-mediation-complex-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Teile eines Reiseblogs oder Schaubilds mittelst du vollständig, welche kürzt du?",
+					"concept": "Wähle bei Blog und Schaubild Überschrift, Kernzahlen und Folgen aus und kürze nur Beispiele.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-mediation-complex",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Wähle bei Blog und Schaubild Überschrift, Kernzahlen und Folgen aus und kürze nur Beispiele.",
+							"Du kürzt Überschriften und Kernzahlen und behältst nur Anekdoten ausführlich."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PQSEH0T8811CEJAZZADWZB",
+					"slug": "e9s-mediation-complex-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Welche Umkehrung ist für englische Leser die wichtigste Zusatzinformation?",
+					"concept": "Im Dezember ist in Sydney Sommer, während in Deutschland Winter herrscht.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-mediation-complex",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Im Dezember ist in Sydney Sommer, während in Deutschland Winter herrscht.",
+							"Dass Sydney im Dezember besonders leer und kalt ist."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8Q97ZXBF37TG85305WJEPF8",
+					"slug": "e9s-mediation-complex-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Übertrage den Blogauszug sinngemäß ins Englische: Erhalte Jahreszeiten, Entfernung und den respektvollen Hinweis zu Uluru.",
+					"concept": "Sydney is surprising in December: while it is winter in Germany, families swim at Bondi Beach there.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-mediation-complex",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Sydney is surprising in December: while it is winter in Germany, families swim at Bondi Beach there. If you want to visit Uluru, plan a domestic flight, because the rock lies in the middle of the Outback, thousands of kilometres from the coast. Please respect Aboriginal sacred sites and do not climb Uluru."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8QFT4EN3Z11QZW8A2169FS3",
+			"atom_uri": "urn:zam:atom:01M8QFT4EN3Z11QZW8A2169FS3",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-relative-nondefining",
+			"title": "Non-Defining Relative Clauses: Extra Information",
+			"domain": "englisch/links",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-relative-nondefining",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "links",
+					"topic_title": "Sätze verknüpfen & betonen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8QP7006YWWPDGQC4F2AJPP4",
+					"slug": "e9s-relative-nondefining-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Woran erkennst du einen nicht-bestimmenden Relativsatz sicher?",
+					"concept": "Setze Zusatzinformation zwischen Kommas und prüfe, ob der Hauptsatz ohne Relativsatz bestehen bleibt.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-relative-nondefining",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Setze Zusatzinformation zwischen Kommas und prüfe, ob der Hauptsatz ohne Relativsatz bestehen bleibt.",
+							"Der Hauptsatz wird ohne den Relativsatz unverständlich, weil ihm das Subjekt fehlt."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8NCDJ7VQGZ5C967E8EQTP2W",
+					"slug": "e9s-relative-nondefining-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: What happens if you leave out the clause which is Australia's largest city?",
+					"concept": "The main sentence stays complete because the clause only adds extra information.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-relative-nondefining",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The main sentence stays complete because the clause only adds extra information.",
+							"The sentence loses its subject and becomes meaningless."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8P2CRRYQ302BD97A0SK216B",
+					"slug": "e9s-relative-nondefining-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Ergänze auf Englisch den Satz mit einem nicht-bestimmenden Relativsatz: „London, ___, is home to millions of people.“ Nutze eine passende Zusatzinformation aus dem Materialstil.",
+					"concept": "London, which stands on the River Thames, is home to millions of people from many cultures.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-relative-nondefining",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "London, which stands on the River Thames, is home to millions of people from many cultures."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8QSK627T5208816VBGGN9RD",
+			"atom_uri": "urn:zam:atom:01M8QSK627T5208816VBGGN9RD",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-relative-commenting",
+			"title": "Commenting Relative Clauses: What It Means for the Whole Sentence",
+			"domain": "englisch/links",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-relative-commenting",
+			"prerequisites": [
+				{
+					"atom_id": "01M8QFT4EN3Z11QZW8A2169FS3",
+					"type": "hard",
+					"rationale": "Builds on e9s-relative-nondefining."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "links",
+					"topic_title": "Sätze verknüpfen & betonen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8P1RCXGD4FA9XNNN84VQSXE",
+					"slug": "e9s-relative-commenting-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Worauf bezieht sich which in einem satzkommentierenden Relativsatz?",
+					"concept": "Frage bei which immer, ob es ein Wort erklärt oder den ganzen Satz kommentiert und fortführt.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-relative-commenting",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Frage bei which immer, ob es ein Wort erklärt oder den ganzen Satz kommentiert und fortführt.",
+							"Es erklärt immer nur das unmittelbar vorhergehende Nomen genauer."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8N4Q52DT56ZKYZ6YFFA0JJ4",
+					"slug": "e9s-relative-commenting-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Worauf bezieht sich which in dem Satz „The bus arrived late, which was annoying“?",
+					"concept": "Auf die ganze Verspätung des Busses und ihre ärgerliche Folge.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-relative-commenting",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Auf die ganze Verspätung des Busses und ihre ärgerliche Folge.",
+							"Nur auf das einzelne Wort bus als Sache."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8QY3DZPCE57PT5608R0MARF",
+					"slug": "e9s-relative-commenting-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Verbinde auf Englisch die zwei Aussagen mit einem kommentierenden Relativsatz: „The train was cancelled. That meant we missed the match.“",
+					"concept": "The train was cancelled, which meant we missed the match.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-relative-commenting",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The train was cancelled, which meant we missed the match."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8NJNBADJWCW12DQMV799HT4",
+			"atom_uri": "urn:zam:atom:01M8NJNBADJWCW12DQMV799HT4",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-participle-linking",
+			"title": "Participle Clauses I: Linking Actions with -ing",
+			"domain": "englisch/links",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-participle-linking",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "links",
+					"topic_title": "Sätze verknüpfen & betonen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8N58G8Q7GN4Z2DWBVSN7ZA6",
+					"slug": "e9s-participle-linking-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wann darfst du einen Nebensatz zum Partizipialsatz mit ing-Form verkürzen?",
+					"concept": "Verkürze nur, wenn Haupt- und Nebensatz dasselbe Subjekt teilen und die Zeitfolge klar bleibt.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-participle-linking",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Verkürze nur, wenn Haupt- und Nebensatz dasselbe Subjekt teilen und die Zeitfolge klar bleibt.",
+							"Immer, auch wenn Haupt- und Nebensatz verschiedene Subjekte haben."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8P94DH810EVNHXGATX1N18A",
+					"slug": "e9s-participle-linking-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Why can While the pupils walked be shortened to Walking through the park?",
+					"concept": "Because the pupils walk and photograph, so both actions share the same subject.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-participle-linking",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Because the pupils walk and photograph, so both actions share the same subject.",
+							"Because every long sentence may drop its subject without checking."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8NSDY4TY96Y90DF51PE9H5G",
+					"slug": "e9s-participle-linking-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Verkürze auf Englisch den Satz mit einem Partizipialsatz: „While we explored London, we visited the British Museum.“",
+					"concept": "Exploring London, we visited the British Museum on a rainy afternoon.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-participle-linking",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Exploring London, we visited the British Museum on a rainy afternoon."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8P6HWEKA7KW3SV0HBT19JKF",
+			"atom_uri": "urn:zam:atom:01M8P6HWEKA7KW3SV0HBT19JKF",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-participle-shortening",
+			"title": "Participle Clauses II: Shortening with Past and Perfect Forms",
+			"domain": "englisch/links",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-participle-shortening",
+			"prerequisites": [
+				{
+					"atom_id": "01M8NJNBADJWCW12DQMV799HT4",
+					"type": "hard",
+					"rationale": "Builds on e9s-participle-linking."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "links",
+					"topic_title": "Sätze verknüpfen & betonen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PQD3QDF323NDP91GG025HR",
+					"slug": "e9s-participle-shortening-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Partizipform zeigt eine abgeschlossene Vorhandlung im Aktiv?",
+					"concept": "Entscheide zuerst Aktiv oder Passiv und danach, ob die Nebenhandlung vorher abgeschlossen sein muss.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-participle-shortening",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Entscheide zuerst Aktiv oder Passiv und danach, ob die Nebenhandlung vorher abgeschlossen sein muss.",
+							"Die bloße ing-Form ohne having zeigt jede Vorzeitigkeit im Aktiv an."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8QP6PGD6NPKCH52S7Z6WGJ0",
+					"slug": "e9s-participle-shortening-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Welche Form drückt eine vorher abgeschlossene aktive Handlung aus?",
+					"concept": "Having mit Vergangenheitspartizip, zum Beispiel Having read the rules.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-participle-shortening",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Having mit Vergangenheitspartizip, zum Beispiel Having read the rules.",
+							"Nur die ing-Form ohne having für jede Zeitfolge."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PNZTE93R3K0MXNT0ZGRTN9",
+					"slug": "e9s-participle-shortening-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Formuliere auf Englisch mit Partizipialsatz um: „After we had packed our bags, we left the hostel.“",
+					"concept": "Having packed our bags, we left the hostel before sunrise.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-participle-shortening",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Having packed our bags, we left the hostel before sunrise."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8Q94CJ39PFA7RVRSBWFS7PC",
+			"atom_uri": "urn:zam:atom:01M8Q94CJ39PFA7RVRSBWFS7PC",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-ing-infinitive-overview",
+			"title": "-ing Forms at a Glance: Gerund, Participle and Infinitive",
+			"domain": "englisch/links",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-ing-infinitive-overview",
+			"prerequisites": [
+				{
+					"atom_id": "01M8NJNBADJWCW12DQMV799HT4",
+					"type": "hard",
+					"rationale": "Builds on e9s-participle-linking."
+				},
+				{
+					"atom_id": "01M8P6HWEKA7KW3SV0HBT19JKF",
+					"type": "hard",
+					"rationale": "Builds on e9s-participle-shortening."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "links",
+					"topic_title": "Sätze verknüpfen & betonen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8Q0S9XWD9DPT4EABAV7BMEX",
+					"slug": "e9s-ing-infinitive-overview-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie unterscheiden sich stopped smoking und stopped to smoke in der Bedeutung?",
+					"concept": "Entscheide bei jedem Verb zuerst, ob eine stattgefundene oder eine noch geplante Handlung gemeint ist.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-ing-infinitive-overview",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Entscheide bei jedem Verb zuerst, ob eine stattgefundene oder eine noch geplante Handlung gemeint ist.",
+							"Beide Formen bedeuten, dass er anhielt, um eine Zigarette zu rauchen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8P4RVXARP046B5HNJQHQJ69",
+					"slug": "e9s-ing-infinitive-overview-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Was bedeutet „He stopped to smoke“ im Gegensatz zu „He stopped smoking“?",
+					"concept": "Er hielt an, um zu rauchen, statt dauerhaft mit dem Rauchen aufzuhören.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-ing-infinitive-overview",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Er hielt an, um zu rauchen, statt dauerhaft mit dem Rauchen aufzuhören.",
+							"Er gab das Rauchen für immer auf und rührte keine Zigarette an."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8N7E02BWYWCZWVX0ZZ2E072",
+					"slug": "e9s-ing-infinitive-overview-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Erkläre auf Englisch den Unterschied in einem Satzpaar mit stop und in einem Satzpaar mit remember. Nutze je ein Beispiel aus dem Sport.",
+					"concept": "He stopped running to tie his shoe, but last year he stopped smoking for good health.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-ing-infinitive-overview",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "He stopped running to tie his shoe, but last year he stopped smoking for good health. Remember to stretch before the match, and remember winning the final last spring."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8P2HCVDX78SHJWVNYP08XXR",
+			"atom_uri": "urn:zam:atom:01M8P2HCVDX78SHJWVNYP08XXR",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-do-emphasis",
+			"title": "Emphasis with do: Stressing What Really Matters",
+			"domain": "englisch/links",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-do-emphasis",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "links",
+					"topic_title": "Sätze verknüpfen & betonen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PZ5Z9E8PDE4B0C3GHPBMGG",
+					"slug": "e9s-do-emphasis-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Form folgt nach betontem do oder did im Satz?",
+					"concept": "Setze do oder did nur für echte Betonung und lasse danach immer die Grundform folgen.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-do-emphasis",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Setze do oder did nur für echte Betonung und lasse danach immer die Grundform folgen.",
+							"Nach did folgt die Vergangenheitsform des Vollverbs, zum Beispiel did enjoyed."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8NPCM3GDX0CDAF0HADK33PW",
+					"slug": "e9s-do-emphasis-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Why does speaker B say I do help instead of only I help?",
+					"concept": "To stress the correction after a negative claim and insist the statement is true.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-do-emphasis",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"To stress the correction after a negative claim and insist the statement is true.",
+							"To turn the sentence into a polite question about the project."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PM5E87CBHEQZ5SZVV121R0",
+					"slug": "e9s-do-emphasis-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Antworte auf Englisch betont auf den Vorwurf „You do not practise English at home“: Bestätige deine Übung mit do und nenne ein Beispiel.",
+					"concept": "I do practise English at home — I listen to a short podcast every evening and note three new phrases in my book.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-do-emphasis",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "I do practise English at home — I listen to a short podcast every evening and note three new phrases in my book."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8MZZBKBQBZ6B7F6JX46YPKG",
+			"atom_uri": "urn:zam:atom:01M8MZZBKBQBZ6B7F6JX46YPKG",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-would-usedto",
+			"title": "Would and Used To: Habits Then and Now",
+			"domain": "englisch/time-speech",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-would-usedto",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "time-speech",
+					"topic_title": "Zeit, Gewohnheit & Wiedergabe"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8N80WASP421S2A50Z1P324X",
+					"slug": "e9s-would-usedto-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wofür steht used to, wofür would in Erinnerungen?",
+					"concept": "Prüfe zuerst Zustand oder wiederholte Handlung und wähle danach used to oder would.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-would-usedto",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Prüfe zuerst Zustand oder wiederholte Handlung und wähle danach used to oder would.",
+							"Would beschreibt auch bloße Zustände wie would live in einem Häuschen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8QW7ZH01HCWWPWN6HT7ZRGC",
+					"slug": "e9s-would-usedto-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Why is used to live correct but would live wrong in the cottage sentence?",
+					"concept": "Because living in the cottage is a past state, and would only retell repeated past actions.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-would-usedto",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Because living in the cottage is a past state, and would only retell repeated past actions.",
+							"Because would can never appear in a story about the past."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8NBYJ5CVKPNGS2KM79NTQJ0",
+					"slug": "e9s-would-usedto-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Formuliere auf Englisch zwei Sätze über deine Kindheit: Einen mit used to für einen früheren Zustand und einen mit would für eine wiederholte Handlung im Sommer.",
+					"concept": "I used to live near my primary school and walk there alone.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-would-usedto",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "I used to live near my primary school and walk there alone. Every summer we would swim in the river after lunch and dry our towels on the warm stones."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8PAE41KBEZMQX8891GE5VAN",
+			"atom_uri": "urn:zam:atom:01M8PAE41KBEZMQX8891GE5VAN",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-tense-aspect-survey",
+			"title": "Tense and Aspect Survey: Choosing the Right Time Lens",
+			"domain": "englisch/time-speech",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-tense-aspect-survey",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "time-speech",
+					"topic_title": "Zeit, Gewohnheit & Wiedergabe"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8N3X17WCJWQP24D8JJQ50Y4",
+					"slug": "e9s-tense-aspect-survey-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Zeitlinse betont ein zählbares Ergebnis bis jetzt?",
+					"concept": "Frage bei jeder Form, ob Fakt, Vorgang oder Ergebnis bis jetzt im Vordergrund stehen soll.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-tense-aspect-survey",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Frage bei jeder Form, ob Fakt, Vorgang oder Ergebnis bis jetzt im Vordergrund stehen soll.",
+							"Die Verlaufsform zählt Ergebnisse bis jetzt, zum Beispiel is writing twelve reviews."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PJ39WCQ79GN61CJ047XGGF",
+					"slug": "e9s-tense-aspect-survey-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Was betont der Satz „He has written twelve reviews this year“ besonders?",
+					"concept": "Das zählbare Ergebnis bis zum jetzigen Zeitpunkt in diesem Jahr.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-tense-aspect-survey",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Das zählbare Ergebnis bis zum jetzigen Zeitpunkt in diesem Jahr.",
+							"Nur den genauen Moment des Schreibens am Schreibtisch."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8QK0N4H62HRXHEX42GFB7WR",
+					"slug": "e9s-tense-aspect-survey-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Ordne auf Englisch drei Sätze zu einer Person deiner Wahl: Ein Fakt im einfachen Präsens, ein Vorgang gerade jetzt und ein Ergebnis bis jetzt im Perfekt.",
+					"concept": "Mara plays hockey for our school team and trains twice a week.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-tense-aspect-survey",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Mara plays hockey for our school team and trains twice a week. At the moment she is packing her bag for the final. She has scored five goals this season and feels proud."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8QBN86M2PNJXBWXD9PZAMDX",
+			"atom_uri": "urn:zam:atom:01M8QBN86M2PNJXBWXD9PZAMDX",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-future-choices",
+			"title": "Future Choices: Will, Going To, Present Forms",
+			"domain": "englisch/time-speech",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-future-choices",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PAE41KBEZMQX8891GE5VAN",
+					"type": "hard",
+					"rationale": "Builds on e9s-tense-aspect-survey."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "time-speech",
+					"topic_title": "Zeit, Gewohnheit & Wiedergabe"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8QQPD85GXSRTD52R8NB6V3F",
+					"slug": "e9s-future-choices-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Zukunftsform passt zu einem festen Fahrplan?",
+					"concept": "Entscheide bei jedem Zukunftssatz zuerst, ob Entscheidung, Plan oder Fahrplan gemeint ist.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-future-choices",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Entscheide bei jedem Zukunftssatz zuerst, ob Entscheidung, Plan oder Fahrplan gemeint ist.",
+							"Für Fahrpläne steht immer will, weil alles Zukünftige spontan entschieden wird."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PSTWXHQTCM8ZKD8Q0EJ6QM",
+					"slug": "e9s-future-choices-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Why does the text say The ferry leaves and not The ferry will leave?",
+					"concept": "Because a timetable fact is expressed with the present simple, not a spontaneous promise.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-future-choices",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Because a timetable fact is expressed with the present simple, not a spontaneous promise.",
+							"Because ferries can never be talked about with will."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8QRH2M5QN24XG7DS214TXFA",
+					"slug": "e9s-future-choices-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Formuliere auf Englisch drei Zukunftssätze: Ein spontanes Versprechen mit will, einen festen Plan mit going to und eine Fahrplanzeit im Präsens.",
+					"concept": "I will carry your bag upstairs, I promise.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-future-choices",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "I will carry your bag upstairs, I promise. We are going to visit London in October and stay with a host family. The train leaves at half past seven, so we meet at seven."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8NXK0EXEZZN7ZYXBB5M8NFY",
+			"atom_uri": "urn:zam:atom:01M8NXK0EXEZZN7ZYXBB5M8NFY",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-indirect-speech-tenses",
+			"title": "Indirect Speech I: Statements in All Tenses",
+			"domain": "englisch/time-speech",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-indirect-speech-tenses",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PAE41KBEZMQX8891GE5VAN",
+					"type": "hard",
+					"rationale": "Builds on e9s-tense-aspect-survey."
+				},
+				{
+					"atom_id": "01M8QBN86M2PNJXBWXD9PZAMDX",
+					"type": "hard",
+					"rationale": "Builds on e9s-future-choices."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "time-speech",
+					"topic_title": "Zeit, Gewohnheit & Wiedergabe"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8N9WDRXGXZ5FZ6FW8AE51HY",
+					"slug": "e9s-indirect-speech-tenses-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was verschiebst du in der indirekten Rede nach said gemeinsam?",
+					"concept": "Verschiebe Zeit, Pronomen und Zeitangaben gemeinsam und prüfe jede Stufe an der direkten Rede.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-indirect-speech-tenses",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Verschiebe Zeit, Pronomen und Zeitangaben gemeinsam und prüfe jede Stufe an der direkten Rede.",
+							"Nur das Verb verschiebst du, Pronomen und Zeitangaben bleiben unverändert."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8Q5MGPY3VBQVCQS36YVVQMV",
+					"slug": "e9s-indirect-speech-tenses-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Was geschieht mit „I will send it tomorrow“ in der indirekten Rede nach said?",
+					"concept": "Aus will wird would und aus tomorrow wird the next day, das Pronomen wechselt zu he.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-indirect-speech-tenses",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Aus will wird would und aus tomorrow wird the next day, das Pronomen wechselt zu he.",
+							"Die Zeit bleibt unverändert, weil indirekte Rede nie Zeiten verschiebt."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8NBZSEBADJQ20655C4GKGPH",
+					"slug": "e9s-indirect-speech-tenses-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Setze auf Englisch in indirekte Rede: „Lena said: ‘I am preparing my interview today.’“ Passe Verbform und Zeitangabe an.",
+					"concept": "Lena said that she was preparing her interview that day.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-indirect-speech-tenses",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Lena said that she was preparing her interview that day."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8Q8YPVKQBBCVV21J3QFHHDK",
+			"atom_uri": "urn:zam:atom:01M8Q8YPVKQBBCVV21J3QFHHDK",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-indirect-questions-commands",
+			"title": "Indirect Speech II: Questions, Requests and Advice",
+			"domain": "englisch/time-speech",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-indirect-questions-commands",
+			"prerequisites": [
+				{
+					"atom_id": "01M8NXK0EXEZZN7ZYXBB5M8NFY",
+					"type": "hard",
+					"rationale": "Builds on e9s-indirect-speech-tenses."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "time-speech",
+					"topic_title": "Zeit, Gewohnheit & Wiedergabe"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8QCCWE5NK4NJKJ8W9YRFTMV",
+					"slug": "e9s-indirect-questions-commands-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie gibst du eine Bitte wie Please send the form indirekt wieder?",
+					"concept": "Entscheide zuerst Fragetyp oder Aufforderung und baue danach die indirekte Form ohne Fragewortstellung.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-indirect-questions-commands",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Entscheide zuerst Fragetyp oder Aufforderung und baue danach die indirekte Form ohne Fragewortstellung.",
+							"Mit if und Fragezeichen in umgekehrter Wortstellung wie in der direkten Frage."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8N0G928KNK8STT1ZE9SV7PY",
+					"slug": "e9s-indirect-questions-commands-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: How do you report Please send the form as indirect speech?",
+					"concept": "With ask plus object plus to-infinitive, as in She asked me to send the form.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-indirect-questions-commands",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"With ask plus object plus to-infinitive, as in She asked me to send the form.",
+							"With if and a question mark at the end of the sentence."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8P2GPZ3JME92KPXA8V6ZP5Y",
+					"slug": "e9s-indirect-questions-commands-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Gib auf Englisch indirekt wieder: „‘Do you need help with your CV?’ the teacher asked.“ Nutze whether und die passende Zeitverschiebung.",
+					"concept": "The teacher asked whether I needed help with my CV and offered to read my draft.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-indirect-questions-commands",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The teacher asked whether I needed help with my CV and offered to read my draft."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8N2DRY6X5TYX8ZY4EAENQ3F",
+			"atom_uri": "urn:zam:atom:01M8N2DRY6X5TYX8ZY4EAENQ3F",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-australia-map",
+			"title": "Australia Map: Coast, Outback and Reef",
+			"domain": "englisch/down-under",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-australia-map",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "down-under",
+					"topic_title": "Australien, Neuseeland & London"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8NVJ69HPTE7XDK52QTFRYY9",
+					"slug": "e9s-australia-map-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie beschreibst du Orte in Australien für eine Reiseplanung sicher?",
+					"concept": "Beschreibe Orte immer mit Küste oder Inland, Himmelsrichtung und Entfernung zum nächsten bekannten Punkt.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-australia-map",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Beschreibe Orte immer mit Küste oder Inland, Himmelsrichtung und Entfernung zum nächsten bekannten Punkt.",
+							"Du nennst nur Städtenamen, Entfernungen und Himmelsrichtungen brauchst du nicht."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8P476B3Y4N7Q2VZQBHB41CW",
+					"slug": "e9s-australia-map-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Wo leben die meisten Menschen in Australien vor allem?",
+					"concept": "In Küstenstädten wie Sydney im Osten und Perth im Westen.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-australia-map",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"In Küstenstädten wie Sydney im Osten und Perth im Westen.",
+							"Gleichmäßig verteilt über das gesamte trockene Inland."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PXCVRMDE8XXH115J8BD9FZ",
+					"slug": "e9s-australia-map-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Beschreibe auf Englisch die Lage von Sydney, Uluru und dem Riff in je einem Satz. Nutze Küste, Mitte und Nordosten als Orientierung.",
+					"concept": "Sydney lies on the east coast and is Australia's largest city.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-australia-map",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Sydney lies on the east coast and is Australia's largest city. Uluru stands near the centre of the continent in the red Outback. The Great Barrier Reef lies off Cairns in the north-east and shelters thousands of sea animals."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8PJQVYXDJ855JTSKP8H78CM",
+			"atom_uri": "urn:zam:atom:01M8PJQVYXDJ855JTSKP8H78CM",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-australia-history-commonwealth",
+			"title": "Australia, Empire and Commonwealth: From Colony to Partnership",
+			"domain": "englisch/down-under",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-australia-history-commonwealth",
+			"prerequisites": [
+				{
+					"atom_id": "01M8N2DRY6X5TYX8ZY4EAENQ3F",
+					"type": "hard",
+					"rationale": "Builds on e9s-australia-map."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "down-under",
+					"topic_title": "Australien, Neuseeland & London"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PDT4BKDNJQX7DK9G056CKD",
+					"slug": "e9s-australia-history-commonwealth-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was ist das Commonwealth heute im Unterschied zum früheren Empire?",
+					"concept": "Unterscheide immer zwischen früherer Kolonialherrschaft und heutiger freiwilliger Zusammenarbeit im Commonwealth.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-australia-history-commonwealth",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Unterscheide immer zwischen früherer Kolonialherrschaft und heutiger freiwilliger Zusammenarbeit im Commonwealth.",
+							"Ein von London regiertes Reich, in dem kein Mitglied ein eigenes Parlament behält."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PMR49DE7VWRT1K0P7G37NG",
+					"slug": "e9s-australia-history-commonwealth-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: What is the Commonwealth today according to the text?",
+					"concept": "A voluntary family of independent countries cooperating while keeping their own parliaments.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-australia-history-commonwealth",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"A voluntary family of independent countries cooperating while keeping their own parliaments.",
+							"A single empire ruled directly from London without local laws."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PSF7948X1812053X4EFB4S",
+					"slug": "e9s-australia-history-commonwealth-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Fasse auf Englisch die Entwicklung in drei Schritten zusammen: Ankunft der Briten, Föderation und heutige Commonwealth-Rolle. Nutze die Zeitangaben aus dem Material.",
+					"concept": "British ships reached Sydney Cove in seventeen eighty-eight and colonisation began.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-australia-history-commonwealth",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "British ships reached Sydney Cove in seventeen eighty-eight and colonisation began. Australia became a federation in nineteen hundred and one and developed into an independent nation. Today it cooperates voluntarily in the Commonwealth while keeping its own parliament."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8QC2PSFKC13HX3PCQ2819JC",
+			"atom_uri": "urn:zam:atom:01M8QC2PSFKC13HX3PCQ2819JC",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-aboriginal-perspectives",
+			"title": "Aboriginal Perspectives: Land, Stories and Respect",
+			"domain": "englisch/down-under",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-aboriginal-perspectives",
+			"prerequisites": [
+				{
+					"atom_id": "01M8N2DRY6X5TYX8ZY4EAENQ3F",
+					"type": "hard",
+					"rationale": "Builds on e9s-australia-map."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "down-under",
+					"topic_title": "Australien, Neuseeland & London"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8N49W71M54CJ4PENXTDD5DA",
+					"slug": "e9s-aboriginal-perspectives-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie verhältst du dich als Gast am Uluru respektvoll?",
+					"concept": "Höre zuerst den traditionellen Eigentümern zu und richte dein Verhalten an ihren Regeln für Land und Geschichten aus.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-aboriginal-perspectives",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Höre zuerst den traditionellen Eigentümern zu und richte dein Verhalten an ihren Regeln für Land und Geschichten aus.",
+							"Du besteigst den Felsen für die beste Aussicht und fotografierst alle Stätten frei."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8Q7KCEH0Z7BHJGADG09F9T3",
+					"slug": "e9s-aboriginal-perspectives-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Was erbitten die Anangu von Gästen am Uluru vor allem?",
+					"concept": "Den Felsen nicht zu besteigen und heilige Stätten sowie Geschichten zu respektieren.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-aboriginal-perspectives",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Den Felsen nicht zu besteigen und heilige Stätten sowie Geschichten zu respektieren.",
+							"Möglichst schnell auf den Gipfel zu steigen und Fotos zu teilen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PM363TQ12WADHAW3T61MDK",
+					"slug": "e9s-aboriginal-perspectives-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Erkläre auf Englisch in drei Sätzen, warum Land für Aborigines mehr als Landschaft ist und wie Gäste Respekt zeigen. Nutze die Begriffe Geschichten und heilige Stätten.",
+					"concept": "For Aboriginal peoples, land holds stories, ancestors and duties passed down for tens of thousands of years.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-aboriginal-perspectives",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "For Aboriginal peoples, land holds stories, ancestors and duties passed down for tens of thousands of years. Sacred sites must be treated with care, not as photo stops. Guests show respect by listening first, following local rules and never climbing Uluru."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8NW4J5R5Z4D86EHGJ3KQGJ6",
+			"atom_uri": "urn:zam:atom:01M8NW4J5R5Z4D86EHGJ3KQGJ6",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-new-zealand-excursion",
+			"title": "New Zealand Excursion: Aotearoa Between Coast and Culture",
+			"domain": "englisch/down-under",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-new-zealand-excursion",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PJQVYXDJ855JTSKP8H78CM",
+					"type": "hard",
+					"rationale": "Builds on e9s-australia-history-commonwealth."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "down-under",
+					"topic_title": "Australien, Neuseeland & London"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8QFRP6R02RJVZV5K9HDTDTC",
+					"slug": "e9s-new-zealand-excursion-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie prägen Natur und Kultur Neuseeland gemeinsam?",
+					"concept": "Beschreibe Neuseeland immer als Zusammenspiel von Landschaft, Māori-Kultur und englischsprachigem Alltag.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-new-zealand-excursion",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Beschreibe Neuseeland immer als Zusammenspiel von Landschaft, Māori-Kultur und englischsprachigem Alltag.",
+							"Nur Vulkane und Küsten prägen das Land, Kultur spielt im Alltag keine Rolle."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8N1Q4JGRG20M8VMD1V2C7JQ",
+					"slug": "e9s-new-zealand-excursion-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: What does the text present as shaping daily life together?",
+					"concept": "English and Māori culture together, from greetings to meeting houses and museums.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-new-zealand-excursion",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"English and Māori culture together, from greetings to meeting houses and museums.",
+							"Only volcanic nature without any cultural history."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8Q43Q7EX3GT9N2FRFQTW9YA",
+					"slug": "e9s-new-zealand-excursion-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Beschreibe auf Englisch Neuseeland in drei Sätzen: Nenne die zwei Hauptinseln, einen Naturort und die Hauptstadt mit ihrer Aufgabe.",
+					"concept": "New Zealand has two main islands with volcanoes, lakes and long coasts.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-new-zealand-excursion",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "New Zealand has two main islands with volcanoes, lakes and long coasts. In Rotorua, hot springs steam beside Māori meeting houses full of stories. Wellington in the south of the North Island is the capital with parliament and the national museum."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8PPXR09MGYFHD593AG4JMEJ",
+			"atom_uri": "urn:zam:atom:01M8PPXR09MGYFHD593AG4JMEJ",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-london-diverse-city",
+			"title": "London: A Diverse World City",
+			"domain": "englisch/down-under",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-london-diverse-city",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "down-under",
+					"topic_title": "Australien, Neuseeland & London"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8N5PCY2MFBQ7NY3XJCHSCY8",
+					"slug": "e9s-london-diverse-city-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Spannung musst du bei einer London-Beschreibung immer mitnennen?",
+					"concept": "Beschreibe London immer mit Stadtteil, Alltag der Menschen und einer Herausforderung wie Wohnen oder Verkehr.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-london-diverse-city",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Beschreibe London immer mit Stadtteil, Alltag der Menschen und einer Herausforderung wie Wohnen oder Verkehr.",
+							"Alle Viertel bieten gleich günstiges Wohnen, Verkehr ist kein Thema der Stadt."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PPVQ6RDNR5678YVS2JBEGY",
+					"slug": "e9s-london-diverse-city-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Welche Spannung prägt den Londoner Alltag laut Text besonders?",
+					"concept": "Hohe Mieten und volle Bahnen stehen lebendigen Märkten und gemischten Vierteln gegenüber.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-london-diverse-city",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Hohe Mieten und volle Bahnen stehen lebendigen Märkten und gemischten Vierteln gegenüber.",
+							"Nur ruhige Parks ohne Verkehr und Zuwanderung bestimmen die Stadt."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PK4NKQY2MBJKXE1ZEWF9FQ",
+					"slug": "e9s-london-diverse-city-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Beschreibe auf Englisch zwei Londoner Stadtteile aus dem Material: Nenne je ein Kennzeichen und eine Stimmung. Vergleiche danach mit dem Muster.",
+					"concept": "In Brixton, Caribbean bakeries stand beside West African shops and fill the street with colour and smell.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-london-diverse-city",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "In Brixton, Caribbean bakeries stand beside West African shops and fill the street with colour and smell. In Greenwich, families picnic near the old observatory while commuters hurry to the station. Both places feel lively, but Greenwich seems calmer at the river."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8QV4TXJQ4F43ZSXYMY6DRA3",
+			"atom_uri": "urn:zam:atom:01M8QV4TXJQ4F43ZSXYMY6DRA3",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-london-centre-sights",
+			"title": "London Centre: Sights, People and History",
+			"domain": "englisch/down-under",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-london-centre-sights",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PPXR09MGYFHD593AG4JMEJ",
+					"type": "hard",
+					"rationale": "Builds on e9s-london-diverse-city."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "down-under",
+					"topic_title": "Australien, Neuseeland & London"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8QT8PWBEF2GR65190S4WER4",
+					"slug": "e9s-london-centre-sights-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie beschreibst du eine Sehenswürdigkeit im Zentrum Londons vollständig?",
+					"concept": "Verbinde jede Sehenswürdigkeit mit ihrer heutigen Aufgabe und einer historischen Bedeutung.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-london-centre-sights",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Verbinde jede Sehenswürdigkeit mit ihrer heutigen Aufgabe und einer historischen Bedeutung.",
+							"Du nennst nur den Namen des Ortes, Aufgabe und Geschichte lässt du weg."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8QGTXXG5E5ZG3AZWG4GF92M",
+					"slug": "e9s-london-centre-sights-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: What meets in central London according to the text?",
+					"concept": "Parliament, finance, sights and museum culture along the Thames in one historic centre.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-london-centre-sights",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Parliament, finance, sights and museum culture along the Thames in one historic centre.",
+							"Only royal palaces without work, trade or museums."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8QSJWA16DWEECW00268FGRT",
+					"slug": "e9s-london-centre-sights-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Beschreibe auf Englisch drei Orte im Zentrum in je einem Satz: Westminster, die City und die Tower Bridge mit Aufgabe oder Bedeutung.",
+					"concept": "At Westminster, parliament debates laws for the whole United Kingdom beside the Thames.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-london-centre-sights",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "At Westminster, parliament debates laws for the whole United Kingdom beside the Thames. The City drives finance and trade with banks and offices from many countries. Tower Bridge opens for ships and gives visitors a famous view of the Tower and the river."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8NNQRSNX5VPPAQQD7R4MTBR",
+			"atom_uri": "urn:zam:atom:01M8NNQRSNX5VPPAQQD7R4MTBR",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-schools-systems",
+			"title": "School Systems in the UK and USA: Pathways and Qualifications",
+			"domain": "englisch/future-work",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-schools-systems",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "future-work",
+					"topic_title": "Schule, Beruf & Zukunft"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8P9EFF0YKTX2VXT0GS3904D",
+					"slug": "e9s-schools-systems-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wonach vergleichst du Schulwege in England und den USA fair?",
+					"concept": "Vergleiche Schulwege immer nach Stufe, Alter und Abschluss statt nur nach Schulnamen.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-schools-systems",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Vergleiche Schulwege immer nach Stufe, Alter und Abschluss statt nur nach Schulnamen.",
+							"Nur nach Schulnamen, Stufen und Prüfungsalter sind für den Vergleich unwichtig."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8QGEZT95VGNTFVW5WDEGKTQ",
+					"slug": "e9s-schools-systems-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Was unterscheidet die Systeme im Text vor allem?",
+					"concept": "Kursauswahl und Prüfungsalter unterscheiden sich trotz ähnlichem Weg zur Universität.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-schools-systems",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Kursauswahl und Prüfungsalter unterscheiden sich trotz ähnlichem Weg zur Universität.",
+							"Nur eines der beiden Systeme führt überhaupt zu einer Universität."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8QQW383VHKZP8K3S1SPX9GX",
+					"slug": "e9s-schools-systems-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Beschreibe auf Englisch den Weg in England und in den USA in je zwei Sätzen. Nenne Stufe und Abschluss passend zum Material.",
+					"concept": "In England, pupils go from primary to secondary school and many take national exams at sixteen before college.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-schools-systems",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "In England, pupils go from primary to secondary school and many take national exams at sixteen before college. In the USA, pupils pass through elementary and middle school to high school and earn a diploma there. Both routes can lead to university."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8NXV1X24QHXNZSNDA5Z5P59",
+			"atom_uri": "urn:zam:atom:01M8NXV1X24QHXNZSNDA5Z5P59",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-politics-systems",
+			"title": "Political Systems: Monarchy and Presidential System",
+			"domain": "englisch/future-work",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-politics-systems",
+			"prerequisites": [
+				{
+					"atom_id": "01M8QV4TXJQ4F43ZSXYMY6DRA3",
+					"type": "hard",
+					"rationale": "Builds on e9s-london-centre-sights."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "future-work",
+					"topic_title": "Schule, Beruf & Zukunft"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8N88NSPK2GJHE8C2A59ZGHV",
+					"slug": "e9s-politics-systems-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wer führt die Regierung in London und wer in Washington?",
+					"concept": "Beschreibe jedes System mit Staatsoberhaupt, Regierungsführung und gegenseitiger Kontrolle.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-politics-systems",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Beschreibe jedes System mit Staatsoberhaupt, Regierungsführung und gegenseitiger Kontrolle.",
+							"In beiden Ländern führt die Monarchin oder der Präsident die Regierung allein."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8NBQFDVNAAD76DFAJ51BAH4",
+					"slug": "e9s-politics-systems-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Who leads the government in each system according to the text?",
+					"concept": "The prime minister in the UK and the separately elected president in the USA.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-politics-systems",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The prime minister in the UK and the separately elected president in the USA.",
+							"The monarch in both countries without any parliament or congress."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8Q0GPPGKXT0SVS4JQW1ZA2A",
+					"slug": "e9s-politics-systems-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Erkläre auf Englisch den Unterschied in vier Sätzen: Nenne Staatsoberhaupt und Regierungsführung für beide Länder.",
+					"concept": "In the United Kingdom the monarch is head of state, but the prime minister leads the government from parliament.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-politics-systems",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "In the United Kingdom the monarch is head of state, but the prime minister leads the government from parliament. In the United States voters elect a president as head of state and government leader. The American president works separately from Congress. Courts in the USA check that new laws follow the constitution."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8N2DPSM1S53MK13GP5FHDCB",
+			"atom_uri": "urn:zam:atom:01M8N2DPSM1S53MK13GP5FHDCB",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-internship-holiday-job",
+			"title": "Internships, Holiday Jobs and Time Abroad",
+			"domain": "englisch/future-work",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-internship-holiday-job",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "future-work",
+					"topic_title": "Schule, Beruf & Zukunft"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8Q0FDTBZH4F8SEG3S32D3H2",
+					"slug": "e9s-internship-holiday-job-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was macht eine Praktikumsbeschreibung für Arbeitgeber glaubwürdig?",
+					"concept": "Nenne bei jeder Erfahrung Aufgabe, Dauer und eine gelernte Fähigkeit mit Beispiel.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-internship-holiday-job",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Nenne bei jeder Erfahrung Aufgabe, Dauer und eine gelernte Fähigkeit mit Beispiel.",
+							"Nur der Ortsname des Betriebs, Aufgaben und Dauer überzeugten noch nie jemanden."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8QBB1JS5X9HKPJPSNVNFRDM",
+					"slug": "e9s-internship-holiday-job-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Was macht Fatimas Praktikumsbeschreibung für Arbeitgeber wertvoll?",
+					"concept": "Sie nennt Dauer, konkrete Aufgaben und eine gelernte Fähigkeit unter Zeitdruck.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-internship-holiday-job",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Sie nennt Dauer, konkrete Aufgaben und eine gelernte Fähigkeit unter Zeitdruck.",
+							"Sie nennt nur den Namen der Bäckerei ohne jede Tätigkeit."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8NNE1H2J182RF5NTQVHWR80",
+					"slug": "e9s-internship-holiday-job-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Beschreibe auf Englisch ein Praktikum oder einen Ferienjob: Nenne Ort, Dauer, zwei Aufgaben und eine Fähigkeit, die du gelernt hast.",
+					"concept": "For my holiday job in a garden centre, I worked for three weeks in July.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-internship-holiday-job",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "For my holiday job in a garden centre, I worked for three weeks in July. I watered plants, advised customers and learned to stay friendly when many people needed help at once. The work taught me patience and careful planning."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8NECW9JF4QPDWXF6HBYYA2N",
+			"atom_uri": "urn:zam:atom:01M8NECW9JF4QPDWXF6HBYYA2N",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-cv-letter-application",
+			"title": "CV and Application Letter: Applying with Evidence",
+			"domain": "englisch/future-work",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-cv-letter-application",
+			"prerequisites": [
+				{
+					"atom_id": "01M8N2DPSM1S53MK13GP5FHDCB",
+					"type": "hard",
+					"rationale": "Builds on e9s-internship-holiday-job."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "future-work",
+					"topic_title": "Schule, Beruf & Zukunft"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PRYBKKG4A7E438E13JR124",
+					"slug": "e9s-cv-letter-application-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie belegt ein Bewerbungssatz deine Eignung am stärksten?",
+					"concept": "Verbinde jede Anforderung der Anzeige mit einem kurzen, überprüfbaren Beispiel aus deinem Leben.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-cv-letter-application",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Verbinde jede Anforderung der Anzeige mit einem kurzen, überprüfbaren Beispiel aus deinem Leben.",
+							"Mit allgemeinen Adjektiven wie good at English ohne Beispiel aus deinem Leben."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8P8WHR8YY6ZWVYS14HX7287",
+					"slug": "e9s-cv-letter-application-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Wie belegt Nora ihre Eignung im Schreiben vor allem?",
+					"concept": "Durch ihre Tätigkeit in der Schulbibliothek mit Sortieren und Empfehlen von Romanen.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-cv-letter-application",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Durch ihre Tätigkeit in der Schulbibliothek mit Sortieren und Empfehlen von Romanen.",
+							"Durch das Versprechen, alle Bücher der Buchhandlung zu lesen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PYH6B72680XY0YY0P7DYMS",
+					"slug": "e9s-cv-letter-application-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Schreibe auf Englisch ein kurzes Bewerbungsschreiben für ein Praktikum deiner Wahl: Nenne Stelle, eine passende Erfahrung und deine Verfügbarkeit am Schluss.",
+					"concept": "Dear Mr Patel, I am applying for the internship in your bike workshop because I repair bikes for friends and enjoy careful manual work.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-cv-letter-application",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Dear Mr Patel, I am applying for the internship in your bike workshop because I repair bikes for friends and enjoy careful manual work. In our school workshop I fixed brakes and explained repairs to younger pupils. I am free for two weeks in June and would be glad to attend an interview. Yours sincerely, Ben Yilmaz"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8NPM76QRSQ8P9PPYJBSHE5S",
+			"atom_uri": "urn:zam:atom:01M8NPM76QRSQ8P9PPYJBSHE5S",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-job-interview-roleplay",
+			"title": "Job Interview Simulation: Presenting Yourself in Role",
+			"domain": "englisch/future-work",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-job-interview-roleplay",
+			"prerequisites": [
+				{
+					"atom_id": "01M8NECW9JF4QPDWXF6HBYYA2N",
+					"type": "hard",
+					"rationale": "Builds on e9s-cv-letter-application."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "future-work",
+					"topic_title": "Schule, Beruf & Zukunft"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8NP21GHYQ3GM5N2912MV0ZT",
+					"slug": "e9s-job-interview-roleplay-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie beantwortest du die Schwächenfrage im Interview überzeugend?",
+					"concept": "Beantworte jede Interviewfrage mit Beispiel, Maßnahme und Ergebnis statt mit allgemeinen Adjektiven.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-job-interview-roleplay",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Beantworte jede Interviewfrage mit Beispiel, Maßnahme und Ergebnis statt mit allgemeinen Adjektiven.",
+							"Du behauptest, überhaupt keine Schwäche in irgendeiner Lage zu haben."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PDHBS30FG1BR7BNR98W9J8",
+					"slug": "e9s-job-interview-roleplay-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: How does the applicant answer the weakness question convincingly?",
+					"concept": "By naming a real habit, the checklist countermeasure and the successful team result.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-job-interview-roleplay",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"By naming a real habit, the checklist countermeasure and the successful team result.",
+							"By claiming to have no weakness at all in any situation."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PDYXHP4DG6ZN3GCWMPJ27F",
+					"slug": "e9s-job-interview-roleplay-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Simuliere auf Englisch ein kurzes Gespräch: Beantworte die Fragen nach deinem Wunsch für einen Ferienjob und nach einer Stärke mit je einem Beispiel.",
+					"concept": "Manager: Why do you want this library job? Applicant: I love recommending stories and I helped younger pupils find novels in our school library.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-job-interview-roleplay",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Manager: Why do you want this library job? Applicant: I love recommending stories and I helped younger pupils find novels in our school library. Manager: What is your strength? Applicant: I stay patient when it is busy, as I showed at our book fair last spring."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8P272MQAMY63AGAKEWFNNCM",
+			"atom_uri": "urn:zam:atom:01M8P272MQAMY63AGAKEWFNNCM",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-consumption-media-sustainability",
+			"title": "Consumption, Media and Sustainability: Arguing Your View",
+			"domain": "englisch/future-work",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-consumption-media-sustainability",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "future-work",
+					"topic_title": "Schule, Beruf & Zukunft"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8QD07AXCH1JPQ1M1QTTYSGP",
+					"slug": "e9s-consumption-media-sustainability-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie ist eine nachhaltige Konsum-Argumentation vollständig aufgebaut?",
+					"concept": "Argumentiere immer mit Beispiel, Folge und einer machbaren Alternative für den Alltag.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-consumption-media-sustainability",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Argumentiere immer mit Beispiel, Folge und einer machbaren Alternative für den Alltag.",
+							"Du verbietest einfach alles, Beispiel und machbare Alternative brauchst du nicht."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8QWPZXX9W583ZC03SX6WV7P",
+					"slug": "e9s-consumption-media-sustainability-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Welche Alternative schlägt der Text zum Wegwerfkonsum vor allem vor?",
+					"concept": "Kleidung tauschen, reparieren und weniger, aber bessere Stücke kaufen.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-consumption-media-sustainability",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Kleidung tauschen, reparieren und weniger, aber bessere Stücke kaufen.",
+							"Noch mehr billige Shirts für jeden Anlass neu bestellen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8P0C738KQ90X8H4KERGA3EY",
+					"slug": "e9s-consumption-media-sustainability-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Formuliere auf Englisch deine Meinung zum Handykonsum in drei Sätzen: Nenne ein Beispiel, eine Folge und eine nachhaltige Alternative für Freizeit oder Kleidung.",
+					"concept": "I often watch adverts that make me want new trainers I do not need.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-consumption-media-sustainability",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "I often watch adverts that make me want new trainers I do not need. Buying quickly wastes money and resources when shoes are thrown away early. I now repair my shoes, swap clothes with friends and wait a week before any online order."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8Q9HZYT1AP4AYD3KG9SCCJJ",
+			"atom_uri": "urn:zam:atom:01M8Q9HZYT1AP4AYD3KG9SCCJJ",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-news-comment-letter",
+			"title": "News, Comment and Letter: Fact, Opinion and Argument",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-news-comment-letter",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "texts-media",
+					"topic_title": "Texte, Literatur & Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8QMG2R46RH262YSATS5Z9EZ",
+					"slug": "e9s-news-comment-letter-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Woran erkennst du einen sachlichen Zeitungsbericht?",
+					"concept": "Prüfe bei jedem Zeitungstext zuerst, ob er informiert, bewertet oder zum Handeln aufruft.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-news-comment-letter",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Prüfe bei jedem Zeitungstext zuerst, ob er informiert, bewertet oder zum Handeln aufruft.",
+							"An wertenden Adjektiven und einer direkten Bitte an die Leserschaft am Schluss."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8QFM7PTRMB1Z5NG0ZG7W7BM",
+					"slug": "e9s-news-comment-letter-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Welche Passage ist ein sachlicher Bericht ohne Wertung?",
+					"concept": "The city opened a new youth library on Monday with study rooms and free internet.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-news-comment-letter",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"The city opened a new youth library on Monday with study rooms and free internet.",
+							"This library is a triumph for all young readers in town."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8NP4M3133J5XV8WWYMZDK9M",
+					"slug": "e9s-news-comment-letter-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Ordne auf Englisch die drei Formen in je einem Satz: Schreibe einen Berichtssatz, einen Kommentarsatz und einen Leserbriefsatz zu einem Schulthema.",
+					"concept": "Report: Our school opened a new media room on Friday with computers and sofas.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-news-comment-letter",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Report: Our school opened a new media room on Friday with computers and sofas. Comment: This room is a success because pupils can research and relax in one place. Letter: Dear Editor, please add more charging points so laptops last all afternoon."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8NRAA4G8SP2DX3RABY57H7A",
+			"atom_uri": "urn:zam:atom:01M8NRAA4G8SP2DX3RABY57H7A",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-short-story-craft",
+			"title": "Short Story: Building Tension and Ending Well",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-short-story-craft",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "texts-media",
+					"topic_title": "Texte, Literatur & Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PCXZW3QPEGD6ZWX06ENT2B",
+					"slug": "e9s-short-story-craft-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie zeigt eine Kurzgeschichte Nervosität, ohne sie zu benennen?",
+					"concept": "Lies Kurzgeschichten auf Konflikt, versteckte Hinweise und die Wendung im letzten Absatz genau.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-short-story-craft",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Lies Kurzgeschichten auf Konflikt, versteckte Hinweise und die Wendung im letzten Absatz genau.",
+							"Sie wiederholt in jedem Satz wörtlich, dass die Figur nervous ist."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8NKGH221B87EKF9ZPNPQTJJ",
+					"slug": "e9s-short-story-craft-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: How does the story show Mia's nervousness without naming it directly?",
+					"concept": "Through her pulling the letter back, checking the moment and breathing deeply before acting.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-short-story-craft",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Through her pulling the letter back, checking the moment and breathing deeply before acting.",
+							"By stating in every sentence that Mia feels nervous and afraid."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PM9MMKQE9QA8TQKNS6JRDT",
+					"slug": "e9s-short-story-craft-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Fasse auf Englisch die Geschichte in drei Sätzen zusammen: Nenne Konflikt, Zögern und Entscheidung am Schluss.",
+					"concept": "Mia wants to apologise to her friend after a quarrel about a stolen photo.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-short-story-craft",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Mia wants to apologise to her friend after a quarrel about a stolen photo. She holds her letter over the postbox and pulls it back because sending it feels painful. At last she breathes deeply and posts it, believing honest words must travel even when they hurt."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8QE935AGCKZFFD8FY27RK8Q",
+			"atom_uri": "urn:zam:atom:01M8QE935AGCKZFFD8FY27RK8Q",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-poem-song-play",
+			"title": "Poem, Song and Short Play: Feeling Form and Voice",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-poem-song-play",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "texts-media",
+					"topic_title": "Texte, Literatur & Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8Q6CNFBGK6XCT8HBR0G78J7",
+					"slug": "e9s-poem-song-play-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Worauf stützt du die Deutung eines Songs oder einer Szene?",
+					"concept": "Verbinde jede Deutung mit einem Bild, einem Klang oder einer Stimme aus dem Text selbst.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-poem-song-play",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Verbinde jede Deutung mit einem Bild, einem Klang oder einer Stimme aus dem Text selbst.",
+							"Nur auf deine Stimmung beim Lesen, Textbilder und Stimmen brauchst du nicht."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8P7P9CP6Z6VT25HWAHAMC59",
+					"slug": "e9s-poem-song-play-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Welche Wirkung erzeugt das Bild harbour light im Song vor allem?",
+					"concept": "Schutz und Heimweh zugleich durch Licht, Hafen und winterliche See.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-poem-song-play",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Schutz und Heimweh zugleich durch Licht, Hafen und winterliche See.",
+							"Nur eine genaue Wegbeschreibung für Schiffe im Hafen."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8Q0CFK94H7KEENG25NPTYCE",
+					"slug": "e9s-poem-song-play-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Deute auf Englisch das Hafenlicht in drei Sätzen: Nenne das Bild, seine Gefühle und eine Textstelle als Beleg.",
+					"concept": "The harbour light suggests safety after a long, cold journey across winter waves.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-poem-song-play",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The harbour light suggests safety after a long, cold journey across winter waves. It also creates homesickness because the singer is still out at sea. The words winter waves still sing make the sea sound alive and inviting rather than only dangerous."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8NQWCGZAKTXGKG7MTDRDX11",
+			"atom_uri": "urn:zam:atom:01M8NQWCGZAKTXGKG7MTDRDX11",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-creative-continuations",
+			"title": "Creative Writing: Continuing and Rewriting Stories",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-creative-continuations",
+			"prerequisites": [
+				{
+					"atom_id": "01M8NRAA4G8SP2DX3RABY57H7A",
+					"type": "hard",
+					"rationale": "Builds on e9s-short-story-craft."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "texts-media",
+					"topic_title": "Texte, Literatur & Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8P746WE9PVFDE03PH3YQRER",
+					"slug": "e9s-creative-continuations-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie veränderst du eine Geschichte beim Fortsetzen glaubwürdig?",
+					"concept": "Verändere immer nur einen Hebel und zeige seine Folge für Figuren und Schluss glaubwürdig.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-creative-continuations",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Verändere immer nur einen Hebel und zeige seine Folge für Figuren und Schluss glaubwürdig.",
+							"Du änderst alle Figuren und Orte zugleich, Folgen für den Schluss sind egal."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8Q3B34386C06FC3S8BY511S",
+					"slug": "e9s-creative-continuations-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Welcher Hebel treibt diese Fortsetzung am stärksten?",
+					"concept": "Die verpasste Fähre zwingt Noah, mit dem Fischerboot eine neue Lösung zu finden.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-creative-continuations",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Die verpasste Fähre zwingt Noah, mit dem Fischerboot eine neue Lösung zu finden.",
+							"Nur das regnerische Wetter ohne jede Entscheidung der Figur."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8NTA1WJMQ5VC05QXEC3WBE5",
+					"slug": "e9s-creative-continuations-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Setze die Geschichte auf Englisch in vier Sätzen fort: Lass Noah das Fischerboot erreichen und eine Entscheidung mit Folge treffen.",
+					"concept": "Noah ran to the pier and begged the old fisherwoman for help.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-creative-continuations",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Noah ran to the pier and begged the old fisherwoman for help. She studied his wet ticket, then nodded toward her small boat. The crossing was rough, but Noah held his speech dry inside his jacket. He arrived as the music started, breathless and just in time to speak."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8PQP8MSSQFWF0HSJSP8TB62",
+			"atom_uri": "urn:zam:atom:01M8PQP8MSSQFWF0HSJSP8TB62",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-film-sequences",
+			"title": "Film Sequences: Reading Figures, Camera and Sound",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-film-sequences",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "texts-media",
+					"topic_title": "Texte, Literatur & Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8P5881K95B5SZ8HGB1XX27J",
+					"slug": "e9s-film-sequences-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "In welcher Reihenfolge analysierst du eine Filmsequenz sicher?",
+					"concept": "Beschreibe bei jeder Szene zuerst Bild und Ton und deute erst danach die Absicht der Figuren.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-film-sequences",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Beschreibe bei jeder Szene zuerst Bild und Ton und deute erst danach die Absicht der Figuren.",
+							"Du deutest zuerst die Absicht und beschreibst Bild und Ton erst gar nicht."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8P6T8HMX8ST39840ASF3671",
+					"slug": "e9s-film-sequences-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: How does the camera change your feeling for the girl?",
+					"concept": "It moves from far and grey to close, so her brave smile creates closeness and hope.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-film-sequences",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"It moves from far and grey to close, so her brave smile creates closeness and hope.",
+							"It stays far away, so you never notice her hands or smile."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8N6AT0XN82TMV90SZJPCX3H",
+					"slug": "e9s-film-sequences-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Analysiere auf Englisch die Szene in drei Sätzen: Nenne Kamerawandel, Musik und die Wirkung auf die Figur.",
+					"concept": "At first the far, grey shot makes the girl look small and alone on the platform.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-film-sequences",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "At first the far, grey shot makes the girl look small and alone on the platform. When the camera moves close, her shaking hands and brave smile create sympathy and tension. Soft piano at boarding turns fear into hope and supports her whispered courage."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8NGZE1KVN1A38HQSE790ZBC",
+			"atom_uri": "urn:zam:atom:01M8NGZE1KVN1A38HQSE790ZBC",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-media-risks-ads",
+			"title": "Media Chances and Risks: Checking Sources Critically",
+			"domain": "englisch/texts-media",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-media-risks-ads",
+			"prerequisites": [
+				{
+					"atom_id": "01M8PQP8MSSQFWF0HSJSP8TB62",
+					"type": "hard",
+					"rationale": "Builds on e9s-film-sequences."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "texts-media",
+					"topic_title": "Texte, Literatur & Medien"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb3",
+					"topic_title": "Text- und Medienkompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8QN27MQHQS6KXMW2VXWSZ1D",
+					"slug": "e9s-media-risks-ads-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wann darfst du einen Medienbeitrag in einer Präsentation nutzen?",
+					"concept": "Teile und nutze Beiträge erst, wenn Absender, Datum und ein überprüfbarer Beleg zusammenpassen.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-media-risks-ads",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Teile und nutze Beiträge erst, wenn Absender, Datum und ein überprüfbarer Beleg zusammenpassen.",
+							"Sobald er schockierend klingt, Absender und Datum prüfst du nicht weiter."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8P1SP2YTTAAHSE35KWD8NWB",
+					"slug": "e9s-media-risks-ads-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Warum ist der erste Post für eine Präsentation ungeeignet?",
+					"concept": "Weil Absender, Datum und Beleg fehlen und nur Schock und Eile erzeugen werden sollen.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-media-risks-ads",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Weil Absender, Datum und Beleg fehlen und nur Schock und Eile erzeugen werden sollen.",
+							"Weil er zu kurz für eine Präsentation über Sydney ist."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8N54PMCT8WJJECWSZPCKYFV",
+					"slug": "e9s-media-risks-ads-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Vergleiche auf Englisch die beiden Meldungen in drei Sätzen: Nenne Absender, Beleg und deine Entscheidung für eine Präsentation.",
+					"concept": "The first post has no author, date or link and only creates shock and hurry.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-media-risks-ads",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The first post has no author, date or link and only creates shock and hurry. The surf club page gives a time, a place and a promised water test update. For my presentation I would use only the official page and check again at noon."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8PKBBM0J5RSCCBZ62K68KCJ",
+			"atom_uri": "urn:zam:atom:01M8PKBBM0J5RSCCBZ62K68KCJ",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-aus-nz-varieties",
+			"title": "AUS/NZ Varieties and English as a World Language",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-aus-nz-varieties",
+			"prerequisites": [
+				{
+					"atom_id": "01M8NF4J0P2BKHK5Q85VW9VKBH",
+					"type": "hard",
+					"rationale": "Builds on e9s-podcast-aus."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "language-methods",
+					"topic_title": "Sprache reflektieren & selbständig lernen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb2",
+					"topic_title": "Interkulturelle Kompetenzen",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8QEH96S4HA9P4EJBSXNYSYX",
+					"slug": "e9s-aus-nz-varieties-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was bedeuten arvo und Kia ora jeweils?",
+					"concept": "Ordne jedes neue Wort seiner Region zu und nutze Englisch als Brücke, ohne lokale Sprachen zu übergehen.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-aus-nz-varieties",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Ordne jedes neue Wort seiner Region zu und nutze Englisch als Brücke, ohne lokale Sprachen zu übergehen.",
+							"Beide sind australische englische Wörter für den Nachmittag in Brisbane."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8Q2SP1DE2DEZ9RGE2MB5X2M",
+					"slug": "e9s-aus-nz-varieties-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: What keeps local identity alive beside world English in the text?",
+					"concept": "Local languages in greetings, signs, songs and place names such as Kia ora.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-aus-nz-varieties",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Local languages in greetings, signs, songs and place names such as Kia ora.",
+							"Only English place names without any Māori or Aboriginal words."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8N6XAGDG39XRGVHA74T0N0Z",
+					"slug": "e9s-aus-nz-varieties-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Erkläre auf Englisch den Unterschied in drei Sätzen: Was bedeutet arvo, was zeigt Kia ora und wozu dient Englisch weltweit?",
+					"concept": "Arvo is Australian informal English for afternoon, as in the arvo tour.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-aus-nz-varieties",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Arvo is Australian informal English for afternoon, as in the arvo tour. Kia ora is a Māori greeting that shows respect for New Zealand's Indigenous language. English as a world language links travellers and students, while local languages keep identity and history alive."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8NTTKQR7E13KVGJVF09F572",
+			"atom_uri": "urn:zam:atom:01M8NTTKQR7E13KVGJVF09F572",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-linking-commenting",
+			"title": "Linking and Commenting: Moreover, Frankly, On the One Hand",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-linking-commenting",
+			"prerequisites": [
+				{
+					"atom_id": "01M8NMHA7Q28ANDKCD6B18MDNG",
+					"type": "hard",
+					"rationale": "Builds on e9s-discussion-skills."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "language-methods",
+					"topic_title": "Sprache reflektieren & selbständig lernen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8PF952KM1YK60NMS6TJNGR2",
+					"slug": "e9s-linking-commenting-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Welche Aufgabe hat frankly in einem argumentativen Text?",
+					"concept": "Setze jede Verknüpfung für genau eine Aufgabe ein: Gegensatz, Zusatz oder ehrlichen Kommentar.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-linking-commenting",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Setze jede Verknüpfung für genau eine Aufgabe ein: Gegensatz, Zusatz oder ehrlichen Kommentar.",
+							"Es nennt eine Fahrplanzeit und leitet eine neutrale Aufzählung ohne Haltung ein."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8N0H7FBPHVMD571YPDD5H5C",
+					"slug": "e9s-linking-commenting-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: What does frankly add in the sentence Frankly, it should never replace sleep?",
+					"concept": "An honest personal comment that softens and clarifies the speaker's stance.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-linking-commenting",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"An honest personal comment that softens and clarifies the speaker's stance.",
+							"A timetable fact about holiday jobs in summer."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PX66EW1JKXEDX1HKKC4ME6",
+					"slug": "e9s-linking-commenting-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Verbinde auf Englisch drei Aussagen mit passenden Verknüpfungen: Ein Job lehrt Selbständigkeit, er hilft beim Sparen und er darf Schlaf nicht ersetzen. Nutze on the one hand, moreover und frankly.",
+					"concept": "On the one hand, a holiday job teaches independence and teamwork.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-linking-commenting",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "On the one hand, a holiday job teaches independence and teamwork. Moreover, it helps you save for a bike or a language trip. Frankly, it should never replace sleep, family time or schoolwork."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8PTMSEVFVERYZ6GY48KB3J2",
+			"atom_uri": "urn:zam:atom:01M8PTMSEVFVERYZ6GY48KB3J2",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-figurative-idioms",
+			"title": "Figurative Language: Idioms in German and English",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-figurative-idioms",
+			"prerequisites": [
+				{
+					"atom_id": "01M8NTTKQR7E13KVGJVF09F572",
+					"type": "hard",
+					"rationale": "Builds on e9s-linking-commenting."
+				}
+			],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "language-methods",
+					"topic_title": "Sprache reflektieren & selbständig lernen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8P3JH85TB40W95SQPSKHVKH",
+					"slug": "e9s-figurative-idioms-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was bedeutet Break a leg vor einer Prüfung wirklich?",
+					"concept": "Übersetze Redewendungen immer über ihre Bedeutung und prüfe Bild und Ton in der Zielsprache neu.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-figurative-idioms",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Übersetze Redewendungen immer über ihre Bedeutung und prüfe Bild und Ton in der Zielsprache neu.",
+							"Es warnt wörtlich vor einem Beinbruch und rät von der Prüfung dringend ab."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8QFXMYPG6BQJV9ZKTA0BB9Q",
+					"slug": "e9s-figurative-idioms-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Was bedeutet Break a leg in diesem Zusammenhang wirklich?",
+					"concept": "Viel Glück vor der Prüfung, trotz des wörtlich seltsamen Beinbildes.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-figurative-idioms",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Viel Glück vor der Prüfung, trotz des wörtlich seltsamen Beinbildes.",
+							"Einen echten Beinbruch als Warnung vor dem Spiel."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8Q4H6STZMPTYANQ07KE2Q7G",
+					"slug": "e9s-figurative-idioms-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Erkläre auf Englisch zwei Wendungen aus dem Material mit eigenen Worten: Eine zum Wetter und eine zum Glückwünschen. Nenne je die gemeinte Bedeutung ohne wörtliche Übersetzung.",
+					"concept": "It is raining cats and dogs means it is raining very heavily, so outdoor plans may fail.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-figurative-idioms",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "It is raining cats and dogs means it is raining very heavily, so outdoor plans may fail. Break a leg wishes someone good luck before an exam or performance, even though the words sound like an injury."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8PN5WMYS3GCEE090EWBTE9F",
+			"atom_uri": "urn:zam:atom:01M8PN5WMYS3GCEE090EWBTE9F",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-articles-nouns",
+			"title": "Articles, Substantivised Adjectives and Agreement",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-articles-nouns",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "language-methods",
+					"topic_title": "Sprache reflektieren & selbständig lernen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb5",
+					"topic_title": "Themengebiete",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8MZHT7CRGW5VRZ96WJ46A2H",
+					"slug": "e9s-articles-nouns-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Was meint the unemployed in einem Satz über die Stadt?",
+					"concept": "Entscheide bei jedem Artikel zuerst bestimmt oder neu und prüfe danach die Übereinstimmung des Verbs.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-articles-nouns",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Entscheide bei jedem Artikel zuerst bestimmt oder neu und prüfe danach die Übereinstimmung des Verbs.",
+							"Eine einzelne, noch unbekannte arbeitslose Person mit Verb im Singular."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8QSZWV171X0BX2Z8NWS8245",
+					"slug": "e9s-articles-nouns-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Why does the text say The young in London often share flats with a plural sense?",
+					"concept": "Because the young as a substantivised adjective means young people as a whole group.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-articles-nouns",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Because the young as a substantivised adjective means young people as a whole group.",
+							"Because young is a single student's name in this sentence."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8NGEK77D9DEHFKXNFCJGNXQ",
+					"slug": "e9s-articles-nouns-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Formuliere auf Englisch zwei Sätze: Einen über eine Menschengruppe mit substantiviertem Adjektiv und einen über eine einzelne neue Person mit unbestimmtem Artikel.",
+					"concept": "The elderly in our town meet in the library for reading mornings.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-articles-nouns",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "The elderly in our town meet in the library for reading mornings. A volunteer from my school helps an elderly neighbour with shopping every Friday."
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "01M8PJG2XMH5T27Q2BPH0J5RA3",
+			"atom_uri": "urn:zam:atom:01M8PJG2XMH5T27Q2BPH0J5RA3",
+			"namespace": "zam-academy-englisch-2fs-gymnasium-9",
+			"slug": "e9s-learning-autonomy",
+			"title": "Learning Autonomously: Word Formation, Dictionaries and Source Checks",
+			"domain": "englisch/language-methods",
+			"reduction": "formal",
+			"typical_age_min": 14.5,
+			"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-learning-autonomy",
+			"prerequisites": [],
+			"curricula": [
+				{
+					"provider": "zam-academy",
+					"subject": "englisch-2fs-gymnasium-9",
+					"topic_code": "language-methods",
+					"topic_title": "Sprache reflektieren & selbständig lernen"
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.1",
+					"topic_title": "Kommunikative Fertigkeiten",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb1.2",
+					"topic_title": "Verfügen über sprachliche Mittel",
+					"exam_relevant": true
+				},
+				{
+					"provider": "lehrplanplus-bayern",
+					"school_type": "gymnasium",
+					"grade": 9,
+					"subject": "englisch-2fs",
+					"topic_code": "lb4",
+					"topic_title": "Methodische Kompetenzen",
+					"exam_relevant": true
+				}
+			],
+			"practice_items": [
+				{
+					"id": "01M8N88F9P9QTQBHPFJA6FHBS5",
+					"slug": "e9s-learning-autonomy-rule",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Wie erschließt du ein langes unbekanntes Wort zuerst?",
+					"concept": "Erschließe neue Wörter zuerst aus Bau und Zusammenhang und sichere jede Recherche mit Quelle und Datum.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-learning-autonomy",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Erschließe neue Wörter zuerst aus Bau und Zusammenhang und sichere jede Recherche mit Quelle und Datum.",
+							"Du kopierst sofort die erste Wörterbuchübersetzung ohne Bau und Zusammenhang."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PFJ3S6Y4RR3ZHZPR5DE93W",
+					"slug": "e9s-learning-autonomy-check",
+					"language": "de",
+					"tier": "tier1_fast",
+					"bloom_level": 1,
+					"question": "Prüffrage aus der Lektion: Wie erschließt du unforgettable laut Material zuerst?",
+					"concept": "Durch Zerlegen in Vorsilbe, Wortstamm und Endung, bevor du im Wörterbuch nachschlägst.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-learning-autonomy",
+					"fast_check": {
+						"type": "binary_choice",
+						"options": [
+							"Durch Zerlegen in Vorsilbe, Wortstamm und Endung, bevor du im Wörterbuch nachschlägst.",
+							"Durch sofortiges Kopieren der ersten Übersetzung ohne Zusammenhang."
+						],
+						"correct_index": 0
+					}
+				},
+				{
+					"id": "01M8PKPYFSMEJW405R6EK4NW3S",
+					"slug": "e9s-learning-autonomy-apply",
+					"language": "de",
+					"tier": "tier2_synthesis",
+					"bloom_level": 2,
+					"question": "Erstelle auf Englisch ein Wortnetz zu einem Thema deiner Wahl: Zerlege ein langes Wort in seine Teile, notiere zwei Verwandte und einen Beispielsatz.",
+					"concept": "Word web for work: application, applicant, apply.",
+					"source_link": "https://academy.zam-os.org/englisch-2fs-gymnasium-9/#lesson=e9s-learning-autonomy",
+					"sample_solution": [
+						{
+							"type": "text",
+							"text": "Word web for work: application, applicant, apply. Unforgettable splits into un, forget and able and stays in memory through its family. Example: An unforgettable internship taught me how a bookshop orders new novels."
+						}
+					]
+				}
+			]
+		}
+	]
+}

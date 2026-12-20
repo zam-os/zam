@@ -230,7 +230,12 @@ export const WELTWISSEN_SEED: readonly SeedBereich[] = [
           {
             key: "forschen",
             name: "Forschen & Mikroskopieren",
-            from: ["arbeitsweisen"],
+            from: ["arbeitsweisen", "methoden"],
+          },
+          {
+            key: "mikroorganismen",
+            name: "Mikroorganismen",
+            from: ["mikroben"],
           },
           { key: "pflanzen", name: "Pflanzen", from: ["botanik"] },
           {
@@ -243,6 +248,8 @@ export const WELTWISSEN_SEED: readonly SeedBereich[] = [
             name: "Der menschliche Körper",
             from: [
               "humanbiologie",
+              "abwehr",
+              "entwicklung",
               "physiologie",
               "sinne",
               "biomedizin",
@@ -343,6 +350,56 @@ export const WELTWISSEN_SEED: readonly SeedBereich[] = [
         ],
       },
       {
+        key: "politik-und-gesellschaft",
+        name: "Politik und Gesellschaft",
+        areas: [
+          { key: "methoden", name: "Methoden und Arbeitstechniken", from: [] },
+          { key: "mitwirkung", name: "Politische Mitwirkung", from: [] },
+          { key: "strukturen", name: "Politische Strukturen", from: [] },
+          {
+            key: "handlungsfelder",
+            name: "Politik, Gesellschaft und Wirtschaft",
+            from: [],
+          },
+        ],
+      },
+      {
+        key: "hsu",
+        name: "Heimat- und Sachunterricht",
+        areas: [
+          {
+            key: "demokratie",
+            name: "Demokratie & Gesellschaft",
+            from: ["demokratie-und-gesellschaft", "demokratie-und-konsum"],
+          },
+          {
+            key: "koerper",
+            name: "Körper & Gesundheit",
+            from: ["koerper-und-gesundheit"],
+          },
+          {
+            key: "natur",
+            name: "Natur & Umwelt",
+            from: ["natur-und-umwelt"],
+          },
+          {
+            key: "zeit",
+            name: "Zeit & Wandel",
+            from: ["zeit-und-wandel"],
+          },
+          {
+            key: "raum",
+            name: "Raum & Mobilität",
+            from: ["raum-und-mobilitaet"],
+          },
+          {
+            key: "technik",
+            name: "Technik & Kultur",
+            from: ["technik-und-kultur"],
+          },
+        ],
+      },
+      {
         key: "wirtschaft-recht",
         name: "Wirtschaft & Recht",
         areas: [
@@ -430,14 +487,26 @@ export const WELTWISSEN_SEED: readonly SeedBereich[] = [
         name: "Französisch",
         areas: [
           {
+            key: "communication",
+            name: "Communication",
+            from: ["rencontres", "marche", "quotidien", "comprendre", "outils"],
+          },
+          {
             key: "grammaire",
             name: "Grammaire",
-            from: ["grammatik", "subjonctif", "hypothesen"],
+            from: [
+              "grammatik",
+              "subjonctif",
+              "hypothesen",
+              "hier",
+              "echanges",
+              "extension",
+            ],
           },
           {
             key: "civilisation",
             name: "Civilisation",
-            from: ["landeskunde", "politique"],
+            from: ["landeskunde", "politique", "voyage"],
           },
           {
             key: "litterature",
@@ -479,9 +548,26 @@ export const WELTWISSEN_SEED: readonly SeedBereich[] = [
 export const WELTWISSEN_SUBJECT_ALIASES: Readonly<
   Record<string, { subject: string; area?: string }>
 > = {
+  bwl: { subject: "wirtschaft-recht" },
+  vwl: { subject: "wirtschaft-recht" },
+  kit: { subject: "informatik" },
+  politik: { subject: "politik-und-gesellschaft" },
+  "politik-gesellschaft": { subject: "politik-und-gesellschaft" },
   bwr: { subject: "wirtschaft-recht", area: "rechnungswesen" },
+  pug: { subject: "politik-und-gesellschaft" },
   wirtschaft: { subject: "wirtschaft-recht" },
+  wib: { subject: "wirtschaft-recht" },
   recht: { subject: "wirtschaft-recht" },
   wirtschaft_recht: { subject: "wirtschaft-recht" },
   nut: { subject: "biologie" },
+  "gpg/lb1": { subject: "geographie", area: "erde" },
+  "gpg/lb2": { subject: "geschichte", area: "antike" },
+  "gpg/lb3": { subject: "politik-und-gesellschaft", area: "mitwirkung" },
+  "gpg/lb4": { subject: "politik-und-gesellschaft", area: "mitwirkung" },
+  gpg: { subject: "geschichte" },
+  "nt/lb1": { subject: "biologie", area: "forschen" },
+  "nt/lb2": { subject: "physik", area: "waerme" },
+  "nt/lb3": { subject: "biologie", area: "mensch" },
+  "nt/lb4": { subject: "chemie", area: "teilchen" },
+  nt: { subject: "biologie" },
 };

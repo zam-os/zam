@@ -1,0 +1,9 @@
+{
+  "status": "proposal-only",
+  "approved": null,
+  "source_repository": "zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "source": "Keine freie Altzelle: Die nominelle Jahrgangsstufe 13 (Ovid) ist vollständig in latein-gymnasium-11 erfasst. Die Philosophie-Zelle einschließlich der Mischfrage zu Cicero gehört zu latein-gymnasium-12. Siehe docs/latein-gymnasium-13-coverage.md.",
+  "sources": [],
+  "rows": []
+}

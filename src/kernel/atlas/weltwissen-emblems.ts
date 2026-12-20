@@ -174,6 +174,18 @@ const SEED: Readonly<Record<string, SeedEmblem>> = {
       `${c(32, 32, 24, BL, INK, 3, 0.15)}${ell(32, 32, 10, 24)}${ln(8, 32, 56, 32, INK, 2)}${p("M12 20 Q32 26 52 20", "none", INK, 2)}${p("M12 44 Q32 38 52 44", "none", INK, 2)}${p("M20 14 Q26 22 22 30 Q30 34 28 42", "none", GR, 4)}`,
     ),
   },
+  "politik-und-gesellschaft": {
+    glyph: "✓",
+    svg: S(
+      `${rect(10, 30, 44, 26, 3, PU, INK, 3, 0.16)}${ln(21, 36, 43, 36, INK, 3)}${rect(22, 7, 20, 24, 2, "#ffffff")}${p("M27 18 L31 22 L38 13", "none", GR, 3)}`,
+    ),
+  },
+  hsu: {
+    glyph: "HSU",
+    svg: S(
+      `${c(32, 40, 18, GR, INK, 3, 0.18)}${p("M32 40 V14", "none", INK, 3)}${p("M32 22 Q42 12 52 16 Q48 28 32 28", "none", GR, 3)}${p("M32 28 Q22 18 12 22 Q16 34 32 34", "none", GR, 3)}`,
+    ),
+  },
   "wirtschaft-recht": {
     glyph: "§ €",
     svg: S(
@@ -367,6 +379,12 @@ const SEED: Readonly<Record<string, SeedEmblem>> = {
       `${c(26, 26, 17, BL, INK, 3, 0.1)}${ell(26, 26, 9, 5, GR, INK, 2, 0.5)}${c(28, 26, 2, INK, "none", 0)}${ln(39, 39, 56, 56, INK, 6)}`,
     ),
   },
+  "biologie/mikroorganismen": {
+    glyph: "μ",
+    svg: S(
+      `${rect(12, 20, 36, 24, 12, GR, INK, 3, 0.25)}${p("M21 32 Q27 22 33 32 Q39 42 42 30", "none", BL, 2)}${c(21, 37, 2, OR, "none", 0)}${c(37, 26, 2, OR, "none", 0)}${p("M48 32 Q57 23 58 32 Q59 41 53 48", "none", INK, 2)}`,
+    ),
+  },
   "biologie/pflanzen": {
     glyph: "✿",
     svg: S(
@@ -459,6 +477,58 @@ const SEED: Readonly<Record<string, SeedEmblem>> = {
     ),
   },
 
+  // ── Gebiete: Politik und Gesellschaft ───────────────────────────────────
+  "hsu/demokratie": {
+    svg: S(
+      `${rect(14, 26, 36, 28, 3, GR, INK, 3, 0.16)}${ln(24, 34, 40, 34, INK, 3)}${rect(24, 8, 16, 22, 2, "#ffffff")}${p("M28 18 L31 22 L37 13", "none", GR, 3)}`,
+    ),
+  },
+  "hsu/koerper": {
+    svg: S(
+      `${c(32, 14, 8, RD, INK, 3, 0.18)}${p("M32 22 V42 M18 30 H46 M32 42 L22 58 M32 42 L42 58", "none", INK, 3)}`,
+    ),
+  },
+  "hsu/natur": {
+    svg: S(
+      `${c(32, 24, 16, GR, INK, 3, 0.2)}${ln(32, 34, 32, 58, BR, 5)}${ln(14, 58, 50, 58, INK, 3)}`,
+    ),
+  },
+  "hsu/zeit": {
+    svg: S(
+      `${c(32, 32, 24, YE, INK, 3, 0.16)}${p("M32 16 V32 L43 39", "none", INK, 3)}`,
+    ),
+  },
+  "hsu/raum": {
+    svg: S(
+      `${c(32, 32, 24, BL, INK, 3, 0.14)}${poly("32,12 38,32 32,52 26,32", OR, INK, 2, 0.5)}${ln(10, 32, 54, 32, INK, 2)}`,
+    ),
+  },
+  "hsu/technik": {
+    svg: S(
+      `${p("M6 44 Q32 12 58 44", "none", INK, 4)}${ln(6, 44, 58, 44, INK, 4)}${ln(20, 44, 20, 30, GY, 3)}${ln(32, 44, 32, 24, GY, 3)}${ln(44, 44, 44, 30, GY, 3)}`,
+    ),
+  },
+  "politik-und-gesellschaft/methoden": {
+    svg: S(
+      `${rect(10, 7, 31, 44, 3, "#ffffff")}${ln(17, 17, 34, 17, INK, 2)}${ln(17, 25, 30, 25, INK, 2)}${c(36, 37, 12, PU, INK, 3, 0.16)}${ln(45, 46, 57, 58, INK, 5)}`,
+    ),
+  },
+  "politik-und-gesellschaft/mitwirkung": {
+    svg: S(
+      `${rect(6, 9, 39, 26, 7, PU, INK, 3, 0.16)}${p("M16 35 L13 44 L27 35")}${rect(24, 36, 34, 18, 6, "#ffffff")}${p("M49 54 L53 60 L41 54")}${ln(14, 19, 37, 19, INK, 2)}${ln(14, 26, 30, 26, INK, 2)}`,
+    ),
+  },
+  "politik-und-gesellschaft/strukturen": {
+    svg: S(
+      `${poly("7,22 32,7 57,22", PU, INK, 3, 0.2)}${ln(8, 24, 56, 24)}${ln(15, 25, 15, 50, INK, 4)}${ln(32, 25, 32, 50, INK, 4)}${ln(49, 25, 49, 50, INK, 4)}${rect(7, 51, 50, 6, 1, PU, INK, 3, 0.2)}`,
+    ),
+  },
+  "politik-und-gesellschaft/handlungsfelder": {
+    svg: S(
+      `${c(31, 27, 21, BL, INK, 3, 0.15)}${ell(31, 27, 9, 21, "none", INK, 2)}${ln(11, 27, 51, 27, INK, 2)}${rect(36, 40, 7, 16, 1, PU, INK, 2, 0.6)}${rect(47, 33, 7, 23, 1, GR, INK, 2, 0.6)}${ln(30, 57, 58, 57, INK, 2)}`,
+    ),
+  },
+
   // ── Gebiete: Wirtschaft & Recht ──────────────────────────────────────────
   "wirtschaft-recht/wirtschaft": {
     glyph: "€",
@@ -532,6 +602,12 @@ const SEED: Readonly<Record<string, SeedEmblem>> = {
   },
 
   // ── Gebiete: Französisch ─────────────────────────────────────────────────
+  "franzoesisch/communication": {
+    glyph: "« »",
+    svg: S(
+      `${p("M8 10 H56 V43 H28 L16 55 V43 H8 Z", RD, INK, 3, 0.12)}${t(32, 34, 20, RD, "« »")}`,
+    ),
+  },
   "franzoesisch/grammaire": {
     glyph: "é è ê",
     svg: S(`${t(32, 40, 19, RD, "é è ê")}`),

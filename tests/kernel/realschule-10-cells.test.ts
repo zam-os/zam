@@ -6,34 +6,38 @@ import {
   type Database,
   enrolBundledCell,
   findBundledCellsForScope,
-  getBundledCell,
-  getBundledCellsWithStatus,
-  getBundledCellTile,
-  getCard,
-  getTokenById,
   listBundledCells,
   openDatabase,
 } from "../../src/kernel/index.js";
 
 // The evolution cell moved to the ZAM Academy cell
-// zam-academy:biologie-realschule-10 (zam-os/zam-academy#16), and the two
-// physics cells to zam-academy:physik-realschule-10 (#17). Their items
-// replace or retire the old ones explicitly. See
-// tests/kernel/zam-academy-*-realschule-10-cell.test.ts.
+// zam-academy:biologie-realschule-10 (zam-os/zam-academy#16), the two
+// physics cells to zam-academy:physik-realschule-10 (#17) and the two
+// mathematics cells to zam-academy:mathematik-realschule-10 (#23). Their
+// items replace or retire the old ones explicitly. See
+// tests/kernel/zam-academy-*-realschule-10-cell.test.ts. The two chemistry
+// cells moved to zam-academy:chemie-realschule-10 (#43), the history cell to
+// zam-academy:geschichte-realschule-10 (#45) and the BwR cell to
+// zam-academy:bwr-realschule-10 (#50, mapping approved in #51).
+// Deutsch 10 (#46) and Englisch 10 (#49) school cells also moved to
+// tests/fixtures/legacy/ alongside their Academy successors; Wirtschaft und Recht
+// 10 stays bundled as the remaining Realschule 10 school cell. Politik und
+// Gesellschaft 10 (#52) has no earlier PuG-10 school cell to replace. Französisch
+// 10 (#54) is bound to Wahlpflichtfächergruppe IIIa.
 const RS10_CELL_IDS = [
-  "de-by:realschule-10-mathematik-ebene-vektorgeometrie",
-  "de-by:realschule-10-mathematik-exponential-logarithmus",
-  "de-by:realschule-10-chemie-organik-kohlenwasserstoffe",
-  "de-by:realschule-10-chemie-saeuren-basen-neutralisation",
-  "de-by:realschule-10-bwr-kosten-leistungsrechnung-kalkulation-bilanzanalyse",
-  "de-by:realschule-10-geschichte-kalter-krieg-teilung-wiedervereinigung",
   "de-by:realschule-10-wirtschaft-recht-strafrecht-arbeitsrecht-sozialstaat",
-  "de-by:realschule-10-deutsch-dialektische-eroerterung-textanalyse-stilmittel",
-  "de-by:realschule-10-englisch-abschlusspruefung-text-production-mediation",
 ];
 const ACADEMY_RS10_IDS = [
   "zam-academy:biologie-realschule-10",
+  "zam-academy:bwr-realschule-10",
+  "zam-academy:chemie-realschule-10",
+  "zam-academy:deutsch-realschule-10",
+  "zam-academy:englisch-realschule-10",
+  "zam-academy:franzoesisch-realschule-10",
+  "zam-academy:geschichte-realschule-10",
+  "zam-academy:mathematik-realschule-10",
   "zam-academy:physik-realschule-10",
+  "zam-academy:politik-realschule-10",
 ];
 
 describe("Realschule Bayern 10 Curriculum Cells (Abschlussprüfung)", () => {
@@ -52,7 +56,7 @@ describe("Realschule Bayern 10 Curriculum Cells (Abschlussprüfung)", () => {
     rmSync(tempDir, { recursive: true, force: true });
   });
 
-  it("lists the 9 Realschule 10 school cells and their Academy successors", () => {
+  it("lists the remaining Realschule 10 school cell and the Academy offerings", () => {
     const cells = listBundledCells();
     expect(cells.length).toBeGreaterThanOrEqual(100);
 
@@ -80,41 +84,17 @@ describe("Realschule Bayern 10 Curriculum Cells (Abschlussprüfung)", () => {
     }
   });
 
-  it("installs and enrols cleanly into BwR 10 KLR und Deckungsbeitrag", async () => {
-    const user = "learner-rs10-bwr";
+  it("installs and enrols cleanly into Wirtschaft und Recht 10", async () => {
+    const user = "learner-rs10-wur";
     const cellId =
-      "de-by:realschule-10-bwr-kosten-leistungsrechnung-kalkulation-bilanzanalyse";
-
-    const result = await enrolBundledCell(db, user, cellId);
-    expect(result.success).toBe(true);
-    expect(result.cardsCreated).toBe(4); // 2 atoms * 2 items
-
-    const token = await getTokenById(db, "01K4WAK0000000000000000J03");
-    expect(token).toBeDefined();
-    expect(token?.concept).toContain("db = p - k_v");
-  });
-
-  it("installs and enrols cleanly into Deutsch 10 Dialektische Erörterung", async () => {
-    const user = "learner-rs10-deu";
-    const cellId =
-      "de-by:realschule-10-deutsch-dialektische-eroerterung-textanalyse-stilmittel";
+      "de-by:realschule-10-wirtschaft-recht-strafrecht-arbeitsrecht-sozialstaat";
 
     const result = await enrolBundledCell(db, user, cellId);
     expect(result.success).toBe(true);
     expect(result.cardsCreated).toBe(4); // 2 atoms * 2 items
   });
 
-  it("installs and enrols cleanly into Geschichte 10 Kalter Krieg und deutsche Einheit", async () => {
-    const user = "learner-rs10-ges";
-    const cellId =
-      "de-by:realschule-10-geschichte-kalter-krieg-teilung-wiedervereinigung";
-
-    const result = await enrolBundledCell(db, user, cellId);
-    expect(result.success).toBe(true);
-    expect(result.cardsCreated).toBe(4); // 2 atoms * 2 items
-  });
-
-  it("supports simultaneous co-enrolment in the 9 Grade 10 school cells without conflict", async () => {
+  it("enrols the remaining Grade 10 school cell cleanly", async () => {
     const user = "complete-rs10-candidate";
 
     let totalCards = 0;
@@ -124,12 +104,11 @@ describe("Realschule Bayern 10 Curriculum Cells (Abschlussprüfung)", () => {
       totalCards += res.cardsCreated;
     }
 
-    // 4 cells * 8 + 5 cells * 4 = 32 + 20 = 52 cards
-    expect(totalCards).toBe(52);
+    expect(totalCards).toBe(4);
 
     const cards = (await db
       .prepare(`SELECT COUNT(*) as count FROM cards WHERE user_id = ?`)
       .get(user)) as { count: number };
-    expect(cards.count).toBe(52);
+    expect(cards.count).toBe(4);
   });
 });

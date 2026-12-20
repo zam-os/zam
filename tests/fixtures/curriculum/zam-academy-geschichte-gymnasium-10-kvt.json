@@ -1,0 +1,1597 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:geschichte-gymnasium-10",
+  "version": "2026.12.2",
+  "title": "Geschichte 10 Gymnasium (ZAM Academy)",
+  "description": "16 Lektionen zur deutschen Teilung und Wiedervereinigung, zur europäischen Integration und zur globalisierten Welt. Mit Quellenwerkstätten und 48 ZAM-Lernkarten. Gymnasium Bayern, 10. Jahrgangsstufe.",
+  "publisher": "ZAM Academy",
+  "published_at": "2026-12-05T13:54:30Z",
+  "sources": [
+    {
+      "uri": "https://academy.zam-os.org/geschichte-gymnasium-10/",
+      "label": "Geschichte 10 Gymnasium (ZAM Academy)"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/geschichte",
+      "label": "ISB · LehrplanPLUS Geschichte 10 Gymnasium",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.gesetze-im-internet.de/gg/art_38.html",
+      "label": "Grundgesetz · Art. 38: Wahlgrundsätze",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/bestand/objekt/druckgut-stimmzettel-volkskammerwahl.html",
+      "label": "LeMO · Stimmzettel zur Volkskammerwahl 1950",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland",
+      "label": "LeMO · Geteiltes Deutschland",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/volksaufstand/",
+      "label": "Bundesarchiv · Volksaufstand",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/bau-der-berliner-mauer/",
+      "label": "Bundesarchiv · Bau der Berliner Mauer",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/wirtschaft-und-gesellschaft-im-westen.html",
+      "label": "LeMO · Wirtschaft und Gesellschaft im Westen",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/jahreschronik/1955.html",
+      "label": "LeMO · Jahreschronik 1955: Anwerbeabkommen",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/staatssicherheit/was-war-die-stasi/",
+      "label": "Bundesarchiv · Was war die Stasi?",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/alltag/flucht-und-vertreibung.html",
+      "label": "LeMO · Flucht und Vertreibung",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.zentralratderjuden.de/der-zentralrat/ueber-uns/geschichte/",
+      "label": "Zentralrat der Juden in Deutschland · Geschichte",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/erinnerung-und-wiedergutmachung.html",
+      "label": "LeMO · Erinnerung und Wiedergutmachung",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.jmberlin.de/hintergrundartikel-geschichte-juedisch-in-der-ddr-annette-leo",
+      "label": "Jüdisches Museum Berlin · Jüdinnen und Juden in der DDR",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-modernisierung/bundesrepublik-im-wandel/sozialliberale-reformen.html",
+      "label": "LeMO · Sozialliberale Reformen",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.bundestag.de/dokumente/textarchiv/wahlperiode-06-200090",
+      "label": "Bundestag · Machtwechsel und Vertrauensfrage",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-krisenmanagement/bundesrepublik-im-umbruch.html",
+      "label": "LeMO · Bundesrepublik im Umbruch",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/bestand/objekt/plakat-konrad-adenauer.html",
+      "label": "LeMO · CDU-Plakat „Keine Experimente!“",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/bestand/objekt/plakat-gesamtdeutsche-beratung.html",
+      "label": "LeMO · SED-Plakat „Fordert gesamtdeutsche Beratung!“",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-modernisierung/neue-ostpolitik.html",
+      "label": "LeMO · Neue Ostpolitik",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/die-stasi-im-jahr-1989/oktober-1989/",
+      "label": "Bundesarchiv · Oktober 1989: Berichte aus Leipzig",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.bundestag.de/dokumente/textarchiv/wahlperioden-11-201814",
+      "label": "Bundestag · Der Weg zur deutschen Einheit",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.bundestag.de/dokumente/textarchiv/1990-09-12-zwei-plus-vier-vertrag-202422",
+      "label": "Bundestag · Der Zwei-plus-Vier-Vertrag",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/baustelle-deutsche-einheit/treuhand.html",
+      "label": "LeMO · Treuhand",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/themenbeitraege/der-tag-der-deutschen-einheit/",
+      "label": "Bundesarchiv · Der Tag der deutschen Einheit",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.auswaertiges-amt.de/de/service/laender/frankreich-node/60-jahre-%C3%A9lys%C3%A9e-vertrag-2574486",
+      "label": "Auswärtiges Amt · 60 Jahre deutsch-französische Freundschaft",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_de",
+      "label": "EU · Gründungsverträge",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://european-union.europa.eu/principles-countries-history/history-eu/2000-09_de",
+      "label": "EU · Geschichte der EU 2000–2009",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.un.org/en/about-us/un-charter/full-text",
+      "label": "UN · Charta der Vereinten Nationen (Englisch)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://digitallibrary.un.org/record/102245/files/S_RES_678%281990%29-EN.pdf",
+      "label": "UN · Sicherheitsratsresolution 678 (1990)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.un.org/geospatial/content/kuwait",
+      "label": "UN Geospatial · Karte von Kuwait",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.wto.org/english/thewto_E/countries_E/china_E.htm",
+      "label": "WTO · China und die WTO (Englisch)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://digitallibrary.un.org/record/448051/files/S_RES_1368%282001%29-EN.pdf",
+      "label": "UN · Sicherheitsratsresolution 1368 (2001)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.nato.int/en/what-we-do/introduction-to-nato/collective-defence-and-article-5",
+      "label": "NATO · Kollektive Verteidigung und Artikel 5 (Englisch)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://digitallibrary.un.org/record/274488/files/S_RES_1244%281999%29-EN.pdf",
+      "label": "UN · Sicherheitsratsresolution 1244 (1999)",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.bundestag.de/webarchiv/Ausschuesse/ausschuesse18/a12/auslandseinsaetze/auslandseinsaetze-200026",
+      "label": "Bundestag · Auslandseinsätze der Bundeswehr",
+      "checked": "2026-12-05"
+    },
+    {
+      "uri": "https://www.bundestag.de/dokumente/textarchiv/1999-06-11-kfor-1005846",
+      "label": "Bundestag · Zustimmung zum KFOR-Einsatz 1999",
+      "checked": "2026-12-05"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M935G8FJ5R3ZJEMMY778C37B",
+      "atom_uri": "urn:zam:atom:01M935G8FJ5R3ZJEMMY778C37B",
+      "namespace": "zam-academy-geschichte-gymnasium-10",
+      "slug": "g10-zwei-staaten",
+      "title": "Zwei Staaten, zwei Ordnungen",
+      "domain": "geschichte/deutsche-teilung",
+      "reduction": "narrative",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=zwei-staaten",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M935G8FQFSNSY3HHJZ8HC5NV",
+          "slug": "g10-zwei-staaten-demokratie",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=zwei-staaten",
+          "question": "Woran erkennst du bei einer Wahl einen demokratischen Machtwechsel als echte Möglichkeit?",
+          "concept": "Freie Wahlen mit konkurrierenden Parteien können die Regierung ablösen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Freie Wahlen mit konkurrierenden Parteien können die Regierung ablösen.",
+              "Hohe Zustimmung zu einer Einheitsliste genügt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FQ44B37E5Q8TY4DMY1",
+          "slug": "g10-zwei-staaten-wirtschaft",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=zwei-staaten",
+          "question": "Was unterscheidet Soziale Marktwirtschaft und Planwirtschaft?",
+          "concept": "In der Sozialen Marktwirtschaft verbindet sich Wettbewerb mit staatlichen Regeln und sozialer Sicherung. In der Planwirtschaft lenken staatliche Pläne zentrale Wirtschaftsentscheidungen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In der Sozialen Marktwirtschaft verbindet sich Wettbewerb mit staatlichen Regeln und sozialer Sicherung. In der Planwirtschaft lenken staatliche Pläne zentrale Wirtschaftsentscheidungen.",
+              "In beiden Wirtschaftsordnungen legen staatliche Stellen alle Produktionsmengen fest."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FQQ6CT7D1CXB30C1M8",
+          "slug": "g10-zwei-staaten-einheitsliste",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=zwei-staaten",
+          "question": "Warum belegt die Einheitsliste der DDR-Volkskammerwahl keine echte Wahl zwischen Regierungsalternativen?",
+          "concept": "Eine gemeinsame Liste bot keinen freien Wettbewerb zwischen konkurrierenden Machtalternativen.",
+          "materiality": "material",
+          "sample_solution": "Wählende konnten Zustimmung oder Ablehnung ausdrücken, aber keine unabhängige Gegenliste wählen. Ein Regierungswechsel durch Parteienwettbewerb war so nicht möglich."
+        }
+      ]
+    },
+    {
+      "id": "01M935G8FKNRH93R0BJ34KRJXG",
+      "atom_uri": "urn:zam:atom:01M935G8FKNRH93R0BJ34KRJXG",
+      "namespace": "zam-academy-geschichte-gymnasium-10",
+      "slug": "g10-sed-alltag",
+      "title": "Alltag, Kontrolle und Widerspruch",
+      "domain": "geschichte/deutsche-teilung",
+      "reduction": "narrative",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=sed-alltag",
+      "prerequisites": [
+        {
+          "atom_id": "01M935G8FJ5R3ZJEMMY778C37B",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M935G8FRGHTRNKA8NCW23S2T",
+          "slug": "g10-sed-alltag-aufstand",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=sed-alltag",
+          "question": "Welches Ereignis fand am 17. Juni 1953 in der DDR statt?",
+          "concept": "Der Volksaufstand gegen das SED-Regime.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Volksaufstand gegen das SED-Regime.",
+              "Die DDR riegelte erstmals die Sektorengrenze in Berlin ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FRX1DHRZR7QWWX2W1F",
+          "slug": "g10-sed-alltag-stasi",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=sed-alltag",
+          "question": "Welche Aufgabe hatte das Ministerium für Staatssicherheit in der DDR?",
+          "concept": "Es sicherte die SED-Herrschaft unter anderem durch Überwachung und Unterdrückung von Opposition.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es sicherte die SED-Herrschaft unter anderem durch Überwachung und Unterdrückung von Opposition.",
+              "Es kontrollierte als unabhängiges Gericht die Regierung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FRHCWFWTC154RAMYFB",
+          "slug": "g10-sed-alltag-normen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=sed-alltag",
+          "question": "Woran zeigt sich, dass der Juniaufstand 1953 mehr als ein Konflikt um Arbeitsnormen war?",
+          "concept": "In den Protesten wurden politische Forderungen wie freie Wahlen laut.",
+          "materiality": "material",
+          "sample_solution": "Die höheren Arbeitsnormen lösten Arbeitskämpfe aus. Die Forderung nach freien Wahlen griff zusätzlich die politische Ordnung der SED an."
+        }
+      ]
+    },
+    {
+      "id": "01M935G8FKG82GC2DKJYNRH57X",
+      "atom_uri": "urn:zam:atom:01M935G8FKG82GC2DKJYNRH57X",
+      "namespace": "zam-academy-geschichte-gymnasium-10",
+      "slug": "g10-berliner-mauer",
+      "title": "Warum wurde die Berliner Mauer gebaut?",
+      "domain": "geschichte/deutsche-teilung",
+      "reduction": "narrative",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=berliner-mauer",
+      "prerequisites": [
+        {
+          "atom_id": "01M935G8FJ5R3ZJEMMY778C37B",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        },
+        {
+          "atom_id": "01M935G8FKNRH93R0BJ34KRJXG",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M935G8FR4KYYNYZ9TQFQPMZX",
+          "slug": "g10-berliner-mauer-datum",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=berliner-mauer",
+          "question": "An welchem Datum begann der Bau der Berliner Mauer?",
+          "concept": "Am 13. August 1961.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 13. August 1961.",
+              "Am 17. Juni 1953."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GAG0000000000000000J01"
+          ]
+        },
+        {
+          "id": "01M935G8FSCAD82ZW15FGQ9A4D",
+          "slug": "g10-berliner-mauer-ziel",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=berliner-mauer",
+          "question": "Welches zentrale Ziel verfolgte das SED-Regime mit dem Mauerbau?",
+          "concept": "Es wollte die Flucht aus der DDR über West-Berlin eindämmen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es wollte die Flucht aus der DDR über West-Berlin eindämmen.",
+              "Es wollte die Westsektoren für freie Ausreisen öffnen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FSC4GGVNVM44BTT1NN",
+          "slug": "g10-berliner-mauer-lage",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=berliner-mauer",
+          "question": "Warum blieb Berlin bis 1961 ein wichtiger Fluchtweg aus der DDR?",
+          "concept": "Die Sektorengrenze zum mit dem Westen verbundenen West-Berlin war zunächst durchlässiger.",
+          "materiality": "material",
+          "sample_solution": "Die innerdeutsche Grenze wurde ab 1952 stärker abgeriegelt. In der geteilten Stadt konnte man zunächst eher nach West-Berlin und von dort weiter in die Bundesrepublik gelangen."
+        }
+      ]
+    },
+    {
+      "id": "01M935G8FK1DGZ7WC0MG6EPRGQ",
+      "atom_uri": "urn:zam:atom:01M935G8FK1DGZ7WC0MG6EPRGQ",
+      "namespace": "zam-academy-geschichte-gymnasium-10",
+      "slug": "g10-migration-aufbau",
+      "title": "Wer baute die Bundesrepublik mit auf?",
+      "domain": "geschichte/deutsche-teilung",
+      "reduction": "narrative",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=migration-aufbau",
+      "prerequisites": [
+        {
+          "atom_id": "01M935G8FJ5R3ZJEMMY778C37B",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M935G8FSWP7A5SN1ZSVC6W88",
+          "slug": "g10-migration-aufbau-anwerbung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=migration-aufbau",
+          "question": "Warum schloss die Bundesrepublik ab 1955 Anwerbeabkommen?",
+          "concept": "Die wachsende Wirtschaft brauchte zusätzliche Arbeitskräfte.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die wachsende Wirtschaft brauchte zusätzliche Arbeitskräfte.",
+              "Die Bundesrepublik wollte DDR-Übersiedler in die DDR zurückschicken."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FSHKQD2VY0WGE46HX0",
+          "slug": "g10-migration-aufbau-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=migration-aufbau",
+          "question": "Welche ursprüngliche Erwartung drückte der Begriff „Gastarbeiter“ aus?",
+          "concept": "Der Aufenthalt der angeworbenen Beschäftigten sollte vorübergehend sein.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Aufenthalt der angeworbenen Beschäftigten sollte vorübergehend sein.",
+              "Angeworbene erhielten unmittelbar die deutsche Staatsangehörigkeit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FTFNARHY8SHFKRG54M",
+          "slug": "g10-migration-aufbau-gesellschaft",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=migration-aufbau",
+          "question": "Wie wirkte sich die Arbeitsanwerbung über die Wirtschaft hinaus aus?",
+          "concept": "Bleibende Beschäftigte und ihre Familien prägten Nachbarschaften und das Vereinsleben.",
+          "materiality": "material",
+          "sample_solution": "Viele kamen zunächst für eine Arbeitsstelle. Einige blieben, holten ihre Familien nach und organisierten sich beispielsweise in Vereinen."
+        }
+      ]
+    },
+    {
+      "id": "01M935G8FMQ6CH3WEWZ2HJ7JMC",
+      "atom_uri": "urn:zam:atom:01M935G8FMQ6CH3WEWZ2HJ7JMC",
+      "namespace": "zam-academy-geschichte-gymnasium-10",
+      "slug": "g10-juedisches-leben",
+      "title": "Jüdisches Leben nach der Shoah",
+      "domain": "geschichte/deutsche-teilung",
+      "reduction": "narrative",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=juedisches-leben",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M935G8FT081VD8GE2E86SZE8",
+          "slug": "g10-juedisches-leben-zentralrat",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=juedisches-leben",
+          "question": "Warum gründeten jüdische Gemeinden 1950 den Zentralrat der Juden in Deutschland?",
+          "concept": "Sie schufen eine gemeinsame Interessenvertretung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie schufen eine gemeinsame Interessenvertretung.",
+              "Die beiden deutschen Regierungen richteten gemeinsam eine Kontrollstelle ein."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FTX8WJVTNCWD6XGEW2",
+          "slug": "g10-juedisches-leben-zuwanderung",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=juedisches-leben",
+          "question": "Welche Zuwanderung stärkte nach 1990 viele jüdische Gemeinden in Deutschland?",
+          "concept": "Die Zuwanderung von Jüdinnen und Juden aus der ehemaligen Sowjetunion.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Zuwanderung von Jüdinnen und Juden aus der ehemaligen Sowjetunion.",
+              "Die staatliche Anwerbung italienischer Arbeitskräfte von 1955."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FTYPPZWHJ9JHT3VAD8",
+          "slug": "g10-juedisches-leben-perspektive",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=juedisches-leben",
+          "question": "Was ergänzt ein Gemeindeprogramm gegenüber einem staatlichen Entschädigungsabkommen als historische Quelle?",
+          "concept": "Es kann den Alltag und die Selbstorganisation einer Gemeinde zeigen.",
+          "materiality": "material",
+          "sample_solution": "Ein Entschädigungsabkommen zeigt staatliche Verpflichtungen. Ein Gemeindeprogramm kann zeigen, welche religiösen und kulturellen Aktivitäten jüdische Menschen selbst gestalteten."
+        }
+      ]
+    },
+    {
+      "id": "01M935G8FMW0JDCJW6EB89TH52",
+      "atom_uri": "urn:zam:atom:01M935G8FMW0JDCJW6EB89TH52",
+      "namespace": "zam-academy-geschichte-gymnasium-10",
+      "slug": "g10-gesellschaft-im-wandel",
+      "title": "Protest, Reform und Terrorismus",
+      "domain": "geschichte/deutsche-teilung",
+      "reduction": "narrative",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=gesellschaft-im-wandel",
+      "prerequisites": [
+        {
+          "atom_id": "01M935G8FJ5R3ZJEMMY778C37B",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M935G8FVQ5RRH7RX7P1JY2WC",
+          "slug": "g10-gesellschaft-im-wandel-protest",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=gesellschaft-im-wandel",
+          "question": "Wogegen wandten sich viele in der 68er-Bewegung?",
+          "concept": "Unter anderem gegen autoritäre Strukturen, mangelnde Aufarbeitung der NS-Vergangenheit und den Vietnamkrieg.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unter anderem gegen autoritäre Strukturen, mangelnde Aufarbeitung der NS-Vergangenheit und den Vietnamkrieg.",
+              "Gegen das Recht, öffentlich zu protestieren und die Regierung zu kritisieren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FV7MHQ8234QPN3V92Z",
+          "slug": "g10-gesellschaft-im-wandel-reform",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=gesellschaft-im-wandel",
+          "question": "Wie änderte sich das aktive Wahlalter für Bundestagswahlen 1970?",
+          "concept": "Es wurde von 21 auf 18 Jahre gesenkt.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es wurde von 21 auf 18 Jahre gesenkt.",
+              "Es wurde vom Alter der Wählbarkeit abhängig und blieb bei 21 Jahren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FV6RK0Z1GVK68AQ4Z9",
+          "slug": "g10-gesellschaft-im-wandel-mittel",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=gesellschaft-im-wandel",
+          "question": "Wie unterscheiden sich parlamentarische Reform und terroristische Gewalt als Formen politischen Handelns?",
+          "concept": "Reformen ändern Regeln durch gesetzliche Verfahren. Terroristische Gewalt versucht, durch Einschüchterung Druck auszuüben.",
+          "materiality": "material",
+          "sample_solution": "Eine Absenkung des Wahlalters wird vom Parlament beschlossen. Die RAF setzte Gewalt als Druckmittel ein, etwa um staatliche Entscheidungen zu erzwingen."
+        }
+      ]
+    },
+    {
+      "id": "01M935G8FMM66ZEE6FMHGS8CYK",
+      "atom_uri": "urn:zam:atom:01M935G8FMM66ZEE6FMHGS8CYK",
+      "namespace": "zam-academy-geschichte-gymnasium-10",
+      "slug": "g10-politische-werbung",
+      "title": "Politische Plakate im Vergleich",
+      "domain": "geschichte/deutsche-teilung",
+      "reduction": "narrative",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=politische-werbung",
+      "prerequisites": [
+        {
+          "atom_id": "01M935G8FJ5R3ZJEMMY778C37B",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M935G8FVYWZDJQCT92JW0HYE",
+          "slug": "g10-politische-werbung-bildbefund",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=politische-werbung",
+          "question": "Welche Aussage ist am CDU-Plakat „Keine Experimente!“ direkt überprüfbar?",
+          "concept": "Es zeigt ein Porträt Konrad Adenauers.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es zeigt ein Porträt Konrad Adenauers.",
+              "Das Plakat überzeugte den größten Teil der Wählenden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FWTC0ESV5A9C69C5GS",
+          "slug": "g10-politische-werbung-anlass",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=politische-werbung",
+          "question": "Welchen unterschiedlichen Anlass hatten die CDU- und SED-Plakate im Vergleich?",
+          "concept": "Die CDU warb bei einer Bundestagswahl um Stimmen; die SED warb für eine deutschlandpolitische Forderung.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die CDU warb bei einer Bundestagswahl um Stimmen; die SED warb für eine deutschlandpolitische Forderung.",
+              "Beide Plakate warben im selben Bundestagswahlkampf um Stimmen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FW5CS30P64YD7EXVBM",
+          "slug": "g10-politische-werbung-wirkung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=politische-werbung",
+          "question": "Warum kann ein politisches Plakat seine tatsächliche Wirkung nicht allein belegen?",
+          "concept": "Die Gestaltung zeigt die beabsichtigte Ansprache, aber keine Reaktionen des Publikums.",
+          "materiality": "material",
+          "sample_solution": "Aus Porträt und Schlagwort lässt sich eine Werbestrategie ableiten. Ob Menschen überzeugter waren, müsste man mit zusätzlichen Quellen zu ihrer Reaktion untersuchen."
+        }
+      ]
+    },
+    {
+      "id": "01M935G8FM5FPS20A83AA81W38",
+      "atom_uri": "urn:zam:atom:01M935G8FM5FPS20A83AA81W38",
+      "namespace": "zam-academy-geschichte-gymnasium-10",
+      "slug": "g10-deutsch-deutsche-beziehungen",
+      "title": "Von Abgrenzung zu Verhandlungen",
+      "domain": "geschichte/deutsche-teilung",
+      "reduction": "narrative",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=deutsch-deutsche-beziehungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M935G8FKG82GC2DKJYNRH57X",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        },
+        {
+          "atom_id": "01M935G8FMW0JDCJW6EB89TH52",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M935G8FWB4HNSX9RYC5DTHHD",
+          "slug": "g10-deutsch-deutsche-beziehungen-grundlagenvertrag",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=deutsch-deutsche-beziehungen",
+          "question": "Was regelte der 1972 unterzeichnete Grundlagenvertrag?",
+          "concept": "Er regelte die Beziehungen zwischen der Bundesrepublik und der DDR.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er regelte die Beziehungen zwischen der Bundesrepublik und der DDR.",
+              "Er regelte die Souveränität des wiedervereinigten Deutschlands."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FXEPCSB22BA0WHVEJK",
+          "slug": "g10-deutsch-deutsche-beziehungen-passierschein",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=deutsch-deutsche-beziehungen",
+          "question": "Welche Veränderung brachte das erste Passierscheinabkommen 1963?",
+          "concept": "West-Berliner konnten begrenzt Angehörige im Ostteil besuchen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "West-Berliner konnten begrenzt Angehörige im Ostteil besuchen.",
+              "Die Berliner Mauer wurde vollständig geöffnet."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FX1ERY64BKQ7NYYX36",
+          "slug": "g10-deutsch-deutsche-beziehungen-spielraum",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=deutsch-deutsche-beziehungen",
+          "question": "Wie zeigen Besuchsabkommen, dass die deutschen Staaten im Kalten Krieg eigene Handlungsspielräume hatten?",
+          "concept": "Sie konnten direkten Kontakt erleichtern, obwohl die Bündnisbindungen und die Teilung fortbestanden.",
+          "materiality": "material",
+          "sample_solution": "Die Großmächte bestimmten viele sicherheitspolitische Bedingungen. Konkrete Besuchsregeln ließen sich trotzdem aushandeln und veränderten den Alltag getrennter Familien."
+        }
+      ]
+    },
+    {
+      "id": "01M935G8FN2564WE2H745CKH0R",
+      "atom_uri": "urn:zam:atom:01M935G8FN2564WE2H745CKH0R",
+      "namespace": "zam-academy-geschichte-gymnasium-10",
+      "slug": "g10-friedliche-revolution",
+      "title": "Wie wurde aus Protest eine Revolution?",
+      "domain": "geschichte/deutsche-teilung",
+      "reduction": "narrative",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=friedliche-revolution",
+      "prerequisites": [
+        {
+          "atom_id": "01M935G8FKNRH93R0BJ34KRJXG",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        },
+        {
+          "atom_id": "01M935G8FM5FPS20A83AA81W38",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M935G8FXYQ9QM1Y3F9AT9E1Y",
+          "slug": "g10-friedliche-revolution-mauerfall",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=friedliche-revolution",
+          "question": "An welchem Datum wurden nach der Pressekonferenz in Berlin Grenzübergänge geöffnet?",
+          "concept": "Am 9. November 1989.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 9. November 1989.",
+              "Am 3. Oktober 1990."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FX1ZBFTJQPYDYD84GE",
+          "slug": "g10-friedliche-revolution-montagsdemo",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=friedliche-revolution",
+          "question": "Wofür stehen die Leipziger Montagsdemonstrationen im Herbst 1989?",
+          "concept": "Für öffentlichen Protest und Forderungen nach Reformen in der DDR.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Für öffentlichen Protest und Forderungen nach Reformen in der DDR.",
+              "Für die staatlich organisierte Zustimmung zur SED."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FYJPCVA0ZGKAGNWJM3",
+          "slug": "g10-friedliche-revolution-ursachen",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=friedliche-revolution",
+          "question": "Warum erklärt die Pressekonferenz vom 9. November den Mauerfall nur teilweise?",
+          "concept": "Sie war ein unmittelbarer Auslöser. Protest, Ausreise und der veränderte sowjetische Kurs hatten vorher den Druck erhöht.",
+          "materiality": "material",
+          "sample_solution": "Die Bekanntgabe führte zum Andrang an den Übergängen. Die wachsende Opposition, Flucht und sowjetische Reformpolitik hatten zuvor den Handlungsspielraum der SED verändert."
+        }
+      ]
+    },
+    {
+      "id": "01M935G8FNH49JQZNS8PRQ3W5D",
+      "atom_uri": "urn:zam:atom:01M935G8FNH49JQZNS8PRQ3W5D",
+      "namespace": "zam-academy-geschichte-gymnasium-10",
+      "slug": "g10-deutsche-einheit",
+      "title": "Vom Mauerfall zur deutschen Einheit",
+      "domain": "geschichte/deutsche-teilung",
+      "reduction": "narrative",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=deutsche-einheit",
+      "prerequisites": [
+        {
+          "atom_id": "01M935G8FN2564WE2H745CKH0R",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-10",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "geschichte",
+          "topic_code": "lb1",
+          "topic_title": "Das geteilte Deutschland und die Wiedervereinigung",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M935G8FYHAW9614TQFPCN9W8",
+          "slug": "g10-deutsche-einheit-tag",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=deutsche-einheit",
+          "question": "Wann wurde der Beitritt der DDR zur Bundesrepublik wirksam?",
+          "concept": "Am 3. Oktober 1990, dem heutigen Tag der Deutschen Einheit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 3. Oktober 1990, dem heutigen Tag der Deutschen Einheit.",
+              "Am 9. November 1989, als Berliner Grenzübergänge geöffnet wurden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FY9EBHX1M87H6GN47D",
+          "slug": "g10-deutsche-einheit-zweiplusvier",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=deutsche-einheit",
+          "question": "Welcher Vertrag der beiden deutschen Staaten mit den vier Siegermächten sicherte die volle Souveränität des vereinten Deutschlands?",
+          "concept": "Der Zwei-plus-Vier-Vertrag.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Zwei-plus-Vier-Vertrag.",
+              "Der Einigungsvertrag."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GAG0000000000000000J03"
+          ]
+        },
+        {
+          "id": "01M935G8FYEJVDEHHBHR9MGN3J",
+          "slug": "g10-deutsche-einheit-vertraege",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=deutsche-einheit",
+          "question": "Wie unterscheiden sich Einigungsvertrag und Zwei-plus-Vier-Vertrag?",
+          "concept": "Der Einigungsvertrag regelte den Beitritt. Der Zwei-plus-Vier-Vertrag regelte die äußeren Aspekte der Einheit.",
+          "materiality": "material",
+          "sample_solution": "Die beiden deutschen Staaten vereinbarten den innerdeutschen Zusammenschluss. Mit den vier Siegermächten wurden unter anderem Grenzen und die volle Souveränität geregelt."
+        }
+      ]
+    },
+    {
+      "id": "01M935G8FNYPR6QQMMF6R5Y5J2",
+      "atom_uri": "urn:zam:atom:01M935G8FNYPR6QQMMF6R5Y5J2",
+      "namespace": "zam-academy-geschichte-gymnasium-10",
+      "slug": "g10-europaeische-integration",
+      "title": "Wie aus Zusammenarbeit die EU wurde",
+      "domain": "geschichte/europa-und-welt",
+      "reduction": "narrative",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=europaeische-integration",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Europäische Integration und globalisierte Welt bis zum Beginn des 21. Jahrhunderts"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Europäische Integration und globalisierte Welt bis zum Beginn des 21. Jahrhunderts",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M935G8FZDMGBGBJZYA1RWM49",
+          "slug": "g10-europaeische-integration-elysee",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=europaeische-integration",
+          "question": "Was vereinbarte der Élysée-Vertrag von 1963?",
+          "concept": "Engere bilaterale Zusammenarbeit zwischen der Bundesrepublik und Frankreich.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Engere bilaterale Zusammenarbeit zwischen der Bundesrepublik und Frankreich.",
+              "Den Beitritt Frankreichs zur Bundesrepublik."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FZZQYRD7D70AJFKZWA",
+          "slug": "g10-europaeische-integration-maastricht",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=europaeische-integration",
+          "question": "Welcher 1992 unterzeichnete Vertrag gründete mit seinem Inkrafttreten 1993 die EU?",
+          "concept": "Der Vertrag von Maastricht.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Vertrag von Maastricht.",
+              "Der Élysée-Vertrag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8FZRC3GPWVS0SPQ3ANS",
+          "slug": "g10-europaeische-integration-montanunion",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=europaeische-integration",
+          "question": "Warum waren Kohle und Stahl ein Ausgangspunkt für die europäische Integration?",
+          "concept": "Die gemeinsame Kontrolle dieser Schlüsselindustrien sollte Zusammenarbeit stärken und eigenmächtige Aufrüstung erschweren.",
+          "materiality": "material",
+          "sample_solution": "Kohle und Stahl waren wichtige Grundlagen für Industrie und Rüstung. Eine gemeinsame Aufsicht machte Entscheidungen früherer Kriegsgegner über diese Wirtschaftszweige berechenbarer."
+        }
+      ]
+    },
+    {
+      "id": "01M935G8FN7GHNRBKT5XGBFN0C",
+      "atom_uri": "urn:zam:atom:01M935G8FN7GHNRBKT5XGBFN0C",
+      "namespace": "zam-academy-geschichte-gymnasium-10",
+      "slug": "g10-eu-osterweiterung",
+      "title": "Die EU wächst und verändert ihre Regeln",
+      "domain": "geschichte/europa-und-welt",
+      "reduction": "narrative",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=eu-osterweiterung",
+      "prerequisites": [
+        {
+          "atom_id": "01M935G8FNYPR6QQMMF6R5Y5J2",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Europäische Integration und globalisierte Welt bis zum Beginn des 21. Jahrhunderts"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Europäische Integration und globalisierte Welt bis zum Beginn des 21. Jahrhunderts",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M935G8G0E55G89BQFAQ4QE0X",
+          "slug": "g10-eu-osterweiterung-beitritte",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=eu-osterweiterung",
+          "question": "Nenne zwei mittel- oder osteuropäische Länder, die der EU im Jahr 2004 beitraten.",
+          "concept": "Zum Beispiel Polen und Tschechien.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zum Beispiel Polen und Tschechien.",
+              "Zum Beispiel Bulgarien und Rumänien, die 2007 beitraten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8G0J3NTTK1F1M0RHDB7",
+          "slug": "g10-eu-osterweiterung-lissabon",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=eu-osterweiterung",
+          "question": "Was ist ein institutionelles Ergebnis des Vertrags von Lissabon, der 2009 in Kraft trat?",
+          "concept": "Das Europäische Parlament entscheidet in mehr Bereichen gemeinsam mit dem Rat.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Europäische Parlament entscheidet in mehr Bereichen gemeinsam mit dem Rat.",
+              "Alle mitteleuropäischen Staaten traten erst durch diesen Vertrag der EU bei."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8G0HPD9QYWHHZ3PNJZP",
+          "slug": "g10-eu-osterweiterung-unterschied",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=eu-osterweiterung",
+          "question": "Wie unterscheidest du EU-Erweiterung und institutionelle Vertiefung?",
+          "concept": "Erweiterung nimmt Mitglieder auf. Institutionelle Vertiefung verändert Verfahren und Umfang der Zusammenarbeit.",
+          "materiality": "material",
+          "sample_solution": "Polens Beitritt 2004 ist eine Erweiterung. Die erweiterten Mitentscheidungsrechte des Parlaments durch Lissabon sind eine Veränderung der Zusammenarbeit der Mitglieder."
+        }
+      ]
+    },
+    {
+      "id": "01M935G8FPC1N5516ZCFC2K8H1",
+      "atom_uri": "urn:zam:atom:01M935G8FPC1N5516ZCFC2K8H1",
+      "namespace": "zam-academy-geschichte-gymnasium-10",
+      "slug": "g10-weltpolitik-uno",
+      "title": "USA, Russland, China und die UNO",
+      "domain": "geschichte/europa-und-welt",
+      "reduction": "narrative",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=weltpolitik-uno",
+      "prerequisites": [
+        {
+          "atom_id": "01M935G8FNYPR6QQMMF6R5Y5J2",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Europäische Integration und globalisierte Welt bis zum Beginn des 21. Jahrhunderts"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Europäische Integration und globalisierte Welt bis zum Beginn des 21. Jahrhunderts",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M935G8G19FSDNWHKSRB8NAMM",
+          "slug": "g10-weltpolitik-uno-aufgabe",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=weltpolitik-uno",
+          "question": "Welche Aufgabe hat der Sicherheitsrat der UNO?",
+          "concept": "Er trägt die Hauptverantwortung für die Wahrung des Weltfriedens und der internationalen Sicherheit.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er trägt die Hauptverantwortung für die Wahrung des Weltfriedens und der internationalen Sicherheit.",
+              "Er bestimmt die nationalen Wahlregeln aller UN-Mitgliedstaaten."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8G1NY51ZAF1WCCH690V",
+          "slug": "g10-weltpolitik-uno-veto",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=weltpolitik-uno",
+          "question": "Wie unterscheidet sich im UN-Sicherheitsrat die Enthaltung eines ständigen Mitglieds von seinem Nein bei einer Sachentscheidung?",
+          "concept": "Das Nein kann als Veto die Entscheidung verhindern. Die Enthaltung allein blockiert nicht.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Nein kann als Veto die Entscheidung verhindern. Die Enthaltung allein blockiert nicht.",
+              "Beides blockiert automatisch einen Beschluss."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8G1HG3SHFN8R2DQCWJX",
+          "slug": "g10-weltpolitik-uno-kuwait",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=weltpolitik-uno",
+          "question": "Was zeigt Resolution 678 über das Verhältnis zwischen dem Sicherheitsrat und einer Staatenkoalition?",
+          "concept": "Der Rat ermächtigte unter Bedingungen Mitgliedstaaten zum Handeln; die Koalition führte die Maßnahmen aus.",
+          "materiality": "material",
+          "sample_solution": "Nach Iraks Besetzung Kuwaits setzte die Resolution eine Frist und ermächtigte kooperierende Staaten zur Durchsetzung. Der Ratsbeschluss und die Ausführung durch Mitgliedstaaten waren verschiedene Schritte."
+        }
+      ]
+    },
+    {
+      "id": "01M935G8FPYYA0G8C831AMAK2P",
+      "atom_uri": "urn:zam:atom:01M935G8FPYYA0G8C831AMAK2P",
+      "namespace": "zam-academy-geschichte-gymnasium-10",
+      "slug": "g10-globalisierung",
+      "title": "Globalisierung am Beispiel eines T-Shirts",
+      "domain": "geschichte/europa-und-welt",
+      "reduction": "narrative",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=globalisierung",
+      "prerequisites": [
+        {
+          "atom_id": "01M935G8FPC1N5516ZCFC2K8H1",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Europäische Integration und globalisierte Welt bis zum Beginn des 21. Jahrhunderts"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Europäische Integration und globalisierte Welt bis zum Beginn des 21. Jahrhunderts",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M935G8G17938A5GTAYG9JGY1",
+          "slug": "g10-globalisierung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=globalisierung",
+          "question": "Was bedeutet Globalisierung?",
+          "concept": "Weltweite Verflechtungen etwa durch Handel, Kapital, Migration und Kommunikation nehmen zu.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weltweite Verflechtungen etwa durch Handel, Kapital, Migration und Kommunikation nehmen zu.",
+              "Die Wirtschaft aller Länder wird von einer einzigen Regierung gesteuert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8G2B1XE9835NDBM038K",
+          "slug": "g10-globalisierung-china",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=globalisierung",
+          "question": "Welches Ereignis von 2001 steht für Chinas stärkere Einbindung in gemeinsame Welthandelsregeln?",
+          "concept": "China wurde Mitglied der Welthandelsorganisation (WTO).",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "China wurde Mitglied der Welthandelsorganisation (WTO).",
+              "China wurde erstmals Mitglied der Europäischen Union."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8G2ZJPCEHWQNGGRMDTF",
+          "slug": "g10-globalisierung-lieferkette",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=globalisierung",
+          "question": "Wie kann eine internationale Lieferkette zugleich Chancen und Risiken schaffen?",
+          "concept": "Standorte gewinnen Aufträge und Absatzmärkte, werden aber von Lieferungen und Entscheidungen an anderen Orten abhängig.",
+          "materiality": "material",
+          "sample_solution": "Ein Hersteller kann weltweit verkaufen oder einkaufen. Wenn ein spezialisierter Zulieferer ausfällt, können Produktion und Beschäftigung in anderen Ländern betroffen sein."
+        }
+      ]
+    },
+    {
+      "id": "01M935G8FPW3WTEMQC6G4M10WR",
+      "atom_uri": "urn:zam:atom:01M935G8FPW3WTEMQC6G4M10WR",
+      "namespace": "zam-academy-geschichte-gymnasium-10",
+      "slug": "g10-terrorismus-2001",
+      "title": "11. September 2001 und die Reaktionen",
+      "domain": "geschichte/europa-und-welt",
+      "reduction": "narrative",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=terrorismus-2001",
+      "prerequisites": [
+        {
+          "atom_id": "01M935G8FPC1N5516ZCFC2K8H1",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Europäische Integration und globalisierte Welt bis zum Beginn des 21. Jahrhunderts"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Europäische Integration und globalisierte Welt bis zum Beginn des 21. Jahrhunderts",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M935G8G2QKSB6BGRWBHPN8VB",
+          "slug": "g10-terrorismus-2001-datum",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=terrorismus-2001",
+          "question": "Wann wurden die Anschläge auf das World Trade Center in New York verübt?",
+          "concept": "Am 11. September 2001.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am 11. September 2001.",
+              "Am 12. September 2001, dem Tag der UN-Resolution 1368."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8G23S2X021S20VG5AH7",
+          "slug": "g10-terrorismus-2001-definition",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=terrorismus-2001",
+          "question": "Welches Merkmal kennzeichnet Terrorismus in dieser Lektion?",
+          "concept": "Gewalt oder Gewaltandrohung soll über die unmittelbaren Opfer hinaus Angst und politischen Druck erzeugen.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Gewalt oder Gewaltandrohung soll über die unmittelbaren Opfer hinaus Angst und politischen Druck erzeugen.",
+              "Eine friedliche Demonstration nutzt öffentliche Kritik."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8G3S5J55QF4FK58ZAJG",
+          "slug": "g10-terrorismus-2001-antwort",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=terrorismus-2001",
+          "question": "Was zeigt UN-Resolution 1368 über die internationale Reaktion auf die Anschläge?",
+          "concept": "Der Sicherheitsrat verurteilte die Anschläge und forderte Kooperation, etwa bei der Strafverfolgung.",
+          "materiality": "material",
+          "sample_solution": "Der Rat behandelte die Angriffe als Bedrohung des Weltfriedens. Er rief die Staaten auf, zur Verfolgung der Verantwortlichen zusammenzuarbeiten."
+        }
+      ]
+    },
+    {
+      "id": "01M935G8FP28S6F4W9RA4QE4RA",
+      "atom_uri": "urn:zam:atom:01M935G8FP28S6F4W9RA4QE4RA",
+      "namespace": "zam-academy-geschichte-gymnasium-10",
+      "slug": "g10-deutschland-international",
+      "title": "Was kann das vereinte Deutschland international tun?",
+      "domain": "geschichte/europa-und-welt",
+      "reduction": "narrative",
+      "typical_age_min": 15,
+      "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=deutschland-international",
+      "prerequisites": [
+        {
+          "atom_id": "01M935G8FNH49JQZNS8PRQ3W5D",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        },
+        {
+          "atom_id": "01M935G8FPC1N5516ZCFC2K8H1",
+          "type": "soft",
+          "rationale": "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "geschichte-gymnasium-10",
+          "topic_code": "lb2",
+          "topic_title": "Europäische Integration und globalisierte Welt bis zum Beginn des 21. Jahrhunderts"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 10,
+          "subject": "geschichte",
+          "topic_code": "lb2",
+          "topic_title": "Europäische Integration und globalisierte Welt bis zum Beginn des 21. Jahrhunderts",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M935G8G3NTTR505HX8GVFZFP",
+          "slug": "g10-deutschland-international-parlament",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=deutschland-international",
+          "question": "Welches Organ muss bewaffneten Auslandseinsätzen der Bundeswehr im Regelfall vorher zustimmen?",
+          "concept": "Der Deutsche Bundestag.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Deutsche Bundestag.",
+              "Die Bundesregierung kann alle Einsätze ohne Beteiligung des Bundestags beschließen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8G30DVSFX1Q5324GRXC",
+          "slug": "g10-deutschland-international-kfor",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=deutschland-international",
+          "question": "Welche internationale Grundlage hatte die Friedenstruppe KFOR im Kosovo 1999?",
+          "concept": "Resolution 1244 des UN-Sicherheitsrats.",
+          "materiality": "material",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Resolution 1244 des UN-Sicherheitsrats.",
+              "Der deutsche Einigungsvertrag."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M935G8G36D7HGNTPWRYSNCX1",
+          "slug": "g10-deutschland-international-pruefung",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/geschichte-gymnasium-10/#lesson=deutschland-international",
+          "question": "Warum sind ein UN-Mandat und eine Zustimmung des Bundestags zwei unterschiedliche Prüfungen?",
+          "concept": "Das UN-Mandat betrifft die internationale Grundlage, der Parlamentsbeschluss die deutsche Beteiligung.",
+          "materiality": "material",
+          "sample_solution": "Resolution 1244 bildete die Grundlage für KFOR. Der Bundestag entschied gesondert, ob sich die Bundeswehr an KFOR beteiligte."
+        }
+      ]
+    }
+  ]
+}

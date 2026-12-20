@@ -1,0 +1,56 @@
+{
+	"schema": 1,
+	"status": "approved",
+	"approved": "2026-12-06",
+	"source": "Thomas im Copilot-PR-Chat zu zam-os/zam-academy#301 am 2026-12-06: „Mapping-Freigabe erteilt! Du darfst als Admin mergen.“ Diese Freigabe gilt für die beiden hier als replace dokumentierten A/B-Übergänge J03 und J04.",
+	"source_repository": "https://github.com/zam-os/zam",
+	"source_commit": "0dd65c8f58b7ece3edcf6aff1d5eced099b74e6c",
+	"note": "Thomas hat die beiden vorgeschlagenen Übernahmen J03 (A) und J04 (B) am 2026-12-06 ausdrücklich freigegeben. J01 und J02 bleiben aktiv. Die Zelle deklariert genau zwei replaces und keine retired_items.",
+	"neighbouring_grade_review": "Kein Nachbarzellen-Item wird beansprucht. Das bewilligte Black-Lives-Matter-Komposit von Englisch 10 darf nicht doppelt abgebildet werden.",
+	"sources": [
+		{
+			"file": "tests/fixtures/de-by-gymnasium-11-englisch-shakespeare-dramatic-conventions-global-challenges-kvt.json",
+			"tile_id": "de-by:gymnasium-11-englisch-shakespeare-dramatic-conventions-global-challenges",
+			"version": "2026.08.1",
+			"sha256": "625d1c6d7306d8e6972b8488e130ad90fe9e2cefbe73507e4c2c9c83948ba5c9"
+		}
+	],
+	"rows": [
+		{
+			"de_by_cell": "de-by:gymnasium-11-englisch-shakespeare-dramatic-conventions-global-challenges",
+			"de_by_id": "01K8GBD0000000000000000J01",
+			"de_by_question": "Which dramatic device in Shakespearean drama refers to a speech delivered by a character alone on stage, revealing their innermost thoughts, moral conflicts, and secret intentions directly to the audience?",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "Soliloquy und Shakespeare-Konventionen sind in der aktuellen E11-Fachlehrplanfassung kein eigener Inhalt. Ohne vollständigen curricularen Nachfolger bleibt die Karte aktiv."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-11-englisch-shakespeare-dramatic-conventions-global-challenges",
+			"de_by_id": "01K8GBD0000000000000000J02",
+			"de_by_question": "Analyse the key dramatic conventions of Shakespearean tragedy and Elizabethan theatre using Macbeth: 1. The Elizabethan World Picture & The Globe Theatre:   * The Great Chain of Being: Divine hierarchy (God  \\rightarrow  Angels  \\rightarrow  King  \\rightarrow  Nobles  \\rightarrow  Peasants  \\rightarrow  Animals). Regicide (killing the king) is a cosmic sin that throws nature into violent turmoil ('Fair is foul, and foul is fair').   * The Globe Theatre: Thrust stage, open-air, natural daylight, groundlings, no elaborate scenery  \\implies  relying on spoken imagery (word-scenery), 2. Key Dramatic Conventions & Terms:   * Blank Verse: Unrhymed iambic pentameter (ten syllables, unstressed/stressed:  \\smile — \\smile — \\smile — \\smile — \\smile — ) used for noble characters; prose used for lower-class characters (e.g. the Porter) or madness.   * Dramatic Irony: The audience knows crucial facts of which the characters are unaware (e.g. King Duncan praising Macbeth's castle as pleasant while the Macbeths plot his murder).   * Soliloquy vs. Aside: Soliloquy (alone on stage) vs. Aside (brief remark to the audience while other characters are present but cannot hear).   * The Tragic Hero & Hamartia: High noble status, tragic flaw (Hamartia = vaulting ambition in Macbeth), leading through free moral choice to catastrophic downfall and catharsis, 3. Analyse the metaphorical significance of blood ('Will all great Neptune's ocean wash this blood clean from my hand?') and light/darkness imagery in Macbeth.",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "Der Shakespeare-Gesamtkomplex darf nicht auf mehrere Karten verteilt werden; ein vollständiger E11-Nachfolger existiert curricular nicht, daher bleibt er aktiv."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-11-englisch-shakespeare-dramatic-conventions-global-challenges",
+			"de_by_id": "01K8GBD0000000000000000J03",
+			"de_by_question": "What is the central postcolonial literary concept introduced by Homi K. Bhabha describing the dynamic blending and cross-fertilisation of different cultural identities in migration societies?",
+			"category": "A",
+			"academy_slug": "e11-postcolonial-hybridity-check",
+			"action": "replace",
+			"reason": "Atomarer Abruf desselben Begriffs Cultural Hybridity / Third Space mit demselben Gegenbegriff. Thomas hat die Übernahme am 2026-12-06 im PR-Chat ausdrücklich freigegeben."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-11-englisch-shakespeare-dramatic-conventions-global-challenges",
+			"de_by_id": "01K8GBD0000000000000000J04",
+			"de_by_question": "Analyse the history of the British Empire and central concepts of modern postcolonial literature: 1. The British Empire & Decolonisation:   * 'The Empire on which the sun never set': Imperial expansion, colonial exploitation, Eurocentric civilising mission ('The White Man's Burden' – Rudyard Kipling).   * Decolonisation post-WWII: Indian Independence (1947: Gandhi's non-violence, Partition into India and Pakistan), Wind of Change in Africa (1950s/60s).   * The Commonwealth of Nations: Voluntary association of 56 independent member states promoting democracy and economic ties, 2. Postcolonial Literary Perspectives:   * Writing Back to the Centre: Challenging colonial stereotypes in European literature (e.g. Chinua Achebe's Things Fall Apart [1958] reclaiming Nigerian Igbo history vs. Joseph Conrad's Heart of Darkness).   * Chimamanda Ngozi Adichie ('The Danger of a Single Story'): Critique of reducing complex cultures to one-dimensional Western clichés of poverty or conflict, 3. Migration and Modern Multicultural Identity in the UK:   * The Windrush Generation (1948): Caribbean immigrants invited to rebuild post-war Britain; experiences of racism, institutional discrimination, and cultural contributions.   * Diaspora & Identity: The feeling of displacement ('unhomeliness'), negotiating between ancestral heritage and British citizenship in contemporary multicultural cities (e.g. Zadie Smith: White Teeth).",
+			"category": "B",
+			"academy_slug": "e11-postcolonial-hybridity-composite",
+			"action": "replace",
+			"reason": "Der vollständige Empire-, Postkolonial-, Windrush- und Hybridity-Komplex bleibt auf genau einer Nachfolgekarte unverändert erhalten. Thomas hat die Übernahme am 2026-12-06 im PR-Chat ausdrücklich freigegeben."
+		}
+	]
+}

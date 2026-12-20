@@ -1,0 +1,4631 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "zam-academy:biologie-gymnasium-13",
+  "version": "2026.12.1",
+  "title": "Biologie 13 Gymnasium (ZAM Academy)",
+  "description": "Biologie 13 am bayerischen Gymnasium für gA und eA. Nervensystem, Stoffwechselphysiologie der Zelle, Ökologie und Biodiversität mit Aufgaben zum wissenschaftlichen Arbeiten und Bewerten.",
+  "publisher": "ZAM Academy",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/biologie/grundlegend",
+      "label": "ISB · LehrplanPLUS Biologie 13 (grundlegendes Anforderungsniveau)",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/13/biologie/erhoeht",
+      "label": "ISB · LehrplanPLUS Biologie 13 (erhöhtes Anforderungsniveau)",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://gesund.bund.de/depression",
+      "label": "Depression: Symptome, Ursachen, Therapie | gesund.bund.de",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://gesund.bund.de/parkinson-erkrankung",
+      "label": "Parkinson-Erkrankung (Morbus Parkinson) | gesund.bund.de",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://gesund.bund.de/multiple-sklerose",
+      "label": "Multiple Sklerose (MS): Verlauf, Therapie | gesund.bund.de",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.gesundheitsinformation.de/wie-wirksam-sind-antidepressiva.html",
+      "label": "Wie wirksam sind Antidepressiva? | Gesundheitsinformation.de",
+      "checked": "2026-12-12"
+    },
+    {
+      "uri": "https://www.drugcom.de/drogenlexikon/buchstabe-n/nikotin/",
+      "label": "drugcom.de: Nikotin",
+      "checked": "2026-12-12"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01M9NVG0J930H2PQ961Z0CQQNC",
+      "atom_uri": "urn:zam:atom:01M9NVG0J930H2PQ961Z0CQQNC",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-blick",
+      "title": "Vom Blatt zur Biosphäre",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-blick",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb1",
+          "topic_title": "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JACVKPNP3B6ZZSFHSA",
+          "slug": "b13-blick-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-blick",
+          "question": "Welche Aussage beschreibt eine Funktion der Spaltöffnung?",
+          "concept": "Sie ermöglicht Gasaustausch.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie ermöglicht Gasaustausch.",
+              "Ihr Spalt wird durch Druckänderungen enger."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JAJADKGXNZ0PA49KH1",
+          "slug": "b13-blick-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-blick",
+          "question": "Was erklärt eine ultimate Erklärung in der Biologie?",
+          "concept": "Den evolutionären Vorteil eines Merkmals.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den evolutionären Vorteil eines Merkmals.",
+              "Den auslösenden Mechanismus im einzelnen Organismus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JAV4EN5PP847XSDS53",
+          "slug": "b13-blick-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-blick",
+          "question": "„Der Kaktus wollte Wasser sparen und bekam Dornen.“ Ersetze die Aussage durch zwei fachliche Erklärungen.",
+          "concept": "Eine Funktion beschreibt die Leistung, ein Mechanismus das Zustandekommen.",
+          "sample_solution": "Dornen sind umgebildete Blätter mit kleiner Oberfläche. Dadurch kann der Wasserverlust geringer sein. Erbliche Varianten mit diesem Merkmal konnten in Trockenperioden mehr Nachkommen haben."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JARY59C2FH92TNH8J5",
+      "atom_uri": "urn:zam:atom:01M9NVG0JARY59C2FH92TNH8J5",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-versuch",
+      "title": "Wie prüfst du eine Hypothese?",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-versuch",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb1",
+          "topic_title": "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JAZNTAHYNTN11BG480",
+          "slug": "b13-versuch-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-versuch",
+          "question": "Was gefährdet die Deutung eines Beleuchtungsversuchs am stärksten?",
+          "concept": "Die stärkere Lampe erwärmt zugleich das Wasser.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die stärkere Lampe erwärmt zugleich das Wasser.",
+              "Die Sprosse geben bei stärkerem Licht unterschiedlich viel Sauerstoff ab."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JA68H9WP65FQ5APAV1",
+          "slug": "b13-versuch-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-versuch",
+          "question": "Wie heißt der im Experiment gezielt veränderte Faktor?",
+          "concept": "Unabhängige Variable.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unabhängige Variable.",
+              "Abhängige Variable."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JB8WQWKEYY9XYGM7PY",
+          "slug": "b13-versuch-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-versuch",
+          "question": "Bei doppelter Beleuchtung bleibt die Photosyntheserate einmal gleich. Widerlegt das den Nutzen von Licht? Entwirf eine Nachprüfung.",
+          "concept": "Nur wenn du Störgrößen kontrollierst, kannst du den beobachteten Unterschied dem geprüften Faktor zuordnen.",
+          "sample_solution": "Die Ausgangsbeleuchtung könnte bereits zur Sättigung führen. Ich vergleiche auch niedrigere Lichtstärken bei konstantem CO₂-Angebot und gleicher Temperatur. Unabhängige Messreihen zeigen, ob das Plateau wiederkehrt."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JBV9R99K9S1V4EFSMZ",
+      "atom_uri": "urn:zam:atom:01M9NVG0JBV9R99K9S1V4EFSMZ",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-evidenz",
+      "title": "Wann trägt ein Modell?",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-evidenz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JARY59C2FH92TNH8J5",
+          "type": "hard",
+          "rationale": "Baut auf „Wie prüfst du eine Hypothese?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb1",
+          "topic_title": "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JB1NJ8Q21KMX6WKQWF",
+          "slug": "b13-evidenz-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-evidenz",
+          "question": "Was macht die Behauptung „Die Rate steigt bei jeder Verdopplung“ falsifizierbar?",
+          "concept": "Ein zuverlässig gemessenes Plateau widerspräche ihr.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein zuverlässig gemessenes Plateau widerspräche ihr.",
+              "Sie enthält einen Fachbegriff."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JB45YGQEBQEZPHQY0W",
+          "slug": "b13-evidenz-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-evidenz",
+          "question": "Was bedeutet Reproduzierbarkeit?",
+          "concept": "Unabhängige Wiederholungen liefern vergleichbare Befunde.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Unabhängige Wiederholungen liefern vergleichbare Befunde.",
+              "Eine Messung wird mehrfach zitiert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JBV2CYX8M5C179TYS8",
+          "slug": "b13-evidenz-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-evidenz",
+          "question": "Gruppe A findet für die Photosynthese ein Optimum bei 25 °C, Gruppe B bei 35 °C. Beide behaupten, es gelte für alle Pflanzen. Prüfe das.",
+          "concept": "Ein Modell bleibt vorläufig und muss an unabhängigen Messungen prüfbar sein.",
+          "sample_solution": "Arten und Messbereiche können abweichen. Beide Gruppen sollten dieselben Arten mit kalibrierten Geräten über denselben Bereich prüfen. Bleiben artspezifische Unterschiede bestehen, ist ein universelles Optimum unhaltbar."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JBG9P5W4H7HYTHZW2Q",
+      "atom_uri": "urn:zam:atom:01M9NVG0JBG9P5W4H7HYTHZW2Q",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-quellen",
+      "title": "Vom Messprotokoll zum Kurzvortrag",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-quellen",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb1",
+          "topic_title": "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JBJARGX8EYMSH02ACD",
+          "slug": "b13-quellen-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-quellen",
+          "question": "Woran erkennst du eine nachprüfbare Grafik?",
+          "concept": "Messgröße, Einheit, Stichprobe und Quelle sind angegeben.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Messgröße, Einheit, Stichprobe und Quelle sind angegeben.",
+              "Die Kurve verläuft glatt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JBSGYNHE6YVMRW3ZFA",
+          "slug": "b13-quellen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-quellen",
+          "question": "Was muss beim Vergleich von Flächenerträgen übereinstimmen?",
+          "concept": "Die Bezugsfläche der Angaben.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bezugsfläche der Angaben.",
+              "Die Zahl der Autoren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JB66VJCP8W0RVDZWXB",
+          "slug": "b13-quellen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-quellen",
+          "question": "Ein Verein meldet 30 statt 20 Vogelarten nach fünf statt zwei Begehungen. Plane eine Folie für jüngere Schüler und reagiere auf die These „Der Schutz wirkt“.",
+          "concept": "Eine Aussage lässt sich erst prüfen, wenn Herkunft und Bezugsgröße der Daten erkennbar sind.",
+          "sample_solution": "Ich zeige zwei Balken mit Artenzahlen, Begehungszahl und Quellenangabe. Wer öfter sucht, entdeckt oft mehr Arten. Für eine Wirkung brauche ich vergleichbaren Aufwand und eine Vergleichsfläche."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JBHTEHA2A2KFHRXYQ6",
+      "atom_uri": "urn:zam:atom:01M9NVG0JBHTEHA2A2KFHRXYQ6",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-urteil",
+      "title": "Wessen Werte zählen am Fluss?",
+      "domain": "biologie/lb1",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-urteil",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JBG9P5W4H7HYTHZW2Q",
+          "type": "hard",
+          "rationale": "Baut auf „Vom Messprotokoll zum Kurzvortrag“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb1",
+          "topic_title": "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb1",
+          "topic_title": "Biologische Sachverhalte und Zusammenhänge betrachten – Erkenntnisse gewinnen – kommunizieren – bewerten"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JBVMQP3TJPV0TTDBX8",
+          "slug": "b13-urteil-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-urteil",
+          "question": "Welche Aussage enthält ein Werturteil?",
+          "concept": "Faire Entschädigung soll Vorrang haben.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Faire Entschädigung soll Vorrang haben.",
+              "Die Fläche umfasst zehn Hektar."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JBRA58KTT1R4X9Z19H",
+          "slug": "b13-urteil-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-urteil",
+          "question": "Was kennzeichnet eine deskriptive Aussage?",
+          "concept": "Sie beschreibt einen überprüfbaren Sachverhalt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie beschreibt einen überprüfbaren Sachverhalt.",
+              "Sie fordert einen erwünschten Zustand."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JB5145PSG81F4QA6K8",
+          "slug": "b13-urteil-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-urteil",
+          "question": "Ein Ort will einen Auwald für günstige Wohnungen roden. Entwickle ein bedingtes Urteil mit einer Alternative.",
+          "concept": "Ein begründetes Urteil verbindet überprüfbare Folgen mit offengelegten Wertmaßstäben.",
+          "sample_solution": "Bezahlbares Wohnen fördert Teilhabe, der Auwald mindert Hochwasserrisiken. Wegen schwer umkehrbarer Schäden gewichte ich den Schutz höher und prüfe Baulücken. Fehlen diese, muss die Gemeinde Kosten und Schutzwirkung anderer Standorte offen vergleichen."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JBDZMHKWF8BYNJKCQ7",
+      "atom_uri": "urn:zam:atom:01M9NVG0JBDZMHKWF8BYNJKCQ7",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-neuron",
+      "title": "Die Nervenzelle als Signalweg",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-neuron",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JBR7VEABCTKCNRPFCQ",
+          "slug": "b13-neuron-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-neuron",
+          "question": "Wo entsteht bei einem typischen Motoneuron das Aktionspotential zuerst?",
+          "concept": "Am Initialsegment.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Am Initialsegment.",
+              "Im Zellkern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JBG98B5ZXCAW2986SV",
+          "slug": "b13-neuron-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-neuron",
+          "question": "Wo nimmt eine typische Nervenzelle über viele Verzweigungen Signale auf?",
+          "concept": "An den Dendriten.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An den Dendriten.",
+              "An den Endknöpfchen ihres Axons."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JB4K6D4FBF7BR9B160",
+          "slug": "b13-neuron-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-neuron",
+          "question": "Skizziere ein Motoneuron und begründe, warum eine intakte Eingangsseite allein keine Muskelantwort garantiert.",
+          "concept": "Am Initialsegment entscheidet die lokale Spannung darüber, ob das Axon ein Signal weiterleitet.",
+          "sample_solution": "Dendriten → Soma → Initialsegment → Axon → Endknöpfchen. Ein Eingang kann unter der Schwelle bleiben. Auch bei Auslösung verhindert eine Leitungsunterbrechung, dass das Signal den Muskel erreicht."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JBFB99KFAWHG54VQ40",
+      "atom_uri": "urn:zam:atom:01M9NVG0JBFB99KFAWHG54VQ40",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-membran",
+      "title": "Welche Stoffe passieren die Biomembran?",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-membran",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JBWEZY889V1FG7WFGG",
+          "slug": "b13-membran-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-membran",
+          "question": "Was kennzeichnet aktiv angetriebenen Ionentransport?",
+          "concept": "Er kann gegen das elektrochemische Gefälle erfolgen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Er kann gegen das elektrochemische Gefälle erfolgen.",
+              "Er verläuft immer durch offene Poren."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JBRFFWSAZ1P86E7063",
+          "slug": "b13-membran-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-membran",
+          "question": "Wohin weisen die hydrophilen Köpfe einer Lipiddoppelschicht?",
+          "concept": "Zu den wässrigen Räumen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zu den wässrigen Räumen.",
+              "Zur Mitte der Lipidschicht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JB8YWBJCYRS4SBVWR6",
+          "slug": "b13-membran-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-membran",
+          "question": "Ein Transportprotein bindet Zucker und ändert seine Form. Belegt das aktiven Transport? Nenne einen aussagekräftigeren Befund.",
+          "concept": "Die Richtung relativ zum elektrochemischen Gefälle unterscheidet passiven von energiegetriebenem Transport.",
+          "sample_solution": "Auch passive Carrier ändern ihre Form. Prüfe bei ungeladenem Zucker die Richtung des Nettoflusses. Eine energieabhängige Anreicherung gegen das Konzentrationsgefälle spricht für aktiven Transport."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JBR0JK4RA3SMVSW86F",
+      "atom_uri": "urn:zam:atom:01M9NVG0JBR0JK4RA3SMVSW86F",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-ruhe",
+      "title": "Warum ist das Zellinnere relativ negativ?",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-ruhe",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JBFB99KFAWHG54VQ40",
+          "type": "hard",
+          "rationale": "Baut auf „Welche Stoffe passieren die Biomembran?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JBSHNMEE0RD6NCKG60",
+          "slug": "b13-ruhe-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-ruhe",
+          "question": "Was hält die Ionengradienten einer Nervenzelle langfristig aufrecht?",
+          "concept": "Die ATP-abhängige Natrium-Kalium-Pumpe.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die ATP-abhängige Natrium-Kalium-Pumpe.",
+              "Allein die offenen Kaliumkanäle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JBTG3KGVMY33C1Y9N9",
+          "slug": "b13-ruhe-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-ruhe",
+          "question": "Wie viele Ionen bewegt die Natrium-Kalium-Pumpe pro ATP in welcher Richtung?",
+          "concept": "Drei Na⁺ hinaus, zwei K⁺ hinein.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Drei Na⁺ hinaus, zwei K⁺ hinein.",
+              "Zwei Na⁺ hinein, drei K⁺ hinaus."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JBRZE5MPQ3P1XDHYK9",
+          "slug": "b13-ruhe-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-ruhe",
+          "question": "Bei Energiemangel fällt die Na⁺/K⁺-Pumpe einer Nervenzelle aus. Warum geht die Spannung nicht sofort auf null und was passiert langfristig?",
+          "concept": "Kaliumleitfähigkeit prägt den Ruhewert, aktive Pumpen erhalten die dafür nötigen Konzentrationsunterschiede.",
+          "sample_solution": "Die Konzentrationsunterschiede bestehen zunächst weiter. Passive Leckströme bauen sie nach und nach ab. Ohne aktiven Rücktransport verliert die Zelle ihr normales Ruhepotential."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JBYT9VJA36FY2A2GHM",
+      "atom_uri": "urn:zam:atom:01M9NVG0JBYT9VJA36FY2A2GHM",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-impuls",
+      "title": "Das Aktionspotential lesen",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-impuls",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JBR0JK4RA3SMVSW86F",
+          "type": "hard",
+          "rationale": "Baut auf „Warum ist das Zellinnere relativ negativ?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JB6W92H63EFZVHVMXN",
+          "slug": "b13-impuls-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-impuls",
+          "question": "Welcher Ionenstrom bewirkt den steilen Anstieg des neuronalen Aktionspotentials?",
+          "concept": "Na⁺ strömt durch spannungsgesteuerte Kanäle ein.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Na⁺ strömt durch spannungsgesteuerte Kanäle ein.",
+              "K⁺ strömt durch Leckkanäle aus."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GBG0000000000000000J01"
+          ]
+        },
+        {
+          "id": "01M9NVG0JBB86627SF2022QW6B",
+          "slug": "b13-impuls-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-impuls",
+          "question": "Was verhindert während der absoluten Refraktärzeit einen weiteren Impuls?",
+          "concept": "Inaktivierte Natriumkanäle.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Inaktivierte Natriumkanäle.",
+              "Vollständig entleerte Kaliumvorräte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JB820X8MVHAH79EHNY",
+          "slug": "b13-impuls-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-impuls",
+          "question": "In der Spannungskurve eines Aktionspotentials fehlt die Unterschwingung, der Anstieg ist normal. Entwickle eine Hypothese und eine prüfbare Vorhersage.",
+          "concept": "Auf den schnellen Natriumeinstrom folgt eine verzögerte Repolarisation durch Kaliumausstrom.",
+          "sample_solution": "Ein normaler Anstieg spricht für intakten Na⁺-Einstrom. K⁺-Kanäle könnten früher schließen. Dann müsste der erhöhte K⁺-Strom nach der Spitze kürzer anhalten."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JBC9JWMW9QYG217D6A",
+      "atom_uri": "urn:zam:atom:01M9NVG0JBC9JWMW9QYG217D6A",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-code",
+      "title": "Wie werden Reizstärke und Dauer codiert?",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-code",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JBYT9VJA36FY2A2GHM",
+          "type": "hard",
+          "rationale": "Baut auf „Das Aktionspotential lesen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JBCXP583Z7FKRXZ66H",
+          "slug": "b13-code-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-code",
+          "question": "Welche Größe nimmt bei stärkerem Dauerreiz am selben wenig adaptierenden Axon typischerweise zu?",
+          "concept": "Die Impulsfrequenz.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Impulsfrequenz.",
+              "Die Höhe jedes Impulses."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JBF5MPEKZQ37KHKRBB",
+          "slug": "b13-code-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-code",
+          "question": "Was bedeutet eine Impulsfrequenz von 50 Hz?",
+          "concept": "50 Impulse pro Sekunde.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "50 Impulse pro Sekunde.",
+              "Ein Impuls dauert 50 Millisekunden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JBXRRWYEJ9R0J3T3CQ",
+          "slug": "b13-code-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-code",
+          "question": "Dasselbe Axon liefert bei Reiz A 20 Impulse in 0,5 s, bei Reiz B 40 in 1 s. Beurteile die Behauptung, B sei doppelt so stark.",
+          "concept": "Vergleiche Impulszahlen in gleich langen Zeitfenstern und unterscheide Frequenz von Gesamtdauer.",
+          "sample_solution": "Beide Mittelwerte betragen 40 Hz. B hält doppelt so lange an. Bei gleicher Codierung fehlt ein Hinweis auf doppelte Stärke, über den zeitlichen Verlauf sagen Mittelwerte wenig."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JB2HREDWEKZ1TX7SM3",
+      "atom_uri": "urn:zam:atom:01M9NVG0JB2HREDWEKZ1TX7SM3",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-leitung",
+      "title": "Springt die Erregung wirklich?",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-leitung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JBYT9VJA36FY2A2GHM",
+          "type": "hard",
+          "rationale": "Baut auf „Das Aktionspotential lesen“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JCZQSXTWE8926S2772",
+          "slug": "b13-leitung-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-leitung",
+          "question": "Wo wird der Impuls bei saltatorischer Leitung regelmäßig erneuert?",
+          "concept": "An den Ranvier-Schnürringen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "An den Ranvier-Schnürringen.",
+              "In jeder Lage der Myelinhülle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JC2P72CENBST7TBQ4H",
+          "slug": "b13-leitung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-leitung",
+          "question": "Wie wird die Spannung zwischen zwei Schnürringen weitergegeben?",
+          "concept": "Passiv durch lokale Ströme.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Passiv durch lokale Ströme.",
+              "Durch Vesikel entlang des Axons."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCJ8DVAQEAPWN19542",
+          "slug": "b13-leitung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-leitung",
+          "question": "Warum kann ein zu großer Abstand der Schnürringe trotz guter Isolation die Leitung stoppen?",
+          "concept": "Unter Myelin breitet sich Strom passiv aus, an den Schnürringen wird die Erregung aktiv erneuert.",
+          "sample_solution": "Auch unter Myelin klingt die lokale Spannung mit der Entfernung ab. Am nächsten Ring wird dann die Schwelle verfehlt. Ohne neues Aktionspotential bricht die Weiterleitung ab."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JCSP3QNHVYKH4XSFCN",
+      "atom_uri": "urn:zam:atom:01M9NVG0JCSP3QNHVYKH4XSFCN",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-synapse",
+      "title": "Vom Nervenimpuls zur Muskelantwort",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-synapse",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JBDZMHKWF8BYNJKCQ7",
+          "type": "hard",
+          "rationale": "Baut auf „Die Nervenzelle als Signalweg“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JCCH5RF0YZXAXAKB32",
+          "slug": "b13-synapse-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-synapse",
+          "question": "Was löst an der motorischen Endplatte die Vesikelfusion unmittelbar aus?",
+          "concept": "Ein Anstieg der Calciumkonzentration im Endknöpfchen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Anstieg der Calciumkonzentration im Endknöpfchen.",
+              "Der Abbau von Acetylcholin im Spalt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCZHNEG0Q30Z0S2VAT",
+          "slug": "b13-synapse-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-synapse",
+          "question": "Was beendet die Wirkung von Acetylcholin an der motorischen Endplatte rasch?",
+          "concept": "Spaltung durch Acetylcholinesterase.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Spaltung durch Acetylcholinesterase.",
+              "Rücktransport des ganzen Moleküls in Vesikel."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCVS44MFDXBY3974CT",
+          "slug": "b13-synapse-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-synapse",
+          "question": "Ein Modell zeigt normale Transmittermenge im Spalt, aber keine postsynaptische Antwort. Grenze zwei mögliche Fehlerorte gegeneinander ab.",
+          "concept": "An der chemischen Synapse verbinden Calcium und Transmitter das elektrische Signal mit der Antwort der Zielzelle.",
+          "sample_solution": "Die Freisetzung hat stattgefunden. Fehlende Bindung könnte an veränderten Rezeptoren liegen. Ist Bindung nachweisbar, prüfe, ob die gekoppelten Kanäle tatsächlich öffnen."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JCPVA6SG0W474BYSG6",
+      "atom_uri": "urn:zam:atom:01M9NVG0JCPVA6SG0W474BYSG6",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-depression",
+      "title": "Depression verstehen und Stigma abbauen",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-depression",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JCSP3QNHVYKH4XSFCN",
+          "type": "hard",
+          "rationale": "Baut auf „Vom Nervenimpuls zur Muskelantwort“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JCF803Y57VDH181K8G",
+          "slug": "b13-depression-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-depression",
+          "question": "Was folgt aus einer Besserung unter einem Serotonin-Wiederaufnahmehemmer?",
+          "concept": "Der Signalweg kann therapeutisch relevant sein.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Signalweg kann therapeutisch relevant sein.",
+              "Ein isolierter Serotoninmangel ist bewiesen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCJ188Q5YX3RHYZ1GX",
+          "slug": "b13-depression-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-depression",
+          "question": "Was verknüpft das Vulnerabilitäts-Stress-Modell?",
+          "concept": "Individuelle Anfälligkeit und Belastungen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Individuelle Anfälligkeit und Belastungen.",
+              "Nur die Konzentrationen zweier Botenstoffe."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JC2CQ1ZA783ZE1DHE9",
+          "slug": "b13-depression-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-depression",
+          "question": "Zwei Jugendliche erleben dieselbe Belastung. Einer zieht sich zurück. Entkräfte die Aussage „Er ist einfach willensschwach“ und formuliere ein Angebot.",
+          "concept": "Die Wirkung einer Behandlung allein erklärt die Entstehung einer multifaktoriellen Erkrankung nicht.",
+          "sample_solution": "Anfälligkeit und Unterstützung unterscheiden sich. Rückzug kann Ausdruck einer Erkrankung sein und erlaubt keine Ferndiagnose. „Wie geht es dir? Wenn du möchtest, suchen wir gemeinsam fachliche Hilfe.“"
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JCAR360JEA8KV7TFC1",
+      "atom_uri": "urn:zam:atom:01M9NVG0JCAR360JEA8KV7TFC1",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-summation",
+      "title": "Wie verrechnet das Neuron seine Eingänge?",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-summation",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JCSP3QNHVYKH4XSFCN",
+          "type": "hard",
+          "rationale": "Baut auf „Vom Nervenimpuls zur Muskelantwort“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JCC6365FE39KYFHYKF",
+          "slug": "b13-summation-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-summation",
+          "question": "Was ist zeitliche Summation?",
+          "concept": "Eine Synapse liefert rasch aufeinanderfolgende Beiträge.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Synapse liefert rasch aufeinanderfolgende Beiträge.",
+              "Mehrere Synapsen wirken gleichzeitig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCC4PADT0J5WJNVG1E",
+          "slug": "b13-summation-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-summation",
+          "question": "Wann spricht man von räumlicher Summation?",
+          "concept": "Verschiedene Synapsen tragen gleichzeitig bei.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Verschiedene Synapsen tragen gleichzeitig bei.",
+              "Ein einzelner Eingang wird rasch wiederholt aktiv."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCFTXSNE8FQ0YHVJRP",
+          "slug": "b13-summation-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-summation",
+          "question": "Drei Eingänge liefern je +6 mV bei −70 mV Ruhe und −55 mV Schwelle. Vergleiche gleichzeitiges und weit versetztes Eintreffen.",
+          "concept": "Lokale Potentiale können sich überlagern und gemeinsam die Auslöseschwelle erreichen oder verfehlen.",
+          "sample_solution": "Gleichzeitig ergeben sich im linearen Modell −52 mV und ein Impuls. Bei vollständigem Abklingen werden jeweils nur −64 mV erreicht. Die zeitliche Überlappung entscheidet."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JC6806R3SRHPPB6XVP",
+      "atom_uri": "urn:zam:atom:01M9NVG0JC6806R3SRHPPB6XVP",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-messung",
+      "title": "Was messen ENG und EKG?",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-messung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JB2HREDWEKZ1TX7SM3",
+          "type": "hard",
+          "rationale": "Baut auf „Springt die Erregung wirklich?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JCAVZ2EV2GR87FA2AW",
+          "slug": "b13-messung-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-messung",
+          "question": "Was bildet das EKG direkt ab?",
+          "concept": "Elektrische Summenaktivität des Herzens.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Elektrische Summenaktivität des Herzens.",
+              "Einzelne Impulse des Sehnervs."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCBSE81VJWRH6DN2EJ",
+          "slug": "b13-messung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-messung",
+          "question": "Wie wird bei der ENG eine gemeinsame Verzögerung herausgerechnet?",
+          "concept": "Durch die Differenz der beiden Latenzen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch die Differenz der beiden Latenzen.",
+              "Durch den Mittelwert der beiden Latenzen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JC1M47PDNA99J7SM68",
+          "slug": "b13-messung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-messung",
+          "question": "Vergleiche bei einer Elektroneurographie mit gleichem Abstand von 30 cm die Latenzpaare 3 und 9 ms sowie 4 und 14 ms. Welche Grenze hat die Deutung?",
+          "concept": "Die Wahl des Messverfahrens hängt davon ab, welches Gewebe das elektrische Signal erzeugt.",
+          "sample_solution": "Die Differenzen betragen 6 und 10 ms. Das ergibt 50 und 30 m/s. Die zweite Leitung ist langsamer, die Ursache lässt sich daraus allein nicht bestimmen."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JCT7ZBSDHVDN8E0RDF",
+      "atom_uri": "urn:zam:atom:01M9NVG0JCT7ZBSDHVDN8E0RDF",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-lernen",
+      "title": "Wie verändert Übung ein Netzwerk?",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-lernen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JCSP3QNHVYKH4XSFCN",
+          "type": "hard",
+          "rationale": "Baut auf „Vom Nervenimpuls zur Muskelantwort“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JC1GNYVNF4NJTRWMA9",
+          "slug": "b13-lernen-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-lernen",
+          "question": "Was belegt strukturelle neuronale Plastizität unmittelbar?",
+          "concept": "Ein neu entstandener synaptischer Kontakt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein neu entstandener synaptischer Kontakt.",
+              "Ein einmalig stärkerer Reiz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCY252KER9G6N3YBM2",
+          "slug": "b13-lernen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-lernen",
+          "question": "Was kann einen Kontakt funktionell verstärken, ohne einen neuen zu bilden?",
+          "concept": "Mehr passende Rezeptoren an derselben Synapse.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mehr passende Rezeptoren an derselben Synapse.",
+              "Die Bildung eines zusätzlichen Axonasts mit neuer Synapse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCTWZ2ZNEBP6XZDKK2",
+          "slug": "b13-lernen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-lernen",
+          "question": "Eine Bildserie zeigt gleich viele Kontakte vor und nach dem Lernen. Widerlegt das Plastizität? Plane eine ergänzende Beobachtung.",
+          "concept": "Funktionelle Plastizität verändert die Signalwirkung, strukturelle Plastizität die Verschaltung.",
+          "sample_solution": "Gleiche Zahlen können Austausch verdecken. Verfolge einzelne Kontakte über die Zeit. Vergleiche zusätzlich die postsynaptische Antwort auf denselben Eingang, um Funktionsänderungen zu erkennen."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JCS5EMZS3FDBG7FJFT",
+      "atom_uri": "urn:zam:atom:01M9NVG0JCS5EMZS3FDBG7FJFT",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-stoerungen",
+      "title": "Multiple Sklerose und Parkinson vergleichen",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-stoerungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JB2HREDWEKZ1TX7SM3",
+          "type": "hard",
+          "rationale": "Baut auf „Springt die Erregung wirklich?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JC907E2QRK0Y0HS3RP",
+          "slug": "b13-stoerungen-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-stoerungen",
+          "question": "Was verändert bei Parkinson die Bewegungssteuerung besonders?",
+          "concept": "Weniger dopaminerge Signale in den Basalganglien.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Weniger dopaminerge Signale in den Basalganglien.",
+              "Mehr Isolation an allen Axonen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JC0WYM4YCP5JYA4HC7",
+          "slug": "b13-stoerungen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-stoerungen",
+          "question": "Welche Struktur kann bei Multipler Sklerose die isolierende Funktion verlieren?",
+          "concept": "Die Myelinscheide im zentralen Nervensystem.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Myelinscheide im zentralen Nervensystem.",
+              "Der synaptische Spalt der Endplatte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCAM0PZD64DP0RBVVJ",
+          "slug": "b13-stoerungen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-stoerungen",
+          "question": "Ein Modell setzt alle Bewegungsprobleme mit langsamen Axonen gleich. Prüfe es an Multipler Sklerose und Parkinson.",
+          "concept": "Leitungsstörungen und veränderte Botenstoffwirkung können beide die Bewegung beeinträchtigen.",
+          "sample_solution": "Bei MS kann geschädigtes Myelin die Leitung bremsen. Bei Parkinson verändert Dopaminverlust die Netzaktivität. Ein reines Leitungsmodell übersieht die Steuerung und erlaubt keine Diagnose."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JCZ2KN7ADZW52PKGAD",
+      "atom_uri": "urn:zam:atom:01M9NVG0JCZ2KN7ADZW52PKGAD",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-stress",
+      "title": "Zwei Wege der Stressantwort",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-stress",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JCXJE5GQWCTNZF7HYQ",
+          "slug": "b13-stress-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-stress",
+          "question": "Was stimuliert die Cortisolabgabe aus der Nebennierenrinde?",
+          "concept": "ACTH aus der Hypophyse.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ACTH aus der Hypophyse.",
+              "Adrenalin aus der Hypophyse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCD9ZMPVCSPX6PC0NR",
+          "slug": "b13-stress-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-stress",
+          "question": "Woher stammt das Adrenalin der schnellen Stressantwort?",
+          "concept": "Aus dem Nebennierenmark.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus dem Nebennierenmark.",
+              "Aus der Nebennierenrinde."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCSXH06CT3BTAHQSD8",
+          "slug": "b13-stress-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-stress",
+          "question": "Ein Modell unterbricht ausschließlich die ACTH-Übertragung. Sage die Folgen für beide Stresswege voraus.",
+          "concept": "Beide Stresswege verbinden Nervensignale mit Hormonen, unterscheiden sich aber in Weg und Zeitverlauf.",
+          "sample_solution": "Die Rinde bekommt weniger Antrieb zur Cortisolabgabe. Die direkte sympathische Ansteuerung des Marks bleibt erhalten. Eine schnelle Adrenalinantwort ist weiterhin möglich."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JC9G82DXQD9S67JRXV",
+      "atom_uri": "urn:zam:atom:01M9NVG0JC9G82DXQD9S67JRXV",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-cortisol",
+      "title": "Cortisol und Blutzucker",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-cortisol",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JCZ2KN7ADZW52PKGAD",
+          "type": "hard",
+          "rationale": "Baut auf „Zwei Wege der Stressantwort“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JCJGHEKPG689KSX3FP",
+          "slug": "b13-cortisol-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-cortisol",
+          "question": "Was geschieht bei negativer Rückkopplung durch steigendes Cortisol unter sonst gleichen Bedingungen?",
+          "concept": "Die ACTH-Freisetzung sinkt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die ACTH-Freisetzung sinkt.",
+              "Die ACTH-Freisetzung steigt dauerhaft."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCP3KBR0X8K9TYHFDT",
+          "slug": "b13-cortisol-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-cortisol",
+          "question": "Wie beeinflusst Cortisol die Glucoseneubildung in der Leber?",
+          "concept": "Es fördert sie.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Es fördert sie.",
+              "Es unterbindet sie vollständig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCH5YT63VXB74EB4FY",
+          "slug": "b13-cortisol-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-cortisol",
+          "question": "Ein Modell entfernt die Cortisolrezeptoren der Hypophyse. Erkläre die Folgen und eine verbleibende Bremse.",
+          "concept": "Ein Endhormon kann seine eigene Bildung bremsen und zugleich einen zweiten Regelkreis beeinflussen.",
+          "sample_solution": "Die direkte Hemmung der ACTH-Abgabe wird schwächer. Dadurch kann die Rinde mehr Cortisol bilden. Die Rückkopplung über den Hypothalamus bleibt wirksam."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JC6H80YHXHT631N3ER",
+      "atom_uri": "urn:zam:atom:01M9NVG0JC6H80YHXHT631N3ER",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-sehen",
+      "title": "Warum wird ein Stäbchen im Licht negativer?",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-sehen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JBFB99KFAWHG54VQ40",
+          "type": "hard",
+          "rationale": "Baut auf „Welche Stoffe passieren die Biomembran?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JC0K4ECPT4R8SHSB3H",
+          "slug": "b13-sehen-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-sehen",
+          "question": "Was passiert im Stäbchen bei Lichteinfall?",
+          "concept": "Die Glutamatabgabe nimmt ab.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Glutamatabgabe nimmt ab.",
+              "Mehr cGMP öffnet Kationenkanäle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JC95C9AC4W9S1C1MN1",
+          "slug": "b13-sehen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-sehen",
+          "question": "Warum schließen im belichteten Stäbchen Kationenkanäle?",
+          "concept": "Die cGMP-Konzentration sinkt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die cGMP-Konzentration sinkt.",
+              "Die Retinalmenge steigt im Zellkern."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCNG6K71GK5P44J5SM",
+          "slug": "b13-sehen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-sehen",
+          "question": "Ein Modell eines Stäbchens hält die cGMP-Konzentration trotz Licht konstant hoch. Leite den Unterschied zur normalen Reaktion ab.",
+          "concept": "Im Stäbchen schließt Licht über eine Signalkaskade Kanäle und löst eine Hyperpolarisation aus.",
+          "sample_solution": "Die Kationenkanäle bleiben offen. Der Dunkelstrom besteht fort und die normale Hyperpolarisation fehlt. Die Glutamatabgabe sinkt dadurch kaum."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JCS7HAQ36GJB0ER0G2",
+      "atom_uri": "urn:zam:atom:01M9NVG0JCS7HAQ36GJB0ER0G2",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-nachbild",
+      "title": "Zeitauflösung und Nachbilder",
+      "domain": "biologie/lb2",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-nachbild",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JC6H80YHXHT631N3ER",
+          "type": "hard",
+          "rationale": "Baut auf „Warum wird ein Stäbchen im Licht negativer?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb2",
+          "topic_title": "Neuronale Informationsverarbeitung",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JC3X10XRWW2SK7WD7Y",
+          "slug": "b13-nachbild-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-nachbild",
+          "question": "Warum erscheinen sehr rasche Lichtpulse als Dauerlicht?",
+          "concept": "Die zeitlichen Antworten überlappen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die zeitlichen Antworten überlappen.",
+              "Jedes Photon erzeugt ein bleibendes Bild."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCY9G29VMCFQ7KSVDA",
+          "slug": "b13-nachbild-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-nachbild",
+          "question": "Wie wirkt eine längere zeitliche Integration bei schwachem Licht?",
+          "concept": "Sie erhöht die Empfindlichkeit auf Kosten der Zeitauflösung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie erhöht die Empfindlichkeit auf Kosten der Zeitauflösung.",
+              "Sie trennt schnelle Reize besser bei geringerer Empfindlichkeit."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JC11QY196MDRB1P40W",
+          "slug": "b13-nachbild-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-nachbild",
+          "question": "Ein Nachtauge integriert über 100 ms, ein Tagauge über 20 ms. Vergleiche ihre Chancen, Pulse im Abstand von 50 ms zu trennen.",
+          "concept": "Seheindrücke hängen vom zeitlichen Verlauf und der vorausgegangenen Reizung ab.",
+          "sample_solution": "Beim Nachtauge fallen mehrere Pulse in ein Integrationsfenster. Beim Tagauge ist das Fenster kürzer als der Abstand. Es kann zeitlich feiner auflösen, während das Nachtauge mehr Licht sammelt."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JCS70NN5EK6BT3PGVY",
+      "atom_uri": "urn:zam:atom:01M9NVG0JCS70NN5EK6BT3PGVY",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-assimilation",
+      "title": "Wie wird Licht zu Biomasse?",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-assimilation",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JCSP6RSGQDE1YPYT06",
+          "slug": "b13-assimilation-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-assimilation",
+          "question": "Woher stammt der Kohlenstoff neu gebildeter Glucose bei grünen Landpflanzen?",
+          "concept": "Aus aufgenommenem CO₂.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Aus aufgenommenem CO₂.",
+              "Aus den Wassermolekülen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCJRCCNYKDZAGZJ5CD",
+          "slug": "b13-assimilation-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-assimilation",
+          "question": "Was wird bei der oxygenen Photosynthese oxidiert?",
+          "concept": "Wasser.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Wasser.",
+              "Kohlenstoffdioxid."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCXQPG8FA1SC6VWAEH",
+          "slug": "b13-assimilation-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-assimilation",
+          "question": "Ein Baum gewinnt viel Trockenmasse, der Boden verliert wenig Masse. Erkläre das und nenne die Rolle des Lichts.",
+          "concept": "Photosynthese verknüpft die Oxidation von Wasser mit der Reduktion von Kohlenstoffdioxid.",
+          "sample_solution": "CO₂ aus der Luft liefert Kohlenstoff. Mit Wasser entstehen organische Stoffe, Mineralstoffe ergänzen den Aufbau. Licht liefert die Energie für die Umwandlung und trägt keine Kohlenstoffatome bei."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JC0EWHPFWSS4JZYJ2D",
+      "atom_uri": "urn:zam:atom:01M9NVG0JC0EWHPFWSS4JZYJ2D",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-licht",
+      "title": "Was begrenzt die Photosyntheserate?",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-licht",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JCS70NN5EK6BT3PGVY",
+          "type": "hard",
+          "rationale": "Baut auf „Wie wird Licht zu Biomasse?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JC4WXBR3KJEMAV0R5H",
+          "slug": "b13-licht-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-licht",
+          "question": "Was zeigt das Wirkungsspektrum der Photosynthese?",
+          "concept": "Die Leistung bei verschiedenen Wellenlängen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Leistung bei verschiedenen Wellenlängen.",
+              "Die Anzahl der Spaltöffnungen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCB5FE6KPQMGDBD0P5",
+          "slug": "b13-licht-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-licht",
+          "question": "Welche Bilanz hat ein Blatt am Lichtkompensationspunkt?",
+          "concept": "Die Nettoaufnahme von CO₂ ist null.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Nettoaufnahme von CO₂ ist null.",
+              "Die Zellatmung kommt zum Stillstand."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JC9PQNKJCAC5X2CWCF",
+          "slug": "b13-licht-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-licht",
+          "question": "Bei Hitze sinkt die CO₂-Aufnahme einer Wildpflanze trotz Sonne. Bewerte Zusatzlicht und Bewässerung für eine vergleichbare Nutzpflanze.",
+          "concept": "Welcher Faktor die Rate begrenzt, hängt vom jeweiligen Angebot der übrigen Faktoren ab.",
+          "sample_solution": "Wassermangel kann Spaltöffnungen schließen und CO₂ begrenzen. Mehr Licht behebt das kaum. Bewässerung kann helfen, sofern Wasser fehlt und kein direkter Hitzeschaden vorliegt."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JCFV0DGP4Q7C8M9S7J",
+      "atom_uri": "urn:zam:atom:01M9NVG0JCFV0DGP4Q7C8M9S7J",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-pigmente",
+      "title": "Was verrät ein Chromatogramm?",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-pigmente",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JC0EWHPFWSS4JZYJ2D",
+          "type": "hard",
+          "rationale": "Baut auf „Was begrenzt die Photosyntheserate?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JCPNWGHGTJ1TC5MJGS",
+          "slug": "b13-pigmente-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-pigmente",
+          "question": "Welches Pigment wandert unter sonst gleichen Bedingungen am wenigsten weit?",
+          "concept": "Das besonders stark an die feste Phase gebundene.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das besonders stark an die feste Phase gebundene.",
+              "Das besonders gut vom Laufmittel mitgenommene."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCPQ2AD8166V5HTE30",
+          "slug": "b13-pigmente-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-pigmente",
+          "question": "Welche Strecke teilst du beim Rf-Wert durch die Strecke der Laufmittelfront?",
+          "concept": "Den Weg der Pigmentzone vom Start.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Weg der Pigmentzone vom Start.",
+              "Die gesamte Länge der Trägerplatte."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCY9J67DSPKDS9R5N5",
+          "slug": "b13-pigmente-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-pigmente",
+          "question": "Zwei Blattextrakte liefern je eine gelbe Zone bei 4 cm. Die Fronten liegen bei 5 und 8 cm. Beurteile die Identität.",
+          "concept": "Die Verteilung zwischen beweglicher und stationärer Phase entscheidet über die Wanderung.",
+          "sample_solution": "Die relativen Strecken sind 0,8 und 0,5. Gleiche absolute Strecke und Farbe genügen nicht. Ich vergleiche beide mit Referenzen im selben Lauf."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JC9TPZF94AHSWRV3ZY",
+      "atom_uri": "urn:zam:atom:01M9NVG0JC9TPZF94AHSWRV3ZY",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-blatt",
+      "title": "Blattbau zwischen Licht und Wasserverlust",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-blatt",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JCS70NN5EK6BT3PGVY",
+          "type": "hard",
+          "rationale": "Baut auf „Wie wird Licht zu Biomasse?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JC62D3V0P6JB88T0PS",
+          "slug": "b13-blatt-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-blatt",
+          "question": "Wo sitzen die Photosysteme eines Chloroplasten?",
+          "concept": "In der Thylakoidmembran.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In der Thylakoidmembran.",
+              "Frei im Stroma."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JC2T8V8BXJRPQXQTQP",
+          "slug": "b13-blatt-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-blatt",
+          "question": "Wie heißen die Stapel von Thylakoiden im Chloroplasten?",
+          "concept": "Grana.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Grana.",
+              "Cristae."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JCA1VZV3G8TSR6T3YB",
+          "slug": "b13-blatt-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-blatt",
+          "question": "Ein Blatt hat dicke Cuticula, mehrere Palisadenschichten und mittags geschlossene Poren. Erkläre Standort und Zielkonflikt.",
+          "concept": "Vom Blatt bis zur Thylakoidmembran bestimmt die verfügbare Oberfläche den Stoffaustausch und den Lichtfang.",
+          "sample_solution": "Mehrere Palisadenschichten passen zu hoher Einstrahlung. Cuticula und Porenschluss begrenzen Wasserverlust. Der Schutz kostet CO₂-Nachschub und kann die Zuckerbildung senken."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JCKPVXZ82XTRXRS46S",
+      "atom_uri": "urn:zam:atom:01M9NVG0JCKPVXZ82XTRXRS46S",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-lichtreaktion",
+      "title": "Elektronenweg und Protonengradient",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-lichtreaktion",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JC9TPZF94AHSWRV3ZY",
+          "type": "hard",
+          "rationale": "Baut auf „Blattbau zwischen Licht und Wasserverlust“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JC3FQ4PCC4YG9YWT0N",
+          "slug": "b13-lichtreaktion-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-lichtreaktion",
+          "question": "In welche Richtung fließen Protonen durch die chloroplastidäre ATP-Synthase bei der ATP-Bildung?",
+          "concept": "Vom Lumen ins Stroma.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Vom Lumen ins Stroma.",
+              "Vom Stroma ins Lumen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JC2S2Z4CW3B24MBHGV",
+          "slug": "b13-lichtreaktion-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-lichtreaktion",
+          "question": "Worauf werden Elektronen am Ende des linearen Elektronentransports im Chloroplasten übertragen?",
+          "concept": "Auf NADP⁺.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Auf NADP⁺.",
+              "Auf molekularen Sauerstoff."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JDFP1583RWZQDHRSJ5",
+          "slug": "b13-lichtreaktion-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-lichtreaktion",
+          "question": "Ein Modell unterbricht den Elektronenweg zwischen beiden Photosystemen. Sage die Folgen für NADPH und ATP aus linearem Transport voraus.",
+          "concept": "Licht treibt den Elektronenfluss an, der Protonengradient treibt die ATP-Synthase an.",
+          "sample_solution": "Photosystem I erhält keinen dauerhaften Nachschub. Die NADPH-Bildung kommt zum Erliegen. Der Protonengradient wird nicht weiter durch linearen Fluss aufgebaut, daher sinkt auch dessen ATP-Ertrag."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JD8Q4XP3228NDS88V2",
+      "atom_uri": "urn:zam:atom:01M9NVG0JD8Q4XP3228NDS88V2",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-calvin",
+      "title": "Wo bleibt der fixierte Kohlenstoff?",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-calvin",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JCKPVXZ82XTRXRS46S",
+          "type": "hard",
+          "rationale": "Baut auf „Elektronenweg und Protonengradient“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JDQDD1E0JK83JA1RZR",
+          "slug": "b13-calvin-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-calvin",
+          "question": "Weshalb werden fünf von sechs Triosephosphaten im Calvin-Zyklus zurückgeführt?",
+          "concept": "Sie regenerieren drei C₅-Akzeptoren.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie regenerieren drei C₅-Akzeptoren.",
+              "Sie spalten Wasser."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JDG2VG7QJHGWE57YSR",
+          "slug": "b13-calvin-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-calvin",
+          "question": "Welches Enzym bindet CO₂ im Calvin-Zyklus an RuBP?",
+          "concept": "Rubisco.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Rubisco.",
+              "ATP-Synthase."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JDFR4Y8G9XTHS11Y7S",
+          "slug": "b13-calvin-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-calvin",
+          "question": "Ein Modell des Calvin-Zyklus exportiert nach drei CO₂-Fixierungen zwei der sechs C₃-Einheiten. Prüfe, ob der Zyklus dauerhaft läuft.",
+          "concept": "Nur der Überschuss nach Regeneration des Akzeptors steht für den Nettoaufbau von Zucker bereit.",
+          "sample_solution": "Vier C₃-Einheiten enthalten zwölf C-Atome. Drei RuBP erfordern fünfzehn. Ohne weitere Kohlenstoffquelle schrumpft der Akzeptorvorrat und die Fixierungsrate sinkt."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JDAY7AY8SAVCQ8SHBH",
+      "atom_uri": "urn:zam:atom:01M9NVG0JDAY7AY8SAVCQ8SHBH",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-tracer",
+      "title": "Wie lässt sich der Weg eines Atoms verfolgen?",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-tracer",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JD8Q4XP3228NDS88V2",
+          "type": "hard",
+          "rationale": "Baut auf „Wo bleibt der fixierte Kohlenstoff?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JD28HPQWJ7SRYKGKCZ",
+          "slug": "b13-tracer-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-tracer",
+          "question": "Was verfolgt ein Kohlenstoff-Tracer im Calvin-Zyklus?",
+          "concept": "Den Weg markierter C-Atome.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Den Weg markierter C-Atome.",
+              "Den Weg der Lichtenergie."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JDWG537N5PNX2ESB4R",
+          "slug": "b13-tracer-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-tracer",
+          "question": "Warum nutzt man beim Tracer-Versuch mehrere Probenzeitpunkte?",
+          "concept": "Um die Reihenfolge der Markierung abzuschätzen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Um die Reihenfolge der Markierung abzuschätzen.",
+              "Um unterschiedlich markierte Atome chemisch gleich zu machen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JDE4QF43BW4SYNF8X7",
+          "slug": "b13-tracer-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-tracer",
+          "question": "Nur eine späte Probe zeigt Markierung in Stärke und RuBP. Belegt das eine direkte Umwandlung von Stärke in RuBP?",
+          "concept": "Die zeitliche Verteilung einer Markierung liefert Hinweise auf Stoffwege und muss mit weiteren Befunden geprüft werden.",
+          "sample_solution": "Der gemeinsame Marker zeigt eine Kohlenstoffquelle. Zwischenprodukte und Rückführung sind möglich. Eine Zeitreihe mit frühen Proben könnte die Wege eingrenzen."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JDJ3276EARM4FNACMX",
+      "atom_uri": "urn:zam:atom:01M9NVG0JDJ3276EARM4FNACMX",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-zyklisch",
+      "title": "Warum können Elektronen zurückkehren?",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-zyklisch",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JCKPVXZ82XTRXRS46S",
+          "type": "hard",
+          "rationale": "Baut auf „Elektronenweg und Protonengradient“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JDZVK464G8KW966Z6J",
+          "slug": "b13-zyklisch-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-zyklisch",
+          "question": "Welches Produkt entsteht durch rein zyklischen Elektronentransport zusätzlich?",
+          "concept": "ATP.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "ATP.",
+              "NADPH."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JD9ZYRQN5KACDGZ2HB",
+          "slug": "b13-zyklisch-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-zyklisch",
+          "question": "Welches Photosystem steht beim zyklischen Elektronentransport im Mittelpunkt?",
+          "concept": "Photosystem I.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Photosystem I.",
+              "Photosystem II."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JDAFE0C3MGBJKY9AQX",
+          "slug": "b13-zyklisch-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-zyklisch",
+          "question": "Ein beleuchteter Chloroplast bildet vorübergehend ATP ohne messbare Nettofreisetzung von Sauerstoff. Begründe eine Hypothese und eine zweite Messung.",
+          "concept": "Der zyklische Elektronentransport um Photosystem I erhöht das ATP-Angebot relativ zu NADPH.",
+          "sample_solution": "Zyklischer Elektronenfluss könnte einen Gradienten aufbauen. Er benötigt keine neue Wasserspaltung. Prüfe zusätzlich, ob eine entsprechende Netto-NADPH-Bildung ausbleibt."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JD0QM45WKS0X0ZN8GW",
+      "atom_uri": "urn:zam:atom:01M9NVG0JD0QM45WKS0X0ZN8GW",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-c4",
+      "title": "Mais und Weizen unter Trockenstress",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-c4",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JD8Q4XP3228NDS88V2",
+          "type": "hard",
+          "rationale": "Baut auf „Wo bleibt der fixierte Kohlenstoff?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JD558AW358ZZGD3X9M",
+          "slug": "b13-c4-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-c4",
+          "question": "Wo konzentriert Mais CO₂ für Rubisco?",
+          "concept": "In den Bündelscheidenzellen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In den Bündelscheidenzellen.",
+              "Im Spaltöffnungsraum."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JDJXJR6PZ1E824ZQSQ",
+          "slug": "b13-c4-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-c4",
+          "question": "Welches Enzym übernimmt bei Mais die erste Kohlenstofffixierung im Mesophyll?",
+          "concept": "PEP-Carboxylase.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "PEP-Carboxylase.",
+              "Rubisco."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JDA8VCKS4W82BN8YD8",
+          "slug": "b13-c4-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-c4",
+          "question": "Bei kühl-feuchtem Wetter liegt die Modellrate von Weizen über der von Mais, bei trockener Hitze darunter. Deute den Wechsel.",
+          "concept": "C₄-Pflanzen trennen Vorfixierung und Calvin-Zyklus räumlich und bezahlen die CO₂-Anreicherung mit Energie.",
+          "sample_solution": "Bei Kühle belastet die zusätzliche ATP-Investition den Mais. Bei Hitze und teilweise geschlossenen Poren nimmt die Photorespiration bei Weizen zu. Die CO₂-Pumpe des Maises mindert diesen Verlust."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JDG9MJG4XZ3XKAJJMS",
+      "atom_uri": "urn:zam:atom:01M9NVG0JDG9MJG4XZ3XKAJJMS",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-biomasse",
+      "title": "Was wird aus dem Zucker?",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-biomasse",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JCS70NN5EK6BT3PGVY",
+          "type": "hard",
+          "rationale": "Baut auf „Wie wird Licht zu Biomasse?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JDKB0NWXB4N4137PNV",
+          "slug": "b13-biomasse-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-biomasse",
+          "question": "Was braucht eine Pflanze zusätzlich zu Zucker für die Bildung von Aminosäuren zwingend?",
+          "concept": "Eine Stickstoffquelle.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine Stickstoffquelle.",
+              "Ausschließlich mehr Licht."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JDXE5PF4CA2QNFNC2Y",
+          "slug": "b13-biomasse-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-biomasse",
+          "question": "Welches Glucosepolymer verleiht pflanzlichen Zellwänden Zugfestigkeit?",
+          "concept": "Cellulose.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Cellulose.",
+              "Stärke."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JDJZTH721CS9HEK8QM",
+          "slug": "b13-biomasse-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-biomasse",
+          "question": "Ein Sämling wird im Dunkeln länger, verliert aber Trockenmasse. Erkläre den scheinbaren Widerspruch.",
+          "concept": "Kohlenstoff aus der Assimilation kann in Reserven, Baustoffe oder den Energiestoffwechsel gelangen.",
+          "sample_solution": "Wasseraufnahme streckt Zellen. Reserven liefern Baustoffe und werden teilweise zu CO₂ veratmet. Ohne Photosynthese fehlt der Ersatz für abgegebenen Kohlenstoff."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JDPPRAJNTX9SEAAEHW",
+      "atom_uri": "urn:zam:atom:01M9NVG0JDPPRAJNTX9SEAAEHW",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-enzyme",
+      "title": "Wie reguliert die Zelle Stoffströme?",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-enzyme",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JDBDWM3C7S4DWJHZMX",
+          "slug": "b13-enzyme-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-enzyme",
+          "question": "Welche reversible Hemmung lässt sich im einfachen Modell durch Substratüberschuss weitgehend aufheben?",
+          "concept": "Kompetitive Hemmung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Kompetitive Hemmung.",
+              "Rein nichtkompetitive Hemmung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JD45XGXMZG6WGX60HT",
+          "slug": "b13-enzyme-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-enzyme",
+          "question": "Was geschieht bei einer Endprodukthemmung?",
+          "concept": "Ein Endprodukt hemmt ein früheres Enzym des Wegs.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ein Endprodukt hemmt ein früheres Enzym des Wegs.",
+              "Das erste Substrat zerstört das letzte Produkt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JD9SDS5TXCS4CR6FYX",
+          "slug": "b13-enzyme-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-enzyme",
+          "question": "Nach Entfernen eines Hemmstoffs kehrt die Aktivität zurück. Beweist das Konkurrenz am aktiven Zentrum? Entwirf einen Vergleich.",
+          "concept": "Entscheidend für die Unterscheidung der Hemmtypen ist die erreichbare Rate bei hohem Substratangebot.",
+          "sample_solution": "Die Rückkehr zeigt Reversibilität. Vergleiche Raten mit und ohne Hemmstoff bei wachsender Substratmenge. Gleiche Grenzraten stützen Konkurrenz, dauerhaft verschiedene sprechen dagegen."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JDWVEFJYRX2DMV1PK0",
+      "atom_uri": "urn:zam:atom:01M9NVG0JDWVEFJYRX2DMV1PK0",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-enzymversuch",
+      "title": "Ein Experiment zur Enzymaktivität planen",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-enzymversuch",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JDPPRAJNTX9SEAAEHW",
+          "type": "hard",
+          "rationale": "Baut auf „Wie reguliert die Zelle Stoffströme?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JDGTDSJWD6XBGBH9HR",
+          "slug": "b13-enzymversuch-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-enzymversuch",
+          "question": "Warum vergleicht man häufig Anfangsraten?",
+          "concept": "Das Substratangebot hat sich noch wenig verändert.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Substratangebot hat sich noch wenig verändert.",
+              "Dann entfällt jede Kontrolle."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JDFJ3W61VZDPFE0RBR",
+          "slug": "b13-enzymversuch-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-enzymversuch",
+          "question": "Was erfasst ein Blindwert ohne aktives Enzym?",
+          "concept": "Das Hintergrundsignal ohne enzymatische Umsetzung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Hintergrundsignal ohne enzymatische Umsetzung.",
+              "Die maximale katalytische Leistung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JD3NM28ZG0QZNRC3TA",
+          "slug": "b13-enzymversuch-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-enzymversuch",
+          "question": "Bei einem Enzymversuch ändert eine Gruppe gleichzeitig Temperatur und pH-Wert. Plane eine Untersuchung, die eine Wechselwirkung erkennen lässt.",
+          "concept": "Eine aussagekräftige Versuchsreihe variiert gezielt einen Faktor und erfasst vergleichbare Anfangsraten.",
+          "sample_solution": "Prüfe jede Temperatur bei jedem gewählten pH-Wert, mit konstantem Substrat- und Enzymangebot. Ermittle wiederholte korrigierte Anfangsraten. Ändert sich der Temperatureffekt je nach pH-Wert, spricht das für eine Wechselwirkung."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JDJHJ52CTM5SMDN03N",
+      "atom_uri": "urn:zam:atom:01M9NVG0JDJHJ52CTM5SMDN03N",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-sekundaer",
+      "title": "Sekundäre Pflanzenstoffe und Nutzung",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-sekundaer",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JDG9MJG4XZ3XKAJJMS",
+          "type": "hard",
+          "rationale": "Baut auf „Was wird aus dem Zucker?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JDXESSFY8H4KQEC4M7",
+          "slug": "b13-sekundaer-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-sekundaer",
+          "question": "Was ist ein möglicher ökologischer Nutzen sekundärer Pflanzenstoffe?",
+          "concept": "Sie verändern die Attraktivität für Bestäuber.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie verändern die Attraktivität für Bestäuber.",
+              "Sie ersetzen die Lichtreaktion vollständig."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JDS863RPDQ5EK8B85W",
+          "slug": "b13-sekundaer-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-sekundaer",
+          "question": "Was sind Phytopharmaka?",
+          "concept": "Arzneimittel mit pflanzlichen Wirkstoffen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Arzneimittel mit pflanzlichen Wirkstoffen.",
+              "Alle sekundären Stoffe einer Pflanze."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JD9G6PR5N4BHY7973Z",
+          "slug": "b13-sekundaer-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-sekundaer",
+          "question": "Eine Sorte bildet doppelt so viel Bitterstoff, wächst aber langsamer. Bewerte sie für zwei Standorte.",
+          "concept": "Sekundäre Pflanzenstoffe vermitteln häufig Wechselwirkungen zwischen Pflanzen und anderen Organismen.",
+          "sample_solution": "Die Synthese kann Ressourcen binden. Bei starkem Fraß kann der Schutz den Wachstumsnachteil überwiegen. Bei geringem Fraß könnte die schneller wachsende Sorte mehr Ertrag liefern."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JD5C3DC5CW89EZNC60",
+      "atom_uri": "urn:zam:atom:01M9NVG0JD5C3DC5CW89EZNC60",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-gaerung",
+      "title": "Warum läuft die Glykolyse ohne Sauerstoff weiter?",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-gaerung",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JDMH0BRVTZDVKTDB42",
+          "slug": "b13-gaerung-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-gaerung",
+          "question": "Wozu dient die Reduktion von Pyruvat bei der Lactatgärung?",
+          "concept": "Sie regeneriert NAD⁺ für die Glykolyse.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Sie regeneriert NAD⁺ für die Glykolyse.",
+              "Sie liefert den gesamten molekularen Sauerstoff."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JD8060ACYV7FC6PREW",
+          "slug": "b13-gaerung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-gaerung",
+          "question": "Bei welcher der beiden Gärungen wird CO₂ abgespalten?",
+          "concept": "Bei alkoholischer Gärung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei alkoholischer Gärung.",
+              "Bei Milchsäuregärung aus Pyruvat."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JDHGS6D6MMAEWDCDKG",
+          "slug": "b13-gaerung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-gaerung",
+          "question": "Bei fehlender Atmung kann eine Modellzelle NADH nicht mehr oxidieren. Erkläre, warum zusätzliches Glucoseangebot wenig hilft.",
+          "concept": "Die Gärung hält die Glykolyse über die Regeneration von NAD⁺ in Gang.",
+          "sample_solution": "Der Vorrat an NAD⁺ wird aufgebraucht. Der Oxidationsschritt der Glykolyse stockt trotz Glucose. Die weitere ATP-Bildung auf diesem Weg fällt aus."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JD4HEVAB5QJ4CF5W9P",
+      "atom_uri": "urn:zam:atom:01M9NVG0JD4HEVAB5QJ4CF5W9P",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-abbau",
+      "title": "Sechs Kohlenstoffatome auf dem Weg zum CO₂",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-abbau",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JD5C3DC5CW89EZNC60",
+          "type": "hard",
+          "rationale": "Baut auf „Warum läuft die Glykolyse ohne Sauerstoff weiter?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JD134EAEWNTWN3T4GY",
+          "slug": "b13-abbau-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-abbau",
+          "question": "Wo geht beim üblichen aeroben Glucoseabbau erstmals Kohlenstoff als CO₂ ab?",
+          "concept": "Beim Übergang von Pyruvat zu Acetyl-CoA.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Beim Übergang von Pyruvat zu Acetyl-CoA.",
+              "Bei der Glykolyse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JDSW7YVB2MNX8HBA4W",
+          "slug": "b13-abbau-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-abbau",
+          "question": "Wo läuft die Glykolyse in einer tierischen Zelle ab?",
+          "concept": "Im Cytosol.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Im Cytosol.",
+              "In der Mitochondrienmatrix."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JD5SM73R9VTZ3A46JQ",
+          "slug": "b13-abbau-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-abbau",
+          "question": "Der Pyruvattransport in die Matrix stoppt. Erkläre die Bilanz für eine Zelle, die nur Glucose und Lactatgärung als Ausweichweg nutzt.",
+          "concept": "Der schrittweise Abbau überträgt einen großen Teil der nutzbaren Energie zunächst auf Elektronenträger.",
+          "sample_solution": "Die Glykolyse liefert weiter Pyruvat. Ohne Eintritt entfällt der Weg über Acetyl-CoA und Citratzyklus aus diesem Pyruvat. Lactatbildung regeneriert NAD⁺, netto bleiben zwei ATP je Glucose."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JD3B7MEAR2NNKBZGFA",
+      "atom_uri": "urn:zam:atom:01M9NVG0JD3B7MEAR2NNKBZGFA",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-atmung",
+      "title": "Wie treibt Sauerstoff die ATP-Bildung an?",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-atmung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JD4HEVAB5QJ4CF5W9P",
+          "type": "hard",
+          "rationale": "Baut auf „Sechs Kohlenstoffatome auf dem Weg zum CO₂“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JDATQ9MJHCGN642K4S",
+          "slug": "b13-atmung-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-atmung",
+          "question": "Welcher Stoff nimmt am Komplex IV der mitochondrialen Atmungskette als letzter Elektronen auf?",
+          "concept": "Molekularer Sauerstoff.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Molekularer Sauerstoff.",
+              "Kohlenstoffdioxid."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GBH0000000000000000J03"
+          ]
+        },
+        {
+          "id": "01M9NVG0JD5QSQEGXR59SWPW93",
+          "slug": "b13-atmung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-atmung",
+          "question": "Wohin strömen Protonen bei der mitochondrialen ATP-Bildung durch die ATP-Synthase?",
+          "concept": "In die Matrix.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In die Matrix.",
+              "In den Intermembranraum."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JD5C16AV62ZNGT7QHC",
+          "slug": "b13-atmung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-atmung",
+          "question": "Die innere Mitochondrienmembran wird in einem Modell für Protonen durchlässig. Warum kann der Sauerstoffverbrauch hoch bleiben, während die ATP-Ausbeute sinkt?",
+          "concept": "Die Elektronentransportkette koppelt eine Redoxreaktion über den Protonengradienten an die ATP-Synthese.",
+          "sample_solution": "Elektronen können weiter bis zum Sauerstoff fließen. Protonen umgehen die ATP-Synthase und der Gradient sinkt. Weniger Energie wird in ATP gebunden, mehr als Wärme abgegeben."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JDCGWRM6066KVQ9S74",
+      "atom_uri": "urn:zam:atom:01M9NVG0JDCGWRM6066KVQ9S74",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-bilanz",
+      "title": "Zellatmung und Gärung im Vergleich",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-bilanz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JD3B7MEAR2NNKBZGFA",
+          "type": "hard",
+          "rationale": "Baut auf „Wie treibt Sauerstoff die ATP-Bildung an?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JD7DS5Z2CDS8JNPH6W",
+          "slug": "b13-bilanz-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-bilanz",
+          "question": "Warum liefert Gärung weniger ATP je Glucose?",
+          "concept": "Die organischen Endprodukte enthalten noch viel chemische Energie.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die organischen Endprodukte enthalten noch viel chemische Energie.",
+              "Sie überspringt die gesamte Glykolyse."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JD855DDT9ZBGVXS2J5",
+          "slug": "b13-bilanz-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-bilanz",
+          "question": "Wie viele ATP liefert die Glykolyse netto pro Glucose?",
+          "concept": "Zwei ATP.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwei ATP.",
+              "Vier ATP."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JED96HMFJRB02YA224",
+          "slug": "b13-bilanz-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-bilanz",
+          "question": "Ein Blatt im Dunkeln gibt CO₂ ab. Beurteile die These, Photosynthese laufe nachts rückwärts.",
+          "concept": "Unterscheide die ATP-Ausbeute pro Substrat von der Geschwindigkeit der ATP-Bereitstellung.",
+          "sample_solution": "Ohne Licht fehlen die Produkte der Lichtreaktion bald. Zellatmung baut weiterhin Reserven ab und setzt CO₂ frei. Ähnliche entgegengesetzte Gesamtbilanzen beruhen auf verschiedenen Enzymwegen."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JEBRBK0ST0MDTABYCC",
+      "atom_uri": "urn:zam:atom:01M9NVG0JEBRBK0ST0MDTABYCC",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-energie",
+      "title": "Energieniveaus und flexible Stoffwechselwege",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-energie",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JDCGWRM6066KVQ9S74",
+          "type": "hard",
+          "rationale": "Baut auf „Zellatmung und Gärung im Vergleich“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JEC3199QPH7Z9SVE5S",
+          "slug": "b13-energie-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-energie",
+          "question": "Warum liefert der Einstieg über Komplex II weniger ATP pro Elektronenpaar?",
+          "concept": "Eine protonentransportierende Stufe wird umgangen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine protonentransportierende Stufe wird umgangen.",
+              "Sauerstoff nimmt nur ein Elektron auf."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JEY3A843KSEXWVKKDS",
+          "slug": "b13-energie-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-energie",
+          "question": "An welchem Komplex gelangen Elektronen aus der Succinatoxidation in die Atmungskette?",
+          "concept": "Komplex II.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Komplex II.",
+              "Komplex IV."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JE9SMFM9M4HZ7FRX2Z",
+          "slug": "b13-energie-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-energie",
+          "question": "Eine Probe enthält gleichzeitig Sauerstoff und Lactat. Entkräfte die Behauptung, eine der Messungen müsse falsch sein.",
+          "concept": "Der Einstiegsort in die Kette bestimmt die nutzbare Energiedifferenz und den Beitrag zum Gradienten.",
+          "sample_solution": "Sauerstoff ermöglicht Atmung. Bei hohem Glykolysedurchsatz kann die oxidative Kapazität dennoch begrenzen. Ein Teil des Pyruvats wird dann parallel zu Lactat reduziert."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JEHWVYHXPQR7D9ET8N",
+      "atom_uri": "urn:zam:atom:01M9NVG0JEHWVYHXPQR7D9ET8N",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-fett",
+      "title": "Warum speichern Tiere Energie als Fett?",
+      "domain": "biologie/lb3",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-fett",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JD4HEVAB5QJ4CF5W9P",
+          "type": "hard",
+          "rationale": "Baut auf „Sechs Kohlenstoffatome auf dem Weg zum CO₂“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb3",
+          "topic_title": "Stoffwechselphysiologie der Zelle",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JE711GV49QHBJEQWDK",
+          "slug": "b13-fett-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-fett",
+          "question": "Wie viele Acetyl-CoA entstehen beim vollständigen Abbau einer gesättigten C₁₆-Fettsäure durch β-Oxidation?",
+          "concept": "Acht.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Acht.",
+              "Sieben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JEPN92VS1PZ5W7SCJE",
+          "slug": "b13-fett-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-fett",
+          "question": "Warum benötigt eine C₁₆-Fettsäure nur sieben Runden der β-Oxidation?",
+          "concept": "Die letzte C₄-Einheit liefert zwei Acetylreste.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die letzte C₄-Einheit liefert zwei Acetylreste.",
+              "Die erste Runde entfernt vier einzelne Kohlenstoffatome."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JENV8AVNHCHTZND02C",
+          "slug": "b13-fett-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-fett",
+          "question": "Berechne für eine gesättigte C₁₈-Fettsäure den ATP-Ertrag mit 10 ATP je Acetyl-CoA, 4 je Runde und 2 Aktivierungskosten. Beurteile den Einsatz ohne Sauerstoff.",
+          "concept": "Fett speichert viel Energie pro Masse durch den hohen Reduktionsgrad und die wasserarme Lagerung.",
+          "sample_solution": "Neun Acetyl-CoA entstehen in acht Runden. 90 plus 32 abzüglich 2 ergeben 120 ATP. Ohne Sauerstoff fehlt die dauerhafte Reoxidation der Elektronenträger über die Atmungskette."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JEWC8BVNFD2EN60HYW",
+      "atom_uri": "urn:zam:atom:01M9NVG0JEWC8BVNFD2EN60HYW",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-biotop",
+      "title": "Vom Messpunkt zur Lebensgemeinschaft",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-biotop",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JEE6YTN6DTP6ZW0MV9",
+          "slug": "b13-biotop-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-biotop",
+          "question": "Was erfasst eine qualitative Artenliste unmittelbar?",
+          "concept": "Welche Arten nachgewiesen wurden.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Welche Arten nachgewiesen wurden.",
+              "Wie viele Individuen insgesamt leben."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JEWDBR8C6PAQ03Z2JK",
+          "slug": "b13-biotop-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-biotop",
+          "question": "Was bildet zusammen mit einem Biotop ein Ökosystem?",
+          "concept": "Die Biozönose.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Biozönose.",
+              "Ein einzelner abiotischer Faktor."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JE2W6YTTGXYYN8XV8W",
+          "slug": "b13-biotop-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-biotop",
+          "question": "Eine Klasse misst den Waldrand mittags und den Innenbereich abends. Prüfe den Vergleich und entwirf eine Verbesserung.",
+          "concept": "Vergleiche Lebensgemeinschaften mit gleichem Suchaufwand und dokumentiere die Umweltbedingungen.",
+          "sample_solution": "Tageszeit und Standort variieren gemeinsam. Miss beide Orte gleichzeitig mit gleicher Sensorhöhe. Wiederhole die Messungen an mehreren Tagen und Punkten."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JEXHA2AERXYM6YTS9T",
+      "atom_uri": "urn:zam:atom:01M9NVG0JEXHA2AERXYM6YTS9T",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-netz",
+      "title": "Warum kreist Kohlenstoff, aber keine Energie?",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-netz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JCS70NN5EK6BT3PGVY",
+          "type": "hard",
+          "rationale": "Baut auf „Wie wird Licht zu Biomasse?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JEDJ5GSCJMGXWJWGWX",
+          "slug": "b13-netz-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-netz",
+          "question": "Welcher Vorgang führt Kohlenstoff aus organischer Substanz unmittelbar als CO₂ zurück?",
+          "concept": "Zellatmung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zellatmung.",
+              "CO₂-Fixierung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JEG8ATT5RECZAKC029",
+          "slug": "b13-netz-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-netz",
+          "question": "Was zeigt ein Pfeil von der Raupe zum Vogel im Energieflussdiagramm?",
+          "concept": "Die Raupe liefert dem Vogel Energie.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Raupe liefert dem Vogel Energie.",
+              "Der Vogel wird von der Raupe gefressen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JEPQV3NSHKB098DJSM",
+          "slug": "b13-netz-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-netz",
+          "question": "Ein Vogel frisst Samen und Raupen. Ordne ihn zwei Ebenen zu und verfolge ein C-Atom aus seinem Kot.",
+          "concept": "Kohlenstoffatome können erneut eingebaut werden, nutzbare Energie muss laufend neu zugeführt werden.",
+          "sample_solution": "Bei Samen ist er Primär-, bei Raupen Sekundärkonsument. Ein Destruent kann organischen Kohlenstoff im Kot veratmen. Eine Pflanze kann das CO₂ erneut fixieren."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JEYZ0CCPQBM6K22HQP",
+      "atom_uri": "urn:zam:atom:01M9NVG0JEYZ0CCPQBM6K22HQP",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-toleranz",
+      "title": "Wo kann eine Art dauerhaft leben?",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-toleranz",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JEWC8BVNFD2EN60HYW",
+          "type": "hard",
+          "rationale": "Baut auf „Vom Messpunkt zur Lebensgemeinschaft“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JEE7GDR4AZNJGVPK5S",
+          "slug": "b13-toleranz-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-toleranz",
+          "question": "Was kennzeichnet ein Pessimum?",
+          "concept": "Überleben ist möglich, dauerhafte Fortpflanzung kaum.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Überleben ist möglich, dauerhafte Fortpflanzung kaum.",
+              "Die Fortpflanzungsrate ist maximal."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JEJDP1C5R1J6J4HBP7",
+          "slug": "b13-toleranz-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-toleranz",
+          "question": "Was unterscheidet ökologische von physiologischer Potenz?",
+          "concept": "Die ökologische Potenz berücksichtigt Konkurrenz.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die ökologische Potenz berücksichtigt Konkurrenz.",
+              "Die ökologische Potenz gilt nur ohne Konkurrenz."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JED1857MGG43AV444Y",
+          "slug": "b13-toleranz-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-toleranz",
+          "question": "Bei 24 °C überlebt eine Art im Labor. Mit Konkurrenz gibt es bei 16, 20 und 24 °C jeweils 2, 8 und 0 Nachkommen pro Paar. Bewerte 24 °C.",
+          "concept": "Überleben allein genügt nicht für den dauerhaften Bestand einer sich selbst erhaltenden Population.",
+          "sample_solution": "Der Laborbefund belegt nur Überleben. Unter Konkurrenz fehlt bei 24 °C Nachwuchs. Ohne Zuwanderung ist dort bei gleichbleibenden Bedingungen kein dauerhafter Bestand zu erwarten."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JED9VBERR4XG29QDKR",
+      "atom_uri": "urn:zam:atom:01M9NVG0JED9VBERR4XG29QDKR",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-nische",
+      "title": "Wie teilen Arten einen Lebensraum?",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-nische",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JEWC8BVNFD2EN60HYW",
+          "type": "hard",
+          "rationale": "Baut auf „Vom Messpunkt zur Lebensgemeinschaft“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JEW7ZM4V20HXKXSC6Z",
+          "slug": "b13-nische-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-nische",
+          "question": "Was ist ein Beispiel für intraspezifische Konkurrenz?",
+          "concept": "Zwei Amseln verteidigen Brutplätze gegeneinander.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zwei Amseln verteidigen Brutplätze gegeneinander.",
+              "Eine Zecke saugt an einer Amsel."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JEGJZXNSGJFV9PYQKD",
+          "slug": "b13-nische-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-nische",
+          "question": "Was beschreibt die ökologische Nische einer Art?",
+          "concept": "Das Gefüge ihrer Ansprüche und Beziehungen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Das Gefüge ihrer Ansprüche und Beziehungen.",
+              "Nur den geografischen Fundort."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JEC59HNBTK88K4VHTT",
+          "slug": "b13-nische-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-nische",
+          "question": "Nach Entfernung einer Vogelart nutzt die zweite zusätzlich die Baumkrone. Deute den Befund und nenne eine Kontrollbeobachtung.",
+          "concept": "Koexistenz wird wahrscheinlicher, wenn Arten knappe Ressourcen unterschiedlich nutzen.",
+          "sample_solution": "Die erste Art könnte die zweite durch Konkurrenz eingeschränkt haben. Ihre realisierte Nische erweitert sich nach Wegfall der Konkurrenz. Prüfe an unveränderten Bäumen, ob sich das Nahrungsangebot saisonal verschoben hat."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JEMNMYF1WEMHFMK7KN",
+      "atom_uri": "urn:zam:atom:01M9NVG0JEMNMYF1WEMHFMK7KN",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-population",
+      "title": "Wie verändert sich eine Population?",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-population",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JED9VBERR4XG29QDKR",
+          "type": "hard",
+          "rationale": "Baut auf „Wie teilen Arten einen Lebensraum?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JETE8Q22YXBPR5SPZX",
+          "slug": "b13-population-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-population",
+          "question": "Wann ist im kontinuierlichen logistischen Modell der absolute Zuwachs maximal?",
+          "concept": "Bei halber Umweltkapazität.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Bei halber Umweltkapazität.",
+              "Genau an der Kapazität."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JE4N2RAHS9KAZZBYAY",
+          "slug": "b13-population-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-population",
+          "question": "Was passiert bei einem Bestand oberhalb der Umweltkapazität im logistischen Modell?",
+          "concept": "Der Bestand nimmt ab.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Bestand nimmt ab.",
+              "Der Bestand wächst beschleunigt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JENDQAX31S4YPFQ3Y8",
+          "slug": "b13-population-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-population",
+          "question": "Ein See trägt zunächst 500 Fische. Nach einer Dürre sinkt seine Kapazität auf 300. Erkläre kurzfristige und langfristige Entwicklung ohne Zuwanderung.",
+          "concept": "Dichteabhängige Rückkopplung bremst Wachstum, während Umweltänderungen die Kapazität verschieben können.",
+          "sample_solution": "Zunächst kann der Bestand über 300 liegen. Ressourcenmangel verstärkt die Konkurrenz und die Verluste überwiegen. Unter konstanten Bedingungen nähert sich das Modell 300 an."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JEXX6YC7E0DRQR0W56",
+      "atom_uri": "urn:zam:atom:01M9NVG0JEXX6YC7E0DRQR0W56",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-wiederfang",
+      "title": "Wie viele Tiere leben im Gebiet?",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-wiederfang",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JEMNMYF1WEMHFMK7KN",
+          "type": "hard",
+          "rationale": "Baut auf „Wie verändert sich eine Population?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JE25Z9NXCWRWYTGXKD",
+          "slug": "b13-wiederfang-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-wiederfang",
+          "question": "Was bewirkt ein Verlust von Markierungen bei sonst gleichen Fängen?",
+          "concept": "Der Bestand wird tendenziell überschätzt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Der Bestand wird tendenziell überschätzt.",
+              "Der Bestand wird immer unterschätzt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JE1F7DG7DEVF4DPTSZ",
+          "slug": "b13-wiederfang-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-wiederfang",
+          "question": "Warum muss sich eine markierte Gruppe vor dem Wiederfang durchmischen?",
+          "concept": "Damit ihr Anteil im Fang den Anteil am Bestand widerspiegeln kann.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Damit ihr Anteil im Fang den Anteil am Bestand widerspiegeln kann.",
+              "Damit alle markierten Tiere erneut gefangen werden."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JE9E14G3JE52X6ESCD",
+          "slug": "b13-wiederfang-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-wiederfang",
+          "question": "30 Tiere werden markiert und freigelassen. Von 60 Tieren der zweiten Stichprobe sind 6 markiert. Vergleiche mit 3 Treffern und beurteile die Methode für ortsfeste Pflanzen.",
+          "concept": "Der Anteil erkennbar markierter Tiere in der zweiten Stichprobe entscheidet über die Bestandsschätzung.",
+          "sample_solution": "Die Schätzungen betragen 300 und 600. Nur drei Treffer Unterschied verdoppeln das Ergebnis. Für ortsfeste Pflanzen sind repräsentative Zählflächen geeigneter, weil eine Durchmischung fehlt."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JE07CYQVESTJ9NNZB4",
+      "atom_uri": "urn:zam:atom:01M9NVG0JE07CYQVESTJ9NNZB4",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-stickstoff",
+      "title": "Wie gelangt Stickstoff zurück in die Luft?",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-stickstoff",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JEXHA2AERXYM6YTS9T",
+          "type": "hard",
+          "rationale": "Baut auf „Warum kreist Kohlenstoff, aber keine Energie?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JE28G7F3A54D1QJ75A",
+          "slug": "b13-stickstoff-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-stickstoff",
+          "question": "Welcher Prozess kann Nitrat in molekularen Stickstoff zurückführen?",
+          "concept": "Denitrifikation.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Denitrifikation.",
+              "Nitrifikation."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JE2E8MCTBA1RTEVBSN",
+          "slug": "b13-stickstoff-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-stickstoff",
+          "question": "Was entsteht bei vollständiger Nitrifikation aus Ammonium?",
+          "concept": "Nitrat über Nitrit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Nitrat über Nitrit.",
+              "Molekularer Stickstoff über Ammoniak."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JEVZS526JGZPGTNM3P",
+          "slug": "b13-stickstoff-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-stickstoff",
+          "question": "Nach Überschwemmung sinkt der Nitratgehalt. Erkläre zwei biologische Beiträge und eine alternative Ursache.",
+          "concept": "Oxidationsbedingungen und mikrobielle Stoffwechselwege bestimmen die Verfügbarkeit gebundenen Stickstoffs.",
+          "sample_solution": "Wenig Sauerstoff kann die Nitrifikation bremsen und damit Nachschub verringern. Denitrifikation kann Nitrat verbrauchen. Auch Auswaschung ist als physikalischer Verlust denkbar."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JE6Y42DF6YB58ZWPMA",
+      "atom_uri": "urn:zam:atom:01M9NVG0JE6Y42DF6YB58ZWPMA",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-raeuber",
+      "title": "Räuber, Beute und Fortpflanzungsstrategien",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-raeuber",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JEMNMYF1WEMHFMK7KN",
+          "type": "hard",
+          "rationale": "Baut auf „Wie verändert sich eine Population?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JE89B65VRM4YJXD4TW",
+          "slug": "b13-raeuber-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-raeuber",
+          "question": "Warum folgen die Räubermaxima im einfachen Modell den Beutemaxima?",
+          "concept": "Mehr Nahrung erhöht den Räuberbestand erst mit Verzögerung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Mehr Nahrung erhöht den Räuberbestand erst mit Verzögerung.",
+              "Räuber wachsen ohne Beute unbegrenzt."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JE29EMTF0DQPP1A1AH",
+          "slug": "b13-raeuber-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-raeuber",
+          "question": "Welche Fortpflanzung passt zur idealisierten r-Strategie?",
+          "concept": "Früh und mit vielen Nachkommen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Früh und mit vielen Nachkommen.",
+              "Spät mit hoher Investition pro Jungtier."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JEGBJF6AFKTYGXMNZW",
+          "slug": "b13-raeuber-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-raeuber",
+          "question": "Die Beute bricht ein, die Räuberzahl bleibt über Jahre stabil. Prüfe das Lotka-Volterra-Modell und formuliere eine prüfbare Alternativhypothese.",
+          "concept": "Das Zweiermodell erklärt phasenversetzte Schwankungen unter stark vereinfachten Bedingungen.",
+          "sample_solution": "Das Modell setzt Abhängigkeit von einer Beuteart voraus. Die Räuber könnten andere Arten nutzen. Prüfe, ob deren Anteil an der Nahrung nach dem Einbruch zunimmt."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JE5X2P3AZBFDXGXSJC",
+      "atom_uri": "urn:zam:atom:01M9NVG0JE5X2P3AZBFDXGXSJC",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-vielfalt",
+      "title": "Welche Vielfalt schützen wir?",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-vielfalt",
+      "prerequisites": [],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JE8AWQ8T1CM7KG4FKE",
+          "slug": "b13-vielfalt-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-vielfalt",
+          "question": "Welche drei Ebenen umfasst Biodiversität?",
+          "concept": "Genetische Vielfalt, Artenvielfalt und Vielfalt der Ökosysteme.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Genetische Vielfalt, Artenvielfalt und Vielfalt der Ökosysteme.",
+              "Individuenzahl, Körpermasse und Flächengröße."
+            ],
+            "correct_index": 0
+          },
+          "replaces": [
+            "01K8GDE0000000000000000J03"
+          ]
+        },
+        {
+          "id": "01M9NVG0JE8P9VHNA8WGQVJTAS",
+          "slug": "b13-vielfalt-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-vielfalt",
+          "question": "Welche Ebene der Vielfalt zeigen mehrere genetisch verschiedene Apfelsorten derselben Art?",
+          "concept": "Genetische Vielfalt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Genetische Vielfalt.",
+              "Vielfalt der Ökosysteme."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JE01FQV7TPW92C7V83",
+          "slug": "b13-vielfalt-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-vielfalt",
+          "question": "Eine Gemeinde ersetzt fünf regionale Obstsorten durch eine Sorte, die Artenzahl bleibt gleich. Bewerte das und schlage eine Maßnahme vor.",
+          "concept": "Eine reine Artenzählung übersieht Unterschiede innerhalb der Arten und zwischen ganzen Ökosystemen.",
+          "sample_solution": "Die genetische Vielfalt kann abnehmen. Gleiche Anfälligkeit kann Ernteausfälle begünstigen. Erhalte mehrere Sorten auf vernetzten Flächen und beobachte ihre Entwicklung."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JECHD4WG4AY4KQ808D",
+      "atom_uri": "urn:zam:atom:01M9NVG0JECHD4WG4AY4KQ808D",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-leistungen",
+      "title": "Was leistet eine Aue für Menschen?",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-leistungen",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JE5X2P3AZBFDXGXSJC",
+          "type": "hard",
+          "rationale": "Baut auf „Welche Vielfalt schützen wir?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JE8WZW78K1A9P83EBT",
+          "slug": "b13-leistungen-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-leistungen",
+          "question": "Welcher Kategorie gehört der Hochwasserrückhalt einer Aue an?",
+          "concept": "Regulierende Leistung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Regulierende Leistung.",
+              "Bereitstellende Leistung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JEQZBZDN8PX3YD3XKM",
+          "slug": "b13-leistungen-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-leistungen",
+          "question": "Welche Art von Ökosystemleistung ist die Bodenbildung im Vier-Kategorien-Modell?",
+          "concept": "Eine unterstützende Leistung.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Eine unterstützende Leistung.",
+              "Eine kulturelle Leistung."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JE75H600RKRARYC77A",
+          "slug": "b13-leistungen-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-leistungen",
+          "question": "Eine Stadt vergleicht Stadtwald und Holzplantage nur nach verkauftem Holz. Ergänze zwei Kriterien und benenne eine mögliche Doppelzählung.",
+          "concept": "Der Wert eines Ökosystems hängt auch von Leistungen ab, für die kein Marktpreis existiert.",
+          "sample_solution": "Vergleiche Kühlung und Erholungszugang. Ermittle etwa Hitzetage und Besucherzahlen. Vermiedene Hitzeschäden dürfen nicht zusätzlich zu einem bereits daraus ermittelten Kühlwert gezählt werden."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JEJFSBFB93VRE62CA2",
+      "atom_uri": "urn:zam:atom:01M9NVG0JEJFSBFB93VRE62CA2",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-management",
+      "title": "Lohnt sich die Renaturierung?",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-management",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JECHD4WG4AY4KQ808D",
+          "type": "hard",
+          "rationale": "Baut auf „Was leistet eine Aue für Menschen?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JE2NTC6FB0NCY8E2MW",
+          "slug": "b13-management-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-management",
+          "question": "Was gehört zur Erfolgskontrolle nach einer Renaturierung?",
+          "concept": "Zielgrößen wiederholt mit Referenzdaten vergleichen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Zielgrößen wiederholt mit Referenzdaten vergleichen.",
+              "Allein die Baukosten feststellen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JE1V1QNSDDG5H00WRW",
+          "slug": "b13-management-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-management",
+          "question": "Was kennzeichnet Prozessschutz?",
+          "concept": "Natürliche Veränderungen werden zugelassen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Natürliche Veränderungen werden zugelassen.",
+              "Ein bestimmter Zustand wird dauerhaft fixiert."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JF9F8F3CJYZHQXK9SR",
+          "slug": "b13-management-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-management",
+          "question": "Ein Renaturierungsprojekt kostet einmal 60 000 € und spart jährlich 8 000 € Schäden, kostet aber 3 000 € Ertrag pro Jahr. Bewerte zehn Jahre ohne Abzinsung.",
+          "concept": "Ökosystemmanagement verbindet messbare Ziele und Abwägung mit wiederholter Kontrolle und Anpassung.",
+          "sample_solution": "Der jährliche Nettovorteil beträgt 5 000 €. Nach zehn Jahren fehlen 10 000 € zum Ausgleich. Arten- und Prozessschutz können dennoch dafür sprechen, sofern die Lasten fair verteilt werden."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JF6BR9BR3258SYGD9T",
+      "atom_uri": "urn:zam:atom:01M9NVG0JF6BR9BR3258SYGD9T",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-fussabdruck",
+      "title": "Was misst der ökologische Fußabdruck?",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-fussabdruck",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JECHD4WG4AY4KQ808D",
+          "type": "hard",
+          "rationale": "Baut auf „Was leistet eine Aue für Menschen?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JFS436S7CAMY21A9BX",
+          "slug": "b13-fussabdruck-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-fussabdruck",
+          "question": "Was vergleicht man mit dem ökologischen Fußabdruck, um ein Flächendefizit zu bestimmen?",
+          "concept": "Die Biokapazität in derselben Einheit.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Biokapazität in derselben Einheit.",
+              "Nur das Einkommen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JFXY08H0MQRVZE2NEG",
+          "slug": "b13-fussabdruck-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-fussabdruck",
+          "question": "In welcher Einheit werden ökologischer Fußabdruck und Biokapazität verglichen?",
+          "concept": "In globalen Hektar.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "In globalen Hektar.",
+              "In Kilogramm CO₂ allein."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JFNCV68HY1M1QWWFCY",
+          "slug": "b13-fussabdruck-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-fussabdruck",
+          "question": "Zwei Produkte haben gleichen Fußabdruck, eines zerstört einen seltenen Lebensraum. Begründe eine Entscheidung mit zwei Wertperspektiven.",
+          "concept": "Der Fußabdruck bilanziert Flächenansprüche, ersetzt aber keine Bewertung von Artenverlust und Gerechtigkeit.",
+          "sample_solution": "Der Flächenindikator verdeckt lokale Unterschiede. Aus menschlicher Sicht können Erholungs- und Schutzfunktionen verloren gehen. Auch der Eigenwert seltener Arten spricht bei sonst gleichen Folgen für das andere Produkt."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JF5KT6TTTWD8XK7YP4",
+      "atom_uri": "urn:zam:atom:01M9NVG0JF5KT6TTTWD8XK7YP4",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-dilemma",
+      "title": "Ein Zielkonflikt im Alltag",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-dilemma",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JBHTEHA2A2KFHRXYQ6",
+          "type": "hard",
+          "rationale": "Baut auf „Wessen Werte zählen am Fluss?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JFJ7N3MZQEF0897PEC",
+          "slug": "b13-dilemma-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-dilemma",
+          "question": "Welche Aussage ist normativ?",
+          "concept": "Alle sollen unabhängig vom Einkommen mitfahren können.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Alle sollen unabhängig vom Einkommen mitfahren können.",
+              "Das Ticket kostet 20 € mehr."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JFHD6J9KG65PEJAE0X",
+          "slug": "b13-dilemma-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-dilemma",
+          "question": "Was stellt eine anthropozentrische Bewertung der Natur in den Mittelpunkt?",
+          "concept": "Die Bedeutung für Menschen.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Bedeutung für Menschen.",
+              "Den menschunabhängigen Eigenwert aller Lebewesen."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JFMYKAJHGGZ9R17TTP",
+          "slug": "b13-dilemma-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-dilemma",
+          "question": "Ein günstiges Reiseziel ist nur per Flug erreichbar. Entwickle eine persönliche und eine schulische Alternative und nenne eine Grenze deines Urteils.",
+          "concept": "Eine begründete Entscheidung macht sichtbar, wie überprüfte Folgen und persönliche Wertprioritäten zusammenwirken.",
+          "sample_solution": "Ich gewichte Teilhabe und Klimaschutz hoch und wähle ein näheres Bahnziel. Die Schule kann Kosten solidarisch ausgleichen. Vor der Entscheidung prüfe ich Barrierefreiheit, Gesamtpreis und Emissionen der konkreten Verbindungen."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JFE8PCB57B6SZS49RV",
+      "atom_uri": "urn:zam:atom:01M9NVG0JFE8PCB57B6SZS49RV",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-biome",
+      "title": "Wie hängen entfernte Biome zusammen?",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-biome",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JEXHA2AERXYM6YTS9T",
+          "type": "hard",
+          "rationale": "Baut auf „Warum kreist Kohlenstoff, aber keine Energie?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JFZBFGDAQ8HEDZD2CW",
+          "slug": "b13-biome-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-biome",
+          "question": "Wann ist ein Wald über ein Jahr eine Netto-Kohlenstoffsenke?",
+          "concept": "Die Aufnahme übersteigt alle Abgaben.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Die Aufnahme übersteigt alle Abgaben.",
+              "Der Bestand enthält besonders alte Bäume."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JF15ZY8QK2N4HW5PDC",
+          "slug": "b13-biome-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-biome",
+          "question": "Was betont die Passagierhypothese im Vergleich zur Nietenhypothese?",
+          "concept": "Einige Arten sind für eine betrachtete Funktion besonders entscheidend.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Einige Arten sind für eine betrachtete Funktion besonders entscheidend.",
+              "Jede Art trägt genau gleich viel zu jeder Funktion bei."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JFEF1N1MJ94PDFQ5V2",
+          "slug": "b13-biome-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-biome",
+          "question": "Nach fünf Artenverlusten bleibt die Bestäubung stabil, beim sechsten bricht sie ein. Vergleiche Nieten- und Passagierhypothese durch ein Gedankenexperiment.",
+          "concept": "Wassertransport und Kohlenstoffbilanz verbinden Biome, die Folgen von Artenverlust hängen von funktionellen Rollen ab.",
+          "sample_solution": "Eine Schlüsselart könnte zuletzt verschwunden sein oder eine Belastungsgrenze wurde erreicht. Variiere im Modell die Reihenfolge. Folgt der Einbruch stets derselben Art, stützt das ihre Schlüsselrolle."
+        }
+      ]
+    },
+    {
+      "id": "01M9NVG0JF004BT7KQCNR159KH",
+      "atom_uri": "urn:zam:atom:01M9NVG0JF004BT7KQCNR159KH",
+      "namespace": "zam-academy-biologie-gymnasium-13",
+      "slug": "b13-fernwirkung",
+      "title": "Von der Quelle bis ins Meer",
+      "domain": "biologie/lb4",
+      "reduction": "formal",
+      "typical_age_min": 17,
+      "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-fernwirkung",
+      "prerequisites": [
+        {
+          "atom_id": "01M9NVG0JED9VBERR4XG29QDKR",
+          "type": "hard",
+          "rationale": "Baut auf „Wie teilen Arten einen Lebensraum?“ auf."
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "zam-academy",
+          "subject": "biologie-gymnasium-13",
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität"
+        },
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 13,
+          "subject": "biologie",
+          "exam_relevant": true,
+          "topic_code": "lb4",
+          "topic_title": "Ökologie und Biodiversität",
+          "track": "eA"
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01M9NVG0JF745B5HJK0SF1CV4P",
+          "slug": "b13-fernwirkung-kern",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-fernwirkung",
+          "question": "Was unterscheidet invasive von bloß gebietsfremden Arten?",
+          "concept": "Ihre Ausbreitung gefährdet die heimische biologische Vielfalt.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Ihre Ausbreitung gefährdet die heimische biologische Vielfalt.",
+              "Sie stammen immer von einem anderen Kontinent."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JFFW96GQ69B780ZQPC",
+          "slug": "b13-fernwirkung-begriff",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 2,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-fernwirkung",
+          "question": "Wie können hormonartig wirkende Stoffe eine Zielzelle beeinflussen?",
+          "concept": "Durch Bindung an Hormonrezeptoren.",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Durch Bindung an Hormonrezeptoren.",
+              "Nur durch vollständige Zerstörung der Zellmembran."
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01M9NVG0JF6DHK5EMTPHGB9RB5",
+          "slug": "b13-fernwirkung-transfer",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 3,
+          "source_link": "https://academy.zam-os.org/biologie-gymnasium-13/#lesson=b13-fernwirkung",
+          "question": "In einem Hafen treten eine neue Muschelart und weniger heimische Muscheln auf. Entwickle eine Hypothese und eine Prüfung gegen eine Alternative.",
+          "concept": "Für eine Fernwirkung brauchst du einen plausiblen Transportweg, eine Exposition und einen belegbaren Effekt.",
+          "sample_solution": "Die neue Art könnte um Platz konkurrieren. Vergleiche ähnlich belastete Häfen mit und ohne sie über mehrere Jahre. Erfasse auch Wasserqualität, um eine gemeinsame Umweltursache zu prüfen."
+        }
+      ]
+    }
+  ]
+}

@@ -48,6 +48,12 @@ import { addPrerequisite, removePrerequisite } from "../models/prerequisite.js";
 import { type BloomLevel, getTokenById, insertToken } from "../models/token.js";
 import { syncCuratedDistractors } from "../recall/choice-options.js";
 import { sha256HexBytes } from "../util/sha256.js";
+import { providerOrigin } from "./academy-catalog.js";
+import {
+  type AcademyProviderIdentity,
+  assertAcademyProviderOrigin,
+  tileInNamespace,
+} from "./academy-provider.js";
 import {
   type CardText,
   normalizeCardText,
@@ -55,8 +61,10 @@ import {
   validateCardText,
 } from "./card-text.js";
 import { writeCardText } from "./card-text-store.js";
+import { applyPendingItemReplacements } from "./item-replacements.js";
 import { assertFieldsReadyToPublish } from "./publication.js";
 import { publishTokenRevisionInTransaction } from "./revision.js";
+import { compareTileVersions } from "./tile-version.js";
 
 /**
  * A published atom id is a ULID (AGENTS.md), never a semantic string.
@@ -100,6 +108,17 @@ export interface KvtCurriculumBinding {
   topic_code: string;
   topic_title?: string;
   exam_relevant?: boolean;
+}
+
+/** Exact published binding withdrawn by an atom's publisher, never a wildcard. */
+export interface KvtRetiredCurriculumBinding {
+  provider: string;
+  school_type: string;
+  grade: number | null;
+  track: string;
+  subject: string;
+  topic_code: string;
+  reason: string;
 }
 
 export interface KvtAtomPrerequisite {
@@ -203,7 +222,102 @@ export interface KvtAtom {
   prerequisites?: KvtAtomPrerequisite[];
   alignments?: KvtAlignment[];
   curricula?: KvtCurriculumBinding[];
+  /** Explicit corrections to installed bindings; omitted bindings otherwise stay. */
+  retired_curricula?: KvtRetiredCurriculumBinding[];
   practice_items: KvtPracticeItem[];
+}
+
+const RETIRED_CURRICULUM_SCOPE = `atom_id = ? AND provider = ? AND school_type = ?
+  AND COALESCE(grade, -1) = COALESCE(?, -1)
+  AND track = ? AND subject = ? AND topic_code = ?`;
+
+function retiredCurriculaFor(atom: KvtAtom): KvtRetiredCurriculumBinding[] {
+  const entries = atom.retired_curricula ?? [];
+  for (const retired of entries) {
+    const fields = [
+      "provider",
+      "school_type",
+      "track",
+      "subject",
+      "topic_code",
+      "reason",
+    ] as const;
+    if (
+      !retired ||
+      fields.some((field) => typeof retired[field] !== "string") ||
+      !retired.provider.trim() ||
+      !retired.topic_code.trim() ||
+      !retired.reason.trim() ||
+      (retired.grade !== null &&
+        (!Number.isInteger(retired.grade) || retired.grade < 0))
+    ) {
+      throw new Error(
+        `${atom.id}: a retired curriculum binding needs its full scope and a reason`,
+      );
+    }
+    if (
+      (atom.curricula ?? []).some(
+        (binding) =>
+          binding.provider === retired.provider &&
+          (binding.school_type ?? "") === retired.school_type &&
+          (binding.grade ?? null) === retired.grade &&
+          (binding.track ?? "") === retired.track &&
+          (binding.subject ?? "") === retired.subject &&
+          binding.topic_code === retired.topic_code,
+      )
+    ) {
+      throw new Error(
+        `${atom.id}: a curriculum binding cannot be both declared and retired`,
+      );
+    }
+  }
+  return entries;
+}
+
+function retiredCurriculumParams(
+  atomId: string,
+  retired: KvtRetiredCurriculumBinding,
+) {
+  return [
+    atomId,
+    retired.provider,
+    retired.school_type,
+    retired.grade,
+    retired.track,
+    retired.subject,
+    retired.topic_code,
+  ];
+}
+
+/** Whether this library still holds a binding the published tile withdraws. */
+export async function hasPendingCurriculumRetirements(
+  db: Database,
+  tile: KvtTile,
+): Promise<boolean> {
+  const entries = tile.atoms.flatMap((atom) =>
+    retiredCurriculaFor(atom).map((retired) => ({ atomId: atom.id, retired })),
+  );
+  // At most 448 parameters per query, also for remote libraries: checking
+  // a corrected cell at startup should not need one round trip per binding.
+  for (let start = 0; start < entries.length; start += 64) {
+    const chunk = entries.slice(start, start + 64);
+    const condition = chunk
+      .map(() => `(${RETIRED_CURRICULUM_SCOPE})`)
+      .join(" OR ");
+    if (
+      await db
+        .prepare(
+          `SELECT 1 AS present FROM atom_curriculum_bindings WHERE ${condition} LIMIT 1`,
+        )
+        .get(
+          ...chunk.flatMap(({ atomId, retired }) =>
+            retiredCurriculumParams(atomId, retired),
+          ),
+        )
+    )
+      return true;
+  }
+  return false;
 }
 
 export interface KvtRetiredItem {
@@ -215,6 +329,8 @@ export interface KvtTile {
   tile_id: string;
   version: string;
   title?: string;
+  /** One line for a list; kept in `installed_tiles` (M050). */
+  description?: string;
   publisher?: string;
   atoms: KvtAtom[];
   /**
@@ -235,6 +351,29 @@ export interface KvtTile {
 export interface InstallKvtOptions {
   /** A shipped image's bytes by its SHA-256, or `null` when absent. */
   media?: (sha256: string) => Uint8Array | null;
+  /** Counts processed practice items; the transaction may still be saving. */
+  onProgress?: (progress: KvtProgress) => void;
+  /**
+   * A private provider's identity (ADR 2026-11-25 Decision 5). The tile
+   * may only write inside `<id>:`: its tile id, every atom and item it
+   * names, and every item it replaces or retires must be new to the library
+   * or already belong to that namespace. Unset for bundled and public cells.
+   */
+  provider?: AcademyProviderIdentity;
+  /** The app the tile's catalog entry names; kept when omitted. */
+  appUrl?: string | null;
+  /** The catalog's preview mark; kept when omitted. */
+  preview?: boolean;
+}
+
+export interface KvtProgress {
+  done: number;
+  total: number;
+}
+
+export interface MaterialiseKvtOptions {
+  /** Counts checked items, including siblings deferred by the enrolment budget. */
+  onProgress?: (progress: KvtProgress) => void;
 }
 
 export interface InstallKvtResult {
@@ -306,6 +445,13 @@ async function applyDeclaredReplacements(
   tx: Database,
   tile: KvtTile,
   item: KvtPracticeItem,
+  /**
+   * Replaced ids a provider tile named that the library does not hold
+   * (ADR 2026-11-25 Decision 5): nothing to move, and nothing is recorded,
+   * so the declaration cannot reach a tile installed later.
+   */
+  skip: ReadonlySet<string>,
+  deferLearningState: boolean,
 ): Promise<number> {
   let moved = 0;
   for (const oldId of item.replaces ?? []) {
@@ -313,6 +459,7 @@ async function applyDeclaredReplacements(
     if (oldId === item.id) {
       throw new Error(`Practice item ${item.id} declares itself as replaced`);
     }
+    if (skip.has(oldId)) continue;
 
     await tx
       .prepare(
@@ -326,27 +473,29 @@ async function applyDeclaredReplacements(
     const superseded = await getTokenById(tx, oldId);
     if (!superseded) continue;
 
-    const collision = (await tx
-      .prepare(
-        `SELECT old.user_id AS user_id
-           FROM cards old
-           JOIN cards fresh ON fresh.user_id = old.user_id
-          WHERE old.token_id = ? AND fresh.token_id = ?
-          LIMIT 1`,
-      )
-      .get(oldId, item.id)) as { user_id: string } | undefined;
-    if (collision) {
-      throw new Error(
-        `Cannot move ${oldId} to ${item.id}: ${collision.user_id} holds a ` +
-          `card on both. That is a merge, and mastery is never merged ` +
-          `automatically — resolve it explicitly and re-test.`,
-      );
-    }
+    if (!deferLearningState) {
+      const collision = (await tx
+        .prepare(
+          `SELECT old.user_id AS user_id
+             FROM cards old
+             JOIN cards fresh ON fresh.user_id = old.user_id
+            WHERE old.token_id = ? AND fresh.token_id = ?
+            LIMIT 1`,
+        )
+        .get(oldId, item.id)) as { user_id: string } | undefined;
+      if (collision) {
+        throw new Error(
+          `Cannot move ${oldId} to ${item.id}: ${collision.user_id} holds a ` +
+            `card on both. That is a merge, and mastery is never merged ` +
+            `automatically — resolve it explicitly and re-test.`,
+        );
+      }
 
-    for (const table of ["cards", "review_logs"] as const) {
-      await tx
-        .prepare(`UPDATE ${table} SET token_id = ? WHERE token_id = ?`)
-        .run(item.id, oldId);
+      for (const table of ["cards", "review_logs"] as const) {
+        await tx
+          .prepare(`UPDATE ${table} SET token_id = ? WHERE token_id = ?`)
+          .run(item.id, oldId);
+      }
     }
     await tx
       .prepare(
@@ -371,6 +520,11 @@ function slugForItem(atom: KvtAtom, item: KvtPracticeItem): string {
   const base = [atom.namespace, atom.slug].filter(Boolean).join("-") || "atom";
   const tier = (item.tier ?? "item").replace(/_/g, "-");
   return `${base}-${tier}-${item.id.slice(-6).toLowerCase()}`;
+}
+
+/** Public Academy slugs are chosen per package, while token addresses are unique per library. */
+function academyCollisionSlug(slug: string, itemId: string): string {
+  return `${slug}-${itemId.toLowerCase()}`;
 }
 
 /**
@@ -712,10 +866,18 @@ export async function installKvtTile(
   }
 
   try {
+    opts.onProgress?.({
+      done: 0,
+      total: tile.atoms.reduce((n, atom) => n + atom.practice_items.length, 0),
+    });
     const images = await tileImages(db, tile, opts);
-    return await installTileInTransaction(db, tile, images);
+    return await installTileInTransaction(db, tile, images, opts);
   } catch (error) {
-    await recordTileFailure(db, tile, error);
+    // Only bundled tiles use background reconciliation and its retry marker.
+    // A refused provider install must never leave a mark on another tile.
+    if (!opts.provider) {
+      await recordTileFailure(db, tile, error);
+    }
     throw error;
   }
 }
@@ -788,6 +950,127 @@ async function tileImages(
 }
 
 /**
+ * A provider tile may write only inside its namespace (ADR 2026-11-25
+ * Decision 5). Every atom and item it names, and every item it replaces or
+ * retires, must be new to the library or already belong — by `tile_atoms` —
+ * only to tiles in `<namespace>:`. An existing atom with no recorded owner
+ * (a library from before M050, or content from elsewhere) is not the
+ * provider's. Returns the replaced and retired ids the library does not hold,
+ * which the install then skips without recording.
+ */
+async function assertTileInNamespace(
+  tx: Database,
+  tile: KvtTile,
+  namespace: string,
+): Promise<Set<string>> {
+  const prefix = `${namespace}:`;
+  if (!tileInNamespace(tile.tile_id, namespace)) {
+    throw new Error(
+      `Tile ${tile.tile_id} is outside the namespace ${prefix} of its provider`,
+    );
+  }
+  const ownerCache = new Map<string, boolean>();
+  const atomIsOwn = async (atomId: string): Promise<boolean> => {
+    const known = ownerCache.get(atomId);
+    if (known !== undefined) return known;
+    const owners = (await tx
+      .prepare("SELECT tile_id FROM tile_atoms WHERE atom_id = ?")
+      .all(atomId)) as Array<{ tile_id: string }>;
+    const own =
+      owners.length > 0 &&
+      owners.every((row) => row.tile_id.startsWith(prefix));
+    ownerCache.set(atomId, own);
+    return own;
+  };
+  /** null when the library has no such token. */
+  const tokenIsOwn = async (itemId: string): Promise<boolean | null> => {
+    const row = (await tx
+      .prepare("SELECT atom_id FROM tokens WHERE id = ?")
+      .get(itemId)) as { atom_id: string | null } | undefined;
+    if (!row) return null;
+    return row.atom_id ? atomIsOwn(row.atom_id) : false;
+  };
+  const refuse = (what: string, id: string): never => {
+    throw new Error(
+      `Tile ${tile.tile_id} names the ${what} ${id}, which belongs to content outside ${prefix}`,
+    );
+  };
+
+  for (const atom of tile.atoms) {
+    const held = await tx
+      .prepare("SELECT 1 FROM learning_atoms WHERE id = ?")
+      .get(atom.id);
+    if (held && !(await atomIsOwn(atom.id))) refuse("atom", atom.id);
+    for (const item of atom.practice_items) {
+      if ((await tokenIsOwn(item.id)) === false) refuse("item", item.id);
+    }
+  }
+
+  const unknown = new Set<string>();
+  const declared = [
+    ...tile.atoms.flatMap((atom) =>
+      atom.practice_items.flatMap((item) => item.replaces ?? []),
+    ),
+    ...(tile.retired_items ?? []).map((retired) => retired.id),
+  ];
+  for (const oldId of declared) {
+    const own = await tokenIsOwn(oldId);
+    if (own === null) unknown.add(oldId);
+    else if (!own) refuse("replaced or retired item", oldId);
+  }
+  return unknown;
+}
+
+/**
+ * Title and description from the tile, app URL and preview from the caller
+ * (kept when it passes none). Written only when something changed.
+ */
+async function recordTileMetadata(
+  tx: Database,
+  tile: KvtTile,
+  opts: InstallKvtOptions,
+): Promise<void> {
+  const row = (await tx
+    .prepare(
+      "SELECT title, description, app_url, preview, provider_origin FROM installed_tiles WHERE tile_id = ?",
+    )
+    .get(tile.tile_id)) as
+    | {
+        title: string;
+        description: string;
+        app_url: string | null;
+        preview: number;
+        provider_origin: string | null;
+      }
+    | undefined;
+  if (!row) return;
+  const title = tile.title?.trim() ?? "";
+  const description = tile.description?.trim() ?? "";
+  const appUrl = opts.appUrl === undefined ? row.app_url : opts.appUrl;
+  const preview =
+    opts.preview === undefined ? Number(row.preview) : opts.preview ? 1 : 0;
+  const origin = opts.provider
+    ? providerOrigin(opts.provider.origin)
+    : row.provider_origin;
+  if (
+    row.title === title &&
+    row.description === description &&
+    row.app_url === appUrl &&
+    Number(row.preview) === preview &&
+    row.provider_origin === origin
+  ) {
+    return;
+  }
+  await tx
+    .prepare(
+      `UPDATE installed_tiles
+          SET title = ?, description = ?, app_url = ?, preview = ?, provider_origin = ?
+        WHERE tile_id = ?`,
+    )
+    .run(title, description, appUrl, preview, origin, tile.tile_id);
+}
+
+/**
  * Remember that a tile failed to install, so a background reinstall tries it
  * again later instead of in a loop. Best effort: the original error matters
  * more than this bookkeeping.
@@ -817,8 +1100,52 @@ async function installTileInTransaction(
   db: Database,
   tile: KvtTile,
   images: Array<{ hash: string; type: string; bytes: Uint8Array }> = [],
+  opts: InstallKvtOptions = {},
 ): Promise<InstallKvtResult> {
+  const onProgress = opts.onProgress;
+  const publicAcademy =
+    !opts.provider && tileInNamespace(tile.tile_id, "zam-academy");
   return db.transaction(async (tx) => {
+    // Serialize the ownership checks with other tile installs on PostgreSQL.
+    if (tx.dialect === "postgres") {
+      await tx
+        .prepare("SELECT pg_advisory_xact_lock(hashtextextended(?, 0))")
+        .get("zam:tile-install");
+    }
+    let unknownIds = new Set<string>();
+    if (opts.provider) {
+      await assertAcademyProviderOrigin(tx, opts.provider);
+      unknownIds = await assertTileInNamespace(tx, tile, opts.provider.id);
+      const installed = (await tx
+        .prepare("SELECT version FROM installed_tiles WHERE tile_id = ?")
+        .get(tile.tile_id)) as { version: string } | undefined;
+      if (
+        installed &&
+        compareTileVersions(installed.version, String(tile.version)) === 1
+      ) {
+        throw new Error(
+          `${tile.tile_id} already has a newer version (${installed.version})`,
+        );
+      }
+    }
+    // RLS keeps a curator's connection from rewriting another learner's cards.
+    // Record and deprecate here. Each learner applies the same declaration later.
+    const hasReplacements = tile.atoms.some((atom) =>
+      atom.practice_items.some((item) => item.replaces?.length),
+    );
+    const deferLearningState =
+      tx.dialect === "postgres" &&
+      hasReplacements &&
+      (
+        (await tx
+          .prepare("SELECT row_security_active('cards'::regclass) AS active")
+          .get()) as { active: boolean }
+      ).active;
+    const total = tile.atoms.reduce(
+      (n, atom) => n + atom.practice_items.length,
+      0,
+    );
+    let done = 0;
     const now = new Date().toISOString();
     // Stored before the items, so their card text can name them.
     for (const image of images) {
@@ -838,6 +1165,7 @@ async function installTileInTransaction(
     let atomPrereqs = 0;
     let tokenPrereqs = 0;
     let itemsSuperseded = 0;
+    const tokenAtAddress = tx.prepare("SELECT id FROM tokens WHERE slug = ?");
 
     for (const atom of tile.atoms) {
       await tx
@@ -897,6 +1225,14 @@ async function installTileInTransaction(
         alignments += 1;
       }
 
+      for (const retired of retiredCurriculaFor(atom)) {
+        await tx
+          .prepare(
+            `DELETE FROM atom_curriculum_bindings WHERE ${RETIRED_CURRICULUM_SCOPE}`,
+          )
+          .run(...retiredCurriculumParams(atom.id, retired));
+      }
+
       for (const binding of atom.curricula ?? []) {
         // Conflict target matches ux_atom_binding, whose COALESCE keeps a
         // binding without a grade idempotent: NULL never equals NULL, so the
@@ -929,6 +1265,19 @@ async function installTileInTransaction(
       }
 
       const projected = await projectedBinding(tx, atom.id);
+      if (atom.retired_curricula?.length) {
+        // Every item of the atom follows the corrected projection, including
+        // items supplied by an overlay. Classification never changes a card.
+        await tx
+          .prepare(
+            "UPDATE tokens SET provider = ?, topic_id = ? WHERE atom_id = ?",
+          )
+          .run(
+            projected?.provider ?? null,
+            projected?.topic_code ?? null,
+            atom.id,
+          );
+      }
 
       for (const item of atom.practice_items) {
         assertItemId(item.id, "practice-item id");
@@ -941,10 +1290,16 @@ async function installTileInTransaction(
         };
         const existing = await getTokenById(tx, item.id);
         if (!existing) {
-          const slug = slugForItem(atom, item);
-          const holder = (await tx
-            .prepare("SELECT id FROM tokens WHERE slug = ?")
-            .get(slug)) as { id: string } | undefined;
+          let slug = slugForItem(atom, item);
+          let holder = (await tokenAtAddress.get(slug)) as
+            | { id: string }
+            | undefined;
+          if (holder && publicAcademy) {
+            slug = academyCollisionSlug(slug, item.id);
+            holder = (await tokenAtAddress.get(slug)) as
+              | { id: string }
+              | undefined;
+          }
           if (holder) {
             throw new Error(
               `Practice item ${item.id} claims address ${slug}, which ` +
@@ -989,7 +1344,14 @@ async function installTileInTransaction(
           );
           await syncCuratedDistractors(tx, asToken, choiceDistractorsOf(item));
           tokensCreated += 1;
-          itemsSuperseded += await applyDeclaredReplacements(tx, tile, item);
+          itemsSuperseded += await applyDeclaredReplacements(
+            tx,
+            tile,
+            item,
+            unknownIds,
+            deferLearningState,
+          );
+          onProgress?.({ done: ++done, total });
           continue;
         }
 
@@ -1003,10 +1365,18 @@ async function installTileInTransaction(
         // A published address must not change under a learner. Silently
         // ignoring the new value was the third way this could go: not applied,
         // not refused, just gone.
-        if (item.slug?.trim() && item.slug.trim() !== existing.slug) {
+        const declaredSlug = item.slug?.trim();
+        if (
+          declaredSlug &&
+          declaredSlug !== existing.slug &&
+          !(
+            publicAcademy &&
+            academyCollisionSlug(declaredSlug, item.id) === existing.slug
+          )
+        ) {
           throw new Error(
             `Item ${item.id} is published as ${existing.slug}; ` +
-              `tile ${tile.tile_id} renames it to ${item.slug.trim()}. ` +
+              `tile ${tile.tile_id} renames it to ${declaredSlug}. ` +
               `Slugs are immutable — mint a new item or keep the address.`,
           );
         }
@@ -1086,12 +1456,20 @@ async function installTileInTransaction(
             .run(fastCheck.stored, item.id);
         }
         await syncCuratedDistractors(tx, asToken, choiceDistractorsOf(item));
-        itemsSuperseded += await applyDeclaredReplacements(tx, tile, item);
+        itemsSuperseded += await applyDeclaredReplacements(
+          tx,
+          tile,
+          item,
+          unknownIds,
+          deferLearningState,
+        );
+        onProgress?.({ done: ++done, total });
       }
     }
 
     for (const retired of tile.retired_items ?? []) {
       assertItemId(retired.id, "retired practice-item id");
+      if (unknownIds.has(retired.id)) continue;
       const existing = await getTokenById(tx, retired.id);
       if (!existing) continue;
       await tx
@@ -1176,6 +1554,18 @@ async function installTileInTransaction(
       )
       .run(tile.tile_id, String(tile.version), now);
 
+    // Which atoms this tile brought, and what a member sees without its file
+    // (ADR 2026-11-25, M050). An unchanged reinstall writes nothing here.
+    for (const atom of tile.atoms) {
+      await tx
+        .prepare(
+          `INSERT INTO tile_atoms (tile_id, atom_id) VALUES (?, ?)
+           ON CONFLICT (tile_id, atom_id) DO NOTHING`,
+        )
+        .run(tile.tile_id, atom.id);
+    }
+    await recordTileMetadata(tx, tile, opts);
+
     return {
       tileId: tile.tile_id,
       version: tile.version,
@@ -1203,13 +1593,35 @@ export async function materialiseKvtCards(
   db: Database,
   userId: string,
   atomIds: string[],
+  options: MaterialiseKvtOptions = {},
 ): Promise<MaterialiseKvtResult> {
   if (!userId.trim()) {
     throw new Error("userId is required");
   }
+  atomIds = [...new Set(atomIds)];
   return db.transaction(async (tx) => {
+    if (tx.dialect === "postgres") {
+      await tx
+        .prepare("SELECT pg_advisory_xact_lock_shared(hashtextextended(?, 0))")
+        .get("zam:tile-install");
+    }
+    await applyPendingItemReplacements(tx, userId);
     let cardsCreated = 0;
     let cardsReused = 0;
+    let done = 0;
+    const total =
+      options.onProgress && atomIds.length > 0
+        ? (
+            (await tx
+              .prepare(
+                `SELECT COUNT(*) AS n FROM tokens
+            WHERE atom_id IN (${atomIds.map(() => "?").join(",")})
+              AND deprecated_at IS NULL AND editorial_state = 'published'`,
+              )
+              .get(...atomIds)) as { n: number }
+          ).n
+        : 0;
+    options.onProgress?.({ done, total });
     for (const atomId of atomIds) {
       const items = (await tx
         .prepare(
@@ -1235,6 +1647,7 @@ export async function materialiseKvtCards(
         const before = await getCard(tx, item.id, userId);
         if (before) {
           cardsReused += 1;
+          options.onProgress?.({ done: ++done, total });
           continue;
         }
         missing.push(item.id);
@@ -1243,6 +1656,12 @@ export async function materialiseKvtCards(
       for (const tokenId of toCreate) {
         await ensureCard(tx, tokenId, userId);
         cardsCreated += 1;
+        options.onProgress?.({ done: ++done, total });
+      }
+      // Budgeted siblings were checked, but deliberately get no card yet.
+      if (missing.length > toCreate.length) {
+        done += missing.length - toCreate.length;
+        options.onProgress?.({ done, total });
       }
     }
     return { cardsCreated, cardsReused };

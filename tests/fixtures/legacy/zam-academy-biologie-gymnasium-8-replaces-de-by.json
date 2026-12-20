@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-11-29",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "9befcb949a97ebdf9fc95c3cfa8a3befabc31244",
+  "source": "Thomas approved both transfers in the Codex chat for Academy PR #242 on 2026-11-29 with the words “Ich gebe die beiden vorgeschlagenen Kartenübernahmen zu Zapfen und Gehörknöchelchen frei.”",
+  "neighbouring_grade_review": "The current NT7 plan has physics and computer science. Two atomic questions from the legacy Grade 7 hearing and sight cell match B8 LB 2. Grade 6 sensory adaptations, Grade 9 genetics and evolution, Grade 10 material transformations, and upper-secondary neurobiology have distinct targets. Thomas approved both Grade 7 matches.",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-7-biologie-sinnesorgane-auge-ohr-nervensystem-skelett-kvt.json",
+      "tile_id": "de-by:gymnasium-7-biologie-sinnesorgane-auge-ohr-nervensystem-skelett",
+      "version": "2026.08.1",
+      "sha256": "c1ecec47adbfefa9abe90e2d95e0ce6fb4a53a75f750eb09369e3dda52798631",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-7-biologie-sinnesorgane-auge-ohr-nervensystem-skelett-kvt.json"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-8-biologie-verdauung-stoffwechsel-blutkreislauf-herz-kvt.json",
+      "tile_id": "de-by:gymnasium-8-biologie-verdauung-stoffwechsel-blutkreislauf-herz",
+      "version": "2026.08.1",
+      "sha256": "60cbe1f4282c6ac3a5381f02225b71b6c73ca58886ad2879798ef29b9fea4347",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-8-biologie-verdauung-stoffwechsel-blutkreislauf-herz-kvt.json"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-7-biologie-sinnesorgane-auge-ohr-nervensystem-skelett",
+      "de_by_id": "01K4B7S0000000000000000J01",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "b8-wahrnehmung-zapfen",
+      "reason": "Same retrieval: which retinal receptors serve sharp colour vision and are concentrated in the fovea."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-7-biologie-sinnesorgane-auge-ohr-nervensystem-skelett",
+      "de_by_id": "01K4B7S0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The composite covers optical anatomy, accommodation, retinal details and corrections. The new course distributes these across several lessons and does not preserve the composite."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-7-biologie-sinnesorgane-auge-ohr-nervensystem-skelett",
+      "de_by_id": "01K4B7S0000000000000000J03",
+      "category": "A",
+      "action": "replace",
+      "academy_slug": "b8-gehoer-knoechelchen",
+      "reason": "Same retrieval: the order hammer, anvil, stirrup from the eardrum to the oval window."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-7-biologie-sinnesorgane-auge-ohr-nervensystem-skelett",
+      "de_by_id": "01K4B7S0000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The composite combines hearing, vestibular organs and the knee reflex. The grade-8 course covers hearing and a different protective reflex."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-biologie-verdauung-stoffwechsel-blutkreislauf-herz",
+      "de_by_id": "01K8G8N0000000000000000J01",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "Amino acids as products of protein digestion belong to the current B10 LB 3.2."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-biologie-verdauung-stoffwechsel-blutkreislauf-herz",
+      "de_by_id": "01K8G8N0000000000000000J02",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The composite on digestion, enzymes and intestinal absorption belongs primarily to the current B10 LB 3.2."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-biologie-verdauung-stoffwechsel-blutkreislauf-herz",
+      "de_by_id": "01K8G8N0000000000000000J03",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The chamber supplying the systemic circulation belongs to the current B10 LB 3.3."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-8-biologie-verdauung-stoffwechsel-blutkreislauf-herz",
+      "de_by_id": "01K8G8N0000000000000000J04",
+      "category": "C",
+      "action": "keep-active",
+      "academy_slug": null,
+      "reason": "The composite combines circulation, cardiac cycle, immunity and vaccination across B10 LB 2 and B10 LB 3.3."
+    }
+  ]
+}

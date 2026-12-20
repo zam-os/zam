@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "approved": "2026-12-08",
+  "source": "Thomas, Claude Code (Desktop) chat for zam-os/zam-academy PR #309, 2026-12-08: „Yes, take them over“ — his answer to the question „May the FOS package take over cards J01 and J03 from the Gymnasium-13 post-war cell?“. It approves the proposal as made: J01 and J03 move into this cell (A), J02 and J04 stay active (C).",
+  "note": "Approved: 2 A, 0 B, 2 C. No de-by cell for FOS/BOS Geschichte exists in zam-os/zam; the Gymnasium Grade 13 cell on the postwar period, the Cold War, the fall of the Wall and German unity was unmapped, and its topics are taught in FOS 11 LB 3 and LB 4. J01 (Basic Law, 23 May 1949) and J03 (Article 23 and Two Plus Four) move their histories to one successor each (replaces). J02 and J04 (multi-part syntheses) stay active; this cell declares no retired_items. The Gymnasium Grade 12 cell (Weimar Republic, National Socialism, Shoah) was considered and left out: FOS 11 LB 5 teaches how Germany dealt with its dictatorships, not the history of the Nazi dictatorship itself.",
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-13-geschichte-nachkriegszeit-kalter-krieg-mauerfall-deutsche-einheit-kvt.json",
+      "source_path": "tests/fixtures/curriculum/de-by-gymnasium-13-geschichte-nachkriegszeit-kalter-krieg-mauerfall-deutsche-einheit-kvt.json",
+      "sha256": "877bfc33ab6931eb13163758edfb8848692f89dbc840e1c22c7caf6db3d84df6",
+      "tile_id": "de-by:gymnasium-13-geschichte-nachkriegszeit-kalter-krieg-mauerfall-deutsche-einheit",
+      "version": "2026.08.1"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-13-geschichte-nachkriegszeit-kalter-krieg-mauerfall-deutsche-einheit",
+      "de_by_id": "01K8GDG0000000000000000J01",
+      "de_by_question": "An welchem historischen Datum verkündete der Parlamentarische Rat das Grundgesetz für die Bundesrepublik Deutschland, womit die BRD offiziell gegründet wurde?",
+      "category": "A",
+      "academy_slug": "g11f-doppelte-staatsgruendung-grundgesetz",
+      "action": "replace",
+      "reason": "Same atomic retrieval: the date on which the Basic Law was promulgated and the Federal Republic founded (23 May 1949). The legacy answer adds Adenauer and Bonn as context in brackets; the successor asks for the date alone. FOS 11 LB 4 names the political development of the Federal Republic and the GDR; the lesson doppelte-staatsgruendung teaches the date."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-geschichte-nachkriegszeit-kalter-krieg-mauerfall-deutsche-einheit",
+      "de_by_id": "01K8GDG0000000000000000J02",
+      "de_by_question": "Nachkriegszeit 13: Potsdam 1945 (4 D's); Marshall-Plan & Währungsreform 1948; Berlin-Blockade / Luftbrücke; Doppelte Staatsgründung 1949 (BRD 23. Mai, DDR 7. Okt); Volksaufstand 17. Juni 1953; Berliner Mauerbau 13. August 1961.",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Multi-part synthesis from Potsdam to the Berlin Wall (4 D's, Marshall Plan and currency reform, blockade, double foundation, 17 June 1953, 13 August 1961). The package practises these parts on several cards in bipolare-welt, doppelte-staatsgruendung and politik-bundesrepublik-ddr; one history must not be spread over several cards, so no successor."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-geschichte-nachkriegszeit-kalter-krieg-mauerfall-deutsche-einheit",
+      "de_by_id": "01K8GDG0000000000000000J03",
+      "de_by_question": "Auf welcher grundgesetzlichen Grundlage traten die fünf neuen Länder am 3. Oktober 1990 der Bundesrepublik bei – und welcher Vertrag regelte zugleich die äußere Souveränität?",
+      "category": "A",
+      "academy_slug": "g11f-friedliche-revolution-einheit-beitritt",
+      "action": "replace",
+      "reason": "Same retrieval with the same two-part answer: accession under Article 23 of the Basic Law (not Article 146) and the Two Plus Four Treaty of 12 September 1990 for the external aspects. The successor asks exactly this pair; FOS 11 LB 4 names Einigungsprozess und Wiedervereinigung."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-13-geschichte-nachkriegszeit-kalter-krieg-mauerfall-deutsche-einheit",
+      "de_by_id": "01K8GDG0000000000000000J04",
+      "de_by_question": "Deutsche Einheit 13: Ostpolitik Brandt/Bahr (Wandel durch Annäherung, Kniefall Warschau, Grundlagenvertrag 1972); 1989 Friedliche Revolution (Gorbatschow Glasnost/Perestroika, Montagsdemos Leipzig, 9. Nov Mauerfall); 1990 Weg zur Einheit (Kohl 10 Punkte, D-Mark 1. Juli, Zwei-plus-Vier-Vertrag, 3. Oktober Art. 23 GG).",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Multi-part synthesis of Ostpolitik, the peaceful revolution of 1989 and the steps of 1990. The package splits it over deutsche-frage, ende-kalter-krieg and friedliche-revolution-einheit; no single card keeps the whole prompt and answer, so no successor."
+    }
+  ]
+}

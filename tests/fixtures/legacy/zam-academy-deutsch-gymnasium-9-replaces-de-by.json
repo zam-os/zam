@@ -1,0 +1,93 @@
+{
+	"schema": 1,
+	"status": "approved",
+	"approved": "2026-11-30",
+	"source": "Thomas, Claude Code session coordinating the Gymnasium 9 packages, 2026-11-30: „Ich gebe die Kartenzuordnung frei“ and „ich nehme auch die Vorschläge zur Nachbarschaft an“ (given before the mapping was drawn up; they cover the history transfers in this package's own mapping, including the proposed neighbouring-grade cells).",
+	"note": "The approval covers the one Grade 9 A replacement (J01 to d9-argumentqualitaet-check). The three other Grade 9 items stay active (C). No neighbouring-grade cell is taken over: the four Grade 8 items are inventoried by deutsch-gymnasium-8 (J01 replaced there; J02 and J04 keep-active as multi-part prompts without a single successor; J03, Goethe's novella definition, keep-active as a Grade 10 topic), and the four Grade 10 items (Expressionismus, epic theatre) are not taught in Grade 9.",
+	"source_repository": "zam-os/zam",
+	"source_commit": "9befcb949a97ebdf9fc95c3cfa8a3befabc31244",
+	"sources": [
+		{
+			"file": "tests/fixtures/de-by-gymnasium-9-deutsch-eroerterung-literatur-weimarer-klassik-kvt.json",
+			"tile_id": "de-by:gymnasium-9-deutsch-eroerterung-literatur-weimarer-klassik",
+			"version": "2026.08.1",
+			"sha256": "8a4e7d6ea0e0fe54c18af0d32ca912e960cd6947f7b44ec10fc11cb373aaa201"
+		}
+	],
+	"rows": [
+		{
+			"de_by_cell": "de-by:gymnasium-9-deutsch-eroerterung-literatur-weimarer-klassik",
+			"de_by_id": "01K8G9H0000000000000000J01",
+			"de_by_question": "Welcher Argumenttyp stützt eine These durch Berufung auf anerkannte Experten, wissenschaftliche Institute oder renommierte Persönlichkeiten (z. B. 'Wie das Max-Planck-Institut nachwies...')?",
+			"category": "A",
+			"academy_slug": "d9-argumentqualitaet-check",
+			"action": "replace",
+			"reason": "Both prompts retrieve the name of the argument type that supports a thesis by citing recognised experts or institutions; both answers are Autoritätsargument. The new card drops the Latin label, which names the related fallacy rather than the argument type."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-deutsch-eroerterung-literatur-weimarer-klassik",
+			"de_by_id": "01K8G9H0000000000000000J02",
+			"de_by_question": [
+				{
+					"type": "text",
+					"text": "Analysiere Argumentationstypen, Entkräftungsstrategien und den dialektischen Aufsatzaufbau: 1. Die 4 seriösen Argumenttypen:   * Faktenargument: Beruft sich auf unstrittige, empirisch nachprüfbare Tatsachen, Zahlen oder Statistiken.   * Autoritätsargument: Zieht Urteile anerkannter wissenschaftlicher Fachleute oder Institutionen heran.   * Normatives Argument: Stützt sich auf allgemein anerkannte ethische Werte, Normen oder Grundrechte (z. B. Menschenwürde, Gerechtigkeit).   * Analogisierendes Argument: Zieht einen vergleichenden Parallelfall aus einem anderen Lebensbereich heran, 2. Scheinargumente (Fehlschlüsse): Argumentum ad hominem (persönlicher Angriff), Argumentum ad populum (Berufung auf Massengefühle), Zirkelschluss (Tautologie), 3. Strategie der Entkräftung: Ein gegnerisches Argument aufgreifen ('Zwar wird oft eingewandt...'), die Prämisse oder Verhältnismäßigkeit widerlegen ('doch verkennt dieser Einwand...'), und mit einem stärkeren eigenen Argument überbieten, 4. Gliederung der dialektischen Erörterung: Einleitung (Themenhinführung, Basissatz, Problemfrage) "
+				},
+				{
+					"type": "math",
+					"tex": "\\rightarrow",
+					"speech": "führt zu"
+				},
+				{
+					"type": "text",
+					"text": " Hauptteil (Gegenseite vom stärksten zum schwächsten Argument "
+				},
+				{
+					"type": "math",
+					"tex": "\\rightarrow",
+					"speech": "führt zu"
+				},
+				{
+					"type": "text",
+					"text": " Drehpunkt "
+				},
+				{
+					"type": "math",
+					"tex": "\\rightarrow",
+					"speech": "führt zu"
+				},
+				{
+					"type": "text",
+					"text": " Eigene Seite vom schwächsten zum stärksten Hauptargument) "
+				},
+				{
+					"type": "math",
+					"tex": "\\rightarrow",
+					"speech": "führt zu"
+				},
+				{
+					"type": "text",
+					"text": " Schluss (Synthese, begründetes Urteil, Zukunftsausblick)."
+				}
+			],
+			"category": "C",
+			"action": "keep-active",
+			"reason": "The legacy synthesis bundles four argument types, three fallacies, a refutation technique and the dialectical outline in one prompt. D9 teaches these parts on separate cards (authority argument, refutation, hourglass outline); no single successor retrieves the whole prompt, and a history is never spread over several cards."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-deutsch-eroerterung-literatur-weimarer-klassik",
+			"de_by_id": "01K8G9H0000000000000000J03",
+			"de_by_question": "Mit welchem historischen Ereignis setzt die Epoche der Weimarer Klassik 1786 symbolisch ein?",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "The item asks when Weimar Classicism begins (Goethe's Italian journey, 1786). The current Grade 9 LehrplanPLUS teaches no literary history of Weimar Classicism, so no D9 card retrieves it; the card stays active."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-deutsch-eroerterung-literatur-weimarer-klassik",
+			"de_by_id": "01K8G9H0000000000000000J04",
+			"de_by_question": "Analysiere das Epochenprofil der Weimarer Klassik (1786–1805): 1. Historischer Rahmen & Weimarer Viergestirn:   * Epochenzeitraum: Von Goethes Italienreise (1786) bis zu Schillers Tod (1805).   * Vertreter: Johann Wolfgang von Goethe, Friedrich Schiller, Johann Gottfried Herder, Christoph Martin Wieland, 2. Das klassische Menschen- und Kunstideal:   * Antikenrezeption: Orientierung an der griechischen Antike nach Johann Joachim Winckelmann ('Edle Einfalt, stille Größe').   * Humanitätsideal: Der harmonisch gebildete Mensch, der Verstand (Rationalität) und Gefühl (Sinnlichkeit), Pflicht und Neigung in vollkommenen Einklang bringt (Kalokagathia / die 'schöne Seele').   * Erziehung des Menschen durch die Kunst: Ästhetische Erziehung (Schiller: Über die ästhetische Erziehung des Menschen) als friedlicher Gegenentwurf zum Terror der Französischen Revolution, 3. Sprachliche und formale Merkmale:   * Höchste Formstrenge, Blankvers (reimloser fünfhebiger Jambus), metrische Ausgewogenheit, erhabener, pathetischer Stil (z. B. Goethes Iphigenie auf Tauris, Schillers Wilhelm Tell, Maria Stuart).",
+			"category": "C",
+			"action": "keep-active",
+			"reason": "The synthesis on Weimar Classicism (Goethe and Schiller, the humanist ideal, formal strictness) is literary history outside the Grade 9 LehrplanPLUS. No D9 card retrieves it; the card stays active."
+		}
+	]
+}
