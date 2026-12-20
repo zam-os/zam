@@ -10,7 +10,7 @@ tags:
   - offline
   - academy
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/mobile-standalone-libraries.md"
-timestamp: 2026-11-22T19:08:00.000Z
+timestamp: 2026-12-20T07:39:01.983Z
 ---
 
 ZAM Mobile is a standalone learning app on Android and iOS. An unpaired first
@@ -58,6 +58,15 @@ and live search. Tapping **Aufnehmen** or **Aktualisieren** lazily fetches only
 that one package's `cell.json` when the bundled copy is older, verifies its
 SHA-256, and installs and enrols it through `enrolBundledCell`. Bundled Academy
 cells install and enrol offline with no model or network connection.
+
+Both actions include atoms added by the selected version. If a held public
+package is already up to date but some published items have no card,
+**Neue Karten holen** collects them from the installed library without
+fetching the package again. The result shows the number added for the
+current learner. Existing cards, including detached ones, are reused.
+When more items remain after a pass, the button shows the new outstanding
+count and stays enabled for another tap. A release adding atoms keeps the
+package visible for learners who cover its original atoms.
 
 # Photos and PDFs as learning cards
 

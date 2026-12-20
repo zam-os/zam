@@ -24,12 +24,14 @@ import {
   type BundledTile,
   bundledCellInfoForTile,
   bundleStandsIn,
+  collectAcademyCards,
   compareTileVersions,
   type Database,
   type EnrolBundledCellProgress,
   enrichAcademyCells,
   enrolBundledCell,
   getBundledCellsWithStatus,
+  installedAcademyCells,
   installedTileVersion,
   userHoldsAcademyAppCards,
 } from "../../kernel/index.js";
@@ -70,6 +72,8 @@ export interface AcademyCellRow {
   heldVersion: string | null;
   /** The catalog has a newer version than the library holds. */
   newer: boolean;
+  /** Published items without a card in the version already installed. */
+  newItems?: number;
   /** No teacher has reviewed its content yet. */
   preview: boolean;
   /** School, grade, subject and topic metadata from `academy.json` (or fallback). */
@@ -141,13 +145,7 @@ export async function academyListHandler(
     ...entries.keys(),
   ]);
 
-  // Read installed tile versions in one query instead of one query per cell.
-  const installedRows = (await db
-    .prepare("SELECT tile_id, version FROM installed_tiles WHERE version <> ''")
-    .all()) as Array<{ tile_id: string; version: string }>;
-  const installedVersions = new Map(
-    installedRows.map((row) => [row.tile_id, row.version]),
-  );
+  const installed = await installedAcademyCells(db, userId);
 
   // Only inspect tiles that are already in memory (bundled) or already
   // installed and cached on disk — never touch disk for uninstalled cells.
@@ -158,7 +156,7 @@ export async function academyListHandler(
       localTiles.set(id, bundled);
       continue;
     }
-    const installedVer = installedVersions.get(id);
+    const installedVer = installed.get(id)?.version;
     if (!installedVer) continue;
     const entry = entries.get(id);
     const cached =
@@ -182,7 +180,8 @@ export async function academyListHandler(
   for (const id of [...ids].sort()) {
     const entry = entries.get(id);
     const tile = localTiles.get(id);
-    const installedVer = installedVersions.get(id) ?? null;
+    const local = installed.get(id);
+    const installedVer = local?.version ?? null;
     const held = tile
       ? (statuses.get(id)?.enrolled ?? false)
       : installedVer !== null &&
@@ -195,21 +194,27 @@ export async function academyListHandler(
       bundled !== undefined &&
       (entry === undefined ||
         compareTileVersions(String(bundled.version), entry.version) === 1);
+    const offered = bundleAhead
+      ? String(bundled.version)
+      : (entry?.version ?? String(tile?.version ?? ""));
+    const localAhead =
+      local && compareTileVersions(local.version, offered) === 1;
     rawCells.push({
       id,
       title: entry?.title ?? tile?.title ?? id,
       description: entry?.description ?? tile?.description ?? "",
       language: entry?.language ?? null,
-      version: bundleAhead
-        ? String(bundled.version)
-        : (entry?.version ?? String(tile?.version ?? "")),
-      items: bundleAhead
-        ? itemCount(bundled)
-        : (entry?.items ?? (tile ? itemCount(tile) : 0)),
+      version: localAhead ? local.version : offered,
+      items: localAhead
+        ? local.items
+        : bundleAhead
+          ? itemCount(bundled)
+          : (entry?.items ?? (tile ? itemCount(tile) : 0)),
       appUrl: entry?.appUrl ?? null,
       bundled: Boolean(bundled),
       held,
       heldVersion,
+      newItems: held ? (local?.newItems ?? 0) : 0,
       newer:
         held &&
         entry !== undefined &&
@@ -260,6 +265,20 @@ async function cacheEntryCell(
   writeCachedCell(entry, bytes);
 }
 
+/** Read the saved count after each pass. The sibling budget may leave
+ * items for another explicit action, even after a first enrolment. */
+async function savedAcademyStatus(
+  db: Database,
+  userId: string,
+  cellId: string,
+) {
+  const local = (await installedAcademyCells(db, userId, cellId)).get(cellId);
+  return {
+    version: local?.version ?? (await installedTileVersion(db, cellId)),
+    newItems: local?.newItems ?? 0,
+  };
+}
+
 /** „Aufnehmen“: enrols in the newest version known of an academy cell. */
 export async function academyEnrolHandler(
   db: Database,
@@ -285,26 +304,35 @@ export async function academyEnrolHandler(
     resolveTile: resolveCachedTile,
     onProgress: params.onProgress,
   });
-  return { ...result, version: await installedTileVersion(db, cellId) };
+  return { ...result, ...(await savedAcademyStatus(db, userId, cellId)) };
 }
 
 /** „Aktualisieren“: installs a newer catalog version of one held cell. */
 export async function academyUpdateHandler(
   db: Database,
-  params: AcademyHandlerParams & { cellId: string },
+  params: AcademyHandlerParams & { cellId: string; collect?: boolean },
 ) {
   const cellId = params.cellId?.trim();
   if (!cellId) throw new Error("cellId is required");
   const userId = await resolveHandlerUser(db, params.user);
   const from = await installedTileVersion(db, cellId);
   if (!from) throw new Error(`Not enrolled in ${cellId}`);
-  const entry = await catalogEntry(cellId, params.fetch, true);
+  // An explicit local collection never checks the network or installs a
+  // newer version behind the learner's back.
+  const entry = params.collect
+    ? undefined
+    : await catalogEntry(cellId, params.fetch, true);
   if (!entry || compareTileVersions(entry.version, from) !== 1) {
+    const result =
+      params.collect || entry?.version === from
+        ? await collectAcademyCards(db, userId, cellId, params.onProgress)
+        : { cardsCreated: 0 };
     return {
       success: true as const,
       cellId,
       updated: false,
-      version: from,
+      ...(await savedAcademyStatus(db, userId, cellId)),
+      cardsCreated: result.cardsCreated,
     };
   }
   await cacheEntryCell(entry, params.fetch);
@@ -319,7 +347,7 @@ export async function academyUpdateHandler(
     cellId,
     updated: true,
     from,
-    version: await installedTileVersion(db, cellId),
+    ...(await savedAcademyStatus(db, userId, cellId)),
     cardsCreated: result.cardsCreated,
   };
 }

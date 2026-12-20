@@ -240,6 +240,101 @@ describe("academy import dialog lifecycle", () => {
     body.replaceChildren();
   });
 
+  it("offers missing cards offline from both the Academy row and Lern-Karten", async () => {
+    mount();
+    const held = cell({ held: true, newItems: 3 });
+    const calls: string[][] = [];
+    setBridgeTransport(async (cmd, args) => {
+      if (cmd === "academy-list")
+        return { success: true, offline: true, cells: [{ ...held }] };
+      calls.push([cmd, ...(args ?? [])]);
+      return {
+        success: true,
+        updated: false,
+        version: held.version,
+        cardsCreated: 3,
+      };
+    });
+    const status = new AcademyElement("p");
+    const row = academyRow(
+      { ...held },
+      {},
+      status as unknown as HTMLElement,
+    ) as unknown as AcademyElement;
+    const button = row
+      .all("button")
+      .find((b) => b.dataset.action === "update")!;
+    expect(button.textContent).toBe("Get new cards · 3 remaining");
+    button.click();
+    await vi.waitFor(() =>
+      expect(status.textContent).toContain("3 cards added"),
+    );
+    expect(button.disabled).toBe(true);
+
+    const check = academyUpdateButton(held.id) as unknown as AcademyElement;
+    check.click();
+    await vi.waitFor(() =>
+      expect(check.textContent).toBe("Get new cards · 3 remaining"),
+    );
+    check.click();
+    await vi.waitFor(() => expect(check.textContent).toBe(t("academy_taken")));
+    expect(calls).toEqual([
+      ["academy-update", held.id, "--collect"],
+      ["academy-update", held.id, "--collect"],
+    ]);
+  });
+
+  it.each([false, true])(
+    "keeps the same button usable across budgeted passes (already held %s)",
+    async (held) => {
+      mount();
+      const item = cell({ held, newer: held });
+      const calls: string[][] = [];
+      setBridgeTransport(async (cmd, args) => {
+        calls.push([cmd, ...(args ?? [])]);
+        return {
+          success: true,
+          version: item.version,
+          cardsCreated: 1,
+          newItems: 4 - calls.length,
+        };
+      });
+      const status = new AcademyElement("p");
+      const row = academyRow(
+        item,
+        {},
+        status as unknown as HTMLElement,
+      ) as unknown as AcademyElement;
+      const action = row
+        .all("button")
+        .find((b) => b.dataset.action === (held ? "update" : "take"))!;
+      action.click();
+      for (const remaining of [3, 2, 1]) {
+        await vi.waitFor(() =>
+          expect(action.textContent).toBe(
+            `Get new cards · ${remaining} remaining`,
+          ),
+        );
+        expect(action.disabled).toBe(false);
+        expect(action.attributes.get("aria-label")).toContain(
+          action.textContent,
+        );
+        action.click();
+      }
+      await vi.waitFor(() =>
+        expect(action.textContent).toBe(t("academy_taken")),
+      );
+      expect(action.disabled).toBe(true);
+      expect(calls[0]).toEqual([
+        held ? "academy-update" : "academy-enrol",
+        item.id,
+      ]);
+      expect(calls.slice(1)).toEqual(
+        Array(3).fill(["academy-update", item.id, "--collect"]),
+      );
+    },
+  );
+
   it("removes a completed update bar and keeps the saved version in its button", async () => {
     const { body } = mount();
     setBridgeTransport(async (command) =>

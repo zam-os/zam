@@ -8,7 +8,7 @@ tags:
   - tokens
   - cards
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/token-card-model.md"
-timestamp: 2026-12-18T13:57:20Z
+timestamp: 2026-12-20T07:39:01.966Z
 ---
 
 ZAM's published central-learning model separates five objects:
@@ -262,6 +262,17 @@ area.
   bundled copy is older and enrols through `enrolBundledCell`, with the
   fetched tile as `resolveTile`.
 - **„Aktualisieren“** installs the newer catalog version of one held cell.
+  Both actions enrol from the selected version's in-scope atoms, including
+  newly added atoms. When a public Academy installation is newer than the
+  device's copy, its recorded atom membership supplies the scope.
+- **„Neue Karten holen“** collects missing published items from a held
+  public Academy cell without a download or a reinstall. It also works
+  when a previous update installed the items but left the learner without
+  their cards. The action shows the outstanding count. An atom with an
+  active card gets at most one more card per pass. The count is read
+  again after each pass and the action remains available while items
+  are missing. Detached cards stay detached. Deleting a card removes
+  its row, so collecting missing items can create a new card for it.
 - **Local item addresses.** Two public Academy packages can publish the same
   readable item slug for different practice-item IDs. A new item whose slug
   is already taken receives its own ID as a suffix in the library. A later
@@ -789,12 +800,17 @@ from the bundle alone leaves its other cards active.
 
 Different cells may reuse the same atom and some of the same practice items.
 Installation status therefore checks every declared atom and item id, while
-enrolment status checks personal card coverage of every in-scope atom. Personal
-review evidence can later be rebound to a rebuilt central knowledge-base model;
-exact successor declarations may preserve it, while ambiguous or materially
-changed mappings require real re-retrieval.
+enrolment status usually checks active card coverage of every in-scope
+atom. A fully installed public Academy package can grow. Its original
+atoms share the earliest creation timestamp in that library. Active cards
+covering every atom in that group keep the package visible when a later
+release adds atoms. This display rule creates no enrolment history.
+Personal review evidence can later be rebound to a rebuilt central
+knowledge-base model. Exact successor declarations may preserve it.
+Ambiguous or materially changed mappings require real re-retrieval.
 
 # Citations
+- Tests: `tests/cli/academy.test.ts`
 - Code and tests for 0.72.0: `src/kernel/db/provision.ts`, `tests/kernel/zam-academy-2026-12-18-cells.test.ts`
 - Code: `desktop/src/cell-import-progress.ts`, `desktop/src/academy-list.ts`, `src/kernel/library/item-replacements.ts`, `src/kernel/library/kvt-attach.ts`
 - Tests: `tests/desktop/cell-import-progress.test.ts`, `tests/kernel/zam-academy-grundschule-4-cells.test.ts`, `tests/kernel/zam-academy-2026-11-21-cells.test.ts`, `tests/kernel/zam-academy-2026-11-22-cells.test.ts`, `tests/kernel/zam-academy-2026-11-28-cells.test.ts`, `tests/kernel/zam-academy-2026-12-06-cells.test.ts`

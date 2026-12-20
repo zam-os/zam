@@ -67,9 +67,10 @@ import {
   type BundledCellStatus,
   type BundledTile,
   bundledCellInfoForTile,
+  collectAcademyCards,
   enrolBundledCell,
   getBundledCellsWithStatus,
-  installedTileVersion,
+  installedAcademyCells,
 } from "../../src/kernel/library/bundled-cells.js";
 import {
   ACADEMY_GRADE_CROSS,
@@ -99,6 +100,7 @@ import {
 } from "./academy.js";
 import {
   type AcademyImportRow,
+  academyImportAction,
   academyPreviewLabel,
   completeAcademyImportRow,
 } from "./academy-import-view.js";
@@ -4611,6 +4613,7 @@ interface MobileAcademyItem {
   items: number;
   held: boolean;
   newer: boolean;
+  newItems: number;
   preview: boolean;
   entry?: AcademyCatalogEntry;
   entryAhead: boolean;
@@ -4745,18 +4748,16 @@ function renderMobileAcademyCard(item: MobileAcademyItem): HTMLElement {
 
   const action = document.createElement("button");
   action.type = "button";
-  action.className = item.held && !item.newer ? "btn" : "btn primary";
-  action.disabled = (item.held && !item.newer) || academyImports.has(item.id);
-  action.textContent = item.newer
-    ? tf("academy_update_to", { version: item.version })
-    : item.held
-      ? t("academy_taken")
-      : t("academy_take");
+  const { kind, label } = academyImportAction(item);
+  action.className = kind === "taken" ? "btn" : "btn primary";
+  action.disabled = kind === "taken" || academyImports.has(item.id);
+  action.textContent = label;
   action.addEventListener("click", () => {
     void takeAcademyCell(item.id, item.entryAhead ? item.entry : undefined, {
       action,
       meta,
       held: item.held,
+      collect: academyImportAction(item).kind === "collect",
       items: item.items,
     });
   });
@@ -4767,6 +4768,7 @@ function renderMobileAcademyCard(item: MobileAcademyItem): HTMLElement {
       action,
       meta,
       held: importing.row.held,
+      collect: importing.row.collect,
       items: item.items,
     };
     card.append(importing.progress.element);
@@ -4990,6 +4992,7 @@ async function renderAcademyCells(refreshRemote = true): Promise<void> {
   );
   const statusById = new Map(statuses.map((s) => [s.id, s]));
   const entryById = new Map(entries.map((e) => [e.id, e]));
+  const installed = await installedAcademyCells(db, currentUserId);
 
   const rawItems: Array<Omit<MobileAcademyItem, "facet">> = [];
   for (const id of ids) {
@@ -5003,7 +5006,9 @@ async function renderAcademyCells(refreshRemote = true): Promise<void> {
     const items = entryAhead
       ? entry.items
       : (tile?.atoms.reduce((n, atom) => n + atom.practice_items.length, 0) ?? 0);
-    const heldVersion = await installedTileVersion(db, id);
+    const local = installed.get(id);
+    const heldVersion = local?.version ?? null;
+    const localAhead = local && compareTileVersions(local.version, version) === 1;
     const held = tile
       ? (statusById.get(id)?.enrolled ?? false)
       : heldVersion !== null &&
@@ -5020,10 +5025,11 @@ async function renderAcademyCells(refreshRemote = true): Promise<void> {
       title: entry?.title ?? tile?.title ?? id,
       description: entry?.description ?? tile?.description ?? "",
       appUrl: entry?.appUrl ?? null,
-      version,
-      items,
+      version: localAhead ? local.version : version,
+      items: localAhead ? local.items : items,
       held,
       newer,
+      newItems: local?.newItems ?? 0,
       preview,
       entry,
       entryAhead,
@@ -5055,6 +5061,7 @@ async function takeAcademyCell(
     // Download only the one tapped cell on demand. The bundle stands in only
     // if it is that version or newer.
     if (
+      !row.collect &&
       entry &&
       !bundleStandsIn(entry, BUNDLED_TILES[id]?.version) &&
       String(academyTiles.get(id)?.version) !== entry.version
@@ -5072,18 +5079,21 @@ async function takeAcademyCell(
         }
       }
     }
-    // The tap is „Aufnehmen“ or „Aktualisieren“: the newest version this
-    // session fetched is installed, never an older one than the library has.
-    const result = await enrolBundledCell(db, userId, id, {
-      resolveTile: (id) => academyTiles.get(id),
-      onProgress: progress.update,
-    });
-    const version = (await installedTileVersion(db, id)) ?? "";
+    const result = row.collect
+      ? await collectAcademyCards(db, userId, id, progress.update)
+      : await enrolBundledCell(db, userId, id, {
+          resolveTile: (id) => academyTiles.get(id),
+          onProgress: progress.update,
+        });
+    const saved = (await installedAcademyCells(db, userId, id)).get(id);
+    const version = saved?.version ?? "";
+    const newItems = saved?.newItems ?? 0;
     progress.finish();
     academyImports.delete(id);
     setCurriculumStatus(
       completeAcademyImportRow(importing.row, {
         version,
+        newItems,
         name: entry?.title ?? tileTitle(id),
         cardsCreated: result.cardsCreated,
       }),
@@ -5093,6 +5103,7 @@ async function takeAcademyCell(
     if (item) {
       item.held = true;
       item.newer = false;
+      item.newItems = newItems;
       if (version) item.version = version;
     }
     // The saved version is known already; do not fetch the whole Academy

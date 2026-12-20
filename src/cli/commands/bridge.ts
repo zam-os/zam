@@ -8696,14 +8696,19 @@ bridgeCommand
 
 bridgeCommand
   .command("academy-update <cellId>")
-  .description(
-    "Install the catalog's newer version of one held ZAM Academy cell (JSON)",
+  .description("Update a held Academy cell or collect missing cards (JSON)")
+  .option(
+    "--collect",
+    "Collect missing public Academy cards from the library offline",
   )
   .option("--user <userId>", "User ID")
   .option("--provider <id>", "A confirmed private provider instead")
   .action(async (cellId, opts) => {
     await withDb(async (db) => {
       try {
+        if (opts.collect && opts.provider) {
+          throw new Error("--collect is only available for the public Academy");
+        }
         const onProgress = academyProgress(cellId, progressOut);
         jsonOut(
           opts.provider
@@ -8716,6 +8721,7 @@ bridgeCommand
             : await academyUpdateHandler(db, {
                 cellId,
                 user: opts.user,
+                collect: opts.collect,
                 onProgress,
               }),
         );
