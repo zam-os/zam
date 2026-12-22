@@ -208,6 +208,41 @@ describe("habits on Heute", () => {
       ]);
     });
 
+    it("leaves a habit alone whose starter only a newer ZAM knows", async () => {
+      await adopt("walk", "evening-reset");
+      await db
+        .prepare("UPDATE habits SET starter_id = ? WHERE starter_id = ?")
+        .run("from-the-future", "walk");
+      await habits.refresh();
+      habits.openChooser();
+      const state = now();
+      if (state.view !== "choose") throw new Error("no chooser");
+      expect(state.choices.filter((c) => c.checked).map((c) => c.id)).toEqual([
+        "evening-reset",
+      ]);
+      await habits.choose(["vegetables"]);
+      expect(rows().map((row) => row.text)).toEqual([
+        "10 Minuten gehen",
+        "Gemüse oder Obst dazu",
+      ]);
+      expect(list().day.paused.map((habit) => habit.starter_id)).toEqual([
+        "evening-reset",
+      ]);
+    });
+
+    it("recommends nothing to a learner who set every habit aside", async () => {
+      await adopt("walk");
+      habits.openChooser();
+      await habits.choose([]);
+      expect(now()).toEqual({ view: "offer" });
+      habits.openChooser();
+      const state = now();
+      if (state.view !== "choose") throw new Error("no chooser");
+      expect(state.choices.filter((c) => c.checked)).toEqual([]);
+      await habits.choose(["walk"]);
+      expect(rows().map((row) => row.text)).toEqual(["10 Minuten gehen"]);
+    });
+
     it("changes nothing at all when part of the save fails", async () => {
       await adopt("walk", "evening-reset");
       await db.exec(
@@ -829,6 +864,18 @@ describe("the habits painter", () => {
     page.chooser.emit("submit", { preventDefault() {} });
     expect(calls[0][0]).toBe("choose");
     expect(calls[0][1]).toHaveLength(2);
+  });
+
+  it("leaves out a line of the form that the learner has emptied", () => {
+    const lines = () =>
+      (page.chooserList.all("span") as PageElement[])
+        .filter((line) => ["t-footnote", "habit-text"].includes(line.className))
+        .map((line) => line.textContent);
+    paint(choose({ choices: [choices[0]] }));
+    expect(lines()).toEqual(["Abends", "a", "An schweren Tagen: Kurz"]);
+    paint(listOf([]));
+    paint(choose({ choices: [{ ...choices[0], cue: "", shortForm: "" }] }));
+    expect(lines()).toEqual(["a"]);
   });
 
   it("marks both buttons of the form as unavailable while it is being saved", () => {

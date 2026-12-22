@@ -113,9 +113,12 @@ export type HabitsState =
     }
   | { view: "list"; day: HabitDay; error: string | null };
 
-/** What the chooser offers: the learner's own wording where they have one. */
+/**
+ * What the chooser offers: the learner's own wording where they have one, and
+ * the recommendation only to someone who has never chosen.
+ */
 export function habitChoices(day: HabitDay, locale: Locale): HabitChoice[] {
-  const none = day.habits.length === 0;
+  const first = day.habits.length === 0 && day.paused.length === 0;
   return HABIT_STARTERS.map((starter) => {
     const text = habitStarterText(starter, locale);
     const active = day.habits.find((h) => h.starter_id === starter.id);
@@ -127,7 +130,7 @@ export function habitChoices(day: HabitDay, locale: Locale): HabitChoice[] {
       title: own.title,
       shortForm: own.short_form,
       active: active !== undefined,
-      checked: none ? starter.preselected : active !== undefined,
+      checked: first ? starter.preselected : active !== undefined,
     };
   });
 }
@@ -194,7 +197,8 @@ export function createHabitsController(
   function state(): HabitsState {
     if (!deps.shown.get()) return { view: "hidden", justDismissed };
     if (choosing) return { view: "choose", ...choosing, saving, error };
-    if (!day) return failed ? { view: "failed" } : { view: "hidden", justDismissed };
+    if (!day)
+      return failed ? { view: "failed" } : { view: "hidden", justDismissed };
     if (day.habits.length === 0) return { view: "offer" };
     return { view: "list", day, error };
   }
@@ -568,14 +572,17 @@ export function createHabitsPainter(
         input.value = choice.id;
         input.checked = choice.checked;
         const text = span("row-text");
-        text.append(
-          span("t-footnote", choice.cue),
-          span("habit-text", choice.title),
-          span(
-            "t-footnote",
-            words.tf("habits_short_form", { text: choice.shortForm }),
-          ),
-        );
+        // The learner may have emptied either of the two smaller lines.
+        if (choice.cue) text.append(span("t-footnote", choice.cue));
+        text.append(span("habit-text", choice.title));
+        if (choice.shortForm) {
+          text.append(
+            span(
+              "t-footnote",
+              words.tf("habits_short_form", { text: choice.shortForm }),
+            ),
+          );
+        }
         label.append(input, checkMark(), text);
         item.append(label);
         return item;

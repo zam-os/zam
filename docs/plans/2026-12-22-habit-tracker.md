@@ -57,6 +57,9 @@ exit evidence exists.
   start reviewing stands right below it. No automatic jump.
 - [x] Tests in `tests/mobile/habits-view.test.ts`, and a new OKF article,
   `docs/okf/habits.md`.
+- [x] Looked at in Chrome on the Vite dev server: the offer, an open day, a hard
+  day and a finished day, light, dark and in large text. What was looked at is
+  listed in zam-os/zam#509; no screenshots are kept.
 - [ ] Owner check on a real phone, with VoiceOver or TalkBack once.
 
 ## Phase 3 — Phone: make it yours

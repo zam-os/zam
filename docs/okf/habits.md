@@ -8,7 +8,7 @@ tags:
   - data-model
   - privacy
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/habits.md"
-timestamp: 2026-12-22T14:00:00.000Z
+timestamp: 2026-12-22T15:00:00.000Z
 ---
 
 A habit is something a learner wants to hold on to every day, such as a short
@@ -24,7 +24,8 @@ free time and strength, and an easy day leaves more of both.
 | Title | 12-minute evening reset |
 | Short form: what is left of it on a hard day | 3 minutes: rubbish, dishes, clothes for tomorrow |
 
-ZAM suggests five starters in the order of a day, three of them preselected.
+ZAM suggests five starters in the order of a day. For a learner who has never
+chosen, three of them are preselected.
 Adopting one copies its texts, which are the learner's own from then on. The
 habit keeps the starter's id, and with it the link to the Academy lesson that
 explains it, where one exists. No surface opens that lesson yet. At most nine
