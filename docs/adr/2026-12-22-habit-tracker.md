@@ -4,8 +4,10 @@
 **Date:** 2026-12-22\
 **Decider:** Thomas (project owner)\
 **Plan:** [docs/plans/2026-12-22-habit-tracker.md](../plans/2026-12-22-habit-tracker.md)\
+**Review:** Codex (GPT-6) and Antigravity (Gemini 4 Neon) on 2026-12-22 (zam-os/zam#508); see *Review record*\
+**Amends:** [2026-07-21](2026-07-21-android-companion-tauri-shell.md), the daily reminder (Decision 8)\
 **Related:**
-[2026-07-21](2026-07-21-android-companion-tauri-shell.md) (daily reminder, no streaks) ·
+[2026-07-04](2026-07-04-multi-learner-shared-knowledge.md) (a device is bound to one library, Decision 9) ·
 [2026-07-23](2026-07-23-online-only-server-db-and-mobile-gating.md) (devices share a library only through a server database) ·
 [2026-08-08b](2026-08-08b-ios-information-architecture.md) (mobile navigation) ·
 [2026-09-04](2026-09-04-team-library-postgres-entra-pilot.md) (team library) ·
@@ -58,6 +60,10 @@ counts once it is done, so an open morning is not a missed day. Days before a
 habit began, or during a pause, are not counted. A forgotten tick can be added
 for the last seven days.
 
+A day is the learner's local calendar day. After a flight west the start of a
+new habit can lie in the future; it then counts from today, for the list, the
+week and a tick alike.
+
 This is what the lesson
 [`tagesreset-notfall`](https://academy.zam-os.org/meister-klarheit-ordnung/#lesson=tagesreset-notfall)
 teaches: a missed day does little harm, so pick the habit up again at the next
@@ -92,12 +98,20 @@ row per learner holds the latest such day and is overwritten.
 
 ### 6. Habits are private
 
-- They exist only in a personal library. On the team library the kernel
-  refuses every call, and surfaces do not show the feature. An employer's
-  database is no place for someone's evenings. The tables still exist there,
-  because all libraries share one schema, and carry the same row-level
-  policies as other learning state.
-- No agent tool, bridge command for agents, or model prompt reads them.
+- They exist only in a personal library. An employer's database is no place
+  for someone's evenings. This follows from ADR 2026-07-04 Decision 9: the
+  phone at home is private, the work computer belongs to the company library.
+  Surfaces do not show the feature there.
+- The tables exist in a team library, because all libraries share one schema,
+  and stay empty. The kernel refuses every habit call. A snapshot with habits
+  is refused before anything is deleted. No team role has a write privilege on
+  the tables. Row-level policies would still keep members apart, but they hide
+  nothing from the owner of the database, so they are not the protection.
+- No agent tool or model prompt reads habits, and no command an agent can
+  reach. The Studio's bridge commands stay out of `STUDIO_BRIDGE_COMMANDS`,
+  which is the list for the MCP panel (ADR 2026-10-08b D3). An agent that may
+  read the learner's files can still open the database or a backup, as it can
+  for cards.
 - Deleting a habit deletes its days.
 
 ### 7. Each habit can lead to a lesson
@@ -115,14 +129,18 @@ habits only when they share a library through a server database; two local
 libraries stay separate, as with cards.
 
 The learner gets one daily reminder, not a second one: the existing reminder
-will also name open habits.
+will also name open habits. This changes a rule of ADR 2026-07-21. Until now
+the reminder is silent when the last known count is zero, which is right for
+cards. Habits open again every midnight, so after a day on which everything
+was done, the reminder must still come the next day. It stays silent on a day
+with no due card and no open habit.
 
 ### 9. Room for the cleaning plan, nothing more
 
 A habit has a `rhythm`, and `daily` is the only one now. The column has no
-`CHECK`, because SQLite cannot change one without rebuilding the table, and
-clients skip a rhythm they do not know. How weekly and monthly tasks behave is
-decided with the cleaning plan.
+`CHECK`, because SQLite cannot change one without rebuilding the table. A
+client neither shows nor changes a habit whose rhythm it does not know. How
+weekly and monthly tasks behave is decided with the cleaning plan.
 
 ## What may come next
 
@@ -134,6 +152,18 @@ questions:
 1. Does it take less than a minute a day?
 2. Does it take a load off the day?
 3. Does it lead to a skill?
+
+## Open questions for the owner
+
+1. **Should the phone's first tab be called "Heute" instead of "Lernen"?** ADR
+   2026-08-08b named it when it held only cards. With habits on top it answers
+   "what is today?", and the Studio already calls the same place Today.
+   Proposal: rename it with phase 2 and amend that ADR.
+2. **Is this a belief?** No text in `beliefs/` says why a learning engine cares
+   about an evening reset. The thesis behind this ADR could be one: learning
+   needs free capacity, so ZAM also helps with what uses it up. Proposal:
+   write it down before the cleaning plan, because it decides which features
+   belong in ZAM and which do not.
 
 ## Alternatives considered
 
@@ -156,3 +186,24 @@ questions:
   lesson that moves in the Academy needs a change here.
 - The starter texts exist in German and English. Other languages fall back to
   English until the Studio needs them.
+
+## Review record
+
+Both reviews on 2026-12-22 looked at `7045d775`. Every finding was checked
+against the code and taken over:
+
+- **Snapshots bypassed Decision 6** (Codex, P1). A curator could restore
+  personal habits into a team library, and row-level security let them in as
+  the curator's own. Refused now, and the write privileges are gone
+  (Antigravity).
+- **The plan broke Decision 6 in phase 5** (Antigravity, P1). It put the
+  Studio's commands on the list for the MCP panel.
+- **Today and the week disagreed after a time zone change** (Codex). There is
+  one rule now. Codex suggested leaving a habit out until it starts; it counts
+  from today instead, so a habit just added does not vanish.
+- **Habits with an unknown rhythm could be changed** (Codex). Left alone now.
+- **A resumed habit could jump ahead of a new order** (Antigravity). Ordering
+  now places paused habits behind the active ones, so a habit still returns to
+  its old place when nothing was reordered.
+- **The reminder would fall silent after a perfect day** (Antigravity). See
+  Decision 8 and phase 4.
