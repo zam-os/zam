@@ -1,15 +1,16 @@
 # Habit Tracker: A Few Daily Habits Beside the Cards
 
-**Status:** Proposed\
+**Status:** Accepted — phase 1 of five implemented\
 **Date:** 2026-12-22\
 **Decider:** Thomas (project owner)\
 **Plan:** [docs/plans/2026-12-22-habit-tracker.md](../plans/2026-12-22-habit-tracker.md)\
 **Review:** Codex (GPT-6) and Antigravity (Gemini 4 Neon) on 2026-12-22 (zam-os/zam#508); see *Review record*\
-**Amends:** [2026-07-21](2026-07-21-android-companion-tauri-shell.md), the daily reminder (Decision 8)\
+**Amends:** [2026-08-08b](2026-08-08b-ios-information-architecture.md) Decision 1, the name of the first tab\
+**Belief:** [Free Capacity](../../beliefs/free-capacity/README.md)\
 **Related:**
+[2026-07-21](2026-07-21-android-companion-tauri-shell.md) (daily reminder, no streaks) ·
 [2026-07-04](2026-07-04-multi-learner-shared-knowledge.md) (a device is bound to one library, Decision 9) ·
 [2026-07-23](2026-07-23-online-only-server-db-and-mobile-gating.md) (devices share a library only through a server database) ·
-[2026-08-08b](2026-08-08b-ios-information-architecture.md) (mobile navigation) ·
 [2026-09-04](2026-09-04-team-library-postgres-entra-pilot.md) (team library) ·
 [adult learning paths](https://github.com/zam-os/zam-academy/blob/main/docs/erwachsenen-lernpfade.md) in zam-os/zam-academy
 
@@ -43,7 +44,8 @@ The risk is that ZAM turns into one more list of duties.
 
 An Academy app keeps its progress in one browser. ZAM is what a learner opens
 daily, so the habits go on the phone's Learn tab and later on Today in the
-Studio. There is no new tab.
+Studio. There is no new tab, but the phone's tab gets the name that fits:
+"Heute" instead of "Lernen".
 
 ### 2. A habit is not a card
 
@@ -129,11 +131,11 @@ habits only when they share a library through a server database; two local
 libraries stay separate, as with cards.
 
 The learner gets one daily reminder, not a second one: the existing reminder
-will also name open habits. This changes a rule of ADR 2026-07-21. Until now
-the reminder is silent when the last known count is zero, which is right for
-cards. Habits open again every midnight, so after a day on which everything
-was done, the reminder must still come the next day. It stays silent on a day
-with no due card and no open habit.
+will also mention habits. It keeps the rule of ADR 2026-07-21 and knows only
+the state of the last app start: if no card was due and no habit was open
+then, it stays silent. So no reminder follows a day on which everything was
+done, until ZAM is opened again. That is accepted. Someone who has just
+finished everything needs a reminder least, and the rule stays simple.
 
 ### 9. Room for the cleaning plan, nothing more
 
@@ -146,24 +148,23 @@ weekly and monthly tasks behave is decided with the cleaning plan.
 
 Cleaning plan, meal suggestion, a two-minute look back on Sundays, rare
 maintenance (backup, smoke alarm, deadlines) and sharing chores in a family
-are ideas, not decisions. Each gets its own ADR and should pass three
-questions:
+are ideas, not decisions. Each gets its own ADR and has to pass the test in
+[Free Capacity](../../beliefs/free-capacity/README.md): less than a minute a
+day, a load off the day, and a way to a skill.
 
-1. Does it take less than a minute a day?
-2. Does it take a load off the day?
-3. Does it lead to a skill?
+## Decided by the owner
 
-## Open questions for the owner
+Thomas answered the open points of the proposal on 2026-12-22 in chat:
 
-1. **Should the phone's first tab be called "Heute" instead of "Lernen"?** ADR
-   2026-08-08b named it when it held only cards. With habits on top it answers
-   "what is today?", and the Studio already calls the same place Today.
-   Proposal: rename it with phase 2 and amend that ADR.
-2. **Is this a belief?** No text in `beliefs/` says why a learning engine cares
-   about an evening reset. The thesis behind this ADR could be one: learning
-   needs free capacity, so ZAM also helps with what uses it up. Proposal:
-   write it down before the cleaning plan, because it decides which features
-   belong in ZAM and which do not.
+1. **The phone's first tab is called "Heute"** ("Today"). ADR 2026-08-08b named
+   it "Lernen" when it held only cards. With habits on top it answers what
+   today holds, and the Studio already calls the same place Today. The rename
+   ships with phase 2.
+2. **The thesis behind this ADR is a belief:**
+   [Free Capacity](../../beliefs/free-capacity/README.md). It holds the test
+   that later features have to pass.
+3. **The reminder may stay silent** after a day on which everything was done
+   (Decision 8).
 
 ## Alternatives considered
 
@@ -190,7 +191,7 @@ questions:
 ## Review record
 
 Both reviews on 2026-12-22 looked at `7045d775`. Every finding was checked
-against the code and taken over:
+against the code and was right:
 
 - **Snapshots bypassed Decision 6** (Codex, P1). A curator could restore
   personal habits into a team library, and row-level security let them in as
@@ -205,5 +206,5 @@ against the code and taken over:
 - **A resumed habit could jump ahead of a new order** (Antigravity). Ordering
   now places paused habits behind the active ones, so a habit still returns to
   its old place when nothing was reordered.
-- **The reminder would fall silent after a perfect day** (Antigravity). See
-  Decision 8 and phase 4.
+- **The reminder would fall silent after a perfect day** (Antigravity). True,
+  and accepted by the owner. See Decision 8.

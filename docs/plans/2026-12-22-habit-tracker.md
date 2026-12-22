@@ -34,12 +34,12 @@ exit evidence exists.
 
 ## Phase 2 — Phone: see and tick
 
-Before it starts, the owner answers the open question on the tab name.
-
 - [ ] The section has a file of its own. ADR 2026-08-08b wants `main.ts` split
   before the next screen, and it has grown to about 6100 lines since; this
   phase adds only the wiring there.
-- [ ] A section "Heute" at the top of the Learn tab (`dashboard-view`), above
+- [ ] The first tab is called "Heute" / "Today" instead of "Lernen" / "Learn"
+  (amends ADR 2026-08-08b), here and in the docs that name it.
+- [ ] A section "Gewohnheiten" at the top of that tab (`dashboard-view`), above
   the due cards. Without habits it is one calm card that offers the starters,
   three preselected, and "Nicht jetzt", which hides the offer on this device.
 - [ ] One row per habit: cue, title or short form, seven small dots and a tick
@@ -64,20 +64,15 @@ Before it starts, the owner answers the open question on the tab name.
 
 ## Phase 4 — One reminder
 
-The native reminder knows only what the app last stored. For cards that is
-enough: the count only grows while the app is closed. Habits open again every
-midnight, so the app stores three values besides the due count: the open
-habits, the active habits, and the local day they were read on.
+The native reminder knows only what the app last stored (D8). Besides the due
+count the app stores whether a habit was open.
 
-- [ ] Android: `DueReminderWorker` compares that day with today. On a later
-  day all active habits count as open.
-- [ ] iOS: the text is fixed when the notification is scheduled, and the
-  trigger repeats daily with the same text. When everything is done today but habits are active, the
-  next notification is scheduled from tomorrow on instead of being cancelled.
-  When something is open today, tomorrow's text must not repeat today's count.
-- [ ] Both: silent on a day with no due card and no open habit.
-- [ ] Exit: tests for the text, the finished day, the day after it and the
-  silent case, and a check on one device per platform.
+- [ ] Android and iOS: the reminder comes when a card was due or a habit was
+  open, and is silent otherwise, also on the day after a finished one.
+- [ ] The text names no number of habits. It may come on a later day, and iOS
+  repeats it word for word until ZAM is opened again.
+- [ ] Exit: tests for the text and for the silent case, and a check on one
+  device per platform.
 
 ## Phase 5 — Studio
 

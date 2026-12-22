@@ -12,6 +12,7 @@ This folder captures the premises on which ZAM is built. They are beliefs, not p
 4. **[Learning in context](learning-in-context/)** — Real work is the most effective classroom.
 5. **[Openness](openness/)** — The learning kernel must not depend on any specific AI vendor or interface.
 6. **[Funded learning](funded-learning/)** — Learning is free to the learner when those who benefit from an informed person fund it, and ZAM stays a connector, not a toll booth.
+7. **[Free capacity](free-capacity/)** — Learning needs free time and strength, so ZAM also helps with the daily tasks that use them up.
 
 ## Grounding in external work
 
