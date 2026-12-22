@@ -392,6 +392,50 @@ export {
   parseGoalFile,
   serializeGoal,
 } from "./goals/parser.js";
+// Habits
+export type {
+  AdoptHabitStartersInput,
+  CreateHabitInput,
+  GetHabitDayInput,
+  Habit,
+  HabitDay,
+  HabitDayState,
+  HabitRef,
+  HabitRuleCode,
+  HabitToday,
+  HabitWeekDay,
+  OrderHabitsInput,
+  SetHabitCheckInput,
+  SetShortDayInput,
+  UpdateHabitInput,
+} from "./habits/habit.js";
+export {
+  adoptHabitStarters,
+  createHabit,
+  deleteHabit,
+  getHabitDay,
+  HABIT_WINDOW_DAYS,
+  HabitRuleError,
+  MAX_ACTIVE_HABITS,
+  orderHabits,
+  pauseHabit,
+  REVIEWS_HABIT_CARDS,
+  resumeHabit,
+  setHabitCheck,
+  setShortDay,
+  updateHabit,
+} from "./habits/habit.js";
+export type {
+  HabitLesson,
+  HabitStarter,
+  HabitText,
+} from "./habits/starters.js";
+export {
+  HABIT_STARTERS,
+  habitStarter,
+  habitStarterText,
+  REVIEWS_STARTER_ID,
+} from "./habits/starters.js";
 export type {
   MaterialAnalysis,
   MaterialAreaContext,

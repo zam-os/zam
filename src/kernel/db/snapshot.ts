@@ -95,6 +95,10 @@ export const SNAPSHOT_TABLES = [
   // Red threads (Decision 7): the library's and each learner's own.
   "connections",
   "learner_connections",
+  // Habits (ADR 2026-12-22): the learner's own, with their ticked days.
+  "habits",
+  "habit_checks",
+  "habit_short_days",
 ] as const;
 
 /**

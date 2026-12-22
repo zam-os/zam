@@ -254,6 +254,42 @@ CREATE TABLE IF NOT EXISTS tile_atoms (
 );
 `;
 
+/**
+ * Habits (ADR 2026-12-22, M053): a learner's own, private to them, and
+ * separate from cards. `rhythm` has no CHECK on purpose: the cleaning plan
+ * adds slower rhythms, and SQLite cannot change a CHECK without rebuilding
+ * the table. `habit_checks` has no `user_id`; it belongs to its habit's
+ * learner. `habit_short_days` holds one row per learner, their latest hard
+ * day, and is overwritten: there is no list of someone's hard days.
+ */
+export const HABIT_TABLES = `
+CREATE TABLE IF NOT EXISTS habits (
+  id          TEXT PRIMARY KEY,
+  user_id     TEXT NOT NULL,
+  starter_id  TEXT,
+  title       TEXT NOT NULL,
+  cue         TEXT NOT NULL DEFAULT '',
+  short_form  TEXT NOT NULL DEFAULT '',
+  rhythm      TEXT NOT NULL DEFAULT 'daily',
+  position    INTEGER NOT NULL,
+  started_on  TEXT NOT NULL,
+  paused_on   TEXT,
+  created_at  TEXT NOT NULL,
+  updated_at  TEXT NOT NULL,
+  UNIQUE (user_id, starter_id)
+);
+CREATE TABLE IF NOT EXISTS habit_checks (
+  habit_id    TEXT NOT NULL REFERENCES habits(id) ON DELETE CASCADE,
+  day         TEXT NOT NULL,
+  checked_at  TEXT NOT NULL,
+  PRIMARY KEY (habit_id, day)
+);
+CREATE TABLE IF NOT EXISTS habit_short_days (
+  user_id  TEXT PRIMARY KEY,
+  day      TEXT NOT NULL
+);
+`;
+
 export const SCHEMA_TABLES = `
 -- PRAGMAs (WAL, foreign_keys) are set programmatically in connection.ts,
 -- not here, because libsql embedded replicas manage their own WAL.
@@ -759,7 +795,8 @@ CREATE TABLE IF NOT EXISTS installed_tiles (
   preview      INTEGER NOT NULL DEFAULT 0,
   provider_origin TEXT
 );
-${TILE_ATOM_TABLES}`;
+${TILE_ATOM_TABLES}
+${HABIT_TABLES}`;
 
 /** Performance indexes. Applied after migrations — see `SCHEMA_TABLES`. */
 export const SCHEMA_INDEXES = `

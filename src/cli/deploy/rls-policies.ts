@@ -199,6 +199,32 @@ CREATE POLICY learner_connections_policy ON learner_connections FOR ALL
   USING (user_id = current_learner_id())
   WITH CHECK (user_id = current_learner_id());
 
+-- Habits (ADR 2026-12-22 Decision 6) are never written on the team library:
+-- the kernel refuses. The policies hold should a client ever get past that.
+-- habit_checks belongs to its habit's learner, like session_steps.
+ALTER TABLE habits ENABLE ROW LEVEL SECURITY;
+ALTER TABLE habits FORCE ROW LEVEL SECURITY;
+DROP POLICY IF EXISTS learner_habits_policy ON habits;
+CREATE POLICY learner_habits_policy ON habits FOR ALL
+  USING (user_id = current_learner_id())
+  WITH CHECK (user_id = current_learner_id());
+
+ALTER TABLE habit_checks ENABLE ROW LEVEL SECURITY;
+ALTER TABLE habit_checks FORCE ROW LEVEL SECURITY;
+DROP POLICY IF EXISTS learner_habit_checks_policy ON habit_checks;
+CREATE POLICY learner_habit_checks_policy ON habit_checks FOR ALL
+  USING (habit_id IN (
+    SELECT id FROM habits WHERE user_id = current_learner_id()))
+  WITH CHECK (habit_id IN (
+    SELECT id FROM habits WHERE user_id = current_learner_id()));
+
+ALTER TABLE habit_short_days ENABLE ROW LEVEL SECURITY;
+ALTER TABLE habit_short_days FORCE ROW LEVEL SECURITY;
+DROP POLICY IF EXISTS learner_habit_short_days_policy ON habit_short_days;
+CREATE POLICY learner_habit_short_days_policy ON habit_short_days FOR ALL
+  USING (user_id = current_learner_id())
+  WITH CHECK (user_id = current_learner_id());
+
 -- choice_exclusions are a learner's disputes of choice options (ADR
 -- 2026-09-27 Decision 7) — personal, same policy as cards.
 ALTER TABLE choice_exclusions ENABLE ROW LEVEL SECURITY;
@@ -258,6 +284,9 @@ export const RLS_PROTECTED_TABLES = [
   "learner_variants",
   "learner_emblems",
   "learner_connections",
+  "habits",
+  "habit_checks",
+  "habit_short_days",
 ] as const;
 
 /**
