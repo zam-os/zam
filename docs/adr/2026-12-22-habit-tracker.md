@@ -1,11 +1,11 @@
 # Habit Tracker: A Few Daily Habits Beside the Cards
 
-**Status:** Accepted — phases 1 to 3 of five implemented\
+**Status:** Accepted — phases 1 to 4 of five implemented\
 **Date:** 2026-12-22\
 **Decider:** Thomas (project owner)\
 **Plan:** [docs/plans/2026-12-22-habit-tracker.md](../plans/2026-12-22-habit-tracker.md)\
 **Review:** Codex (GPT-6) and Antigravity (Gemini 4 Neon) on 2026-12-22 (zam-os/zam#508); Sonnet 5.6, Grok 4.7, MiMo-V2.6-Pro and a further review the same day (zam-os/zam#509); two reviews by Sonnet 5.6 the same day (zam-os/zam#510); see *Review record*\
-**Amends:** [2026-08-08b](2026-08-08b-ios-information-architecture.md) Decision 1, the name of the first tab\
+**Amends:** [2026-08-08b](2026-08-08b-ios-information-architecture.md) Decision 1, the name of the first tab; [2026-07-21](2026-07-21-android-companion-tauri-shell.md) and [2026-07-26](2026-07-26-ipados-companion-target.md), what the daily reminder covers and where it is worded\
 **Belief:** [Free Capacity](../../beliefs/free-capacity/README.md)\
 **Related:**
 [2026-07-21](2026-07-21-android-companion-tauri-shell.md) (daily reminder, no streaks) ·

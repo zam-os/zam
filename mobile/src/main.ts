@@ -237,6 +237,7 @@ import {
   parseReminderConfig,
   parseTimeInput,
   REMINDER_STORAGE_KEY,
+  createReminderNotes,
   type ReminderConfig,
 } from "./reminder.js";
 import {
@@ -877,6 +878,11 @@ let currentUserId: string | null = null;
 let reminderConfig: ReminderConfig = parseReminderConfig(
   localStorage.getItem(REMINDER_STORAGE_KEY),
 );
+const reminderNotes = createReminderNotes({
+  storage: localStorage,
+  words: { t, tf },
+  send: ({ text, badge }) => invoke("reminder_update", { text, badge }),
+});
 let currentImportDraft: MobileTokenDraft | null = null;
 let multiDraftController: MultiDraftController<MobileTokenDraft> | null = null;
 let takingSharedImport = false;
@@ -1171,6 +1177,7 @@ function chooseSettingsViewMode(mode: SettingsViewMode): void {
 /** Switch the UI locale (from the paired settings, else the device) and repaint. */
 function applyLocale(source: string | null | undefined): void {
   setLocale(resolveLocale(source));
+  void reminderNotes.translate();
   applyStaticTranslations();
   applySettingsViewMode(settingsViewMode);
 }
@@ -2713,6 +2720,7 @@ async function decidePrecondition(
 async function offerAfterQueueFromReview(
   summary: MobileReviewSummary,
 ): Promise<void> {
+  void noteSessionEnd();
   pendingSessionSummary = summary;
   if (!currentUserId) {
     renderSessionSummary(summary);
@@ -3766,7 +3774,7 @@ async function refresh(userId: string): Promise<void> {
     startReviewButton.disabled = true;
     nav.setDueBadge(0);
     hideQueueOffer();
-    await updateReminderDue(0);
+    await reminderNotes.note({ cards: 0 });
     return;
   }
   const queue = await buildReviewQueue(db, { userId, onePerAtom: true });
@@ -3778,13 +3786,13 @@ async function refresh(userId: string): Promise<void> {
     queueList.replaceChildren();
     startReviewButton.disabled = true;
     nav.setDueBadge(0);
-    await updateReminderDue(0);
+    await reminderNotes.note({ cards: 0 });
     await renderDashboardOffers(userId);
     return;
   }
   hideQueueOffer();
   renderQueue(queue);
-  await updateReminderDue(queue.reviewCount + queue.relearnCount);
+  await noteDueCards(queue);
 }
 
 async function restoreReviewSession(userId: string): Promise<void> {
@@ -4312,6 +4320,7 @@ const habits: HabitsController = createHabitsController({
     get: () => readHabitsShown(localStorage),
     set: (on) => writeHabitsShown(localStorage, on),
   },
+  habitOpen: (habitOpen) => void reminderNotes.note({ habitOpen }),
   paint: createHabitsPainter(
     habitsPage,
     { t, tf, locale: getLocale },
@@ -4531,6 +4540,7 @@ stopReviewButton.addEventListener("click", async () => {
       return;
     }
     renderSessionSummary(await reviewSession.finish());
+    void noteSessionEnd();
   } catch (error) {
     setReviewStatus(
       tf("session_end_failed", { error: errorMessage(error) }),
@@ -6020,12 +6030,27 @@ function renderReminderControls(): void {
   reminderTime.value = formatTimeInput(reminderConfig);
 }
 
-/** Best-effort: hand the latest due count to the native reminder store. */
-async function updateReminderDue(dueCount: number): Promise<void> {
+/** New cards are an offer, not something that is due. */
+function noteDueCards(queue: {
+  reviewCount: number;
+  relearnCount: number;
+}): Promise<void> {
+  return reminderNotes.note({ cards: queue.reviewCount + queue.relearnCount });
+}
+
+/**
+ * A session changes what is due and can tick the habit for ZAM cards. The
+ * learner may close the app on its summary, so the reminder has to know now.
+ */
+async function noteSessionEnd(): Promise<void> {
+  if (!currentUserId) return;
+  void habits.refresh();
   try {
-    await invoke("reminder_update_due", { count: Math.max(0, dueCount) });
+    await noteDueCards(
+      await buildReviewQueue(db, { userId: currentUserId, onePerAtom: true }),
+    );
   } catch {
-    // The daily reminder is best-effort and must never break the queue view.
+    // Offline: the dashboard asks again.
   }
 }
 

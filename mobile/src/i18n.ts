@@ -4,7 +4,7 @@
  * German is the source and English the second reference-pair language; both
  * tables are kept complete so `t()` rarely falls back. The active locale comes
  * from the paired `settings.locale`, or `navigator.language` before pairing.
- * Native plugin strings (voice/reminder Kotlin) stay out of this pass.
+ * Native plugin strings (voice Kotlin) stay out of this pass.
  */
 
 export type Locale = "de" | "en";
@@ -707,7 +707,12 @@ const DE: Messages = {
   // Settings
   settings_kicker: "Einstellungen",
   reminder_heading: "Erinnerung",
-  reminder_toggle: "Tägliche Erinnerung an fällige Karten",
+  reminder_toggle: "Tägliche Erinnerung",
+  reminder_toggle_hint:
+    "Sie erinnert dich an fällige Karten und offene Gewohnheiten. Ist alles erledigt, bleibt sie still, bis du ZAM wieder öffnest.",
+  reminder_cards_one: "1 Karte ist fällig",
+  reminder_cards: "{count} Karten sind fällig",
+  reminder_habits: "Zeit für deine Gewohnheiten",
   reminder_time_label: "Uhrzeit",
   device_heading: "Gerät",
   device_desc:
@@ -1400,7 +1405,12 @@ const EN: Messages = {
     "{completion}: {done} of {total} {cards}, {again}× “Again”. Next due: {next}.",
   settings_kicker: "Settings",
   reminder_heading: "Reminder",
-  reminder_toggle: "Daily reminder for due cards",
+  reminder_toggle: "Daily reminder",
+  reminder_toggle_hint:
+    "It reminds you of due cards and open habits. Once everything is done, it stays silent until you open ZAM again.",
+  reminder_cards_one: "1 card is due",
+  reminder_cards: "{count} cards are due",
+  reminder_habits: "Time for your habits",
   reminder_time_label: "Time",
   device_heading: "Device",
   device_desc: "Pair with a different server database or a different learner.",

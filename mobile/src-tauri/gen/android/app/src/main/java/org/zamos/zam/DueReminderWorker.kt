@@ -12,9 +12,10 @@ import androidx.work.Worker
 import androidx.work.WorkerParameters
 
 /**
- * Posts the daily due-card reminder from the last count the app stored. No
- * stored count, an empty queue, or disabled notifications means no
- * notification — the reminder never nags (FR-5, no gamification).
+ * Posts the daily reminder with the text the app stored last. The app words it
+ * (`mobile/src/reminder.ts`) for due cards and open habits. An empty text or
+ * disabled notifications means no notification — the reminder never nags
+ * (FR-5, no gamification).
  */
 class DueReminderWorker(
   context: Context,
@@ -23,17 +24,14 @@ class DueReminderWorker(
   @SuppressLint("MissingPermission")
   override fun doWork(): Result {
     val context = applicationContext
-    val dueCount = context
-      .getSharedPreferences(ReminderStore.PREFS, Context.MODE_PRIVATE)
-      .getInt(ReminderStore.KEY_DUE_COUNT, 0)
-    if (dueCount <= 0) return Result.success()
+    val text = storedText(context)
+    if (text.isEmpty()) return Result.success()
 
     val manager = NotificationManagerCompat.from(context)
     if (!manager.areNotificationsEnabled()) return Result.success()
 
     ensureChannel(context)
 
-    val text = if (dueCount == 1) "1 Karte ist fällig" else "$dueCount Karten sind fällig"
     val builder = NotificationCompat.Builder(context, CHANNEL_ID)
       .setSmallIcon(R.drawable.ic_stat_reminder)
       .setContentTitle("ZAM")
@@ -61,13 +59,24 @@ class DueReminderWorker(
     }
   }
 
+  /**
+   * An update can install without the app being opened. Until it is, only the
+   * due count of the older version is there.
+   */
+  private fun storedText(context: Context): String {
+    val preferences = context.getSharedPreferences(ReminderStore.PREFS, Context.MODE_PRIVATE)
+    preferences.getString(ReminderStore.KEY_TEXT, null)?.let { return it }
+    val hadDueCards = preferences.getInt(ReminderStore.KEY_OLD_DUE_COUNT, 0) > 0
+    return if (hadDueCards) "Karten sind fällig" else ""
+  }
+
   private fun ensureChannel(context: Context) {
     if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return
     val channel = NotificationChannel(
       CHANNEL_ID,
-      "Fällige Wiederholungen",
+      "Tägliche Erinnerung",
       NotificationManager.IMPORTANCE_DEFAULT,
-    ).apply { description = "Tägliche Erinnerung an fällige Karten" }
+    ).apply { description = "Fällige Karten und offene Gewohnheiten" }
     context.getSystemService(NotificationManager::class.java)
       ?.createNotificationChannel(channel)
   }

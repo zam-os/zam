@@ -20,9 +20,10 @@ class ReminderScheduleArgs {
   var initialDelayMs: Long = 0
 }
 
+/** The app also sends `badge`, which only iOS shows. */
 @InvokeArg
-class ReminderDueArgs {
-  var count: Int = 0
+class ReminderMessageArgs {
+  var text: String = ""
 }
 
 @TauriPlugin(
@@ -61,10 +62,11 @@ class ReminderPlugin(private val activity: Activity) : Plugin(activity) {
   }
 
   @Command
-  fun updateDueCount(invoke: Invoke) {
-    val args = invoke.parseArgs(ReminderDueArgs::class.java)
+  fun updateMessage(invoke: Invoke) {
+    val args = invoke.parseArgs(ReminderMessageArgs::class.java)
     preferences.edit()
-      .putInt(ReminderStore.KEY_DUE_COUNT, args.count.coerceAtLeast(0))
+      .putString(ReminderStore.KEY_TEXT, args.text)
+      .remove(ReminderStore.KEY_OLD_DUE_COUNT)
       .commit()
     invoke.resolve()
   }
@@ -74,8 +76,11 @@ class ReminderPlugin(private val activity: Activity) : Plugin(activity) {
   }
 }
 
-/** Shared preference names for the reminder due count, read by the worker. */
+/** Shared preference names for the reminder text, read by the worker. */
 object ReminderStore {
   const val PREFS = "zam_reminder"
-  const val KEY_DUE_COUNT = "due_count"
+  const val KEY_TEXT = "text"
+
+  /** Written by versions that worded the notification here. */
+  const val KEY_OLD_DUE_COUNT = "due_count"
 }

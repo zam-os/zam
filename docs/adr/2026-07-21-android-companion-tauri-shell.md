@@ -5,7 +5,9 @@
 offline-writable synced replica superseded by
 [2026-07-23](2026-07-23-online-only-server-db-and-mobile-gating.md)** (online-only
 server DB; remote primary writes). Shell stack (Tauri 2, kernel-in-WebView,
-IPC provider) remains.
+IPC provider) remains. What the daily reminder covers is amended by
+[2026-12-22](2026-12-22-habit-tracker.md): open habits too, worded in the
+WebView.
 **Deciders:** Thomas (project owner)
 **Related:**
 [2026-05-31b-tauri-active-recall-studio.md](2026-05-31b-tauri-active-recall-studio.md) ·

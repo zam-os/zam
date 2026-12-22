@@ -215,6 +215,8 @@ export interface HabitsControllerDeps {
   errorMessage(error: unknown): string;
   /** Whether this device shows habits at all. */
   shown: { get(): boolean; set(on: boolean): void };
+  /** For the daily reminder: whether a habit of today is still open. */
+  habitOpen(open: boolean): void;
 }
 
 export interface HabitsController {
@@ -419,10 +421,18 @@ export function createHabitsController(
     // An answer can come after the night it was asked in. It must not bring
     // back a day that is over.
     if (mine.changes === 0 && (after || isChange)) {
-      if (stored && !isHabitDayOver(stored)) day = stored;
-      else if (problem) day = null;
+      if (stored && !isHabitDayOver(stored)) {
+        day = stored;
+        tellReminder(day);
+      } else if (problem) day = null;
     }
     return problem ?? "done";
+  }
+
+  /** A habit that is hidden here is no reason for a reminder either. */
+  function tellReminder(on: HabitDay | null): void {
+    const open = on?.habits.some((habit) => !habit.done) ?? false;
+    deps.habitOpen(open && deps.shown.get());
   }
 
   /** Whether there is nothing to show because nothing could be read. */
@@ -449,6 +459,10 @@ export function createHabitsController(
       // wakes up may not have its network yet.
       noteRead(outcome);
       if (outcome === "done") failure = null;
+      // No network says nothing about habits, but a library without any does.
+      else if (hasNoHabits(outcome.failure)) tellReminder(null);
+    } else {
+      tellReminder(null);
     }
     paint();
   }

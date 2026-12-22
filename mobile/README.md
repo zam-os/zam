@@ -28,7 +28,7 @@ not as the entrance.
   key.
 - **Multiple devices**: move the whole library onto a Turso database from
   Settings. The local copy stays as a backup.
-- **Statistics**, daily reminders, de/en.
+- **Statistics**, one daily reminder for due cards and open habits, de/en.
 - **Habits** on the Heute tab: a few daily routines to tick, above the due
   cards, with habits of one's own, an order and pauses
   ([ADR 2026-12-22](../docs/adr/2026-12-22-habit-tracker.md)).
@@ -152,7 +152,7 @@ terminates the app on first camera access without it.
 | Capability | Android | iOS |
 | --- | --- | --- |
 | Credential store | Keystore + AES-GCM envelope | Keychain (`SecurePairingPlugin.swift`) |
-| Daily reminder | WorkManager, count read at fire time | `UNCalendarNotificationTrigger`, count baked in at schedule time |
+| Daily reminder | WorkManager, text read at fire time | `UNCalendarNotificationTrigger`, text baked in at schedule time |
 | On-device evaluation | Gemini Nano (AICore) | none — no supported iPad or iPhone in the field-test range meets the Apple Intelligence floor |
 | Voice mode | foreground service | not ported |
 | Share-sheet capture | `ACTION_SEND` intent | not ported (needs a Share Extension) |

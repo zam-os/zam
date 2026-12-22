@@ -25,8 +25,9 @@ struct SchedulePayload {
 #[cfg(mobile)]
 #[derive(Serialize)]
 #[serde(rename_all = "camelCase")]
-struct DuePayload {
-    count: i64,
+struct MessagePayload {
+    text: String,
+    badge: i64,
 }
 
 #[cfg(mobile)]
@@ -79,7 +80,7 @@ pub async fn reminder_request_permissions<R: Runtime>(
         .map_err(|error| error.to_string())
 }
 
-/// Schedule (or cancel) the daily due-reminder WorkManager job. `initial_delay_ms`
+/// Schedule (or cancel) the daily reminder. `initial_delay_ms`
 /// is the wait until the next configured local time, computed in the WebView.
 #[cfg(mobile)]
 #[tauri::command]
@@ -101,13 +102,25 @@ pub fn reminder_schedule<R: Runtime>(
         .map_err(|error| error.to_string())
 }
 
-/// Store the latest due count so the worker can render it without database access.
+/// Hand over what the next reminder says. An empty `text` keeps it silent. The
+/// WebView words it (`mobile/src/reminder.ts`), so the native side needs neither
+/// the library nor a translation.
 #[cfg(mobile)]
 #[tauri::command]
-pub fn reminder_update_due<R: Runtime>(app: AppHandle<R>, count: i64) -> Result<(), String> {
+pub fn reminder_update<R: Runtime>(
+    app: AppHandle<R>,
+    text: String,
+    badge: i64,
+) -> Result<(), String> {
     app.state::<Reminder<R>>()
         .0
-        .run_mobile_plugin::<serde_json::Value>("updateDueCount", DuePayload { count: count.max(0) })
+        .run_mobile_plugin::<serde_json::Value>(
+            "updateMessage",
+            MessagePayload {
+                text,
+                badge: badge.max(0),
+            },
+        )
         .map(|_| ())
         .map_err(|error| error.to_string())
 }
@@ -132,6 +145,6 @@ pub fn reminder_schedule(_enabled: bool, _initial_delay_ms: i64) -> Result<(), S
 
 #[cfg(not(mobile))]
 #[tauri::command]
-pub fn reminder_update_due(_count: i64) -> Result<(), String> {
+pub fn reminder_update(_text: String, _badge: i64) -> Result<(), String> {
     Ok(())
 }

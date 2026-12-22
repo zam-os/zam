@@ -86,7 +86,7 @@ pub fn run() {
             reminder::reminder_check_permissions,
             reminder::reminder_request_permissions,
             reminder::reminder_schedule,
-            reminder::reminder_update_due,
+            reminder::reminder_update,
             on_device_llm::on_device_llm_check_status,
             on_device_llm::on_device_llm_ensure_ready,
             on_device_llm::on_device_llm_generate,

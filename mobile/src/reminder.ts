@@ -1,12 +1,15 @@
 /**
- * Daily due-reminder configuration and scheduling helpers.
+ * The daily reminder: when it comes, what it says, and when it stays silent.
  *
- * FR-5: one configurable daily notification with the due count, no streaks or
- * gamification. The pure logic here (config validation, next-occurrence delay)
- * is unit-tested; the native WorkManager job and notification live in the
- * Android `ReminderPlugin`/`DueReminderWorker`, which reads the last due count
- * the app stored. The count is therefore as fresh as the last app open — a
- * deliberate simplicity tradeoff recorded in the ADR.
+ * FR-5: one configurable daily notification, no streaks or gamification. It
+ * covers due cards and open habits (ADR 2026-12-22 Decision 8); there is no
+ * second one. Everything that can be decided is decided here and unit-tested.
+ * The native side (`ReminderPlugin.kt` with `DueReminderWorker.kt`, and
+ * `ReminderPlugin.swift`) gets a finished text and shows it at the set time,
+ * or nothing when the text is empty.
+ *
+ * Neither platform asks the library again, so the text is as fresh as the last
+ * time the app was open — a deliberate simplicity tradeoff recorded in the ADR.
  */
 
 export interface ReminderConfig {
@@ -82,4 +85,107 @@ export function millisUntilNext(
     target.setDate(target.getDate() + 1);
   }
   return target.getTime() - now.getTime();
+}
+
+/** What the app knew when it was last open. */
+export interface ReminderState {
+  /** Cards that were due. */
+  cards: number;
+  /** Whether a habit of that day was still open. */
+  habitOpen: boolean;
+}
+
+export const REMINDER_STATE_STORAGE_KEY = "zam.mobile-reminder-state.v1";
+
+/** Null until the app has looked at the library once. */
+export function parseReminderState(raw: string | null): ReminderState | null {
+  if (!raw) return null;
+  try {
+    const value = JSON.parse(raw) as Partial<ReminderState> | null;
+    if (!value) return null;
+    return {
+      cards: clampInt(value.cards, 0, Number.MAX_SAFE_INTEGER, 0),
+      habitOpen: value.habitOpen === true,
+    };
+  } catch {
+    return null;
+  }
+}
+
+/** What the phone shows. An empty text means no notification at all. */
+export interface ReminderMessage {
+  text: string;
+  /** The number on the app icon (iOS): cards only, a habit is not a debt. */
+  badge: number;
+}
+
+export interface ReminderWords {
+  t(key: string): string;
+  tf(key: string, params: Record<string, string | number>): string;
+}
+
+/**
+ * The habits have no number and no name here. The text can come on a later day,
+ * iOS repeats it word for word until ZAM is opened again, and a lock screen is
+ * no place for someone's evenings.
+ */
+export function reminderMessage(
+  { cards, habitOpen }: ReminderState,
+  { t, tf }: ReminderWords,
+): ReminderMessage {
+  const parts: string[] = [];
+  if (cards === 1) parts.push(t("reminder_cards_one"));
+  if (cards > 1) parts.push(tf("reminder_cards", { count: cards }));
+  if (habitOpen) parts.push(t("reminder_habits"));
+  return { text: parts.join(" · "), badge: cards };
+}
+
+export interface ReminderNotes {
+  /** Part of the state changed. */
+  note(change: Partial<ReminderState>): Promise<void>;
+  /** The learner's language changed. */
+  translate(): Promise<void>;
+}
+
+/**
+ * Keeps the state between two starts and hands the phone the text for it. Due
+ * cards and habits are read at different moments, so each brings its own part.
+ * Best effort: it never fails, because it must not break the page that calls it.
+ */
+export function createReminderNotes(deps: {
+  storage: Pick<Storage, "getItem" | "setItem">;
+  words: ReminderWords;
+  send(message: ReminderMessage): Promise<unknown>;
+}): ReminderNotes {
+  let state = parseReminderState(
+    deps.storage.getItem(REMINDER_STATE_STORAGE_KEY),
+  );
+  /** What the phone has, as far as this start of the app knows. */
+  let sent: string | null = null;
+
+  async function translate(): Promise<void> {
+    if (!state) return;
+    const message = reminderMessage(state, deps.words);
+    const next = JSON.stringify(message);
+    if (next === sent) return;
+    sent = next;
+    try {
+      await deps.send(message);
+    } catch {
+      if (sent === next) sent = null;
+    }
+  }
+
+  return {
+    translate,
+    async note(change) {
+      state = { cards: 0, habitOpen: false, ...state, ...change };
+      try {
+        deps.storage.setItem(REMINDER_STATE_STORAGE_KEY, JSON.stringify(state));
+      } catch {
+        // The phone still gets its text.
+      }
+      await translate();
+    },
+  };
 }
