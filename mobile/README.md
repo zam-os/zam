@@ -30,7 +30,8 @@ not as the entrance.
   Settings. The local copy stays as a backup.
 - **Statistics**, daily reminders, de/en.
 - **Habits** on the Heute tab: a few daily routines to tick, above the due
-  cards ([ADR 2026-12-22](../docs/adr/2026-12-22-habit-tracker.md)).
+  cards, with habits of one's own, an order and pauses
+  ([ADR 2026-12-22](../docs/adr/2026-12-22-habit-tracker.md)).
 - **Knowledge atlas** on the Fortschritt tab: the Studio's outline of one
   lens, with each region's condition in words and the learner's own due
   counts. It only reads; *Wiederholen* reviews a region's due cards in the

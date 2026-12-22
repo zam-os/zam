@@ -72,15 +72,20 @@ export interface Habit {
 /** `before`: the habit had not started (again) yet, so nothing was missed. */
 export type HabitDayState = "done" | "open" | "before";
 
+/** Who ticked a day: the learner, or the review log. */
+export type HabitDoneBy = "check" | "reviews";
+
 export interface HabitWeekDay {
   day: string;
   state: HabitDayState;
+  /** Null unless the day is done. Only a learner's own tick can go back. */
+  done_by: HabitDoneBy | null;
 }
 
 export interface HabitToday extends Habit {
   done: boolean;
-  /** Who ticked today: the learner, or the review log. */
-  done_by: "check" | "reviews" | null;
+  /** Who ticked today. */
+  done_by: HabitDoneBy | null;
   /** The last seven days, oldest first, ending today. */
   week: HabitWeekDay[];
   done_days: number;
@@ -113,8 +118,6 @@ export type GetHabitDayInput = HabitContext;
 
 export interface AdoptHabitStartersInput extends HabitContext {
   starterIds: readonly string[];
-  /** Starters to set aside in the same step, for a list that was edited. */
-  pauseStarterIds?: readonly string[];
   locale: SupportedLocale;
 }
 
@@ -173,17 +176,18 @@ export class HabitRuleError extends Error {
 
 // ── Text and days ────────────────────────────────────────────────────────────
 
-const TEXT_MAX = 80;
+/** Longest title, cue and short form. */
+export const HABIT_TEXT_MAX = 80;
 
 function cleanText(value: string, label: string, required: boolean): string {
   const text = value.trim();
   if (required && text.length === 0) {
     throw new HabitRuleError("text", `${label} must not be empty`);
   }
-  if (text.length > TEXT_MAX) {
+  if (text.length > HABIT_TEXT_MAX) {
     throw new HabitRuleError(
       "text",
-      `${label} must be at most ${TEXT_MAX} characters`,
+      `${label} must be at most ${HABIT_TEXT_MAX} characters`,
     );
   }
   if (/\p{Cc}/u.test(text)) {
@@ -335,16 +339,6 @@ async function insertHabit(
     );
 }
 
-async function pauseRow(
-  db: Database,
-  habit: Habit,
-  clock: Clock,
-): Promise<void> {
-  await db
-    .prepare("UPDATE habits SET paused_on = ?, updated_at = ? WHERE id = ?")
-    .run(clock.today, nowIso(clock.now), habit.id);
-}
-
 /** Number these habits 1, 2, 3 … in the order given. */
 async function writeOrder(
   db: Database,
@@ -452,7 +446,7 @@ async function readDay(
     .prepare("SELECT day FROM habit_short_days WHERE user_id = ?")
     .get(userId)) as { day: string } | undefined;
 
-  const doneBy = (habit: Habit, day: string): HabitToday["done_by"] => {
+  const doneBy = (habit: Habit, day: string): HabitDoneBy | null => {
     if (habit.starter_id === REVIEWS_STARTER_ID && reviewed.has(day)) {
       return "reviews";
     }
@@ -466,9 +460,10 @@ async function readDay(
     habits: active.map((habit) => {
       const week = days.map((day): HabitWeekDay => {
         if (day < countsFrom(habit, clock.today)) {
-          return { day, state: "before" };
+          return { day, state: "before", done_by: null };
         }
-        return { day, state: doneBy(habit, day) ? "done" : "open" };
+        const by = doneBy(habit, day);
+        return { day, state: by ? "done" : "open", done_by: by };
       });
       const today = doneBy(habit, clock.today);
       return {
@@ -520,28 +515,18 @@ async function changeHabits(
  *
  * A starter added later takes its place in the day. Once the learner has
  * arranged the list or added a habit of their own, it goes to the end.
- *
- * Pausing others belongs to the same step, so that an edited list is saved as
- * a whole or not at all.
  */
 export async function adoptHabitStarters(
   db: Database,
   input: AdoptHabitStartersInput,
 ): Promise<HabitDay> {
   const wanted = new Set(input.starterIds);
-  const unwanted = new Set(input.pauseStarterIds);
-  for (const id of [...wanted, ...unwanted]) {
+  for (const id of wanted) {
     if (!habitStarter(id)) {
       throw new HabitRuleError("unknown_starter", `Unknown starter: ${id}`);
     }
   }
-  return changeHabits(db, input, async (tx, before, clock) => {
-    for (const habit of activeHabits(before)) {
-      if (habit.starter_id && unwanted.has(habit.starter_id)) {
-        await pauseRow(tx, habit, clock);
-      }
-    }
-    const habits = await loadHabits(tx, input.userId);
+  return changeHabits(db, input, async (tx, habits, clock) => {
     const known = new Map(habits.map((habit) => [habit.starter_id, habit]));
     const chosen = HABIT_STARTERS.filter((starter) => {
       const habit = known.get(starter.id);
@@ -662,7 +647,10 @@ export async function pauseHabit(
 ): Promise<HabitDay> {
   return changeHabits(db, input, async (tx, habits, clock) => {
     const habit = requireHabit(habits, input.habitId);
-    if (habit.paused_on === null) await pauseRow(tx, habit, clock);
+    if (habit.paused_on !== null) return;
+    await tx
+      .prepare("UPDATE habits SET paused_on = ?, updated_at = ? WHERE id = ?")
+      .run(clock.today, nowIso(clock.now), habit.id);
   });
 }
 

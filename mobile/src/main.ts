@@ -271,9 +271,9 @@ import {
   type PreconditionOffer,
 } from "./study-offers.js";
 import { createMobileAtlas, kernelAtlasSource } from "./atlas.js";
+import { createHabitsPainter, habitsElements } from "./habits-painter.js";
 import {
   createHabitsController,
-  createHabitsPainter,
   habitError,
   type HabitsController,
   kernelHabitsSource,
@@ -4300,8 +4300,10 @@ const atlas = createMobileAtlas(
   },
 );
 
-// The habits on "Heute" (ADR 2026-12-22, plan phase 2).
+// The habits on "Heute" (ADR 2026-12-22, plan phases 2 and 3).
 const habitsShown = element<HTMLInputElement>("habits-shown");
+const habitsPage = habitsElements();
+wireExternalLink(habitsPage.why, openUrl);
 const habits: HabitsController = createHabitsController({
   source: kernelHabitsSource(db, () => currentUserId, getLocale),
   locale: getLocale,
@@ -4311,27 +4313,8 @@ const habits: HabitsController = createHabitsController({
     set: (on) => writeHabitsShown(localStorage, on),
   },
   paint: createHabitsPainter(
-    {
-      section: element<HTMLElement>("habits"),
-      adjust: element<HTMLButtonElement>("habits-adjust"),
-      body: element<HTMLElement>("habits-body"),
-      list: element<HTMLUListElement>("habits-list"),
-      hardDay: element<HTMLInputElement>("habits-hard-day"),
-      status: element<HTMLElement>("habits-status"),
-      offer: element<HTMLElement>("habits-offer"),
-      offerOpen: element<HTMLButtonElement>("habits-offer-open"),
-      offerDismiss: element<HTMLButtonElement>("habits-offer-dismiss"),
-      dismissed: element<HTMLElement>("habits-dismissed"),
-      failed: element<HTMLElement>("habits-failed"),
-      retry: element<HTMLButtonElement>("habits-retry"),
-      chooser: element<HTMLFormElement>("habits-chooser"),
-      chooserTitle: element<HTMLElement>("habits-chooser-title"),
-      chooserList: element<HTMLUListElement>("habits-chooser-list"),
-      chooserStatus: element<HTMLElement>("habits-chooser-status"),
-      chooserSave: element<HTMLButtonElement>("habits-chooser-save"),
-      chooserCancel: element<HTMLButtonElement>("habits-chooser-cancel"),
-    },
-    { t, tf },
+    habitsPage,
+    { t, tf, locale: getLocale },
     () => habits,
   ),
 });

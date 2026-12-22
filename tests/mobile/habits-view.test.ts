@@ -1,5 +1,5 @@
 /**
- * The habits on the "Heute" tab (ADR 2026-12-22, plan phase 2): the
+ * The habits on the "Heute" tab (ADR 2026-12-22, plan phases 2 and 3): the
  * controller on the real kernel, through the same provider the phone uses.
  */
 
@@ -18,38 +18,43 @@ import {
 } from "vitest";
 import {
   createHabitsController,
-  createHabitsPainter,
-  type HabitChoice,
+  dayWords,
   type HabitsController,
-  type HabitsElements,
   type HabitsSource,
   type HabitsState,
   habitError,
   habitRow,
   kernelHabitsSource,
   readHabitsShown,
+  whyWords,
   writeHabitsShown,
 } from "../../mobile/src/habits-view.js";
-import { messageKeys, setLocale, t, tf } from "../../mobile/src/i18n.js";
+import {
+  getLocale,
+  messageKeys,
+  setLocale,
+  t,
+  tf,
+} from "../../mobile/src/i18n.js";
 import { createTauriDatabase } from "../../mobile/src/provider.js";
 import { ensureSchemaAndMigrations } from "../../src/kernel/db/provision.js";
 import type { Database } from "../../src/kernel/db/types.js";
 import {
   createHabit,
+  deleteHabit,
   getHabitDay,
-  type HabitDay,
+  HABIT_TEXT_MAX,
   HabitRuleError,
   type HabitToday,
   pauseHabit,
 } from "../../src/kernel/habits/habit.js";
-import { AcademyElement } from "../helpers/academy-dom.js";
 import {
   createTauriInvokeStub,
   type TauriInvokeStub,
 } from "../helpers/tauri-invoke-stub.js";
 
 const userId = "me";
-const words = { t, tf };
+const words = { t, tf, locale: getLocale };
 const read = (path: string) =>
   readFileSync(join(import.meta.dirname, "..", "..", path), "utf-8");
 
@@ -71,6 +76,19 @@ describe("habits on Heute", () => {
   };
   const rows = () =>
     list().day.habits.map((habit) => habitRow(habit, false, words));
+  /** The state, if this view is shown. */
+  const at = <V extends HabitsState["view"]>(view: V) => {
+    const state = now();
+    if (state.view !== view) throw new Error(`shows ${state.view}`);
+    return state as HabitsState & { view: V };
+  };
+  const titles = () => at("manage").day.habits.map((habit) => habit.title);
+  const idOf = async (title: string): Promise<string> => {
+    const { habits: active, paused } = await source.read();
+    const habit = [...active, ...paused].find((h) => h.title === title);
+    if (!habit) throw new Error(`no habit "${title}"`);
+    return habit.id;
+  };
 
   // Setting up a library takes seconds on a slow disk (the Windows ARM runner
   // needed more than ten for some). One is set up, and every test gets a copy.
@@ -101,12 +119,13 @@ describe("habits on Heute", () => {
       () => "de",
     );
     habits = createHabitsController({
-      source: {
-        read: () => source.read(),
-        choose: (change) => source.choose(change),
-        tick: (id, day, done) => source.tick(id, day, done),
-        hardDay: (short) => source.hardDay(short),
-      },
+      // Looked up at each call, so a test can put another one in its place.
+      source: new Proxy({} as HabitsSource, {
+        get:
+          (_, name: keyof HabitsSource) =>
+          (...args: never[]) =>
+            (source[name] as (...given: never[]) => unknown)(...args),
+      }),
       locale: () => "de",
       paint: (state) => void painted.push(state),
       errorMessage: (error) => habitError(error, words),
@@ -126,7 +145,7 @@ describe("habits on Heute", () => {
 
   async function adopt(...ids: string[]): Promise<void> {
     await habits.refresh();
-    habits.openChooser();
+    habits.open();
     await habits.choose(ids);
   }
 
@@ -134,17 +153,13 @@ describe("habits on Heute", () => {
     it("comes first, with three starters marked and nothing written yet", async () => {
       await habits.refresh();
       expect(now()).toEqual({ view: "offer" });
-      habits.openChooser();
-      const state = now();
-      if (state.view !== "choose") throw new Error("no chooser");
-      expect(state.from).toBe("offer");
-      expect(state.choices).toHaveLength(5);
-      expect(state.choices.filter((c) => c.checked).map((c) => c.id)).toEqual([
-        "zam-cards",
-        "walk",
-        "evening-reset",
-      ]);
-      habits.closeChooser();
+      habits.open();
+      const { suggestions } = at("choose");
+      expect(suggestions).toHaveLength(5);
+      expect(suggestions.filter((s) => s.preselected).map((s) => s.id)).toEqual(
+        ["zam-cards", "walk", "evening-reset"],
+      );
+      habits.back();
       expect(now()).toEqual({ view: "offer" });
       expect((await getHabitDay(db, { userId })).habits).toEqual([]);
     });
@@ -166,117 +181,42 @@ describe("habits on Heute", () => {
       await habits.setShown(true);
       expect(rows().map((row) => row.text)).toEqual(["10 Minuten gehen"]);
     });
-  });
 
-  describe("the choice", () => {
-    it("adds what is marked, sets aside what is not, and leaves own habits alone", async () => {
-      await adopt("walk", "evening-reset");
-      await createHabit(db, { userId, title: "Tagebuch" });
-      await habits.refresh();
-      habits.openChooser();
-      const state = now();
-      if (state.view !== "choose") throw new Error("no chooser");
-      expect(state.from).toBe("list");
-      expect(state.choices.filter((c) => c.checked).map((c) => c.id)).toEqual([
-        "walk",
-        "evening-reset",
-      ]);
-
-      await habits.choose(["evening-reset", "vegetables"]);
-      expect(rows().map((row) => row.text)).toEqual([
-        "12 Minuten Tagesreset",
-        "Tagebuch",
-        "Gemüse oder Obst dazu",
-      ]);
-      const { paused } = list().day;
-      expect(paused.map((habit) => habit.starter_id)).toEqual(["walk"]);
+    it("leads someone who marks nothing to the list, where there is room for their own", async () => {
+      await adopt();
+      expect(at("manage").day.habits).toEqual([]);
+      expect(at("manage").suggestions).toHaveLength(5);
     });
 
-    it("saves only what was changed, so another device's habit survives", async () => {
+    it("leads someone who set everything aside to their habits, not to the recommendation", async () => {
       await adopt("walk");
-      habits.openChooser();
-      await kernelHabitsSource(
-        db,
-        () => userId,
-        () => "de",
-      ).choose({ adopt: ["vegetables"], pause: [] });
-      await habits.choose(["walk", "evening-reset"]);
-      expect(rows().map((row) => row.text)).toEqual([
-        "Gemüse oder Obst dazu",
-        "10 Minuten gehen",
-        "12 Minuten Tagesreset",
-      ]);
-    });
-
-    it("leaves a habit alone whose starter only a newer ZAM knows", async () => {
-      await adopt("walk", "evening-reset");
-      await db
-        .prepare("UPDATE habits SET starter_id = ? WHERE starter_id = ?")
-        .run("from-the-future", "walk");
+      await pauseHabit(db, { userId, habitId: rows()[0].id });
       await habits.refresh();
-      habits.openChooser();
-      const state = now();
-      if (state.view !== "choose") throw new Error("no chooser");
-      expect(state.choices.filter((c) => c.checked).map((c) => c.id)).toEqual([
-        "evening-reset",
-      ]);
-      await habits.choose(["vegetables"]);
-      expect(rows().map((row) => row.text)).toEqual([
-        "10 Minuten gehen",
-        "Gemüse oder Obst dazu",
-      ]);
-      expect(list().day.paused.map((habit) => habit.starter_id)).toEqual([
-        "evening-reset",
-      ]);
-    });
-
-    it("recommends nothing to a learner who set every habit aside", async () => {
-      await adopt("walk");
-      habits.openChooser();
-      await habits.choose([]);
       expect(now()).toEqual({ view: "offer" });
-      habits.openChooser();
-      const state = now();
-      if (state.view !== "choose") throw new Error("no chooser");
-      expect(state.choices.filter((c) => c.checked)).toEqual([]);
-      await habits.choose(["walk"]);
-      expect(rows().map((row) => row.text)).toEqual(["10 Minuten gehen"]);
-    });
-
-    it("changes nothing at all when part of the save fails", async () => {
-      await adopt("walk", "evening-reset");
-      await db.exec(
-        `CREATE TRIGGER broken BEFORE INSERT ON habits
-           BEGIN SELECT RAISE(ABORT, 'disk full'); END`,
-      );
-      habits.openChooser();
-      await habits.choose(["air-rooms"]);
-      expect(now()).toMatchObject({ view: "choose", saving: false });
-      habits.closeChooser();
-      expect(rows().map((row) => row.text)).toEqual([
-        "10 Minuten gehen",
-        "12 Minuten Tagesreset",
+      habits.open();
+      expect(at("manage").day.paused.map((h) => h.starter_id)).toEqual([
+        "walk",
       ]);
     });
 
     it("cannot be cancelled or sent twice while it is being saved", async () => {
       await habits.refresh();
-      habits.openChooser();
+      habits.open();
       const real = source;
       const held = gate();
       let calls = 0;
       source = {
         ...source,
-        choose: async (change) => {
+        adopt: async (ids) => {
           calls++;
           await held.opened;
-          return real.choose(change);
+          return real.adopt(ids);
         },
       };
       const from = painted.length;
       const saved = habits.choose(["walk"]);
-      expect(now()).toMatchObject({ view: "choose", saving: true });
-      habits.closeChooser();
+      expect(now()).toMatchObject({ view: "choose", busy: true });
+      habits.back();
       const again = habits.choose(["air-rooms"]);
       held.open();
       await Promise.all([saved, again]);
@@ -286,17 +226,388 @@ describe("habits on Heute", () => {
       expect(views).not.toContain("offer");
     });
 
-    it("keeps the form open with its marks when saving fails", async () => {
+    it("keeps the form open when saving fails", async () => {
       await habits.refresh();
-      habits.openChooser();
-      source = { ...source, choose: async () => fail("network is down") };
+      habits.open();
+      source = { ...source, adopt: async () => fail("network is down") };
       await habits.choose(["air-rooms"]);
-      const state = now();
-      if (state.view !== "choose") throw new Error("no chooser");
-      expect(state.error).toBe("Das hat nicht geklappt: network is down");
-      expect(state.choices.filter((c) => c.checked).map((c) => c.id)).toEqual([
-        "air-rooms",
+      expect(at("choose")).toMatchObject({
+        busy: false,
+        error: "Das hat nicht geklappt: network is down",
+      });
+    });
+  });
+
+  describe("the whole list", () => {
+    it("offers only starters the learner does not have, not even set aside", async () => {
+      await adopt("walk", "evening-reset");
+      await pauseHabit(db, { userId, habitId: await idOf("10 Minuten gehen") });
+      await habits.refresh();
+      habits.open();
+      expect(titles()).toEqual(["12 Minuten Tagesreset"]);
+      expect(at("manage").day.paused.map((h) => h.title)).toEqual([
+        "10 Minuten gehen",
       ]);
+      expect(at("manage").suggestions.map((s) => s.id)).toEqual([
+        "air-rooms",
+        "zam-cards",
+        "vegetables",
+      ]);
+      habits.back();
+      expect(rows()).toHaveLength(1);
+    });
+
+    it("takes a suggestion over and stays open for the next one", async () => {
+      await adopt("evening-reset");
+      habits.open();
+      await habits.adopt("air-rooms");
+      await habits.adopt("walk");
+      expect(titles()).toEqual([
+        "5 bis 10 Minuten stoßlüften",
+        "10 Minuten gehen",
+        "12 Minuten Tagesreset",
+      ]);
+      expect(at("manage").suggestions).toHaveLength(2);
+    });
+
+    it("shows a habit whose starter only a newer ZAM knows, and leaves it alone", async () => {
+      await adopt("walk", "evening-reset");
+      await db
+        .prepare("UPDATE habits SET starter_id = ? WHERE starter_id = ?")
+        .run("from-the-future", "walk");
+      await habits.refresh();
+      habits.open();
+      await habits.adopt("vegetables");
+      expect(titles()).toEqual([
+        "10 Minuten gehen",
+        "12 Minuten Tagesreset",
+        "Gemüse oder Obst dazu",
+      ]);
+      habits.openHabit(await idOf("10 Minuten gehen"));
+      expect(at("habit").lesson).toBeNull();
+    });
+
+    it("adds a habit in the learner's own words", async () => {
+      await adopt("walk");
+      habits.open();
+      habits.openNew();
+      expect(at("form")).toMatchObject({
+        habitId: null,
+        draft: { title: "", cue: "", shortForm: "" },
+      });
+      await habits.save({
+        title: "  Klavier\tüben ",
+        cue: "Wenn die Kinder\n im Bett sind",
+        shortForm: "",
+      });
+      expect(titles()).toEqual(["10 Minuten gehen", "Klavier üben"]);
+      expect(at("manage").day.habits[1]).toMatchObject({
+        starter_id: null,
+        cue: "Wenn die Kinder im Bett sind",
+        short_form: "",
+      });
+    });
+
+    it("asks for a name in the learner's language and keeps the rest", async () => {
+      await adopt("walk");
+      habits.open();
+      habits.openNew();
+      await habits.save({ title: "  ", cue: "Abends", shortForm: "" });
+      expect(at("form")).toMatchObject({
+        busy: false,
+        draft: { cue: "Abends" },
+        error: tf("habits_text", { max: HABIT_TEXT_MAX }),
+      });
+      await habits.save({ title: "Lesen", cue: "Abends", shortForm: "" });
+      expect(titles()).toEqual(["10 Minuten gehen", "Lesen"]);
+      expect(at("manage").error).toBeNull();
+    });
+
+    it("moves a habit at once and keeps the order of quick taps", async () => {
+      await adopt("zam-cards", "walk", "evening-reset");
+      habits.open();
+      const [first, , last] = at("manage").day.habits;
+      const moves = [habits.move(first.id, 1), habits.move(first.id, 1)];
+      expect(titles().at(-1)).toBe("ZAM-Karten wiederholen");
+      expect(at("manage").moved).toEqual({ title: first.title, place: 3 });
+      await Promise.all(moves);
+      const order = [
+        "10 Minuten gehen",
+        "12 Minuten Tagesreset",
+        "ZAM-Karten wiederholen",
+      ];
+      expect(titles()).toEqual(order);
+      expect((await source.read()).habits.map((h) => h.title)).toEqual(order);
+
+      // Already the last one: nothing moves, and nothing is announced.
+      await habits.move(first.id, 1);
+      expect(titles()).toEqual(order);
+      expect(at("manage").moved?.place).toBe(3);
+      await habits.move(last.id, -1);
+      await habits.move(last.id, -1);
+      expect(titles()[0]).toBe("12 Minuten Tagesreset");
+    });
+
+    it("goes back to the stored order with a reason when it could not be saved", async () => {
+      await adopt("walk", "evening-reset");
+      habits.open();
+      source = { ...source, order: async () => fail("HTTP 503") };
+      await habits.move(at("manage").day.habits[0].id, 1);
+      expect(titles()).toEqual(["10 Minuten gehen", "12 Minuten Tagesreset"]);
+      expect(at("manage")).toMatchObject({
+        error: "Das hat nicht geklappt: HTTP 503",
+        moved: null,
+      });
+    });
+
+    it("says that another device changed the list instead of sorting an old one", async () => {
+      await adopt("walk", "evening-reset");
+      habits.open();
+      await createHabit(db, { userId, title: "Tagebuch" });
+      await habits.move(at("manage").day.habits[0].id, 1);
+      expect(at("manage").error).toBe(t("habits_outdated"));
+      expect(titles()).toEqual([
+        "10 Minuten gehen",
+        "12 Minuten Tagesreset",
+        "Tagebuch",
+      ]);
+    });
+  });
+
+  describe("one habit", () => {
+    it("opens from both lists and goes back to the one it came from", async () => {
+      await adopt("walk");
+      const { id } = rows()[0];
+      habits.openHabit(id);
+      expect(at("habit").habit.title).toBe("10 Minuten gehen");
+      expect(at("habit").week).toHaveLength(7);
+      habits.back();
+      expect(now().view).toBe("list");
+      habits.open();
+      habits.openHabit(id);
+      habits.back();
+      expect(now().view).toBe("manage");
+    });
+
+    it("adds a forgotten tick and takes it back, without touching today", async () => {
+      await adopt("walk");
+      await startedOn("2026-01-01");
+      await habits.refresh();
+      const { id } = rows()[0];
+      habits.openHabit(id);
+      const yesterday = () => at("habit").week?.at(-2);
+      const day = yesterday()?.day ?? "";
+      const saved = habits.tick(id, day);
+      expect(yesterday()?.state).toBe("done");
+      habits.back();
+      expect(rows()[0].done).toBe(false);
+      habits.openHabit(id);
+      await saved;
+      expect(yesterday()).toEqual({ day, state: "done", done_by: "check" });
+      expect(await checkedDays()).toEqual([day]);
+      habits.back();
+      expect(rows()[0]).toMatchObject({ done: false, note: "1 von 6 Tagen" });
+
+      await habits.tick(id, day);
+      expect(await checkedDays()).toEqual([]);
+    });
+
+    it("shows the same for today as the list does", async () => {
+      await adopt("walk");
+      const { id } = rows()[0];
+      habits.openHabit(id);
+      const saved = habits.tick(id, at("habit").week?.at(-1)?.day);
+      habits.back();
+      expect(rows()[0].done).toBe(true);
+      await saved;
+      expect(rows()[0]).toMatchObject({ done: true, note: "1 von 1 Tag" });
+    });
+
+    it("does not tick a day before the habit began, nor one ZAM ticked", async () => {
+      await adopt("zam-cards");
+      const { id } = rows()[0];
+      const day = await source.read();
+      const week = day.habits[0].week.map((entry, index) =>
+        index === 5
+          ? ({ ...entry, state: "done", done_by: "reviews" } as const)
+          : entry,
+      );
+      let calls = 0;
+      source = {
+        ...source,
+        read: async () => ({ ...day, habits: [{ ...day.habits[0], week }] }),
+        tick: async () => {
+          calls++;
+          return day;
+        },
+      };
+      await habits.refresh();
+      habits.openHabit(id);
+      expect(week[0].state).toBe("before");
+      await habits.tick(id, week[0].day);
+      await habits.tick(id, week[5].day);
+      await habits.tick(id, "2020-01-01");
+      expect(calls).toBe(0);
+    });
+
+    it("changes the texts and keeps the lesson, for they belong to the learner", async () => {
+      await adopt("evening-reset");
+      habits.openHabit(rows()[0].id);
+      const lesson = at("habit").lesson;
+      expect(lesson?.url).toMatch(/^https:\/\/academy\.zam-os\.org\//);
+      habits.openTexts();
+      expect(at("form").draft).toEqual({
+        title: "12 Minuten Tagesreset",
+        cue: "Nach dem Abendessen",
+        shortForm: "3 Minuten: Müll, Geschirr, Kleidung für morgen",
+      });
+      habits.back();
+      expect(at("habit").habit.title).toBe("12 Minuten Tagesreset");
+      habits.openTexts();
+      await habits.save({ title: "Küche fertig", cue: "", shortForm: "Müll" });
+      expect(at("habit")).toMatchObject({
+        habit: { title: "Küche fertig", cue: "", short_form: "Müll" },
+        lesson,
+      });
+    });
+
+    it("has no lesson where the Academy has none, nor for the learner's own", async () => {
+      await adopt("walk");
+      await createHabit(db, { userId, title: "Tagebuch" });
+      await habits.refresh();
+      for (const { id } of rows()) {
+        habits.openHabit(id);
+        expect(at("habit").lesson).toBeNull();
+        habits.back();
+      }
+    });
+
+    it("pauses and goes on in place, so a slip costs nothing", async () => {
+      await adopt("walk");
+      await habits.tick(rows()[0].id);
+      habits.openHabit(rows()[0].id);
+      await habits.setPaused(true);
+      expect(at("habit").week).toBeNull();
+      expect(at("habit").habit.paused_on).not.toBeNull();
+      await habits.setPaused(false);
+      expect(at("habit").week?.at(-1)?.state).toBe("done");
+
+      await habits.setPaused(true);
+      habits.back();
+      expect(now()).toEqual({ view: "offer" });
+    });
+
+    it("says why a tenth habit cannot go on", async () => {
+      await adopt("walk");
+      const { id } = rows()[0];
+      await pauseHabit(db, { userId, habitId: id });
+      for (let n = 1; n <= 9; n++) {
+        await createHabit(db, { userId, title: `Nummer ${n}` });
+      }
+      await habits.refresh();
+      habits.open();
+      habits.openHabit(id);
+      await habits.setPaused(false);
+      expect(at("habit")).toMatchObject({
+        week: null,
+        error: tf("habits_too_many", { max: 9 }),
+      });
+    });
+
+    it("deletes only on the second tap, with every tick", async () => {
+      await adopt("walk", "evening-reset");
+      const { id } = rows()[0];
+      await habits.tick(id);
+      habits.openHabit(id);
+      await habits.remove();
+      expect(at("habit").armed).toBe(true);
+      expect((await source.read()).habits).toHaveLength(2);
+      await habits.remove();
+      expect(rows().map((row) => row.text)).toEqual(["12 Minuten Tagesreset"]);
+      expect(await checkedDays()).toEqual([]);
+    });
+
+    it.each([
+      ["a tick", (id: string) => habits.tick(id)],
+      ["pausing", () => habits.setPaused(true)],
+      ["leaving the tab", () => habits.refresh()],
+      [
+        "going away and coming back",
+        async (id: string) => {
+          habits.back();
+          habits.openHabit(id);
+        },
+      ],
+    ])("asks again before deleting after %s", async (_, meanwhile) => {
+      await adopt("walk");
+      const { id } = rows()[0];
+      habits.openHabit(id);
+      await habits.remove();
+      await meanwhile(id);
+      expect(at("habit").armed).toBe(false);
+      await habits.remove();
+      const { habits: active, paused } = await source.read();
+      expect([...active, ...paused]).toHaveLength(1);
+    });
+
+    it("keeps the habit open when it could not be deleted", async () => {
+      await adopt("walk");
+      habits.openHabit(rows()[0].id);
+      source = { ...source, remove: async () => fail("HTTP 503") };
+      await habits.remove();
+      await habits.remove();
+      expect(at("habit")).toMatchObject({
+        armed: false,
+        busy: false,
+        error: "Das hat nicht geklappt: HTTP 503",
+      });
+    });
+
+    it("cannot be left or changed again while a change is being saved", async () => {
+      await adopt("walk");
+      habits.openHabit(rows()[0].id);
+      const real = source;
+      const held = gate();
+      let calls = 0;
+      source = {
+        ...source,
+        pause: async (id) => {
+          calls++;
+          await held.opened;
+          return real.pause(id);
+        },
+      };
+      const saved = habits.setPaused(true);
+      expect(at("habit").busy).toBe(true);
+      habits.back();
+      habits.openTexts();
+      expect(now().view).toBe("habit");
+      const others = [habits.setPaused(true), habits.remove()];
+      held.open();
+      await Promise.all([saved, ...others]);
+      expect(calls).toBe(1);
+      expect(at("habit")).toMatchObject({ busy: false, armed: false });
+    });
+
+    it("closes when another device deleted it", async () => {
+      await adopt("walk", "evening-reset");
+      const { id } = rows()[0];
+      habits.open();
+      habits.openHabit(id);
+      await deleteHabit(db, { userId, habitId: id });
+      await habits.refresh();
+      expect(titles()).toEqual(["12 Minuten Tagesreset"]);
+    });
+
+    it("says so when the habit is gone whose texts were just sent", async () => {
+      await adopt("walk", "evening-reset");
+      const { id } = rows()[0];
+      habits.openHabit(id);
+      habits.openTexts();
+      await deleteHabit(db, { userId, habitId: id });
+      await habits.save({ title: "Spazieren", cue: "", shortForm: "" });
+      expect(rows().map((row) => row.text)).toEqual(["12 Minuten Tagesreset"]);
+      expect(list().error).toBe(t("habits_outdated"));
     });
   });
 
@@ -401,6 +712,9 @@ describe("habits on Heute", () => {
         ...day.habits[0],
         done: true,
         done_by: "reviews",
+        week: day.habits[0].week.map((entry, index) =>
+          index === 6 ? { ...entry, state: "done", done_by: "reviews" } : entry,
+        ),
         done_days: 1,
         counted_days: 1,
       };
@@ -477,6 +791,31 @@ describe("habits on Heute", () => {
       expect(rows()[0].done).toBe(false);
       expect(await checkedDays()).toEqual(["2026-12-22"]);
     });
+
+    it("keeps what the learner was writing", async () => {
+      habits.open();
+      habits.openNew();
+      const online = source;
+      source = { ...source, read: async () => fail("offline") };
+      await habits.refresh();
+      expect(at("form").habitId).toBeNull();
+      source = online;
+      await habits.save({ title: "Tagebuch", cue: "", shortForm: "" });
+      expect(at("manage").day.day).toBe("2026-12-23");
+      expect(titles()).toEqual(["10 Minuten gehen", "Tagebuch"]);
+    });
+
+    it("shows the open habit again, with the new week", async () => {
+      habits.openHabit(rows()[0].id);
+      expect(at("habit").week?.at(-1)?.state).toBe("done");
+      const read = habits.refresh();
+      expect(now().view).toBe("hidden");
+      await read;
+      expect(at("habit").week?.slice(-2)).toEqual([
+        { day: "2026-12-22", state: "done", done_by: "check" },
+        { day: "2026-12-23", state: "open", done_by: null },
+      ]);
+    });
   });
 
   describe("another library", () => {
@@ -529,11 +868,51 @@ describe("habits on Heute", () => {
       expect(ticked).toEqual([first.id]);
     });
 
-    it("closes the form and the note of the old one", async () => {
-      await habits.refresh();
-      habits.openChooser();
+    it.each([
+      ["the first choice", () => habits.open()],
+      [
+        "a form",
+        async () => {
+          await habits.choose(["walk"]);
+          habits.open();
+          habits.openNew();
+        },
+      ],
+      ["one habit", () => habits.openHabit(rows()[0].id)],
+    ])("closes %s of the old one", async (name, open) => {
+      await (name === "one habit" ? adopt("walk") : habits.refresh());
+      if (name === "a form") habits.open();
+      await open();
+      expect(now().view).not.toBe("hidden");
       habits.forget();
       expect(now()).toEqual({ view: "hidden", justDismissed: false });
+      await habits.refresh();
+      expect(["offer", "list"]).toContain(now().view);
+    });
+
+    it("lets go of a change that was still being saved", async () => {
+      await adopt("walk");
+      habits.openHabit(rows()[0].id);
+      const real = source;
+      const held = gate();
+      let started = false;
+      source = {
+        ...source,
+        pause: async (id) => {
+          started = true;
+          await held.opened;
+          return real.pause(id);
+        },
+      };
+      const saved = habits.setPaused(true);
+      await vi.waitFor(() => expect(started).toBe(true));
+      habits.forget();
+      source = real;
+      held.open();
+      await saved;
+      await habits.refresh();
+      habits.open();
+      expect(at("manage").busy).toBe(false);
     });
   });
 
@@ -565,6 +944,16 @@ describe("habits on Heute", () => {
       expect(now()).toEqual({ view: "hidden", justDismissed: false });
     });
 
+    it("shows what was saved, also when the read after it fails", async () => {
+      await adopt("walk");
+      habits.open();
+      source = { ...source, read: async () => fail("offline") };
+      const saved = habits.adopt("vegetables");
+      await Promise.all([saved, habits.refresh()]);
+      expect(titles()).toEqual(["Gemüse oder Obst dazu", "10 Minuten gehen"]);
+      expect(at("manage")).toMatchObject({ busy: false, error: null });
+    });
+
     it("keeps the list while a waking phone has no network", async () => {
       await adopt("walk");
       source = { ...source, read: async () => fail("offline") };
@@ -583,6 +972,11 @@ describe("habits on Heute", () => {
     });
   });
 
+  /** As if every habit had begun on that day. */
+  async function startedOn(day: string): Promise<void> {
+    await db.prepare("UPDATE habits SET started_on = ?").run(day);
+  }
+
   async function checkedDays(): Promise<string[]> {
     const checks = (await db
       .prepare("SELECT day FROM habit_checks ORDER BY day")
@@ -597,14 +991,28 @@ describe("habits on Heute", () => {
     setLocale("en");
     expect(habitRow(habit, false, words).note).toBe("5 of 7 days");
     expect(habitError(new HabitRuleError("too_many", "x"), words)).toBe(
-      "You cannot have more than 9 habits at once.",
+      "You cannot have more than 9 habits at once. Pause one first.",
     );
+    expect(dayWords("2026-12-21", "en", { weekday: "long" })).toBe("Monday");
+    expect(dayWords("2026-12-21", "de", { weekday: "short" })).toBe("Mo");
 
     const keys = messageKeys("de").filter((key) => key.startsWith("habits_"));
     expect(keys.length).toBeGreaterThan(20);
     expect(messageKeys("en").filter((k) => k.startsWith("habits_"))).toEqual(
       keys,
     );
+  });
+});
+
+describe("the link to a lesson", () => {
+  afterEach(() => setLocale("de"));
+
+  it("names the language only where the lesson is in another one", () => {
+    const lesson = { tileId: "x", url: "https://x", language: "de" } as const;
+    setLocale("de");
+    expect(whyWords(lesson, words)).toBe("Warum hilft das?");
+    setLocale("en");
+    expect(whyWords(lesson, words)).toBe("Why does this help? (in German)");
   });
 });
 
@@ -618,6 +1026,10 @@ describe("mobile habits wiring", () => {
     expect(at("habits")).toBeLessThan(at("start-review"));
     expect(at("start-review")).toBeLessThan(at("habits-offer"));
     expect(at("habits-offer")).toBeLessThan(at("import-view"));
+  });
+
+  it("opens the lesson in the system browser", () => {
+    expect(main).toContain("wireExternalLink(habitsPage.why, openUrl)");
   });
 
   it("calls the first tab Heute, in the bar, the title and both languages", () => {
@@ -661,267 +1073,6 @@ describe("mobile habits wiring", () => {
     expect(setup.slice(0, 900)).toMatch(
       /persona === "school"[\s\S]*writeHabitsShown\(localStorage, false\)/,
     );
-  });
-});
-
-/** What the painter needs of a browser, and no more. */
-class PageElement extends AcademyElement {
-  static focused: PageElement | null = null;
-  hidden = false;
-  checked = false;
-  override focus(): void {
-    PageElement.focused = this;
-  }
-  scrollIntoView(): void {}
-  querySelectorAll(): PageElement[] {
-    return (this.all("input") as PageElement[]).filter((box) => box.checked);
-  }
-  attribute(name: string): string | undefined {
-    return this.attributes.get(name);
-  }
-  words(): string {
-    return [
-      this.textContent,
-      ...this.children.map((c) => (c as PageElement).words()),
-    ]
-      .filter(Boolean)
-      .join(" | ");
-  }
-}
-
-describe("the habits painter", () => {
-  const names = [
-    "section",
-    "adjust",
-    "list",
-    "hardDay",
-    "body",
-    "status",
-    "offer",
-    "offerOpen",
-    "offerDismiss",
-    "dismissed",
-    "failed",
-    "retry",
-    "chooser",
-    "chooserTitle",
-    "chooserList",
-    "chooserStatus",
-    "chooserSave",
-    "chooserCancel",
-  ] as const;
-  let page: Record<(typeof names)[number], PageElement>;
-  let calls: unknown[][];
-  let paint: (state: HabitsState) => void;
-
-  const habit = (id: string, more: Partial<HabitToday> = {}): HabitToday => ({
-    id,
-    user_id: userId,
-    starter_id: null,
-    title: `Habit ${id}`,
-    cue: "Abends",
-    short_form: "Kurz",
-    rhythm: "daily",
-    position: 1,
-    started_on: "2026-12-01",
-    paused_on: null,
-    created_at: "",
-    updated_at: "",
-    done: false,
-    done_by: null,
-    week: [
-      { day: "2026-12-20", state: "before" },
-      { day: "2026-12-21", state: "done" },
-      { day: "2026-12-22", state: "open" },
-    ],
-    done_days: 1,
-    counted_days: 1,
-    ...more,
-  });
-  const listOf = (
-    habits: HabitToday[],
-    more: Partial<HabitDay> = {},
-    error: string | null = null,
-  ): HabitsState => ({
-    view: "list",
-    day: {
-      day: "2026-12-22",
-      time_zone: "Europe/Berlin",
-      short_day: false,
-      habits,
-      paused: [],
-      ...more,
-    },
-    error,
-  });
-  const choices: HabitChoice[] = ["a", "b"].map((id) => ({
-    id,
-    cue: "Abends",
-    title: id,
-    shortForm: "Kurz",
-    active: false,
-    checked: id === "a",
-  }));
-  const choose = (more = {}): HabitsState => ({
-    view: "choose",
-    from: "offer",
-    choices,
-    saving: false,
-    error: null,
-    ...more,
-  });
-  const buttons = () => page.list.all("button") as PageElement[];
-
-  beforeEach(() => {
-    setLocale("de");
-    PageElement.focused = null;
-    vi.stubGlobal("document", {
-      createElement: (tag: string) => new PageElement(tag),
-      createElementNS: (_: string, tag: string) => new PageElement(tag),
-    });
-    page = Object.fromEntries(
-      names.map((name) => [name, new PageElement(name)]),
-    ) as typeof page;
-    page.section.append(page.body, page.chooser);
-    calls = [];
-    const controller = new Proxy({} as HabitsController, {
-      get:
-        (_, name) =>
-        (...args: unknown[]) => {
-          calls.push([name, ...args]);
-        },
-    });
-    paint = createHabitsPainter(
-      page as unknown as HabitsElements,
-      { t, tf },
-      () => controller,
-    );
-  });
-
-  afterEach(() => vi.unstubAllGlobals());
-
-  it("tells assistive technology what each row is and whether it is ticked", () => {
-    paint(
-      listOf([
-        habit("a"),
-        habit("b", { done: true, done_by: "reviews", cue: "" }),
-      ]),
-    );
-    const [open, done] = buttons();
-    expect(open.attribute("role")).toBe("checkbox");
-    expect(open.attribute("aria-checked")).toBe("false");
-    expect(open.attribute("aria-disabled")).toBeUndefined();
-    expect(open.words()).toBe("Abends | Habit a | 1 von 1 Tag");
-    expect(done.attribute("aria-checked")).toBe("true");
-    expect(done.attribute("aria-disabled")).toBe("true");
-    const dots = open
-      .all("span")
-      .filter((dot) => dot.className.startsWith("habit-dot "));
-    expect(dots.map((dot) => dot.className)).toEqual([
-      "habit-dot before",
-      "habit-dot done",
-      "habit-dot open",
-    ]);
-    open.click();
-    expect(calls).toEqual([["tick", "a"]]);
-  });
-
-  it("keeps the row under the finger, and builds new ones only for a new list", () => {
-    paint(listOf([habit("a"), habit("b")]));
-    const before = buttons();
-    paint(listOf([habit("a", { done: true }), habit("b")]));
-    expect(buttons()[0]).toBe(before[0]);
-    expect(buttons()[0].attribute("aria-checked")).toBe("true");
-    paint(listOf([habit("b"), habit("a")]));
-    expect(buttons()[0]).not.toBe(before[0]);
-  });
-
-  it("shows the short forms and the switch on a hard day", () => {
-    paint(listOf([habit("a")], { short_day: true }));
-    expect(page.hardDay.checked).toBe(true);
-    expect(buttons()[0].words()).toContain("Kurz");
-    paint(listOf([habit("a")]));
-    expect(page.hardDay.checked).toBe(false);
-  });
-
-  it("says when all is done, and an error instead of it", () => {
-    paint(listOf([habit("a", { done: true }), habit("b")]));
-    expect(page.status.textContent).toBe("");
-    paint(listOf([habit("a", { done: true })]));
-    expect(page.status.textContent).toBe(t("habits_all_done"));
-    paint(listOf([habit("a", { done: true })], {}, "kaputt"));
-    expect(page.status.textContent).toBe("kaputt");
-    expect(page.status.classList.contains("error")).toBe(true);
-  });
-
-  it("does not undo the learner's marks when it paints the form again", () => {
-    paint(choose());
-    const boxes = page.chooserList.all("input") as PageElement[];
-    expect(boxes.map((box) => box.checked)).toEqual([true, false]);
-    boxes[1].checked = true;
-    paint(choose({ error: "kaputt" }));
-    expect(page.chooserList.all("input")).toEqual(boxes);
-    page.chooser.emit("submit", { preventDefault() {} });
-    expect(calls[0][0]).toBe("choose");
-    expect(calls[0][1]).toHaveLength(2);
-  });
-
-  it("leaves out a line of the form that the learner has emptied", () => {
-    const lines = () =>
-      (page.chooserList.all("span") as PageElement[])
-        .filter((line) => ["t-footnote", "habit-text"].includes(line.className))
-        .map((line) => line.textContent);
-    paint(choose({ choices: [choices[0]] }));
-    expect(lines()).toEqual(["Abends", "a", "An schweren Tagen: Kurz"]);
-    paint(listOf([]));
-    paint(choose({ choices: [{ ...choices[0], cue: "", shortForm: "" }] }));
-    expect(lines()).toEqual(["a"]);
-  });
-
-  it("marks both buttons of the form as unavailable while it is being saved", () => {
-    paint(choose({ saving: true }));
-    for (const button of [page.chooserSave, page.chooserCancel]) {
-      expect(button.attribute("aria-disabled")).toBe("true");
-      expect(button.disabled).toBe(false);
-    }
-    paint(choose());
-    expect(page.chooserSave.attribute("aria-disabled")).toBe("false");
-  });
-
-  it("moves the focus with the content: into the form, back, and to the note", () => {
-    paint({ view: "offer" });
-    expect(PageElement.focused).toBeNull();
-    paint(choose());
-    expect(PageElement.focused).toBe(page.chooserTitle);
-    paint({ view: "offer" });
-    expect(PageElement.focused).toBe(page.offerOpen);
-    paint({ view: "hidden", justDismissed: true });
-    expect(PageElement.focused).toBe(page.dismissed);
-    expect(page.dismissed.hidden).toBe(false);
-  });
-
-  it("shows one thing at a time", () => {
-    const visible = () =>
-      (["section", "offer", "dismissed", "failed", "chooser"] as const).filter(
-        (name) => !page[name].hidden,
-      );
-    paint({ view: "hidden", justDismissed: false });
-    expect(visible()).toEqual([]);
-    paint({ view: "failed" });
-    expect(visible()).toEqual(["failed"]);
-    page.retry.click();
-    expect(calls).toEqual([["refresh"]]);
-    paint({ view: "offer" });
-    expect(visible()).toEqual(["offer"]);
-    paint(choose());
-    expect(visible()).toEqual(["offer", "chooser"]);
-    expect(page.chooser.parentElement).toBe(page.offer);
-    paint(listOf([habit("a")]));
-    expect(visible()).toEqual(["section"]);
-    paint(choose({ from: "list" }));
-    expect(visible()).toEqual(["section", "chooser"]);
-    expect(page.chooser.parentElement).toBe(page.section);
-    expect(page.body.hidden).toBe(true);
   });
 });
 

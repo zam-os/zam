@@ -229,50 +229,19 @@ describe("habits", () => {
       ]);
     });
 
-    it("saves an edited list as a whole or not at all", async () => {
-      const adopt = (starterIds: string[], pauseStarterIds: string[] = []) =>
-        adoptHabitStarters(db, {
-          ...at(22),
-          starterIds,
-          pauseStarterIds,
-          locale: "en",
-        });
-      const ids = (day: HabitDay) => day.habits.map((h) => h.starter_id);
-      await adopt(["walk", "evening-reset"]);
-
+    it("adds several as a whole or not at all", async () => {
       await db.exec(
-        `CREATE TRIGGER broken BEFORE INSERT ON habits
+        `CREATE TRIGGER broken BEFORE INSERT ON habits WHEN NEW.starter_id = 'walk'
            BEGIN SELECT RAISE(ABORT, 'disk full'); END`,
       );
       await expect(
-        adopt(["air-rooms"], ["walk", "evening-reset"]),
+        adoptHabitStarters(db, {
+          ...at(22),
+          starterIds: ["air-rooms", "walk"],
+          locale: "en",
+        }),
       ).rejects.toThrow(/disk full/);
-      expect(ids(await getHabitDay(db, at(22)))).toEqual([
-        "walk",
-        "evening-reset",
-      ]);
-
-      await db.exec("DROP TRIGGER broken");
-      const day = await adopt(["air-rooms"], ["walk"]);
-      expect(ids(day)).toEqual(["air-rooms", "evening-reset"]);
-      expect(day.paused.map((h) => h.starter_id)).toEqual(["walk"]);
-      expect(await codeOf(adopt([], ["nope"]))).toBe("unknown_starter");
-    });
-
-    it("makes room before it adds", async () => {
-      await adoptHabitStarters(db, {
-        ...at(22),
-        starterIds: ["walk"],
-        locale: "en",
-      });
-      for (let i = 1; i < MAX_ACTIVE_HABITS; i++) await begin(22, `Habit ${i}`);
-      const day = await adoptHabitStarters(db, {
-        ...at(22),
-        starterIds: ["vegetables"],
-        pauseStarterIds: ["walk"],
-        locale: "en",
-      });
-      expect(day.habits).toHaveLength(MAX_ACTIVE_HABITS);
+      expect((await getHabitDay(db, at(22))).habits).toEqual([]);
     });
 
     it("refuses an unknown starter and writes nothing", async () => {
