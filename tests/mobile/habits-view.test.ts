@@ -3,10 +3,19 @@
  * controller on the real kernel, through the same provider the phone uses.
  */
 
-import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { copyFileSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import {
+  afterAll,
+  afterEach,
+  beforeAll,
+  beforeEach,
+  describe,
+  expect,
+  it,
+  vi,
+} from "vitest";
 import {
   createHabitsController,
   createHabitsPainter,
@@ -45,6 +54,7 @@ const read = (path: string) =>
   readFileSync(join(import.meta.dirname, "..", "..", path), "utf-8");
 
 describe("habits on Heute", () => {
+  let templateDir: string;
   let dir: string;
   let stub: TauriInvokeStub;
   let db: Database;
@@ -62,12 +72,23 @@ describe("habits on Heute", () => {
   const rows = () =>
     list().day.habits.map((habit) => habitRow(habit, false, words));
 
-  beforeEach(async () => {
+  // Setting up a library takes seconds on a slow disk (the Windows ARM runner
+  // needed more than ten for some). One is set up, and every test gets a copy.
+  beforeAll(async () => {
+    templateDir = mkdtempSync(join(tmpdir(), "zam-habits-view-template-"));
+    const template = createTauriInvokeStub(join(templateDir, "zam.db"));
+    await ensureSchemaAndMigrations(createTauriDatabase(template.invoke));
+    template.close();
+  }, 60_000);
+
+  afterAll(() => rmSync(templateDir, { recursive: true, force: true }));
+
+  beforeEach(() => {
     setLocale("de");
     dir = mkdtempSync(join(tmpdir(), "zam-habits-view-"));
+    copyFileSync(join(templateDir, "zam.db"), join(dir, "zam.db"));
     stub = createTauriInvokeStub(join(dir, "zam.db"));
     db = createTauriDatabase(stub.invoke);
-    await ensureSchemaAndMigrations(db);
     store = new Map();
     painted = [];
     const storage = {
