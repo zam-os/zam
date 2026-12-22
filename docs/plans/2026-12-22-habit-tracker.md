@@ -1,6 +1,6 @@
 # Habit tracker — implementation plan
 
-**Status:** Phase 1 is built. Phase 2 is next.\
+**Status:** Phases 1 and 2 are built; the check on a phone is open. Phase 3 is next.\
 **Decision:** [ADR 2026-12-22 — Habit Tracker](../adr/2026-12-22-habit-tracker.md). Its decisions are cited here as **D1–D9**.
 
 Each phase is one pull request and can be the last one for a while. This is a
@@ -34,23 +34,28 @@ exit evidence exists.
 
 ## Phase 2 — Phone: see and tick
 
-- [ ] The section has a file of its own. ADR 2026-08-08b wants `main.ts` split
-  before the next screen, and it has grown to about 6100 lines since; this
-  phase adds only the wiring there.
-- [ ] The first tab is called "Heute" / "Today" instead of "Lernen" / "Learn"
-  (amends ADR 2026-08-08b), here and in the docs that name it.
-- [ ] A section "Gewohnheiten" at the top of that tab (`dashboard-view`), above
-  the due cards. Without habits it is one calm card that offers the starters,
-  three preselected, and "Nicht jetzt", which hides the offer on this device.
-- [ ] One row per habit: cue, title or short form, seven small dots and a tick
-  target of at least 44 pt. The cards habit shows that ZAM ticked it.
-- [ ] "Heute ist ein schwerer Tag" switches to the short forms and back.
-- [ ] After the last open habit is ticked: one quiet sentence and, if cards are
-  due, the existing button to start reviewing. No automatic jump.
-- [ ] German and English texts. `tests/mobile/dom-contract.test.ts` stays green.
-- [ ] Exit: tests for the view model, and screenshots of the offer, an open
-  day, a hard day and a finished day in light, dark and large text.
-- [ ] A new OKF article on habits, through `zam_okf_upsert`, in the same PR.
+- [x] The section has a file of its own, `mobile/src/habits-view.ts`. ADR
+  2026-08-08b wants `main.ts` split before the next screen, and it has grown to
+  about 6100 lines since; this phase adds only the wiring there.
+- [x] The first tab is called "Heute" / "Today" instead of "Lernen" / "Learn"
+  (amends ADR 2026-08-08b).
+- [x] Habits stand above the due cards. The offer stands **below** them: nobody
+  has to pass an offer to reach their review. It opens the five starters, three
+  preselected. "Nicht jetzt" hides it on this device, and a switch in the
+  settings brings it back.
+- [x] A learner who sets ZAM up for school does not get the offer: the starters
+  describe a grown-up's day. The switch in the settings still works.
+- [x] One row per habit: cue, title or short form, seven small dots with the
+  count in words, and the whole row as the tick target. The cards habit shows
+  that ZAM ticked it.
+- [x] "Heute ist ein schwerer Tag" switches to the short forms and back.
+- [x] "Anpassen" changes which starters are active, so this phase can ship
+  without phase 3. A starter added later takes its place in the day.
+- [x] After the last open habit is ticked: one quiet sentence. The button to
+  start reviewing stands right below it. No automatic jump.
+- [x] Tests in `tests/mobile/habits-view.test.ts`, and a new OKF article,
+  `docs/okf/habits.md`.
+- [ ] Owner check on a real phone, with VoiceOver or TalkBack once.
 
 ## Phase 3 — Phone: make it yours
 

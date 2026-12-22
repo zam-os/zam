@@ -323,6 +323,30 @@ async function insertHabit(
     );
 }
 
+/** Number these habits 1, 2, 3 … in the order given. */
+async function writeOrder(
+  db: Database,
+  habitIds: readonly string[],
+  clock: Clock,
+): Promise<void> {
+  for (const [index, id] of habitIds.entries()) {
+    await db
+      .prepare("UPDATE habits SET position = ?, updated_at = ? WHERE id = ?")
+      .run(index + 1, nowIso(clock.now), id);
+  }
+}
+
+const placeInDay = (habit: Habit): number =>
+  HABIT_STARTERS.findIndex((starter) => starter.id === habit.starter_id);
+
+/** Starters only, in the order of a day: nobody has arranged this list. */
+function isInDayOrder(habits: Habit[]): boolean {
+  const places = habits.map(placeInDay);
+  return places.every(
+    (place, index) => place >= 0 && (index === 0 || places[index - 1] < place),
+  );
+}
+
 /**
  * A pause that ends the day it began was a slip, and the week stays as it
  * was. A longer one starts afresh, so the days between are not missed days.
@@ -467,6 +491,9 @@ async function changeHabits(
  * Take starters over as the learner's own habits. Safe to repeat: one that is
  * already there stays as the learner changed it, and a paused one resumes.
  * One that a newer client gave a rhythm unknown here is left alone.
+ *
+ * A starter added later takes its place in the day. Once the learner has
+ * arranged the list or added a habit of their own, it goes to the end.
  */
 export async function adoptHabitStarters(
   db: Database,
@@ -491,6 +518,7 @@ export async function adoptHabitStarters(
         return !habit || habit.paused_on !== null;
       }).length,
     );
+    const inDayOrder = isInDayOrder(activeHabits(habits));
     let position = nextPosition(habits);
     for (const starter of chosen) {
       const habit = known.get(starter.id);
@@ -507,6 +535,17 @@ export async function adoptHabitStarters(
       } else if (habit.paused_on !== null) {
         await resumeRow(tx, habit, clock);
       }
+    }
+    if (chosen.length > 0 && inDayOrder) {
+      const after = await loadHabits(tx, input.userId);
+      const active = activeHabits(after).sort(
+        (a, b) => placeInDay(a) - placeInDay(b),
+      );
+      await writeOrder(
+        tx,
+        [...active, ...pausedHabits(after)].map((habit) => habit.id),
+        clock,
+      );
     }
   });
 }
@@ -577,11 +616,7 @@ export async function orderHabits(
       );
     }
     const paused = pausedHabits(habits).map((habit) => habit.id);
-    for (const [index, id] of [...input.habitIds, ...paused].entries()) {
-      await tx
-        .prepare("UPDATE habits SET position = ?, updated_at = ? WHERE id = ?")
-        .run(index + 1, nowIso(clock.now), id);
-    }
+    await writeOrder(tx, [...input.habitIds, ...paused], clock);
   });
 }
 

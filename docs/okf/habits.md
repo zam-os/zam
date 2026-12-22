@@ -1,0 +1,82 @@
+---
+type: data-model
+title: Habits
+description: Habits are a few daily routines a learner keeps beside their cards; they have their own tables, never touch FSRS, exist only in a personal library, and appear on the phone's Heute tab.
+tags:
+  - habits
+  - mobile
+  - data-model
+  - privacy
+resource: "https://github.com/zam-os/zam/blob/main/docs/okf/habits.md"
+timestamp: 2026-12-22T12:00:00.000Z
+---
+
+A habit is something a learner wants to hold on to every day, such as a short
+evening reset. It is not a card: it has no rating and no schedule, and nothing
+about it reads or writes FSRS state. ZAM keeps habits because learning needs
+free time and strength, and an easy day leaves more of both.
+
+# The parts of a habit
+
+| Part | Example |
+| --- | --- |
+| Cue: the moment that starts it | After dinner |
+| Title | 12-minute evening reset |
+| Short form: what is left of it on a hard day | 3 minutes: rubbish, dishes, clothes for tomorrow |
+
+ZAM suggests five starters in the order of a day, three of them preselected.
+Adopting one copies its texts, which are the learner's own from then on. The
+starter's id stays on the habit and leads to the Academy lesson that explains
+it, where one exists. At most nine habits are active at once.
+
+# How a day is counted
+
+- A day is the learner's local calendar day.
+- A surface shows the last seven days as done, open or not started yet. There
+  is no streak and no score.
+- Today counts once it is done, so an open morning is not a missed day. Days
+  before the start or during a pause do not count.
+- A tick can be added or taken back for the last seven days.
+- The habit "Review your ZAM cards" is done when three different cards were
+  rated that day. The review log ticks it. The learner can tick it by hand,
+  but not take the log's tick back.
+- "Today is a hard day" shows the short forms until midnight. A tick counts the
+  same. ZAM stores neither which form was done nor a list of hard days.
+
+# Where habits live
+
+Migration M053 adds three tables, written only by
+`src/kernel/habits/habit.ts`:
+
+| Table | Holds |
+| --- | --- |
+| `habits` | one row per habit, with its order, start day and pause |
+| `habit_checks` | one row per habit and ticked day |
+| `habit_short_days` | one row per learner: their latest hard day, overwritten |
+
+Every kernel function returns the whole day (`HabitDay`), so a surface works
+out no count or limit of its own. A habit whose `rhythm` a client does not know
+is neither shown nor changed.
+
+# Only in a personal library
+
+A team library has the tables and keeps them empty: the kernel refuses every
+habit call on PostgreSQL, a snapshot that holds habits is refused before
+anything is deleted, and no team role may write the tables. No agent tool and
+no model prompt reads habits.
+
+# On the phone
+
+The first tab is called "Heute" ("Today" in English). Active habits stand above
+the due cards; without any, a card below them offers the starters. "Nicht
+jetzt" hides the offer on that device, and a switch in the settings brings it
+back. A learner who sets ZAM up for school does not get the offer, because the
+starters describe a grown-up's day. "Anpassen" changes which starters are
+active. The Studio does not show habits yet.
+
+# Citations
+
+- [ADR 2026-12-22 — Habit Tracker](../adr/2026-12-22-habit-tracker.md)
+- [Belief: Free Capacity](../../beliefs/free-capacity/README.md)
+- Code: `src/kernel/habits/habit.ts`, `src/kernel/habits/starters.ts`, `src/kernel/db/schema.ts` (`HABIT_TABLES`, `PERSONAL_ONLY_TABLES`), `src/kernel/db/snapshot.ts`, `src/cli/deploy/team-provision.ts`, `mobile/src/habits-view.ts`
+- Tests: `tests/kernel/habits.test.ts`, `tests/kernel/postgres-team.test.ts`, `tests/mobile/habits-view.test.ts`

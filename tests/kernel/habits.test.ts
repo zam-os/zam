@@ -163,6 +163,35 @@ describe("habits", () => {
       expect(day.paused).toEqual([]);
     });
 
+    it("gives a starter added later its place in the day, unless the learner arranged the list", async () => {
+      const adopt = (...starterIds: string[]) =>
+        adoptHabitStarters(db, { ...at(22), starterIds, locale: "en" });
+      const ids = (day: HabitDay) => day.habits.map((h) => h.starter_id);
+      await adopt("zam-cards", "evening-reset");
+      const day = await adopt("walk", "air-rooms");
+      expect(ids(day)).toEqual([
+        "air-rooms",
+        "zam-cards",
+        "walk",
+        "evening-reset",
+      ]);
+
+      // Paused and taken up again: back between the same neighbours.
+      const walk = day.habits[2].id;
+      await pauseHabit(db, { ...at(22), habitId: walk });
+      expect(ids(await adopt("walk"))).toEqual(ids(day));
+
+      const reversed = day.habits.map((h) => h.id).reverse();
+      await orderHabits(db, { ...at(22), habitIds: reversed });
+      expect(ids(await adopt("vegetables"))).toEqual([
+        "evening-reset",
+        "walk",
+        "zam-cards",
+        "air-rooms",
+        "vegetables",
+      ]);
+    });
+
     it("refuses an unknown starter and writes nothing", async () => {
       expect(
         await codeOf(
