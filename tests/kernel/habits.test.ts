@@ -27,6 +27,7 @@ import {
   habitStarter,
   habitStarterText,
   importSnapshot,
+  isHabitDayOver,
   MAX_ACTIVE_HABITS,
   openDatabase,
   orderHabits,
@@ -161,6 +162,117 @@ describe("habits", () => {
       ]);
       expect(day.habits.map((h) => h.id)).toEqual([walk.id, reset.id]);
       expect(day.paused).toEqual([]);
+    });
+
+    it("gives a starter added later its place in the day, unless the learner arranged the list", async () => {
+      const adopt = (...starterIds: string[]) =>
+        adoptHabitStarters(db, { ...at(22), starterIds, locale: "en" });
+      const ids = (day: HabitDay) => day.habits.map((h) => h.starter_id);
+      await adopt("zam-cards", "evening-reset");
+      const day = await adopt("walk", "air-rooms");
+      expect(ids(day)).toEqual([
+        "air-rooms",
+        "zam-cards",
+        "walk",
+        "evening-reset",
+      ]);
+
+      // Paused and taken up again: back between the same neighbours.
+      const walk = day.habits[2].id;
+      await pauseHabit(db, { ...at(22), habitId: walk });
+      expect(ids(await adopt("walk"))).toEqual(ids(day));
+
+      const reversed = day.habits.map((h) => h.id).reverse();
+      await orderHabits(db, { ...at(22), habitIds: reversed });
+      expect(ids(await adopt("vegetables"))).toEqual([
+        "evening-reset",
+        "walk",
+        "zam-cards",
+        "air-rooms",
+        "vegetables",
+      ]);
+    });
+
+    it("keeps a paused starter's place when another one is added", async () => {
+      const adopt = (...starterIds: string[]) =>
+        adoptHabitStarters(db, { ...at(22), starterIds, locale: "en" });
+      const { habits } = await adopt("zam-cards", "walk", "evening-reset");
+      await pauseHabit(db, { ...at(22), habitId: habits[1].id });
+      await adopt("vegetables");
+      const day = await resumeHabit(db, { ...at(22), habitId: habits[1].id });
+      expect(day.habits.map((h) => h.starter_id)).toEqual([
+        "zam-cards",
+        "vegetables",
+        "walk",
+        "evening-reset",
+      ]);
+    });
+
+    it("treats a paused habit of the learner's own as an arranged list", async () => {
+      const own = await begin(22, "Diary");
+      await adoptHabitStarters(db, {
+        ...at(22),
+        starterIds: ["evening-reset"],
+        locale: "en",
+      });
+      await pauseHabit(db, { ...at(22), habitId: own });
+      await adoptHabitStarters(db, {
+        ...at(22),
+        starterIds: ["walk"],
+        locale: "en",
+      });
+      const day = await resumeHabit(db, { ...at(22), habitId: own });
+      expect(titles(day)).toEqual([
+        "Diary",
+        "12-minute evening reset",
+        "Walk for 10 minutes",
+      ]);
+    });
+
+    it("saves an edited list as a whole or not at all", async () => {
+      const adopt = (starterIds: string[], pauseStarterIds: string[] = []) =>
+        adoptHabitStarters(db, {
+          ...at(22),
+          starterIds,
+          pauseStarterIds,
+          locale: "en",
+        });
+      const ids = (day: HabitDay) => day.habits.map((h) => h.starter_id);
+      await adopt(["walk", "evening-reset"]);
+
+      await db.exec(
+        `CREATE TRIGGER broken BEFORE INSERT ON habits
+           BEGIN SELECT RAISE(ABORT, 'disk full'); END`,
+      );
+      await expect(
+        adopt(["air-rooms"], ["walk", "evening-reset"]),
+      ).rejects.toThrow(/disk full/);
+      expect(ids(await getHabitDay(db, at(22)))).toEqual([
+        "walk",
+        "evening-reset",
+      ]);
+
+      await db.exec("DROP TRIGGER broken");
+      const day = await adopt(["air-rooms"], ["walk"]);
+      expect(ids(day)).toEqual(["air-rooms", "evening-reset"]);
+      expect(day.paused.map((h) => h.starter_id)).toEqual(["walk"]);
+      expect(await codeOf(adopt([], ["nope"]))).toBe("unknown_starter");
+    });
+
+    it("makes room before it adds", async () => {
+      await adoptHabitStarters(db, {
+        ...at(22),
+        starterIds: ["walk"],
+        locale: "en",
+      });
+      for (let i = 1; i < MAX_ACTIVE_HABITS; i++) await begin(22, `Habit ${i}`);
+      const day = await adoptHabitStarters(db, {
+        ...at(22),
+        starterIds: ["vegetables"],
+        pauseStarterIds: ["walk"],
+        locale: "en",
+      });
+      expect(day.habits).toHaveLength(MAX_ACTIVE_HABITS);
     });
 
     it("refuses an unknown starter and writes nothing", async () => {
@@ -383,6 +495,15 @@ describe("habits", () => {
       expect(day.day).toBe("2026-12-22");
       expect(day.habits[0].done).toBe(false);
       expect(states(day).slice(-2)).toEqual(["done", "open"]);
+    });
+
+    it("knows when a day read earlier has ended, in the learner's own zone", async () => {
+      const day = await getHabitDay(db, at(21));
+      expect(day.time_zone).toBe(timeZone);
+      const before = new Date("2026-12-21T22:59:00.000Z");
+      const after = new Date("2026-12-21T23:00:00.000Z");
+      expect(isHabitDayOver(day, before)).toBe(false);
+      expect(isHabitDayOver(day, after)).toBe(true);
     });
 
     it("takes a forgotten tick for the last seven days since the start, and takes one back", async () => {

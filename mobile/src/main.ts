@@ -271,6 +271,15 @@ import {
   type PreconditionOffer,
 } from "./study-offers.js";
 import { createMobileAtlas, kernelAtlasSource } from "./atlas.js";
+import {
+  createHabitsController,
+  createHabitsPainter,
+  habitError,
+  type HabitsController,
+  kernelHabitsSource,
+  readHabitsShown,
+  writeHabitsShown,
+} from "./habits-view.js";
 import { SyncError, syncWithRetry } from "./sync.js";
 import { createNav } from "./ui/nav.js";
 import {
@@ -1186,6 +1195,7 @@ async function refreshLearnerLocaleFromDb(): Promise<void> {
     if (stored) {
       learnerLocale = stored;
       applyLocale(stored);
+      if (currentUserId) void habits.refresh();
     }
   } catch {
     // Database not open yet, or offline. The pairing snapshot stays in effect.
@@ -3818,6 +3828,7 @@ async function connect(
   requireInitialSync: boolean,
 ): Promise<void> {
   setStatus(t("opening_server_db"));
+  habits.forget();
   await invoke("db_close");
   await invoke("db_open", {
     syncUrl: payload.database.url,
@@ -3965,6 +3976,10 @@ settingsModeAdvanced.addEventListener("click", () => {
  * arrival rather than relying on whoever navigated there to have done it.
  */
 nav.onTabChange((tab) => {
+  if (tab === "learn") {
+    void habits.refresh();
+    return;
+  }
   if (tab === "library") {
     openCard = null;
     showLibraryMode("browse");
@@ -3977,6 +3992,7 @@ nav.onTabChange((tab) => {
     return;
   }
   if (tab === "settings") {
+    habitsShown.checked = readHabitsShown(localStorage);
     renderReminderControls();
     void refreshStorageRow();
     void refreshAiSection();
@@ -4284,6 +4300,46 @@ const atlas = createMobileAtlas(
   },
 );
 
+// The habits on "Heute" (ADR 2026-12-22, plan phase 2).
+const habitsShown = element<HTMLInputElement>("habits-shown");
+const habits: HabitsController = createHabitsController({
+  source: kernelHabitsSource(db, () => currentUserId, getLocale),
+  locale: getLocale,
+  errorMessage: (error) => habitError(error, { t, tf }),
+  shown: {
+    get: () => readHabitsShown(localStorage),
+    set: (on) => writeHabitsShown(localStorage, on),
+  },
+  paint: createHabitsPainter(
+    {
+      section: element<HTMLElement>("habits"),
+      adjust: element<HTMLButtonElement>("habits-adjust"),
+      body: element<HTMLElement>("habits-body"),
+      list: element<HTMLUListElement>("habits-list"),
+      hardDay: element<HTMLInputElement>("habits-hard-day"),
+      status: element<HTMLElement>("habits-status"),
+      offer: element<HTMLElement>("habits-offer"),
+      offerOpen: element<HTMLButtonElement>("habits-offer-open"),
+      offerDismiss: element<HTMLButtonElement>("habits-offer-dismiss"),
+      dismissed: element<HTMLElement>("habits-dismissed"),
+      failed: element<HTMLElement>("habits-failed"),
+      retry: element<HTMLButtonElement>("habits-retry"),
+      chooser: element<HTMLFormElement>("habits-chooser"),
+      chooserTitle: element<HTMLElement>("habits-chooser-title"),
+      chooserList: element<HTMLUListElement>("habits-chooser-list"),
+      chooserStatus: element<HTMLElement>("habits-chooser-status"),
+      chooserSave: element<HTMLButtonElement>("habits-chooser-save"),
+      chooserCancel: element<HTMLButtonElement>("habits-chooser-cancel"),
+    },
+    { t, tf },
+    () => habits,
+  ),
+});
+habitsShown.addEventListener(
+  "change",
+  () => void habits.setShown(habitsShown.checked),
+);
+
 startReviewButton.addEventListener("click", async () => {
   if (!currentUserId) return;
   startReviewButton.disabled = true;
@@ -4523,6 +4579,7 @@ resyncButton.addEventListener("click", async () => {
     setStatus(t("syncing"));
     await synchronize((message) => setStatus(message, true));
     await refresh(currentUserId);
+    void habits.refresh();
     connection.textContent = t("synced");
     connection.classList.remove("offline");
   } catch (error) {
@@ -4546,6 +4603,7 @@ resyncButton.addEventListener("click", async () => {
  * have. `db_sync` refuses on a local database for exactly that reason.
  */
 async function openLocalLibrary(setup: LocalSetup): Promise<void> {
+  habits.forget();
   currentUserId = setup.userId;
   currentPairing = null;
   learnerLocale = setup.locale;
@@ -5770,6 +5828,7 @@ async function runUpgrade(replaceRemote: boolean): Promise<void> {
       {
         local: db,
         async openRemote(remoteUrl, authToken) {
+          habits.forget();
           await invoke("db_close");
           await invoke("db_open", { syncUrl: remoteUrl, authToken });
           return db;
@@ -5876,6 +5935,9 @@ async function startOnThisDevice(choices: SetupChoices): Promise<void> {
     personaContextLabel: choices.personaContextLabel,
     starterCards: starterCards(choices.locale),
   });
+  // The starter habits are for grown-ups ("after work"). A pupil can still
+  // turn them on in the settings.
+  if (choices.persona === "school") writeHabitsShown(localStorage, false);
   await openLocalLibrary(setup);
 }
 
@@ -5942,12 +6004,17 @@ async function start(): Promise<void> {
   }
 }
 
+window.addEventListener("online", () => {
+  if (currentUserId) void habits.refresh();
+});
 window.addEventListener("focus", () => {
   window.setTimeout(() => void takeSharedImport(), 150);
 });
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "visible") {
     window.setTimeout(() => void takeSharedImport(), 150);
+    // The app may have slept past midnight; yesterday's ticks are not today's.
+    if (currentUserId) void habits.refresh();
     return;
   }
   // Where a session cannot outlive backgrounding (iOS), end it explicitly:

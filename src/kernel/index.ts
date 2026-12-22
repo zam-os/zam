@@ -417,6 +417,7 @@ export {
   getHabitDay,
   HABIT_WINDOW_DAYS,
   HabitRuleError,
+  isHabitDayOver,
   MAX_ACTIVE_HABITS,
   orderHabits,
   pauseHabit,

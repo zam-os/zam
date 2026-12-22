@@ -462,6 +462,175 @@ button.chip {
   background: var(--orange);
 }
 
+/* ── Habits (ADR 2026-12-22) ───────────────────────────────────────────── */
+
+/*
+ * A missed day is a hollow dot and nothing else: no red, no gap in a chain.
+ * The count beside the dots says the same in words, so the dots are decoration
+ * and carry no meaning on their own.
+ */
+.habits {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-2);
+  margin-bottom: var(--gap-5);
+}
+
+#habits-offer {
+  margin-top: var(--gap-4);
+}
+
+#habits-dismissed {
+  margin: var(--gap-3) var(--gap-4) 0;
+}
+
+.habits-head {
+  display: flex;
+  /* Large text: the button moves below the heading instead of off the edge. */
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 var(--gap-3);
+}
+
+.habits-head .group-title {
+  margin-bottom: 0;
+}
+
+.habits-head .btn {
+  padding: var(--gap-3) var(--gap-4);
+}
+
+.habits-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.habits-list li + li .row {
+  border-top: 0.5px solid var(--separator);
+}
+
+.habit-text {
+  overflow-wrap: anywhere;
+}
+
+.habit-tick {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid var(--label-secondary);
+  border-radius: 50%;
+  transition: background var(--duration) var(--ease);
+}
+
+.habit-tick svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: var(--bg-elevated);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0;
+}
+
+.habit[aria-checked="true"] .habit-tick,
+.habit input:checked + .habit-tick {
+  background: var(--green);
+  border-color: var(--green);
+}
+
+.habit[aria-checked="true"] .habit-tick svg,
+.habit input:checked + .habit-tick svg {
+  opacity: 1;
+}
+
+.habit[aria-disabled="true"] {
+  cursor: default;
+}
+
+/* The native box is visually hidden, so its focus shows on the row. */
+.habit:has(input:focus-visible) {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+
+.habit-week {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-1) var(--gap-2);
+  margin-top: 2px;
+}
+
+.habit-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.habit-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.habit-dot.done {
+  background: var(--green);
+}
+
+.habit-dot.open {
+  border: 1.5px solid var(--label-secondary);
+}
+
+/* The habit had not started yet: a speck, so the week keeps its width. */
+.habit-dot.before {
+  background: radial-gradient(
+    circle,
+    var(--label-tertiary) 1.5px,
+    transparent 2px
+  );
+}
+
+.habits-hard-day {
+  margin-top: var(--gap-2);
+  background: var(--bg-elevated);
+  border-radius: var(--radius-row);
+}
+
+#habits-status {
+  margin: var(--gap-2) var(--gap-4) 0;
+}
+
+/* Empty it takes no room but stays rendered: a screen reader announces only
+   what changes in a region it already knows. */
+#habits-status:empty {
+  min-height: 0;
+  margin-top: 0;
+}
+
+.habits-failed {
+  margin: var(--gap-3) var(--gap-4) 0;
+}
+
+.habits-chooser .btn[aria-disabled="true"] {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* Opened from the offer, the form uses the offer's card. */
+#habits-offer .habits-chooser {
+  padding: 0;
+  background: none;
+}
+
+/* The rows bring their own padding; the card must not add a second one. */
+.habits-chooser .habits-list {
+  margin: 0 calc(-1 * var(--gap-4));
+}
+
 /* ── Empty state ───────────────────────────────────────────────────────── */
 
 .empty {

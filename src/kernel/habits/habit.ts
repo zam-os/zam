@@ -94,6 +94,8 @@ export interface HabitToday extends Habit {
 export interface HabitDay {
   /** The learner's local calendar day, `YYYY-MM-DD`. */
   day: string;
+  /** The zone `day` was taken in; see {@link isHabitDayOver}. */
+  time_zone: string;
   /** "Today is a hard day": show the short forms. Ends with the day. */
   short_day: boolean;
   habits: HabitToday[];
@@ -111,6 +113,8 @@ export type GetHabitDayInput = HabitContext;
 
 export interface AdoptHabitStartersInput extends HabitContext {
   starterIds: readonly string[];
+  /** Starters to set aside in the same step, for a list that was edited. */
+  pauseStarterIds?: readonly string[];
   locale: SupportedLocale;
 }
 
@@ -209,16 +213,24 @@ function windowDays(today: string): string[] {
 interface Clock {
   now: Date;
   today: string;
+  timeZone: string;
   /** Local day of any instant, in the zone `today` was taken in. */
   dayOf: (instant: Date) => string;
 }
 
 async function clockFor(db: Database, input: HabitContext): Promise<Clock> {
   const now = input.now ?? new Date();
-  const dayOf = localDayFormatter(
-    await resolvePresentationTimeZone(db, input.timeZone),
-  );
-  return { now, today: dayOf(now), dayOf };
+  const timeZone = await resolvePresentationTimeZone(db, input.timeZone);
+  const dayOf = localDayFormatter(timeZone);
+  return { now, today: dayOf(now), timeZone, dayOf };
+}
+
+/**
+ * Whether a day read earlier has ended, for a surface that wakes up with it.
+ * Its ticks are then another day's and must not pass for today's.
+ */
+export function isHabitDayOver(day: HabitDay, now: Date = new Date()): boolean {
+  return localDayFormatter(day.time_zone)(now) !== day.day;
 }
 
 // ── Rows ─────────────────────────────────────────────────────────────────────
@@ -323,6 +335,43 @@ async function insertHabit(
     );
 }
 
+async function pauseRow(
+  db: Database,
+  habit: Habit,
+  clock: Clock,
+): Promise<void> {
+  await db
+    .prepare("UPDATE habits SET paused_on = ?, updated_at = ? WHERE id = ?")
+    .run(clock.today, nowIso(clock.now), habit.id);
+}
+
+/** Number these habits 1, 2, 3 … in the order given. */
+async function writeOrder(
+  db: Database,
+  habitIds: readonly string[],
+  clock: Clock,
+): Promise<void> {
+  for (const [index, id] of habitIds.entries()) {
+    await db
+      .prepare("UPDATE habits SET position = ?, updated_at = ? WHERE id = ?")
+      .run(index + 1, nowIso(clock.now), id);
+  }
+}
+
+const placeInDay = (habit: Habit): number =>
+  HABIT_STARTERS.findIndex((starter) => starter.id === habit.starter_id);
+
+/**
+ * Starters only, in the order of a day, paused ones included: nobody has
+ * arranged this list.
+ */
+function isInDayOrder(habits: Habit[]): boolean {
+  const places = habits.map(placeInDay);
+  return places.every(
+    (place, index) => place >= 0 && (index === 0 || places[index - 1] < place),
+  );
+}
+
 /**
  * A pause that ends the day it began was a slip, and the week stays as it
  * was. A longer one starts afresh, so the days between are not missed days.
@@ -412,6 +461,7 @@ async function readDay(
 
   return {
     day: clock.today,
+    time_zone: clock.timeZone,
     short_day: shortDay?.day === clock.today,
     habits: active.map((habit) => {
       const week = days.map((day): HabitWeekDay => {
@@ -467,18 +517,31 @@ async function changeHabits(
  * Take starters over as the learner's own habits. Safe to repeat: one that is
  * already there stays as the learner changed it, and a paused one resumes.
  * One that a newer client gave a rhythm unknown here is left alone.
+ *
+ * A starter added later takes its place in the day. Once the learner has
+ * arranged the list or added a habit of their own, it goes to the end.
+ *
+ * Pausing others belongs to the same step, so that an edited list is saved as
+ * a whole or not at all.
  */
 export async function adoptHabitStarters(
   db: Database,
   input: AdoptHabitStartersInput,
 ): Promise<HabitDay> {
   const wanted = new Set(input.starterIds);
-  for (const id of wanted) {
+  const unwanted = new Set(input.pauseStarterIds);
+  for (const id of [...wanted, ...unwanted]) {
     if (!habitStarter(id)) {
       throw new HabitRuleError("unknown_starter", `Unknown starter: ${id}`);
     }
   }
-  return changeHabits(db, input, async (tx, habits, clock) => {
+  return changeHabits(db, input, async (tx, before, clock) => {
+    for (const habit of activeHabits(before)) {
+      if (habit.starter_id && unwanted.has(habit.starter_id)) {
+        await pauseRow(tx, habit, clock);
+      }
+    }
+    const habits = await loadHabits(tx, input.userId);
     const known = new Map(habits.map((habit) => [habit.starter_id, habit]));
     const chosen = HABIT_STARTERS.filter((starter) => {
       const habit = known.get(starter.id);
@@ -491,6 +554,7 @@ export async function adoptHabitStarters(
         return !habit || habit.paused_on !== null;
       }).length,
     );
+    const inDayOrder = isInDayOrder(habits.filter(isShown));
     let position = nextPosition(habits);
     for (const starter of chosen) {
       const habit = known.get(starter.id);
@@ -507,6 +571,16 @@ export async function adoptHabitStarters(
       } else if (habit.paused_on !== null) {
         await resumeRow(tx, habit, clock);
       }
+    }
+    if (chosen.length > 0 && inDayOrder) {
+      const inOrder = (await loadHabits(tx, input.userId))
+        .filter(isShown)
+        .sort((a, b) => placeInDay(a) - placeInDay(b));
+      await writeOrder(
+        tx,
+        inOrder.map((habit) => habit.id),
+        clock,
+      );
     }
   });
 }
@@ -577,11 +651,7 @@ export async function orderHabits(
       );
     }
     const paused = pausedHabits(habits).map((habit) => habit.id);
-    for (const [index, id] of [...input.habitIds, ...paused].entries()) {
-      await tx
-        .prepare("UPDATE habits SET position = ?, updated_at = ? WHERE id = ?")
-        .run(index + 1, nowIso(clock.now), id);
-    }
+    await writeOrder(tx, [...input.habitIds, ...paused], clock);
   });
 }
 
@@ -592,10 +662,7 @@ export async function pauseHabit(
 ): Promise<HabitDay> {
   return changeHabits(db, input, async (tx, habits, clock) => {
     const habit = requireHabit(habits, input.habitId);
-    if (habit.paused_on !== null) return;
-    await tx
-      .prepare("UPDATE habits SET paused_on = ?, updated_at = ? WHERE id = ?")
-      .run(clock.today, nowIso(clock.now), habit.id);
+    if (habit.paused_on === null) await pauseRow(tx, habit, clock);
   });
 }
 

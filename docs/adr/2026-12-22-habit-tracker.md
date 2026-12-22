@@ -1,10 +1,10 @@
 # Habit Tracker: A Few Daily Habits Beside the Cards
 
-**Status:** Accepted — phase 1 of five implemented\
+**Status:** Accepted — phases 1 and 2 of five implemented\
 **Date:** 2026-12-22\
 **Decider:** Thomas (project owner)\
 **Plan:** [docs/plans/2026-12-22-habit-tracker.md](../plans/2026-12-22-habit-tracker.md)\
-**Review:** Codex (GPT-6) and Antigravity (Gemini 4 Neon) on 2026-12-22 (zam-os/zam#508); see *Review record*\
+**Review:** Codex (GPT-6) and Antigravity (Gemini 4 Neon) on 2026-12-22 (zam-os/zam#508); Sonnet 5.6, Grok 4.7, MiMo-V2.6-Pro and a further review the same day (zam-os/zam#509); see *Review record*\
 **Amends:** [2026-08-08b](2026-08-08b-ios-information-architecture.md) Decision 1, the name of the first tab\
 **Belief:** [Free Capacity](../../beliefs/free-capacity/README.md)\
 **Related:**
@@ -190,6 +190,8 @@ Thomas answered the open points of the proposal on 2026-12-22 in chat:
 
 ## Review record
 
+### Phase 1 (zam-os/zam#508)
+
 Both reviews on 2026-12-22 looked at `7045d775`. Every finding was checked
 against the code and was right:
 
@@ -208,3 +210,31 @@ against the code and was right:
   its old place when nothing was reordered.
 - **The reminder would fall silent after a perfect day** (Antigravity). True,
   and accepted by the owner. See Decision 8.
+
+### Phase 2 (zam-os/zam#509)
+
+Four reviews on 2026-12-22 looked at `40e4cd5a`. What they changed:
+
+- **An answer of the old library could be painted after another one had
+  opened** (three of them). Every request now belongs to the library it was made
+  for and is dropped with it, also one that has not started yet.
+- **A changed selection was saved in several steps** (all four). A failure in
+  between left habits paused that the learner had not lost on screen. It is one
+  kernel step now. It also carries only what the learner changed, so a habit
+  another device added meanwhile is not paused, nor one whose starter only a
+  newer ZAM knows (MiMo).
+- **After a night, a tap could change yesterday** (Sonnet). The phone woke up
+  with yesterday's list while the network was still missing. The list now goes
+  away when its day is over.
+- **A list that could not be read vanished without a word** (Grok). The tab
+  says so and offers to try again. Missing tables stay silent.
+- **Smaller ones** (Sonnet): the message of a failed tick outlived the next
+  successful read, the form could be cancelled or sent twice while saving, two
+  announcements were likely lost on a screen reader, refusals came in English,
+  and a paused starter lost its place in the day.
+- **The form showed what was not the learner's** (MiMo). Someone who had set
+  every habit aside got the recommendation preselected again, and an emptied
+  short form left its label behind.
+
+Not taken over: rewriting Decision 1 of ADR 2026-08-08b (Grok). An accepted ADR
+is not rewritten; its status line names the amendment.
