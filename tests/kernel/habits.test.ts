@@ -335,6 +335,13 @@ describe("habits", () => {
       }
     });
 
+    it("keeps the day of the pause when it is paused again", async () => {
+      const habitId = await begin(20, "A");
+      await pauseHabit(db, { ...at(20), habitId });
+      const day = await pauseHabit(db, { ...at(22), habitId });
+      expect(day.paused[0].paused_on).toBe("2026-12-20");
+    });
+
     it("lines paused habits up behind a new order, so one that resumes does not jump ahead", async () => {
       const a = await begin(20, "A");
       const b = await begin(20, "B");
@@ -638,6 +645,22 @@ describe("habits", () => {
       const day = await getHabitDay(db, at(22));
       expect(day.habits[0]).toMatchObject({ done: true, done_by: "reviews" });
       expect(states(day).slice(-3)).toEqual(["open", "open", "done"]);
+    });
+
+    it("says for each day of the week who ticked it", async () => {
+      const habitId = (await adoptCards(19)).habits[0].id;
+      await tick(habitId, 20);
+      for (const index of [0, 1, 2]) {
+        await review(index, "2026-12-21T09:00:00.000Z");
+      }
+      const { week } = (await getHabitDay(db, at(22))).habits[0];
+      expect(week.slice(-5).map((entry) => entry.done_by)).toEqual([
+        null,
+        null,
+        "check",
+        "reviews",
+        null,
+      ]);
     });
 
     it("can be ticked by hand when fewer cards are due", async () => {

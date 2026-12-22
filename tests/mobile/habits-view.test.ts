@@ -47,6 +47,7 @@ import {
   HabitRuleError,
   type HabitToday,
   pauseHabit,
+  updateHabit,
 } from "../../src/kernel/habits/habit.js";
 import {
   createTauriInvokeStub,
@@ -315,7 +316,6 @@ describe("habits on Heute", () => {
       await habits.save({ title: "  ", cue: "Abends", shortForm: "" });
       expect(at("form")).toMatchObject({
         busy: false,
-        draft: { cue: "Abends" },
         error: tf("habits_text", { max: HABIT_TEXT_MAX }),
       });
       await habits.save({ title: "Lesen", cue: "Abends", shortForm: "" });
@@ -346,6 +346,68 @@ describe("habits on Heute", () => {
       await habits.move(last.id, -1);
       await habits.move(last.id, -1);
       expect(titles()[0]).toBe("12 Minuten Tagesreset");
+    });
+
+    it("does nothing else while a suggestion is being saved", async () => {
+      await adopt("walk", "evening-reset");
+      habits.open();
+      const { id } = at("manage").day.habits[0];
+      const real = source;
+      const held = gate();
+      source = {
+        ...source,
+        adopt: async (ids) => {
+          await held.opened;
+          return real.adopt(ids);
+        },
+      };
+      const saved = habits.adopt("vegetables");
+      habits.openHabit(id);
+      habits.openNew();
+      const move = habits.move(id, 1);
+      expect(at("manage")).toMatchObject({ busy: true, moved: null });
+      held.open();
+      await Promise.all([saved, move]);
+      expect(titles()).toEqual([
+        "Gemüse oder Obst dazu",
+        "10 Minuten gehen",
+        "12 Minuten Tagesreset",
+      ]);
+    });
+
+    it("does not call an order lost that a later one brought along", async () => {
+      await adopt("zam-cards", "walk", "evening-reset");
+      habits.open();
+      const real = source;
+      let first = true;
+      source = {
+        ...source,
+        order: async (ids) => {
+          if (!first) return real.order(ids);
+          first = false;
+          return fail("HTTP 503");
+        },
+      };
+      const { id } = at("manage").day.habits[0];
+      await Promise.all([habits.move(id, 1), habits.move(id, 1)]);
+      expect(titles().at(-1)).toBe("ZAM-Karten wiederholen");
+      expect(at("manage").error).toBeNull();
+    });
+
+    it("says that nine are enough before the learner writes a tenth", async () => {
+      await adopt("walk");
+      for (let n = 2; n <= 9; n++) {
+        await createHabit(db, { userId, title: `Nummer ${n}` });
+      }
+      await habits.refresh();
+      habits.open();
+      habits.openNew();
+      expect(at("manage").error).toBe(tf("habits_too_many", { max: 9 }));
+      habits.openHabit(await idOf("Nummer 9"));
+      await habits.setPaused(true);
+      habits.back();
+      habits.openNew();
+      expect(at("form").error).toBeNull();
     });
 
     it("goes back to the stored order with a reason when it could not be saved", async () => {
@@ -471,6 +533,45 @@ describe("habits on Heute", () => {
       });
     });
 
+    it("sends only the texts that were changed, so another device's change survives", async () => {
+      await adopt("walk");
+      const { id } = rows()[0];
+      habits.openHabit(id);
+      habits.openTexts();
+      const { draft } = at("form");
+      await updateHabit(db, { userId, habitId: id, cue: "Nach dem Essen" });
+      await habits.refresh();
+      await habits.save({ ...draft, title: "Spazieren" });
+      expect(at("habit").habit).toMatchObject({
+        title: "Spazieren",
+        cue: "Nach dem Essen",
+        short_form: "Einmal vor die Tür",
+      });
+    });
+
+    it("sends nothing when nothing was changed", async () => {
+      await adopt("walk");
+      habits.openHabit(rows()[0].id);
+      habits.openTexts();
+      source = { ...source, edit: async () => fail("must not be called") };
+      await habits.save(at("form").draft);
+      expect(at("habit").error).toBeNull();
+    });
+
+    it("keeps what was typed after a failure, and sends it with the next try", async () => {
+      await adopt("walk");
+      habits.openHabit(rows()[0].id);
+      habits.openTexts();
+      const typed = { ...at("form").draft, title: "Spazieren" };
+      const online = source;
+      source = { ...source, edit: async () => fail("HTTP 503") };
+      await habits.save(typed);
+      expect(at("form").error).toBe("Das hat nicht geklappt: HTTP 503");
+      source = online;
+      await habits.save(typed);
+      expect(at("habit").habit.title).toBe("Spazieren");
+    });
+
     it("has no lesson where the Academy has none, nor for the learner's own", async () => {
       await adopt("walk");
       await createHabit(db, { userId, title: "Tagebuch" });
@@ -550,6 +651,29 @@ describe("habits on Heute", () => {
       expect([...active, ...paused]).toHaveLength(1);
     });
 
+    it("waits for a change that is being saved, also when the settings hide habits", async () => {
+      await adopt("walk");
+      habits.openHabit(rows()[0].id);
+      const real = source;
+      const held = gate();
+      source = {
+        ...source,
+        pause: async (id) => {
+          await held.opened;
+          return real.pause(id);
+        },
+      };
+      const all = [
+        habits.setPaused(true),
+        habits.setShown(false),
+        habits.setShown(true),
+      ];
+      expect(at("habit").busy).toBe(true);
+      held.open();
+      await Promise.all(all);
+      expect(at("habit")).toMatchObject({ busy: false, week: null });
+    });
+
     it("keeps the habit open when it could not be deleted", async () => {
       await adopt("walk");
       habits.openHabit(rows()[0].id);
@@ -582,11 +706,20 @@ describe("habits on Heute", () => {
       habits.back();
       habits.openTexts();
       expect(now().view).toBe("habit");
-      const others = [habits.setPaused(true), habits.remove()];
+      const { week } = at("habit");
+      const others = [
+        habits.setPaused(true),
+        habits.remove(),
+        habits.tick(at("habit").habit.id, week?.at(-1)?.day),
+      ];
       held.open();
       await Promise.all([saved, ...others]);
       expect(calls).toBe(1);
-      expect(at("habit")).toMatchObject({ busy: false, armed: false });
+      expect(at("habit")).toMatchObject({
+        busy: false,
+        armed: false,
+        error: null,
+      });
     });
 
     it("closes when another device deleted it", async () => {
@@ -659,6 +792,39 @@ describe("habits on Heute", () => {
       await habits.tick(rows()[0].id);
       expect(rows()[0].done).toBe(true);
       expect(list().error).toBeNull();
+    });
+
+    it("tells of a failure where it happened, not on the next page", async () => {
+      await adopt("walk");
+      const held = gate();
+      source = {
+        ...source,
+        tick: async () => {
+          await held.opened;
+          return fail("HTTP 503");
+        },
+      };
+      const tick = habits.tick(rows()[0].id);
+      habits.open();
+      habits.openNew();
+      held.open();
+      await tick;
+      expect(at("form").error).toBeNull();
+      habits.back();
+      expect(at("manage").error).toBeNull();
+      habits.back();
+      expect(list().error).toBe("Das hat nicht geklappt: HTTP 503");
+      // Read once: it does not follow the learner around.
+      habits.open();
+      habits.back();
+      expect(list().error).toBeNull();
+    });
+
+    it("says at once who ticked", async () => {
+      await adopt("walk");
+      const saved = habits.tick(rows()[0].id);
+      expect(list().day.habits[0].week.at(-1)?.done_by).toBe("check");
+      await saved;
     });
 
     it("just after midnight counts for the day on screen", async () => {
@@ -741,7 +907,9 @@ describe("habits on Heute", () => {
     await adopt("walk");
     await createHabit(db, { userId, title: "Tagebuch" });
     await habits.refresh();
-    await habits.hardDay(true);
+    const saved = habits.hardDay(true);
+    expect(list().day.short_day).toBe(true);
+    await saved;
     const { day } = list();
     expect(day.short_day).toBe(true);
     expect(
@@ -790,6 +958,59 @@ describe("habits on Heute", () => {
       await read;
       expect(rows()[0].done).toBe(false);
       expect(await checkedDays()).toEqual(["2026-12-22"]);
+    });
+
+    it("does not repeat a failure of yesterday while it reads the new day", async () => {
+      const real = source;
+      vi.setSystemTime(new Date(2026, 11, 22, 21, 0));
+      source = { ...source, read: async () => fail("offline") };
+      await habits.refresh();
+      expect(list().error).toBeNull();
+      source = real;
+      vi.setSystemTime(new Date(2026, 11, 23, 7, 0));
+      const read = habits.refresh();
+      expect(now().view).toBe("hidden");
+      await read;
+      expect(now().view).toBe("list");
+    });
+
+    it("does not bring yesterday back with an answer that was still on its way", async () => {
+      const real = source;
+      const held = gate();
+      vi.setSystemTime(new Date(2026, 11, 22, 23, 50));
+      const { id } = rows()[0];
+      const before = await real.read();
+      source = {
+        ...source,
+        tick: async () => {
+          await held.opened;
+          return before;
+        },
+        read: async () => fail("offline"),
+      };
+      const tick = habits.tick(id);
+      vi.setSystemTime(new Date(2026, 11, 23, 7, 0));
+      const woken = habits.refresh();
+      const from = painted.length;
+      held.open();
+      await Promise.all([tick, woken]);
+      expect(painted.slice(from).map((state) => state.view)).not.toContain(
+        "list",
+      );
+      expect(now()).toEqual({ view: "failed" });
+      source = real;
+      await habits.refresh();
+      expect(list().day.day).toBe("2026-12-23");
+    });
+
+    it("says that nothing can be read when a tap after midnight fails with the network", async () => {
+      source = {
+        ...source,
+        tick: async () => fail("offline"),
+        read: async () => fail("offline"),
+      };
+      await habits.tick(rows()[0].id);
+      expect(now()).toEqual({ view: "failed" });
     });
 
     it("keeps what the learner was writing", async () => {
@@ -944,6 +1165,28 @@ describe("habits on Heute", () => {
       expect(now()).toEqual({ view: "hidden", justDismissed: false });
     });
 
+    it("shows what was saved, though a read is still waiting behind it", async () => {
+      await adopt("walk");
+      habits.openHabit(rows()[0].id);
+      habits.openTexts();
+      const real = source;
+      const held = gate();
+      source = {
+        ...source,
+        read: async () => {
+          await held.opened;
+          return real.read();
+        },
+      };
+      const saved = habits.save({ title: "Spazieren", cue: "", shortForm: "" });
+      const read = habits.refresh();
+      await saved;
+      expect(at("habit").habit.title).toBe("Spazieren");
+      held.open();
+      await read;
+      expect(at("habit").habit.title).toBe("Spazieren");
+    });
+
     it("shows what was saved, also when the read after it fails", async () => {
       await adopt("walk");
       habits.open();
@@ -963,6 +1206,13 @@ describe("habits on Heute", () => {
     });
 
     it("forgets the old library before another one opens", async () => {
+      const online = source;
+      source = { ...source, read: async () => fail("offline") };
+      await habits.refresh();
+      expect(now()).toEqual({ view: "failed" });
+      habits.forget();
+      expect(now().view).toBe("hidden");
+      source = online;
       await adopt("walk");
       habits.forget();
       expect(now().view).toBe("hidden");

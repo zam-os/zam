@@ -8,7 +8,7 @@ tags:
   - data-model
   - privacy
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/habits.md"
-timestamp: 2026-12-22T17:00:00.000Z
+timestamp: 2026-12-22T18:05:00.000Z
 ---
 
 A habit is something a learner wants to hold on to every day, such as a short
@@ -90,13 +90,15 @@ language when the app runs in another one. Deleting asks for a second tap and
 takes every tick of the habit along. Someone who has set every habit aside gets
 to their paused ones from the offer, not to the recommendation.
 
-A tick and a new order show at once and go back with a reason if they could not
-be saved. Any other change shows once it is saved. A tap just after midnight
-counts for the day on screen. When the app wakes up on another day, the old
-list goes away before the new one is read (`isHabitDayOver`), so yesterday's
-ticks cannot pass for today's. If nothing can be read, the tab says so and
-offers to try again. A paired library without habit tables shows no habits: the
-phone does not migrate it, the computer does.
+A tick, a new order and the hard-day switch show at once and go back if they
+could not be saved; the reason stands where the learner tapped. Any other
+change shows once it is saved. The form sends only the texts that were changed,
+so a change from another device survives. A tap just after midnight counts for
+the day on screen. When the app wakes up on another day, the old list goes away
+before the new one is read, and a late answer does not bring it back
+(`isHabitDayOver`), so yesterday's ticks cannot pass for today's. If nothing
+can be read, the tab says so and offers to try again. A paired library without
+habit tables shows no habits: the phone does not migrate it, the computer does.
 
 # Citations
 

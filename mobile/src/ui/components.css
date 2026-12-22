@@ -530,13 +530,8 @@ button.chip {
   flex: none;
 }
 
-/* The arrows stand close together, so the text gets the width. */
-.habits-list .icon-btn + .icon-btn {
-  margin-left: -6px;
-}
-
 .habits-list .icon-btn + .row {
-  padding-left: var(--gap-2);
+  padding-left: var(--gap-1);
 }
 
 .habits-list [aria-disabled="true"].icon-btn {
@@ -564,7 +559,9 @@ button.chip {
   stroke: var(--accent);
 }
 
-.habit-text {
+/* What the learner writes can be one long word. */
+.habits,
+#habits-offer {
   overflow-wrap: anywhere;
 }
 
@@ -739,6 +736,10 @@ button.chip {
 
 .habit-day[aria-checked="true"] .habit-tick svg {
   opacity: 1;
+}
+
+#habits-week .habits-week-reviews {
+  margin-top: var(--gap-2);
 }
 
 /* The habit had not started yet: a speck, as in the list. */

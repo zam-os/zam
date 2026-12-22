@@ -14,6 +14,7 @@ import {
   type Habit,
   type HabitDay,
   type HabitWeekDay,
+  REVIEWS_HABIT_CARDS,
 } from "../../src/kernel/habits/habit.js";
 import {
   dayWords,
@@ -79,7 +80,9 @@ export function habitsElements() {
     habitShort: byId("habits-habit-short"),
     habitPaused: byId("habits-habit-paused"),
     week: byId("habits-week"),
+    weekHint: byId("habits-week-hint"),
     days: byId("habits-days"),
+    weekReviews: byId("habits-week-reviews"),
     habitStatus: byId("habits-habit-status"),
     why: byId<HTMLAnchorElement>("habits-why"),
     texts: byId<HTMLButtonElement>("habits-texts"),
@@ -159,7 +162,7 @@ function rowWords(): {
 } {
   const node = span("row-text");
   const cue = span("t-footnote");
-  const title = span("habit-text");
+  const title = span("");
   const small = span("t-footnote");
   node.append(cue, title, small);
   return {
@@ -277,7 +280,7 @@ export function createHabitsPainter(
     tick.setAttribute("role", "checkbox");
     const text = span("row-text");
     const cue = span("t-footnote");
-    const title = span("habit-text");
+    const title = span("");
     const week = span("habit-week");
     const dots = span("habit-dots");
     dots.setAttribute("aria-hidden", "true");
@@ -441,36 +444,45 @@ export function createHabitsPainter(
 
   // ── One habit ──────────────────────────────────────────────────────────────
 
-  const days = keptList<HabitWeekDay & { id: string }>(els.days, (id) => {
-    const node = button("habit-day", () => {
-      if (previous.view === "habit") {
-        void controller().tick(previous.habit.id, id);
-      }
-    });
-    node.setAttribute("role", "checkbox");
-    const name = span("t-footnote");
-    name.setAttribute("aria-hidden", "true");
-    node.append(name, checkMark());
-    return {
-      item: node,
-      main: node,
-      update({ day, state, done_by }) {
-        const locale = words.locale();
-        name.textContent = dayWords(day, locale, { weekday: "short" });
-        node.setAttribute(
-          "aria-label",
-          dayWords(day, locale, {
+  const days = keptList<HabitWeekDay & { id: string; busy: boolean }>(
+    els.days,
+    (id) => {
+      const node = button("habit-day", () => {
+        if (previous.view === "habit") {
+          void controller().tick(previous.habit.id, id);
+        }
+      });
+      node.setAttribute("role", "checkbox");
+      const name = span("t-footnote");
+      name.setAttribute("aria-hidden", "true");
+      node.append(name, checkMark());
+      return {
+        item: node,
+        main: node,
+        update({ day, state, done_by, busy }) {
+          const locale = words.locale();
+          name.textContent = dayWords(day, locale, { weekday: "short" });
+          const full = dayWords(day, locale, {
             weekday: "long",
             day: "numeric",
             month: "long",
-          }),
-        );
-        node.setAttribute("aria-checked", String(state === "done"));
-        node.classList.toggle("before", state === "before");
-        setUnavailable(node, state === "before" || done_by === "reviews");
-      },
-    };
-  });
+          });
+          // Why a day cannot be tapped, for someone who does not see the specks
+          // and the note below.
+          const reason =
+            state === "before"
+              ? t("habits_day_before")
+              : done_by === "reviews"
+                ? t("habits_by_reviews")
+                : "";
+          node.setAttribute("aria-label", reason ? `${full}, ${reason}` : full);
+          node.setAttribute("aria-checked", String(state === "done"));
+          node.classList.toggle("before", state === "before");
+          setUnavailable(node, reason !== "" || busy);
+        },
+      };
+    },
+  );
 
   function paintHabit(state: HabitsState & { view: "habit" }): void {
     const { habit, week, lesson, armed, busy } = state;
@@ -489,7 +501,18 @@ export function createHabitsPainter(
           }),
     );
     els.week.hidden = week === null;
-    days.paint((week ?? []).map((entry) => ({ ...entry, id: entry.day })));
+    const shown = week ?? [];
+    days.paint(shown.map((entry) => ({ ...entry, id: entry.day, busy })));
+    // Only where an earlier day can be tapped at all.
+    els.weekHint.hidden = !shown
+      .slice(0, -1)
+      .some((entry) => entry.state !== "before" && entry.done_by !== "reviews");
+    setText(
+      els.weekReviews,
+      shown.some((entry) => entry.done_by === "reviews")
+        ? tf("habits_week_reviews", { cards: REVIEWS_HABIT_CARDS })
+        : "",
+    );
     paintStatus(els.habitStatus, state.error);
     // The address comes from ZAM's code, never from the library.
     els.why.hidden = lesson === null;
@@ -508,7 +531,13 @@ export function createHabitsPainter(
   // ── Texts ──────────────────────────────────────────────────────────────────
 
   function paintForm(state: HabitsState & { view: "form" }): void {
+    const news = state.error !== null && els.formStatus.textContent === "";
     paintStatus(els.formStatus, state.error);
+    // The one field that must not be empty.
+    const missing = state.error !== null && els.fieldTitle.value.trim() === "";
+    if (missing) els.fieldTitle.setAttribute("aria-invalid", "true");
+    else els.fieldTitle.removeAttribute("aria-invalid");
+    if (missing && news) els.fieldTitle.focus();
     setUnavailable(els.formSave, state.busy);
     setUnavailable(els.formCancel, state.busy);
     // Filled once per opening, so a repaint cannot undo what was typed.

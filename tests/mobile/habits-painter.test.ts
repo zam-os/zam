@@ -286,6 +286,18 @@ describe("the habits painter", () => {
   });
 
   describe("the whole list", () => {
+    it("tells of a failure, and of a move only while it is news", () => {
+      const moved = { title: "Habit a", place: 1 };
+      paint(manage([habit("a")], { moved }));
+      expect(page.moved.textContent).not.toBe("");
+      paint(manage([habit("a")], { error: "kaputt" }));
+      expect(page.moved.textContent).toBe("");
+      expect(page.manageStatus.textContent).toBe("kaputt");
+      expect(page.manageStatus.classList.contains("error")).toBe(true);
+      paint(manage([habit("a")]));
+      expect(page.manageStatus.textContent).toBe("");
+    });
+
     it("moves, opens and adds, and says for whom", () => {
       paint(
         manage([habit("a"), habit("b")], {
@@ -350,6 +362,7 @@ describe("the habits painter", () => {
     it("moves the focus along with a suggestion that was taken over", () => {
       paint(manage([], { suggestions }));
       buttons(page.suggested)[0].click();
+      paint(manage([], { suggestions, busy: true }));
       const added = habit("x", { starter_id: "a" });
       paint(manage([added], { suggestions: [suggestions[1]], busy: true }));
       paint(manage([added], { suggestions: [suggestions[1]] }));
@@ -362,6 +375,35 @@ describe("the habits painter", () => {
   });
 
   describe("one habit", () => {
+    it("shows what the learner wrote, and what went wrong", () => {
+      paint(one({ error: "kaputt" }));
+      expect(page.habitCue.textContent).toBe("Abends");
+      expect(page.habitTitle.textContent).toBe("Habit a");
+      expect(page.habitShort.textContent).toBe("An schweren Tagen: Kurz");
+      expect(page.habitStatus.textContent).toBe("kaputt");
+      paint(one({ habit: habit("a", { cue: "", short_form: "" }) }));
+      expect(page.habitCue.hidden).toBe(true);
+      expect(page.habitShort.hidden).toBe(true);
+      expect(page.habitStatus.textContent).toBe("");
+    });
+
+    it("says why a day cannot be tapped, and asks for a tap only where one helps", () => {
+      paint(one());
+      expect(page.weekHint.hidden).toBe(false);
+      expect(page.weekReviews.hidden).toBe(true);
+      const reviewed = week.map((entry) =>
+        entry.state === "done"
+          ? { ...entry, done_by: "reviews" as const }
+          : entry,
+      );
+      paint(one({ week: reviewed }));
+      expect(page.weekReviews.textContent).toBe(
+        "Ab 3 wiederholten Karten hakt ZAM den Tag selbst ab.",
+      );
+      // Nothing but today can be tapped, as on the day a habit begins.
+      expect(page.weekHint.hidden).toBe(true);
+    });
+
     it("names each day in full and ticks the one that was tapped", () => {
       const locked: HabitWeekDay = {
         day: "2026-12-19",
@@ -371,8 +413,8 @@ describe("the habits painter", () => {
       paint(one({ week: [locked, ...week] }));
       const days = buttons(page.days);
       expect(days.map((node) => node.attribute("aria-label"))).toEqual([
-        "Samstag, 19. Dezember",
-        "Sonntag, 20. Dezember",
+        "Samstag, 19. Dezember, von ZAM abgehakt",
+        "Sonntag, 20. Dezember, vor dem Beginn",
         "Montag, 21. Dezember",
         "Dienstag, 22. Dezember",
       ]);
@@ -387,6 +429,21 @@ describe("the habits painter", () => {
         "true",
         undefined,
         undefined,
+      ]);
+      expect(days.map((node) => node.attribute("role"))).toEqual(
+        Array(4).fill("checkbox"),
+      );
+      expect(days.map((node) => node.words())).toEqual([
+        "Sa",
+        "So",
+        "Mo",
+        "Di",
+      ]);
+      expect(days.map((node) => node.classList.contains("before"))).toEqual([
+        false,
+        true,
+        false,
+        false,
       ]);
       days[2].click();
       expect(calls).toEqual([["tick", "a", "2026-12-21"]]);
@@ -445,7 +502,9 @@ describe("the habits painter", () => {
       paint(form({ habitId: "a", draft }));
       expect(page.formTitle.textContent).toBe("Texte ändern");
       expect(page.fieldTitle.value).toBe("Lesen");
-      expect(page.fieldTitle.maxLength).toBe(HABIT_TEXT_MAX);
+      for (const field of [page.fieldTitle, page.fieldCue, page.fieldShort]) {
+        expect(field.maxLength).toBe(HABIT_TEXT_MAX);
+      }
       typed(page.fieldTitle, "Vorlesen");
       paint(form({ habitId: "a", draft, error: "kaputt", busy: true }));
       expect(page.fieldTitle.value).toBe("Vorlesen");
@@ -457,6 +516,23 @@ describe("the habits painter", () => {
       paint(form());
       expect(page.formTitle.textContent).toBe("Eigene Gewohnheit");
       expect(page.fieldTitle.value).toBe("");
+    });
+
+    it("leads to the field that is missing, and leaves the focus alone for any other failure", () => {
+      paint(form());
+      typed(page.fieldTitle, " ");
+      paint(form({ error: "fehlt" }));
+      expect(PageElement.focused).toBe(page.fieldTitle);
+      expect(page.fieldTitle.attribute("aria-invalid")).toBe("true");
+      page.fieldCue.focus();
+      paint(form({ error: "fehlt" }));
+      expect(PageElement.focused).toBe(page.fieldCue);
+
+      typed(page.fieldTitle, "Lesen");
+      paint(form());
+      paint(form({ error: "HTTP 503" }));
+      expect(page.fieldTitle.attribute("aria-invalid")).toBeUndefined();
+      expect(PageElement.focused).toBe(page.fieldCue);
     });
   });
 
@@ -474,6 +550,10 @@ describe("the habits painter", () => {
     };
     check(choose(), [page.chooserSave, page.chooserCancel]);
     check(one(), [page.habitBack, page.texts, page.pause, page.remove]);
+    paint(one({ busy: true }));
+    for (const day of buttons(page.days)) {
+      expect(day.attribute("aria-disabled")).toBe("true");
+    }
     check(form(), [page.formSave, page.formCancel]);
   });
 
@@ -499,6 +579,8 @@ describe("the habits painter", () => {
       [listOf([a]), () => page.adjust],
       // Not the learner's doing, so the focus stays where it is.
       [{ view: "offer" }, () => null],
+      [listOf([a]), () => null],
+      [{ view: "failed" }, () => null],
       [listOf([a]), () => null],
       [{ view: "hidden", justDismissed: false }, () => null],
       [manage([a]), () => null],

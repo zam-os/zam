@@ -297,6 +297,9 @@ const DE: Messages = {
   habits_back: "Zurück",
   habits_week: "Die letzten sieben Tage",
   habits_week_hint: "Vergessen abzuhaken? Tippe auf den Tag.",
+  habits_week_reviews:
+    "Ab {cards} wiederholten Karten hakt ZAM den Tag selbst ab.",
+  habits_day_before: "vor dem Beginn",
   habits_paused_since: "Pausiert seit {day}",
   habits_why: "Warum hilft das?",
   habits_why_in: "Warum hilft das? (Sprache: {language})",
@@ -314,7 +317,7 @@ const DE: Messages = {
   habits_field_short_ph: "Ein Lied",
   habits_save: "Speichern",
   habits_text:
-    "Eine Gewohnheit braucht einen Namen. In jedes Feld passen bis zu {max} Zeichen.",
+    "Schreib bitte auf, was du tun möchtest. In jedes Feld passen bis zu {max} Zeichen.",
   habits_too_many:
     "Mehr als {max} Gewohnheiten auf einmal gehen nicht. Pausiere zuerst eine.",
   habits_failed: "Das hat nicht geklappt: {error}",
@@ -1005,6 +1008,8 @@ const EN: Messages = {
   habits_back: "Back",
   habits_week: "The last seven days",
   habits_week_hint: "Forgot to tick it? Tap the day.",
+  habits_week_reviews: "From {cards} reviewed cards on, ZAM ticks the day itself.",
+  habits_day_before: "before it began",
   habits_paused_since: "Paused since {day}",
   habits_why: "Why does this help?",
   habits_why_in: "Why does this help? (in {language})",
@@ -1021,7 +1026,8 @@ const EN: Messages = {
   habits_field_short: "What is enough on a hard day? (optional)",
   habits_field_short_ph: "One song",
   habits_save: "Save",
-  habits_text: "A habit needs a name. Each field holds up to {max} characters.",
+  habits_text:
+    "Please write what you want to do. Each field holds up to {max} characters.",
   habits_too_many:
     "You cannot have more than {max} habits at once. Pause one first.",
   habits_failed: "That did not work: {error}",

@@ -326,14 +326,15 @@
                 <button id="habits-habit-back" class="btn plain habits-back" type="button" data-i18n="habits_back">Zurück</button>
                 <div class="row-text">
                   <p id="habits-habit-cue" class="t-footnote"></p>
-                  <h2 id="habits-habit-title" class="t-headline habit-text" tabindex="-1"></h2>
+                  <h2 id="habits-habit-title" class="t-headline" tabindex="-1"></h2>
                   <p id="habits-habit-short" class="t-footnote"></p>
                 </div>
                 <p id="habits-habit-paused" class="t-secondary"></p>
                 <div id="habits-week">
                   <p id="habits-week-title" data-i18n="habits_week">Die letzten sieben Tage</p>
-                  <p class="t-footnote" data-i18n="habits_week_hint">Vergessen abzuhaken? Tippe auf den Tag.</p>
+                  <p id="habits-week-hint" class="t-footnote" data-i18n="habits_week_hint">Vergessen abzuhaken? Tippe auf den Tag.</p>
                   <div id="habits-days" class="habit-days" role="group" aria-labelledby="habits-week-title"></div>
+                  <p id="habits-week-reviews" class="t-footnote habits-week-reviews"></p>
                 </div>
                 <p id="habits-habit-status" class="status" aria-live="polite"></p>
                 <a id="habits-why" class="btn plain habits-why" href="#" rel="noreferrer">Warum hilft das?</a>
@@ -345,7 +346,7 @@
                 <h2 id="habits-form-title" class="t-headline" tabindex="-1"></h2>
                 <label class="field">
                   <span data-i18n="habits_field_title">Was möchtest du tun?</span>
-                  <input id="habits-field-title" type="text" autocomplete="off" data-i18n-placeholder="habits_field_title_ph" />
+                  <input id="habits-field-title" type="text" autocomplete="off" aria-describedby="habits-form-status" data-i18n-placeholder="habits_field_title_ph" />
                 </label>
                 <label class="field">
                   <span data-i18n="habits_field_cue">Wann? (freiwillig)</span>

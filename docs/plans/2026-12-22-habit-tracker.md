@@ -1,6 +1,6 @@
 # Habit tracker — implementation plan
 
-**Status:** Phases 1 and 2 are built; the check on a phone is open. Phase 3 is next.\
+**Status:** Phases 1 to 3 are built; the check on a phone is open. Phase 4 is next.\
 **Decision:** [ADR 2026-12-22 — Habit Tracker](../adr/2026-12-22-habit-tracker.md). Its decisions are cited here as **D1–D9**.
 
 Each phase is one pull request and can be the last one for a while. This is a

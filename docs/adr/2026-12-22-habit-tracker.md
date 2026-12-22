@@ -1,10 +1,10 @@
 # Habit Tracker: A Few Daily Habits Beside the Cards
 
-**Status:** Accepted — phases 1 and 2 of five implemented\
+**Status:** Accepted — phases 1 to 3 of five implemented\
 **Date:** 2026-12-22\
 **Decider:** Thomas (project owner)\
 **Plan:** [docs/plans/2026-12-22-habit-tracker.md](../plans/2026-12-22-habit-tracker.md)\
-**Review:** Codex (GPT-6) and Antigravity (Gemini 4 Neon) on 2026-12-22 (zam-os/zam#508); Sonnet 5.6, Grok 4.7, MiMo-V2.6-Pro and a further review the same day (zam-os/zam#509); see *Review record*\
+**Review:** Codex (GPT-6) and Antigravity (Gemini 4 Neon) on 2026-12-22 (zam-os/zam#508); Sonnet 5.6, Grok 4.7, MiMo-V2.6-Pro and a further review the same day (zam-os/zam#509); two reviews by Sonnet 5.6 the same day (zam-os/zam#510); see *Review record*\
 **Amends:** [2026-08-08b](2026-08-08b-ios-information-architecture.md) Decision 1, the name of the first tab\
 **Belief:** [Free Capacity](../../beliefs/free-capacity/README.md)\
 **Related:**
@@ -238,3 +238,25 @@ Four reviews on 2026-12-22 looked at `40e4cd5a`. What they changed:
 
 Not taken over: rewriting Decision 1 of ADR 2026-08-08b (Grok). An accepted ADR
 is not rewritten; its status line names the amendment.
+
+### Phase 3 (zam-os/zam#510)
+
+Two reviews by Sonnet 5.6 on 2026-12-22 looked at `0f28d18a`, one at behaviour
+and data, one at the interface, texts and docs. What they changed:
+
+- **Yesterday's list could come back as today's.** An answer that was still on
+  its way when the phone fell asleep restored it, if the network was missing in
+  the morning. A tap then changed yesterday. An answer for a day that is over
+  no longer reaches the screen.
+- **Saving the texts overwrote what another device had changed.** Only the
+  changed fields are sent now.
+- **Messages were wrong or in the wrong place.** A failed tick was told in the
+  form for a new habit, a saved order was called lost, and a tap during a pause
+  was blamed on another device.
+- **A saved change could look unsaved** while a read was waiting behind it.
+- **A day that ZAM ticked did not say why it cannot be tapped.** The view and
+  the names of the days say so now, also for days before the habit began.
+- **Long words ran off the screen** in the cue and the short form.
+- **Smaller ones:** an arrow that was 38 px wide, a form that could be filled in
+  for a tenth habit, a message that did not fit its field, and faults that no
+  test noticed.

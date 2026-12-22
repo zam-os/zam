@@ -69,7 +69,8 @@ export interface HabitsSource {
   read(): Promise<HabitDay>;
   adopt(starterIds: readonly string[]): Promise<HabitDay>;
   create(draft: HabitDraft): Promise<HabitDay>;
-  edit(habitId: string, draft: HabitDraft): Promise<HabitDay>;
+  /** Only the texts that were changed. */
+  edit(habitId: string, changed: Partial<HabitDraft>): Promise<HabitDay>;
   /** Every active habit once, in the new order. */
   order(habitIds: readonly string[]): Promise<HabitDay>;
   pause(habitId: string): Promise<HabitDay>;
@@ -94,8 +95,8 @@ export function kernelHabitsSource(
     adopt: async (starterIds) =>
       adoptHabitStarters(db, { ...learner(), starterIds, locale: locale() }),
     create: async (draft) => createHabit(db, { ...learner(), ...draft }),
-    edit: async (habitId, draft) =>
-      updateHabit(db, { ...learner(), habitId, ...draft }),
+    edit: async (habitId, changed) =>
+      updateHabit(db, { ...learner(), habitId, ...changed }),
     order: async (habitIds) => orderHabits(db, { ...learner(), habitIds }),
     pause: async (habitId) => pauseHabit(db, { ...learner(), habitId }),
     resume: async (habitId) => resumeHabit(db, { ...learner(), habitId }),
@@ -158,6 +159,7 @@ export type HabitsState =
   | {
       view: "form";
       habitId: string | null;
+      /** What the fields hold when the form opens. */
       draft: HabitDraft;
       busy: boolean;
       error: string | null;
@@ -248,10 +250,20 @@ export interface HabitsController {
   setShown(on: boolean): Promise<void>;
 }
 
+/** A message, and the place where its cause was tapped. */
+interface Failure {
+  text: string;
+  at: string;
+}
+
+const nameOf = (place: Place): string =>
+  "id" in place ? `${place.at} ${place.id}` : place.at;
+
 /** The requests to one library, answered in the order they were made. */
 interface Line {
   last: Promise<unknown>;
-  waiting: number;
+  /** Changes on their way. Reads do not count: they bring nothing along. */
+  changes: number;
 }
 
 type Outcome = "done" | "left" | { failure: unknown };
@@ -301,17 +313,22 @@ export function createHabitsController(
   let armed = false;
   let moved: { title: string; place: number } | null = null;
   let failed = false;
-  let error: string | null = null;
+  let failure: Failure | null = null;
   let justDismissed = false;
+  let count = 0;
+  /** The number of the last saved change to one thing, such as the order. */
+  let settled = new Map<string, number>();
   // Replaced when another library opens: what still waits in the old line
   // must neither run on the new library nor paint the old one.
-  let line: Line = { last: Promise.resolve(), waiting: 0 };
+  let line: Line = { last: Promise.resolve(), changes: 0 };
 
   const find = (on: HabitDay, id: string): Habit | undefined =>
     [...on.habits, ...on.paused].find((habit) => habit.id === id);
 
   function state(): HabitsState {
     if (!deps.shown.get()) return { view: "hidden", justDismissed };
+    // Told where it happened: in a form it would read as if that had failed.
+    const error = failure?.at === nameOf(place) ? failure.text : null;
     // Two places need no day: what is typed there outlasts midnight.
     if (place.at === "choose") {
       return {
@@ -353,44 +370,64 @@ export function createHabitsController(
     return { view: "list", day, error };
   }
 
+  /** The place is gone with its habit. A message about that comes along. */
+  function retreat(from: Place & { back: Place }): void {
+    place = from.back;
+    if (failure?.at === nameOf(from)) {
+      failure = { ...failure, at: nameOf(place) };
+    }
+  }
+
   function paint(): void {
     // The open habit was deleted, here or on another device.
-    if (place.at === "habit" && day && !find(day, place.id)) place = place.back;
+    if (place.at === "habit" && day && !find(day, place.id)) retreat(place);
     deps.paint(state());
   }
 
   function go(to: Place): void {
+    // Read where it stood, so it is done with.
+    if (failure?.at === nameOf(place)) failure = null;
     place = to;
     armed = false;
     moved = null;
-    error = null;
     paint();
   }
 
   /**
    * One request after the other, so quick taps reach the kernel in the order
-   * they were made. Only the last answer goes on screen: an earlier one does
-   * not know the later taps yet.
+   * they were made. While another change is on its way an answer stays off the
+   * screen: it does not know the later taps yet.
    */
-  async function run(request: () => Promise<HabitDay>): Promise<Outcome> {
+  async function run(
+    request: () => Promise<HabitDay>,
+    isChange: boolean,
+  ): Promise<Outcome> {
     const mine = line;
-    mine.waiting += 1;
+    if (isChange) mine.changes += 1;
     const answer = mine.last.then(() => (mine === line ? request() : null));
     mine.last = answer.catch(() => {});
+    let after: HabitDay | null = null;
+    let problem: { failure: unknown } | null = null;
     try {
-      const after = await answer;
-      if (mine !== line || !after) return "left";
-      stored = after;
-      if (mine.waiting === 1) day = after;
-      return "done";
-    } catch (failure) {
-      if (mine !== line) return "left";
-      // Nothing newer is on its way: what is stored is what there is.
-      if (mine.waiting === 1) day = stored;
-      return { failure };
-    } finally {
-      mine.waiting -= 1;
+      after = await answer;
+    } catch (cause) {
+      problem = { failure: cause };
     }
+    if (isChange) mine.changes -= 1;
+    if (mine !== line || (!after && !problem)) return "left";
+    if (after) stored = after;
+    // An answer can come after the night it was asked in. It must not bring
+    // back a day that is over.
+    if (mine.changes === 0 && (after || isChange)) {
+      if (stored && !isHabitDayOver(stored)) day = stored;
+      else if (problem) day = null;
+    }
+    return problem ?? "done";
+  }
+
+  /** Whether there is nothing to show because nothing could be read. */
+  function noteRead(outcome: "done" | { failure: unknown }): void {
+    failed = outcome !== "done" && !hasNoHabits(outcome.failure);
   }
 
   async function refresh(): Promise<void> {
@@ -402,38 +439,46 @@ export function createHabitsController(
       if (day && isHabitDayOver(day)) {
         day = null;
         stored = null;
-        error = null;
+        failed = false;
+        failure = null;
       }
       paint();
-      const outcome = await run(() => source.read());
+      const outcome = await run(() => source.read(), false);
       if (outcome === "left") return;
-      if (outcome === "done") {
-        failed = false;
-        error = null;
-      } else {
-        // With a list of today on screen this stays silent: a phone that
-        // wakes up may not have its network yet.
-        failed = !hasNoHabits(outcome.failure);
-      }
+      // With a list of today on screen a failure stays silent: a phone that
+      // wakes up may not have its network yet.
+      noteRead(outcome);
+      if (outcome === "done") failure = null;
     }
     paint();
   }
 
   /**
    * A change that shows at once. After a failure the screen goes back to what
-   * is stored.
+   * is stored. `what` names the thing that is set: once a later change to it
+   * was saved, an earlier failure is no news any more.
    */
-  async function change(request: () => Promise<HabitDay>): Promise<Outcome> {
+  async function change(
+    what: string,
+    request: () => Promise<HabitDay>,
+  ): Promise<Outcome> {
+    const number = ++count;
+    const from = nameOf(place);
     armed = false;
-    error = null;
+    failure = null;
     paint();
-    const outcome = await run(request);
+    const outcome = await run(request, true);
     if (outcome === "left") return outcome;
-    if (outcome !== "done") {
-      const again = await run(() => source.read());
+    if (outcome === "done") {
+      settled.set(what, number);
+    } else {
+      const again = await run(() => source.read(), false);
       if (again === "left") return again;
+      noteRead(again);
       moved = null;
-      error = deps.errorMessage(outcome.failure);
+      if ((settled.get(what) ?? 0) < number) {
+        failure = { text: deps.errorMessage(outcome.failure), at: from };
+      }
     }
     paint();
     return outcome;
@@ -447,14 +492,14 @@ export function createHabitsController(
     if (busy) return;
     busy = true;
     moved = null;
-    const outcome = await change(request);
+    const outcome = await change("submit", request);
     // Another library is open, and `forget` has cleaned up.
     if (outcome === "left") return;
     busy = false;
     if (outcome === "done") place = next;
     // Someone deleted the habit whose texts were just sent.
     if (place.at === "form" && place.id && day && !find(day, place.id)) {
-      place = place.back;
+      retreat(place);
     }
     paint();
   }
@@ -462,17 +507,19 @@ export function createHabitsController(
   return {
     refresh,
     forget() {
-      line = { last: Promise.resolve(), waiting: 0 };
+      line = { last: Promise.resolve(), changes: 0 };
+      settled = new Map();
       day = null;
       stored = null;
       busy = false;
       failed = false;
+      failure = null;
       justDismissed = false;
       go(HOME);
     },
     async tick(habitId, on) {
       const shown = day;
-      if (!shown) return;
+      if (!shown || busy) return;
       // The day on screen, not the clock: a tap just after midnight belongs
       // to the list the learner is looking at.
       const target = on ?? shown.day;
@@ -489,12 +536,14 @@ export function createHabitsController(
           habit.id === habitId ? withTick(habit, shown, target) : habit,
         ),
       };
-      await change(() => source.tick(habitId, target, entry.state !== "done"));
+      await change(`tick ${habitId} ${target}`, () =>
+        source.tick(habitId, target, entry.state !== "done"),
+      );
     },
     async hardDay(short) {
       if (!day) return;
       day = { ...day, short_day: short };
-      await change(() => source.hardDay(short));
+      await change("hard day", () => source.hardDay(short));
     },
 
     open() {
@@ -518,7 +567,14 @@ export function createHabitsController(
       go({ at: "form", id: habit.id, draft, back: place });
     },
     openNew() {
-      if (busy || place.at !== "manage") return;
+      if (busy || !day || place.at !== "manage") return;
+      // Said before three fields are filled in for nothing.
+      if (day.habits.length >= MAX_ACTIVE_HABITS) {
+        const full = new HabitRuleError("too_many", "No room for another one");
+        failure = { text: deps.errorMessage(full), at: nameOf(place) };
+        paint();
+        return;
+      }
       const draft = { title: "", cue: "", shortForm: "" };
       go({ at: "form", id: null, draft, back: MANAGE });
     },
@@ -552,21 +608,28 @@ export function createHabitsController(
       day = { ...day, habits };
       moved = { title: habit.title, place: to + 1 };
       const order = habits.map((entry) => entry.id);
-      await change(() => source.order(order));
+      await change("order", () => source.order(order));
     },
     async save(draft) {
       if (busy || place.at !== "form") return;
-      const { id, back } = place;
-      const text = {
+      const { id, back, draft: opened } = place;
+      const text: HabitDraft = {
         title: oneLine(draft.title),
         cue: oneLine(draft.cue),
         shortForm: oneLine(draft.shortForm),
       };
-      place = { ...place, draft: text };
-      await submit(
-        () => (id === null ? source.create(text) : source.edit(id, text)),
-        back,
-      );
+      if (id === null) {
+        await submit(() => source.create(text), back);
+        return;
+      }
+      // Only what the learner changed: another device may have changed the
+      // rest since the form was opened.
+      const changed: Partial<HabitDraft> = {};
+      for (const field of ["title", "cue", "shortForm"] as const) {
+        if (text[field] !== opened[field]) changed[field] = text[field];
+      }
+      if (Object.keys(changed).length === 0) go(back);
+      else await submit(() => source.edit(id, changed), back);
     },
     async setPaused(paused) {
       if (place.at !== "habit") return;
@@ -578,7 +641,7 @@ export function createHabitsController(
       const { id, back } = place;
       if (!armed) {
         armed = true;
-        error = null;
+        failure = null;
         paint();
         return;
       }
