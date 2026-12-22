@@ -69,7 +69,7 @@ Status: `Draft` → `Proposed` → `Accepted` → `Implemented` (or `Partially i
 | [2026-08-01](2026-08-01-learning-progress-stats.md) | Learning Progress Statistics | Accepted |
 | [2026-08-02](2026-08-02-foundry-local-and-hardware-classification.md) | Local Generation Only on Accelerated Hardware: Foundry for Text, Ollama for Images | Accepted — NPU and discrete-GPU paths await hardware verification |
 | [2026-08-08](2026-08-08-ios-standalone-app.md) | ZAM on iPadOS Is a Standalone App, Not a Companion | Accepted — first run, library and AI connect verified on simulator; server-database upgrade awaits a live Turso test |
-| [2026-08-08b](2026-08-08b-ios-information-architecture.md) | iOS Information Architecture and Design System | Accepted |
+| [2026-08-08b](2026-08-08b-ios-information-architecture.md) | iOS Information Architecture and Design System | Accepted — name of the first tab amended by 2026-12-22 |
 | [2026-08-09](2026-08-09-free-offline-learning-and-anki-interoperability.md) | Free Offline Learning and Anki Interoperability | Accepted |
 | [2026-08-09b](2026-08-09b-agent-plugin-package.md) | Portable Agent Plugin Package | Implemented |
 | [2026-08-09c](2026-08-09c-on-device-ai-preference.md) | On-Device AI Across Capabilities: One Preference, Honest Tiers | Accepted |
@@ -97,3 +97,4 @@ Status: `Draft` → `Proposed` → `Accepted` → `Implemented` (or `Partially i
 | [2026-11-22](2026-11-22-academy-index-browser-and-wizard-removal.md) | ZAM Academy Index Browser and Removal of the Curriculum Wizard | Implemented — PR #496 |
 | [2026-11-25](2026-11-25-private-academy-providers.md) | Private Academy Providers: Packages Behind a Login, Enrolled Like the ZAM Academy | Implemented — PR #500; live check run, lesson sign-in and „Fehler melden“ open |
 | [2026-12-03](2026-12-03-learning-paths-and-shared-knowledge.md) | Learning Paths from Onboarded Packages, Shared Knowledge Elements and Curriculum Versions | Proposed |
+| [2026-12-22](2026-12-22-habit-tracker.md) | Habit Tracker: A Few Daily Habits Beside the Cards | Accepted — phase 1 of five implemented |

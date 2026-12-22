@@ -22,6 +22,7 @@ import {
   ATLAS_VARIANT_TABLES,
   CONNECTION_TABLES,
   EMBLEM_TABLES,
+  HABIT_TABLES,
   SCHEMA_INDEXES,
   SCHEMA_TABLES,
   SESSION_SUBTASK_TABLES,
@@ -35,7 +36,7 @@ import type { Database } from "./types.js";
  * never runs on any existing library. `tests/kernel/provision.test.ts` guards
  * the constant against the M-series markers below.
  */
-export const CURRENT_SCHEMA_VERSION = 52;
+export const CURRENT_SCHEMA_VERSION = 53;
 
 const SCHEMA_VERSION_TABLE = "zam_schema_version";
 
@@ -1135,6 +1136,10 @@ export async function runMigrations(db: Database): Promise<void> {
       (id = '01K8GDH0000000000000000J04' AND atom_id = '01K8GDH0000000000000000A02')
     )`)
     .run(retiredAt, retiredAt);
+
+  // M053: habits, their ticked days and the learner's latest hard day
+  // (ADR 2026-12-22). New tables only; nothing touches cards.
+  await db.exec(HABIT_TABLES);
 }
 
 /**

@@ -1,6 +1,7 @@
 # iOS Information Architecture and Design System
 
-**Status:** Accepted — decided by Thomas, 2026-08-08 ("das UI komplett reviewed
+**Status:** Accepted, the name of the first tab amended by
+[2026-12-22](2026-12-22-habit-tracker.md) — decided by Thomas, 2026-08-08 ("das UI komplett reviewed
 und neu gedacht … Einfachheit in der Bedienung an erster Stelle"). Implemented
 on `feat/ios-standalone` and verified on the iPad (A16) simulator in light and
 dark.

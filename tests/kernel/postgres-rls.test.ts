@@ -436,6 +436,51 @@ describeWithPostgres("PostgreSQL RLS isolation (needs POSTGRES_URL)", () => {
     });
   });
 
+  it("keeps habits, their days and the hard day to their learner", async () => {
+    // Habits never get here (ADR 2026-12-22 Decision 6): the kernel refuses
+    // and the team roles have no write privilege. This suite grants one, to
+    // show what the row policies do on their own.
+    await withSession(async (tx) => {
+      await seed(tx);
+      const habit = `INSERT INTO habits
+          (id, user_id, title, position, started_on, created_at, updated_at)
+        VALUES (?, ?, 'Walk', 1, '2026-12-22', '2026-12-22', '2026-12-22')`;
+      const check = `INSERT INTO habit_checks (habit_id, day, checked_at)
+        VALUES ('habit_alice', ?, '2026-12-22')`;
+      const hardDay =
+        "INSERT INTO habit_short_days (user_id, day) VALUES (?, '2026-12-22')";
+
+      await asRole(tx, "alice_role");
+      await tx.prepare(habit).run("habit_alice", ALICE);
+      await tx.prepare(check).run("2026-12-22");
+      await tx.prepare(hardDay).run(ALICE);
+      expect(await tx.prepare("SELECT * FROM habit_checks").all()).toHaveLength(
+        1,
+      );
+
+      await tx.exec("SET LOCAL ROLE NONE");
+      await asRole(tx, "bob_role");
+      for (const table of ["habits", "habit_checks", "habit_short_days"]) {
+        expect(await tx.prepare(`SELECT * FROM ${table}`).all()).toEqual([]);
+        expect(
+          (await tx.prepare(`DELETE FROM ${table}`).run()).changes,
+          table,
+        ).toBe(0);
+      }
+      for (const [sql, params] of [
+        [habit, ["habit_forged", ALICE]],
+        [check, ["2026-12-21"]],
+        [hardDay, [ALICE]],
+      ] as const) {
+        await tx.exec("SAVEPOINT forge_habit");
+        await expect(tx.prepare(sql).run(...params)).rejects.toThrow(
+          /row-level security/i,
+        );
+        await tx.exec("ROLLBACK TO SAVEPOINT forge_habit");
+      }
+    });
+  });
+
   it("protects every learning-state table the deployment lists", async () => {
     // Guards against a table being added to the schema and forgotten here.
     await withSession(async (tx) => {

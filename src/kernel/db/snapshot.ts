@@ -15,6 +15,8 @@
  */
 
 import { sha256Hex } from "../util/sha256.js";
+import { PERSONAL_ONLY_TABLES } from "./schema.js";
+import { dialectOf } from "./sql.js";
 import type { Database } from "./types.js";
 
 export const SNAPSHOT_FORMAT = "zam-snapshot";
@@ -95,6 +97,9 @@ export const SNAPSHOT_TABLES = [
   // Red threads (Decision 7): the library's and each learner's own.
   "connections",
   "learner_connections",
+  // Habits (ADR 2026-12-22): the learner's own, with their ticked days. Only
+  // a personal library has any; see `importSnapshot`.
+  ...PERSONAL_ONLY_TABLES,
 ] as const;
 
 /**
@@ -250,6 +255,11 @@ export function verifySnapshot(snapshot: string): SnapshotManifest {
  * schema (open it with `initialize: true`). Refuses to overwrite a non-empty
  * database unless `force` is set, and verifies row counts inside the
  * transaction so any mismatch rolls the whole restore back.
+ *
+ * A team library takes no snapshot with personal habits in it (ADR 2026-12-22
+ * Decision 6), and refuses before it deletes a row or runs the body. The
+ * manifest answers that: a body with more rows than its manifest names fails
+ * the count below and is rolled back.
  */
 export async function importSnapshot(
   db: Database,
@@ -274,8 +284,25 @@ export async function importSnapshot(
       );
     }
 
+    // Asked after the first query: a lazily opened handle does not know its
+    // dialect before that.
+    const personalOnly: readonly string[] =
+      dialectOf(db) === "postgres" ? PERSONAL_ONLY_TABLES : [];
+    const personalRows = personalOnly.reduce(
+      (sum, table) => sum + (manifest.tables[table] ?? 0),
+      0,
+    );
+    if (personalRows > 0) {
+      throw new Error(
+        "This snapshot holds personal habits. They belong in a personal " +
+          "library, not in the team library. Nothing was changed.",
+      );
+    }
+
     if (options.force) {
       for (const table of [...SNAPSHOT_TABLES].reverse()) {
+        // Always empty here, and no team role may write them.
+        if (personalOnly.includes(table)) continue;
         await tx.exec(`DELETE FROM ${table};`);
       }
     }

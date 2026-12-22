@@ -11,5 +11,6 @@
 
 ## Related beliefs
 
+- [Free capacity](../free-capacity/) explains *what makes room* for learning in a crowded day.
 - [Observation over interruption](../symbiosis/observation-over-interruption/) explains *how* context is captured without disrupting the work.
 - [Token-card separation](../knowledge-structure/token-card-separation/) explains *what* gets recorded — the concept (token) and the learner's state (card).

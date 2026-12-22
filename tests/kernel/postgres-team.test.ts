@@ -1,4 +1,5 @@
-import { readFileSync } from "node:fs";
+import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { RLS_PROTECTED_TABLES } from "../../src/cli/deploy/rls-policies.js";
@@ -30,18 +31,26 @@ import {
   bindStandingAssignments,
   buildReviewQueue,
   createAssignment,
+  createHabit,
   createToken,
+  deleteHabit,
   detachCardForUser,
   enrolInstalledTile,
   ensureCard,
+  exportSnapshot,
+  getHabitDay,
   getSetting,
+  importSnapshot,
   installKvtTile,
   type KvtTile,
   listActiveDistractors,
   listAssignmentsForLearner,
   listInstalledProviderTiles,
   listLibraryTopics,
+  PERSONAL_ONLY_TABLES,
+  setHabitCheck,
   setSetting,
+  setShortDay,
   startLibraryTopic,
   storeDistractors,
   withdrawAssignment,
@@ -828,6 +837,96 @@ describeWithPostgres("zam team on PostgreSQL (needs POSTGRES_URL)", () => {
         await asBob.close?.();
       }
     } finally {
+      await reset();
+    }
+  });
+
+  it("keeps personal habits out, also when a snapshot brings them (ADR 2026-12-22 D6)", async () => {
+    await reset();
+    const dir = mkdtempSync(join(tmpdir(), "zam-team-habits-"));
+    const control = adminDb();
+    const personal = await openDatabase({
+      dbPath: join(dir, "personal.db"),
+      initialize: true,
+      useConfiguredCloud: false,
+    });
+    try {
+      await provisionTeamLibrary(control, { schema });
+      const alice = await addTeamMember(control, localDirectory, {
+        upn: "alice@example.org",
+        database,
+      });
+      const asAlice = await connectAs("alice@example.org");
+      try {
+        await createToken(asAlice, { slug: "team-token", concept: "Shared" });
+
+        // The same learner id in both libraries: row-level security would let
+        // these rows in, because they are Alice's own.
+        const me = { userId: alice.userId };
+        await createToken(personal, { slug: "my-token", concept: "Mine" });
+        const { habits } = await createHabit(personal, {
+          ...me,
+          title: "Walk",
+        });
+        const ref = { ...me, habitId: habits[0].id };
+        await setHabitCheck(personal, { ...ref, done: true });
+        await setShortDay(personal, { ...me, short: true });
+
+        const before = await exportSnapshot(asAlice, { createdAt: "x" });
+        for (const force of [true, false]) {
+          await expect(
+            importSnapshot(asAlice, await exportSnapshot(personal), { force }),
+          ).rejects.toThrow(force ? /personal habits/ : /already holds/);
+          expect(await exportSnapshot(asAlice, { createdAt: "x" })).toBe(
+            before,
+          );
+        }
+        await expect(getHabitDay(asAlice, me)).rejects.toThrow(
+          /personal library/,
+        );
+
+        // No role may write the tables, whatever client it uses. Alice is a
+        // curator, so she holds both group roles.
+        for (const [table, columns, values] of [
+          [
+            "habits",
+            "id, user_id, title, position, started_on, created_at, updated_at",
+            `'h', '${alice.userId}', 'Walk', 1, '2026-12-22', 'x', 'x'`,
+          ],
+          ["habit_checks", "habit_id, day, checked_at", "'h', 'x', 'x'"],
+          ["habit_short_days", "user_id, day", `'${alice.userId}', 'x'`],
+        ]) {
+          for (const sql of [
+            `INSERT INTO ${table} (${columns}) VALUES (${values})`,
+            `DELETE FROM ${table}`,
+          ]) {
+            await expect(asAlice.prepare(sql).run(), sql).rejects.toThrow(
+              /permission denied/i,
+            );
+          }
+        }
+
+        // Without habits the same restore still works for a curator.
+        await deleteHabit(personal, ref);
+        await setShortDay(personal, { ...me, short: false });
+        const restored = await importSnapshot(
+          asAlice,
+          await exportSnapshot(personal),
+          { force: true },
+        );
+        for (const table of PERSONAL_ONLY_TABLES) {
+          expect(restored.tables[table]).toBe(0);
+        }
+        expect(await asAlice.prepare("SELECT slug FROM tokens").all()).toEqual([
+          { slug: "my-token" },
+        ]);
+      } finally {
+        await asAlice.close();
+      }
+    } finally {
+      await control.close();
+      await personal.close();
+      rmSync(dir, { recursive: true, force: true });
       await reset();
     }
   });

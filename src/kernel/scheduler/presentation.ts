@@ -77,24 +77,35 @@ export function hostTimeZone(): string {
   return Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
 }
 
-/** Calendar date YYYY-MM-DD in the given IANA time zone. */
-export function localLearningDay(now: Date, timeZone: string): string {
+/**
+ * {@link localLearningDay} for many instants in one zone: the formatter,
+ * which is the expensive part, is built once.
+ */
+export function localDayFormatter(timeZone: string): (now: Date) => string {
   if (!isValidTimeZone(timeZone)) {
     throw new Error(`Invalid time zone: ${timeZone}`);
   }
-  const parts = new Intl.DateTimeFormat("en-US", {
+  const format = new Intl.DateTimeFormat("en-US", {
     timeZone,
     year: "numeric",
     month: "2-digit",
     day: "2-digit",
-  }).formatToParts(now);
-  const year = parts.find((part) => part.type === "year")?.value;
-  const month = parts.find((part) => part.type === "month")?.value;
-  const day = parts.find((part) => part.type === "day")?.value;
-  if (!year || !month || !day) {
-    throw new Error(`Could not derive a local learning day in ${timeZone}`);
-  }
-  return `${year}-${month}-${day}`;
+  });
+  return (now) => {
+    const parts = format.formatToParts(now);
+    const year = parts.find((part) => part.type === "year")?.value;
+    const month = parts.find((part) => part.type === "month")?.value;
+    const day = parts.find((part) => part.type === "day")?.value;
+    if (!year || !month || !day) {
+      throw new Error(`Could not derive a local learning day in ${timeZone}`);
+    }
+    return `${year}-${month}-${day}`;
+  };
+}
+
+/** Calendar date YYYY-MM-DD in the given IANA time zone. */
+export function localLearningDay(now: Date, timeZone: string): string {
+  return localDayFormatter(timeZone)(now);
 }
 
 export async function resolvePresentationTimeZone(
