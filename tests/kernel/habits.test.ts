@@ -254,6 +254,24 @@ describe("habits", () => {
       }
     });
 
+    it("lines paused habits up behind a new order, so one that resumes does not jump ahead", async () => {
+      const a = await begin(20, "A");
+      const b = await begin(20, "B");
+      const c = await begin(20, "C");
+      await pauseHabit(db, { ...at(20), habitId: a });
+      await orderHabits(db, { ...at(20), habitIds: [c, b] });
+      const day = await resumeHabit(db, { ...at(22), habitId: a });
+      expect(titles(day)).toEqual(["C", "B", "A"]);
+    });
+
+    it("gives a resumed habit its old place when nothing was reordered", async () => {
+      const a = await begin(20, "A");
+      await begin(20, "B");
+      await pauseHabit(db, { ...at(20), habitId: a });
+      const day = await resumeHabit(db, { ...at(22), habitId: a });
+      expect(titles(day)).toEqual(["A", "B"]);
+    });
+
     it("deletes a habit together with its ticked days, without relying on foreign keys", async () => {
       await db.exec("PRAGMA foreign_keys = OFF");
       const habitId = await begin(22);
@@ -388,6 +406,42 @@ describe("habits", () => {
     });
   });
 
+  describe("a flight west across midnight", () => {
+    // 00:10 on the 22nd in Berlin is 18:10 on the 21st in New York.
+    const now = new Date("2026-12-21T23:10:00.000Z");
+    const berlin = { userId, now, timeZone };
+    const newYork = { userId, now, timeZone: "America/New_York" };
+
+    it("counts a new habit from today, in the week and for a tick alike", async () => {
+      const { habits } = await createHabit(db, { ...berlin, title: "Stretch" });
+      expect(habits[0].started_on).toBe("2026-12-22");
+
+      const open = await getHabitDay(db, newYork);
+      expect(open.day).toBe("2026-12-21");
+      expect(open.habits[0]).toMatchObject({ done: false, done_days: 0 });
+      expect(states(open).slice(-2)).toEqual(["before", "open"]);
+
+      const ticked = await setHabitCheck(db, {
+        ...newYork,
+        habitId: habits[0].id,
+        done: true,
+      });
+      expect(ticked.habits[0]).toMatchObject({
+        done: true,
+        done_days: 1,
+        counted_days: 1,
+      });
+      expect(states(ticked).slice(-2)).toEqual(["before", "done"]);
+    });
+
+    it("still takes a pause back as a slip", async () => {
+      const habitId = await begin(20);
+      await pauseHabit(db, { ...berlin, habitId });
+      const day = await resumeHabit(db, { ...newYork, habitId });
+      expect(day.habits[0].started_on).toBe("2026-12-20");
+    });
+  });
+
   describe("pausing", () => {
     it("starts afresh after a pause, so the pause is not a row of missed days", async () => {
       const habitId = await begin(10);
@@ -502,6 +556,23 @@ describe("habits", () => {
       expect(day.habits[0]).toMatchObject({ done: true, done_by: "check" });
     });
 
+    it("credits the review log over a tick by hand, and stays done when that is taken back", async () => {
+      const habitId = (await adoptCards(22)).habits[0].id;
+      await tick(habitId, 22);
+      for (const index of [0, 1, 2]) {
+        await review(index, "2026-12-22T09:00:00.000Z");
+      }
+      expect((await getHabitDay(db, at(22))).habits[0].done_by).toBe("reviews");
+
+      const day = await setHabitCheck(db, {
+        ...at(22),
+        habitId,
+        done: false,
+      });
+      expect(day.habits[0]).toMatchObject({ done: true, done_by: "reviews" });
+      expect(await db.prepare("SELECT * FROM habit_checks").all()).toEqual([]);
+    });
+
     it("does not claim reviews from before the habit began, and ticks no other habit", async () => {
       for (const index of [0, 1, 2]) {
         await review(index, "2026-12-21T09:00:00.000Z");
@@ -530,29 +601,69 @@ describe("habits", () => {
   });
 
   describe("library", () => {
-    it("skips a rhythm this version does not know instead of showing it daily", async () => {
-      const habitId = await begin(22);
+    it("neither shows nor changes a habit with a rhythm it does not know", async () => {
+      const adopt = (day: number) =>
+        adoptHabitStarters(db, {
+          ...at(day),
+          starterIds: ["walk", "evening-reset"],
+          locale: "en",
+        });
+      const habitId = (await adopt(20)).habits[0].id;
+      await pauseHabit(db, { ...at(20), habitId });
       await db
         .prepare("UPDATE habits SET rhythm = 'weekly' WHERE id = ?")
         .run(habitId);
-      const day = await getHabitDay(db, at(22));
-      expect(day.habits).toEqual([]);
+      const row = () =>
+        db.prepare("SELECT * FROM habits WHERE id = ?").get(habitId);
+      const before = await row();
+
+      const day = await adopt(22);
+      expect(titles(day)).toEqual(["12-minute evening reset"]);
       expect(day.paused).toEqual([]);
+      await orderHabits(db, { ...at(22), habitIds: [day.habits[0].id] });
+      const ref = { ...at(22), habitId };
+      for (const attempt of [
+        updateHabit(db, { ...ref, title: "Mine" }),
+        pauseHabit(db, ref),
+        resumeHabit(db, ref),
+        setHabitCheck(db, { ...ref, done: true }),
+        deleteHabit(db, ref),
+      ]) {
+        expect(await codeOf(attempt)).toBe("unknown_rhythm");
+      }
+      expect(await row()).toEqual(before);
     });
 
-    it("refuses the team library for reading and writing", async () => {
-      const team: Database = {
-        ...db,
-        dialect: "postgres",
-        prepare: (sql) => db.prepare(sql),
-        transaction: (fn) => db.transaction(() => fn(team)),
+    it("refuses the team library, also on a handle that learns its dialect late", async () => {
+      let queries = 0;
+      const team = (known: boolean): Database => {
+        let dialect: Database["dialect"] = known ? "postgres" : undefined;
+        const handle: Database = {
+          get dialect() {
+            return dialect;
+          },
+          prepare: (sql) => {
+            queries++;
+            dialect = "postgres";
+            return db.prepare(sql);
+          },
+          exec: (sql) => db.exec(sql),
+          pragma: (source) => db.pragma(source),
+          transaction: (fn) => db.transaction(() => fn(handle)),
+          close: async () => {},
+        };
+        return handle;
       };
-      for (const attempt of [
-        () => getHabitDay(team, at(22)),
-        () => createHabit(team, { ...at(22), title: "Read" }),
-        () => setShortDay(team, { ...at(22), short: true }),
-      ]) {
-        expect(await codeOf(attempt())).toBe("team_library");
+      for (const known of [true, false]) {
+        for (const attempt of [
+          () => getHabitDay(team(known), at(22)),
+          () => createHabit(team(known), { ...at(22), title: "Read" }),
+          () => setShortDay(team(known), { ...at(22), short: true }),
+        ]) {
+          expect(await codeOf(attempt())).toBe("team_library");
+        }
+        // A handle that knows is refused before it asks the server anything.
+        if (known) expect(queries).toBe(0);
       }
       expect(await db.prepare("SELECT * FROM habits").all()).toEqual([]);
       expect(await db.prepare("SELECT * FROM habit_short_days").all()).toEqual(

@@ -437,8 +437,9 @@ describeWithPostgres("PostgreSQL RLS isolation (needs POSTGRES_URL)", () => {
   });
 
   it("keeps habits, their days and the hard day to their learner", async () => {
-    // The kernel never writes habits here (ADR 2026-12-22 Decision 6); this
-    // is the second lock, for a client that gets past the first.
+    // Habits never get here (ADR 2026-12-22 Decision 6): the kernel refuses
+    // and the team roles have no write privilege. This suite grants one, to
+    // show what the row policies do on their own.
     await withSession(async (tx) => {
       await seed(tx);
       const habit = `INSERT INTO habits

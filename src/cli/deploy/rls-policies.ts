@@ -200,7 +200,9 @@ CREATE POLICY learner_connections_policy ON learner_connections FOR ALL
   WITH CHECK (user_id = current_learner_id());
 
 -- Habits (ADR 2026-12-22 Decision 6) are never written on the team library:
--- the kernel refuses. The policies hold should a client ever get past that.
+-- the kernel refuses, and team-provision.ts grants no role a write. Row
+-- policies keep members apart from each other should both ever fail; they
+-- hide nothing from the database owner, which is why the first two exist.
 -- habit_checks belongs to its habit's learner, like session_steps.
 ALTER TABLE habits ENABLE ROW LEVEL SECURITY;
 ALTER TABLE habits FORCE ROW LEVEL SECURITY;

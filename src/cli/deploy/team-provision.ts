@@ -19,7 +19,9 @@
  *
  * - **learning state** (`RLS_PROTECTED_TABLES`): members write their own rows,
  *   row-level security decides which those are — a person's own settings
- *   (`user_settings`) are in this class;
+ *   (`user_settings`) are in this class. The exception is habits
+ *   (`PERSONAL_ONLY_TABLES`, ADR 2026-12-22 Decision 6): under the same row
+ *   policies, but no role may write them, so they stay empty here;
  * - **library settings** (`user_config`): read by everyone, written by
  *   curators only — the library's identity and the defaults a curator sets
  *   for the team (ADR 2026-09-04 Decision 4);
@@ -52,6 +54,7 @@ import {
   createKnowledgeContext,
   getKnowledgeContextByName,
   nowIso,
+  PERSONAL_ONLY_TABLES,
 } from "../../kernel/index.js";
 import { DEPLOYMENT_RLS_SQL, RLS_PROTECTED_TABLES } from "./rls-policies.js";
 
@@ -160,7 +163,11 @@ function qualified(schema: string, tables: readonly string[]): string {
  */
 export function groupRoleGrantsSql(schema: string, ownerRole: string): string {
   const owner = quoteIdent(ownerRole);
-  const learningState = qualified(schema, RLS_PROTECTED_TABLES);
+  const personalOnly: readonly string[] = PERSONAL_ONLY_TABLES;
+  const learningState = qualified(
+    schema,
+    RLS_PROTECTED_TABLES.filter((table) => !personalOnly.includes(table)),
+  );
   const librarySettings = qualified(schema, LIBRARY_SETTINGS_TABLES);
   const knowledge = qualified(schema, KNOWLEDGE_TABLES);
   const sharedCache = qualified(schema, SHARED_CACHE_TABLES);

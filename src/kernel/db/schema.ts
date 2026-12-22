@@ -290,6 +290,18 @@ CREATE TABLE IF NOT EXISTS habit_short_days (
 );
 `;
 
+/**
+ * Tables that hold rows only in a personal library (ADR 2026-12-22
+ * Decision 6). They exist in a team library, because all libraries share one
+ * schema, and stay empty there: the habit functions refuse, a snapshot that
+ * carries such rows is refused, and no team role may write them.
+ */
+export const PERSONAL_ONLY_TABLES = [
+  "habits",
+  "habit_checks",
+  "habit_short_days",
+] as const;
+
 export const SCHEMA_TABLES = `
 -- PRAGMAs (WAL, foreign_keys) are set programmatically in connection.ts,
 -- not here, because libsql embedded replicas manage their own WAL.

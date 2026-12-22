@@ -13,6 +13,9 @@
  * Habits belong to a personal library. On the team library every function
  * here refuses (Decision 6): an employer's database is no place for them.
  *
+ * A row whose rhythm this version does not know belongs to a newer client.
+ * It is not shown and not changed.
+ *
  * Every function returns the whole day, so a surface renders from one shape.
  */
 
@@ -145,6 +148,7 @@ export interface SetShortDayInput extends HabitContext {
 export type HabitRuleCode =
   | "team_library"
   | "not_found"
+  | "unknown_rhythm"
   | "unknown_starter"
   | "too_many"
   | "text"
@@ -219,21 +223,25 @@ async function clockFor(db: Database, input: HabitContext): Promise<Clock> {
 
 // ── Rows ─────────────────────────────────────────────────────────────────────
 
-/**
- * The learner's habits in order. Every function here starts with this read,
- * because the team-library check needs a handle that has answered a query: a
- * lazily opened one does not know its dialect before that.
- */
-async function loadHabits(db: Database, userId: string): Promise<Habit[]> {
-  const rows = (await db
-    .prepare("SELECT * FROM habits WHERE user_id = ? ORDER BY position, id")
-    .all(userId)) as Habit[];
+function refuseTeamLibrary(db: Database): void {
   if (dialectOf(db) === "postgres") {
     throw new HabitRuleError(
       "team_library",
       "Habits are kept in a personal library, not in the team library",
     );
   }
+}
+
+/**
+ * All of the learner's habits in order. Asks about the team library again: a
+ * lazily opened handle does not know its dialect before it has answered a
+ * query, so the check at the entrance may have passed it.
+ */
+async function loadHabits(db: Database, userId: string): Promise<Habit[]> {
+  const rows = (await db
+    .prepare("SELECT * FROM habits WHERE user_id = ? ORDER BY position, id")
+    .all(userId)) as Habit[];
+  refuseTeamLibrary(db);
   return rows;
 }
 
@@ -246,11 +254,30 @@ function requireHabit(habits: Habit[], habitId: string): Habit {
   if (!habit) {
     throw new HabitRuleError("not_found", `Habit not found: ${habitId}`);
   }
+  if (!isShown(habit)) {
+    throw new HabitRuleError(
+      "unknown_rhythm",
+      "This habit was made with a newer ZAM. Update ZAM to change it.",
+    );
+  }
   return habit;
+}
+
+/**
+ * First local day a habit counts for. After a flight west `started_on` can be
+ * tomorrow; the habit then counts from today, so it neither vanishes nor
+ * refuses a tick. The one rule for today, the week and a tick.
+ */
+function countsFrom(habit: Habit, today: string): string {
+  return habit.started_on > today ? today : habit.started_on;
 }
 
 function activeHabits(habits: Habit[]): Habit[] {
   return habits.filter((habit) => isShown(habit) && habit.paused_on === null);
+}
+
+function pausedHabits(habits: Habit[]): Habit[] {
+  return habits.filter((habit) => isShown(habit) && habit.paused_on !== null);
 }
 
 function requireRoom(habits: Habit[], adding: number): void {
@@ -305,8 +332,8 @@ async function resumeRow(
   habit: Habit,
   clock: Clock,
 ): Promise<void> {
-  const startedOn =
-    habit.paused_on === clock.today ? habit.started_on : clock.today;
+  const undone = habit.paused_on !== null && habit.paused_on >= clock.today;
+  const startedOn = undone ? habit.started_on : clock.today;
   await db
     .prepare(
       "UPDATE habits SET paused_on = NULL, started_on = ?, updated_at = ? WHERE id = ?",
@@ -388,7 +415,9 @@ async function readDay(
     short_day: shortDay?.day === clock.today,
     habits: active.map((habit) => {
       const week = days.map((day): HabitWeekDay => {
-        if (day < habit.started_on) return { day, state: "before" };
+        if (day < countsFrom(habit, clock.today)) {
+          return { day, state: "before" };
+        }
         return { day, state: doneBy(habit, day) ? "done" : "open" };
       });
       const today = doneBy(habit, clock.today);
@@ -405,7 +434,7 @@ async function readDay(
         ).length,
       };
     }),
-    paused: habits.filter((h) => isShown(h) && h.paused_on !== null),
+    paused: pausedHabits(habits),
   };
 }
 
@@ -414,6 +443,7 @@ export async function getHabitDay(
   db: Database,
   input: GetHabitDayInput,
 ): Promise<HabitDay> {
+  refuseTeamLibrary(db);
   return readDay(db, input.userId, await clockFor(db, input));
 }
 
@@ -423,6 +453,7 @@ async function changeHabits(
   input: HabitContext,
   change: (tx: Database, habits: Habit[], clock: Clock) => Promise<void>,
 ): Promise<HabitDay> {
+  refuseTeamLibrary(db);
   const clock = await clockFor(db, input);
   return db.transaction(async (tx) => {
     await change(tx, await loadHabits(tx, input.userId), clock);
@@ -435,6 +466,7 @@ async function changeHabits(
 /**
  * Take starters over as the learner's own habits. Safe to repeat: one that is
  * already there stays as the learner changed it, and a paused one resumes.
+ * One that a newer client gave a rhythm unknown here is left alone.
  */
 export async function adoptHabitStarters(
   db: Database,
@@ -448,7 +480,10 @@ export async function adoptHabitStarters(
   }
   return changeHabits(db, input, async (tx, habits, clock) => {
     const known = new Map(habits.map((habit) => [habit.starter_id, habit]));
-    const chosen = HABIT_STARTERS.filter((starter) => wanted.has(starter.id));
+    const chosen = HABIT_STARTERS.filter((starter) => {
+      const habit = known.get(starter.id);
+      return wanted.has(starter.id) && (!habit || isShown(habit));
+    });
     requireRoom(
       habits,
       chosen.filter((starter) => {
@@ -520,7 +555,10 @@ export async function updateHabit(
   });
 }
 
-/** Put the active habits in a new order. */
+/**
+ * Put the active habits in a new order. The paused ones line up behind them,
+ * so one that resumes later cannot land in front of a deliberate order.
+ */
 export async function orderHabits(
   db: Database,
   input: OrderHabitsInput,
@@ -538,7 +576,8 @@ export async function orderHabits(
         "The order must name every active habit once",
       );
     }
-    for (const [index, id] of input.habitIds.entries()) {
+    const paused = pausedHabits(habits).map((habit) => habit.id);
+    for (const [index, id] of [...input.habitIds, ...paused].entries()) {
       await tx
         .prepare("UPDATE habits SET position = ?, updated_at = ? WHERE id = ?")
         .run(index + 1, nowIso(clock.now), id);
@@ -604,7 +643,10 @@ export async function setHabitCheck(
       throw new HabitRuleError("paused", "This habit is paused");
     }
     const day = input.day ?? clock.today;
-    if (!windowDays(clock.today).includes(day) || day < habit.started_on) {
+    if (
+      !windowDays(clock.today).includes(day) ||
+      day < countsFrom(habit, clock.today)
+    ) {
       throw new HabitRuleError(
         "day",
         `A tick is for one of the last ${HABIT_WINDOW_DAYS} days since the habit started`,

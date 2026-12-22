@@ -360,6 +360,7 @@ export {
 } from "./db/provision.js";
 export type { RemoteDatabaseOptions } from "./db/remote/provider.js";
 export { openRemoteDatabase } from "./db/remote/provider.js";
+export { PERSONAL_ONLY_TABLES } from "./db/schema.js";
 export type { ImportResult, SnapshotManifest } from "./db/snapshot.js";
 export {
   exportSnapshot,
@@ -1393,6 +1394,7 @@ export {
   findPresentationByAttemptId,
   hostTimeZone,
   isValidTimeZone,
+  localDayFormatter,
   localLearningDay,
   occupyingAtomCards,
   parseStoredTimestamp,
