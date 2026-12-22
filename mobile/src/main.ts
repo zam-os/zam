@@ -4322,10 +4322,13 @@ const habits: HabitsController = createHabitsController({
       offerOpen: element<HTMLButtonElement>("habits-offer-open"),
       offerDismiss: element<HTMLButtonElement>("habits-offer-dismiss"),
       dismissed: element<HTMLElement>("habits-dismissed"),
+      failed: element<HTMLElement>("habits-failed"),
+      retry: element<HTMLButtonElement>("habits-retry"),
       chooser: element<HTMLFormElement>("habits-chooser"),
       chooserTitle: element<HTMLElement>("habits-chooser-title"),
       chooserList: element<HTMLUListElement>("habits-chooser-list"),
       chooserStatus: element<HTMLElement>("habits-chooser-status"),
+      chooserSave: element<HTMLButtonElement>("habits-chooser-save"),
       chooserCancel: element<HTMLButtonElement>("habits-chooser-cancel"),
     },
     { t, tf },
@@ -5825,6 +5828,7 @@ async function runUpgrade(replaceRemote: boolean): Promise<void> {
       {
         local: db,
         async openRemote(remoteUrl, authToken) {
+          habits.forget();
           await invoke("db_close");
           await invoke("db_open", { syncUrl: remoteUrl, authToken });
           return db;
@@ -6000,6 +6004,9 @@ async function start(): Promise<void> {
   }
 }
 
+window.addEventListener("online", () => {
+  if (currentUserId) void habits.refresh();
+});
 window.addEventListener("focus", () => {
   window.setTimeout(() => void takeSharedImport(), 150);
 });

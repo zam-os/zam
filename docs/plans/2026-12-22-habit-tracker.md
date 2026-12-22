@@ -51,6 +51,8 @@ exit evidence exists.
 - [x] "Heute ist ein schwerer Tag" switches to the short forms and back.
 - [x] "Anpassen" changes which starters are active, so this phase can ship
   without phase 3. A starter added later takes its place in the day.
+- [x] When the app wakes up on another day, yesterday's list goes away before
+  the new one is read. A list that cannot be read says so and can be retried.
 - [x] After the last open habit is ticked: one quiet sentence. The button to
   start reviewing stands right below it. No automatic jump.
 - [x] Tests in `tests/mobile/habits-view.test.ts`, and a new OKF article,

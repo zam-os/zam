@@ -288,6 +288,10 @@ const DE: Messages = {
   habits_too_many: "Mehr als {max} Gewohnheiten auf einmal gehen nicht.",
   habits_failed: "Das hat nicht geklappt: {error}",
   habits_failed_unknown: "unbekannter Fehler",
+  habits_outdated:
+    "Das hat sich inzwischen geändert. Hier siehst du den aktuellen Stand.",
+  habits_unread: "Deine Gewohnheiten konnten gerade nicht geladen werden.",
+  habits_retry: "Erneut versuchen",
   habits_setting: "Unter „Heute“ zeigen",
   habits_setting_hint: "Gilt für dieses Gerät. Ausblenden löscht nichts.",
   // First run
@@ -961,6 +965,9 @@ const EN: Messages = {
   habits_too_many: "You cannot have more than {max} habits at once.",
   habits_failed: "That did not work: {error}",
   habits_failed_unknown: "unknown error",
+  habits_outdated: "That has changed in the meantime. This is how it stands now.",
+  habits_unread: "Your habits could not be loaded just now.",
+  habits_retry: "Try again",
   habits_setting: "Show under Today",
   habits_setting_hint: "For this device. Hiding deletes nothing.",
   setup_language: "Language",

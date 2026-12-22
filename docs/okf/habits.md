@@ -8,7 +8,7 @@ tags:
   - data-model
   - privacy
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/habits.md"
-timestamp: 2026-12-22T12:00:00.000Z
+timestamp: 2026-12-22T14:00:00.000Z
 ---
 
 A habit is something a learner wants to hold on to every day, such as a short
@@ -26,8 +26,13 @@ free time and strength, and an easy day leaves more of both.
 
 ZAM suggests five starters in the order of a day, three of them preselected.
 Adopting one copies its texts, which are the learner's own from then on. The
-starter's id stays on the habit and leads to the Academy lesson that explains
-it, where one exists. At most nine habits are active at once.
+habit keeps the starter's id, and with it the link to the Academy lesson that
+explains it, where one exists. No surface opens that lesson yet. At most nine
+habits are active at once.
+
+A starter added later takes its place in the day. Once the learner has arranged
+the list or added a habit of their own, it goes to the end. Starters added and
+set aside in one step are saved as a whole or not at all.
 
 # How a day is counted
 
@@ -73,6 +78,13 @@ jetzt" hides the offer on that device, and a switch in the settings brings it
 back. A learner who sets ZAM up for school does not get the offer, because the
 starters describe a grown-up's day. "Anpassen" changes which starters are
 active. The Studio does not show habits yet.
+
+A tick shows at once and goes back with a reason if it could not be saved. A
+tap just after midnight counts for the day on screen. When the app wakes up on
+another day, the old list goes away before the new one is read
+(`isHabitDayOver`), so yesterday's ticks cannot pass for today's. If nothing
+can be read, the tab says so and offers to try again. A paired library without
+habit tables shows no habits: the phone does not migrate it, the computer does.
 
 # Citations
 

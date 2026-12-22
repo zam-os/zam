@@ -18,6 +18,7 @@ import {
   type HabitDayState,
   HabitRuleError,
   type HabitToday,
+  isHabitDayOver,
   MAX_ACTIVE_HABITS,
   pauseHabit,
   setHabitCheck,
@@ -45,10 +46,16 @@ export function writeHabitsShown(
 
 // ── Source ───────────────────────────────────────────────────────────────────
 
+/** What the learner changed in the form, not what the list should be. */
+export interface HabitsChange {
+  adopt: readonly string[];
+  pause: readonly string[];
+}
+
 export interface HabitsSource {
   read(): Promise<HabitDay>;
-  /** Exactly these starters are active afterwards; own habits stay. */
-  choose(starterIds: readonly string[]): Promise<HabitDay>;
+  /** Saved as a whole or not at all. */
+  choose(change: HabitsChange): Promise<HabitDay>;
   tick(habitId: string, day: string, done: boolean): Promise<HabitDay>;
   hardDay(short: boolean): Promise<HabitDay>;
 }
@@ -65,16 +72,13 @@ export function kernelHabitsSource(
   };
   return {
     read: async () => getHabitDay(db, learner()),
-    async choose(starterIds) {
-      const me = learner();
-      const { habits } = await getHabitDay(db, me);
-      for (const habit of habits) {
-        if (habit.starter_id && !starterIds.includes(habit.starter_id)) {
-          await pauseHabit(db, { ...me, habitId: habit.id });
-        }
-      }
-      return adoptHabitStarters(db, { ...me, starterIds, locale: locale() });
-    },
+    choose: async ({ adopt, pause }) =>
+      adoptHabitStarters(db, {
+        ...learner(),
+        starterIds: adopt,
+        pauseStarterIds: pause,
+        locale: locale(),
+      }),
     tick: async (habitId, day, done) =>
       setHabitCheck(db, { ...learner(), habitId, day, done }),
     hardDay: async (short) => setShortDay(db, { ...learner(), short }),
@@ -88,18 +92,23 @@ export interface HabitChoice {
   cue: string;
   title: string;
   shortForm: string;
+  /** Active when the form was opened. */
+  active: boolean;
   checked: boolean;
 }
 
 export type HabitsState =
-  /** Switched off, no learner yet, or a library without habits. */
+  /** Switched off, not read yet, or a library without habits. */
   | { view: "hidden"; justDismissed: boolean }
+  /** Nothing could be read, so there is nothing to show but that. */
+  | { view: "failed" }
   | { view: "offer" }
   | {
       view: "choose";
       /** Where it was opened, and where it is shown. */
       from: "offer" | "list";
       choices: HabitChoice[];
+      saving: boolean;
       error: string | null;
     }
   | { view: "list"; day: HabitDay; error: string | null };
@@ -117,6 +126,7 @@ export function habitChoices(day: HabitDay, locale: Locale): HabitChoice[] {
       cue: own.cue,
       title: own.title,
       shortForm: own.short_form,
+      active: active !== undefined,
       checked: none ? starter.preselected : active !== undefined,
     };
   });
@@ -132,7 +142,7 @@ export interface HabitsControllerDeps {
 }
 
 export interface HabitsController {
-  /** Read again: the tab or the app came into view, or a review ended. */
+  /** Read again: the tab, the app or the network came back. */
   refresh(): Promise<void>;
   /** Another library is about to open; nothing of this one may stay. */
   forget(): void;
@@ -146,6 +156,23 @@ export interface HabitsController {
   setShown(on: boolean): Promise<void>;
 }
 
+/** The requests to one library, answered in the order they were made. */
+interface Line {
+  last: Promise<unknown>;
+  waiting: number;
+}
+
+type Outcome = "done" | "left" | { failure: unknown };
+
+/**
+ * A paired library that no newer ZAM has opened yet has no habit tables, and a
+ * team library has no habits. There is nothing to show, and nothing is wrong.
+ */
+function hasNoHabits(failure: unknown): boolean {
+  if (failure instanceof HabitRuleError) return failure.code === "team_library";
+  return failure instanceof Error && /no such table/i.test(failure.message);
+}
+
 export function createHabitsController(
   deps: HabitsControllerDeps,
 ): HabitsController {
@@ -156,84 +183,103 @@ export function createHabitsController(
   let stored: HabitDay | null = null;
   let choosing: { from: "offer" | "list"; choices: HabitChoice[] } | null =
     null;
+  let saving = false;
+  let failed = false;
   let error: string | null = null;
   let justDismissed = false;
-
-  // One request after the other, so quick taps reach the kernel in the order
-  // they were made. Only the last answer is painted: an earlier one does not
-  // know the later taps yet.
-  let queue: Promise<unknown> = Promise.resolve();
-  let waiting = 0;
+  // Replaced when another library opens: what still waits in the old line
+  // must neither run on the new library nor paint the old one.
+  let line: Line = { last: Promise.resolve(), waiting: 0 };
 
   function state(): HabitsState {
-    if (!deps.shown.get() || !day) return { view: "hidden", justDismissed };
-    if (choosing) return { view: "choose", ...choosing, error };
+    if (!deps.shown.get()) return { view: "hidden", justDismissed };
+    if (choosing) return { view: "choose", ...choosing, saving, error };
+    if (!day) return failed ? { view: "failed" } : { view: "hidden", justDismissed };
     if (day.habits.length === 0) return { view: "offer" };
     return { view: "list", day, error };
   }
 
   const paint = (): void => deps.paint(state());
 
-  async function run(request: () => Promise<HabitDay>): Promise<boolean> {
-    waiting += 1;
-    const mine = queue.then(request);
-    queue = mine.catch(() => {});
+  /**
+   * One request after the other, so quick taps reach the kernel in the order
+   * they were made. Only the last answer goes on screen: an earlier one does
+   * not know the later taps yet.
+   */
+  async function run(request: () => Promise<HabitDay>): Promise<Outcome> {
+    const mine = line;
+    mine.waiting += 1;
+    const answer = mine.last.then(() => (mine === line ? request() : null));
+    mine.last = answer.catch(() => {});
     try {
-      stored = await mine;
-      if (waiting === 1) {
-        day = stored;
-        paint();
-      }
-      return true;
+      const after = await answer;
+      if (mine !== line || !after) return "left";
+      stored = after;
+      if (mine.waiting === 1) day = after;
+      return "done";
     } catch (failure) {
-      error = deps.errorMessage(failure);
-      return false;
+      return mine === line ? { failure } : "left";
     } finally {
-      waiting -= 1;
+      mine.waiting -= 1;
     }
   }
 
-  /**
-   * A read nobody asked for fails silently. A phone that wakes up may not have
-   * its network yet, and the list stays. A paired library that no newer ZAM
-   * has opened has no habit tables, and there is nothing to show.
-   */
-  async function read(): Promise<void> {
-    if (await run(() => source.read())) return;
-    error = null;
+  async function refresh(): Promise<void> {
+    justDismissed = false;
+    if (deps.shown.get()) {
+      // Yesterday's ticks must not pass for today's, and a tap on them would
+      // change yesterday. Better nothing until the new day is read.
+      if (day && isHabitDayOver(day)) {
+        day = null;
+        stored = null;
+        error = null;
+      }
+      paint();
+      const outcome = await run(() => source.read());
+      if (outcome === "left") return;
+      if (outcome === "done") {
+        failed = false;
+        error = null;
+      } else {
+        // With a list of today on screen this stays silent: a phone that
+        // wakes up may not have its network yet.
+        failed = !hasNoHabits(outcome.failure);
+      }
+    }
     paint();
   }
 
   /** After a failed change the screen goes back to what is stored. */
-  async function change(request: () => Promise<HabitDay>): Promise<boolean> {
+  async function change(request: () => Promise<HabitDay>): Promise<Outcome> {
     error = null;
     paint();
-    if (await run(request)) return true;
-    const reason = error;
-    if (!(await run(() => source.read()))) day = stored;
-    error = reason;
+    const outcome = await run(request);
+    if (outcome === "left") return outcome;
+    if (outcome !== "done") {
+      const again = await run(() => source.read());
+      if (again === "left") return again;
+      if (again !== "done") day = stored;
+      error = deps.errorMessage(outcome.failure);
+    }
     paint();
-    return false;
+    return outcome;
   }
 
   return {
-    async refresh() {
-      justDismissed = false;
-      if (!deps.shown.get()) {
-        paint();
-        return;
-      }
-      await read();
-    },
+    refresh,
     forget() {
+      line = { last: Promise.resolve(), waiting: 0 };
       day = null;
       stored = null;
       choosing = null;
+      saving = false;
+      failed = false;
       error = null;
+      justDismissed = false;
       paint();
     },
     openChooser() {
-      if (!day) return;
+      if (!day || choosing) return;
       choosing = {
         from: day.habits.length === 0 ? "offer" : "list",
         choices: habitChoices(day, deps.locale()),
@@ -242,25 +288,40 @@ export function createHabitsController(
       paint();
     },
     closeChooser() {
+      // A save on its way cannot be called back, so it is not pretended.
+      if (saving) return;
       choosing = null;
       error = null;
       paint();
     },
     async choose(starterIds) {
-      if (!choosing) return;
-      const open = choosing;
-      // Keep the marks on screen should the change fail.
-      choosing = {
-        from: open.from,
-        choices: open.choices.map((choice) => ({
-          ...choice,
-          checked: starterIds.includes(choice.id),
-        })),
-      };
-      if (await change(() => source.choose(starterIds))) {
-        choosing = null;
-        paint();
+      if (!choosing || saving) return;
+      const choices = choosing.choices.map((choice) => ({
+        ...choice,
+        checked: starterIds.includes(choice.id),
+      }));
+      // Only what the learner changed: another device may have added a habit
+      // since the form was opened.
+      const adopt = choices.filter((c) => c.checked && !c.active);
+      const pause = choices.filter((c) => !c.checked && c.active);
+      if (adopt.length + pause.length > 0) {
+        choosing = { ...choosing, choices };
+        saving = true;
+        const outcome = await change(() =>
+          source.choose({
+            adopt: adopt.map((choice) => choice.id),
+            pause: pause.map((choice) => choice.id),
+          }),
+        );
+        if (outcome === "left") return;
+        saving = false;
+        if (outcome !== "done") {
+          paint();
+          return;
+        }
       }
+      choosing = null;
+      paint();
     },
     async tick(habitId) {
       const shown = day;
@@ -290,11 +351,9 @@ export function createHabitsController(
     },
     async setShown(on) {
       deps.shown.set(on);
-      justDismissed = false;
       choosing = null;
       error = null;
-      if (on) await read();
-      else paint();
+      await refresh();
     },
   };
 }
@@ -308,8 +367,12 @@ export interface HabitsText {
 
 /** A failed change in the learner's language. */
 export function habitError(error: unknown, { t, tf }: HabitsText): string {
-  if (error instanceof HabitRuleError && error.code === "too_many") {
-    return tf("habits_too_many", { max: MAX_ACTIVE_HABITS });
+  if (error instanceof HabitRuleError) {
+    // Every other rule can only refuse a tap here when another device changed
+    // the habit meanwhile. The list on screen is current again by then.
+    return error.code === "too_many"
+      ? tf("habits_too_many", { max: MAX_ACTIVE_HABITS })
+      : t("habits_outdated");
   }
   return tf("habits_failed", {
     error: error instanceof Error ? error.message : t("habits_failed_unknown"),
@@ -367,11 +430,14 @@ export interface HabitsElements {
   offerOpen: HTMLButtonElement;
   offerDismiss: HTMLButtonElement;
   dismissed: HTMLElement;
+  failed: HTMLElement;
+  retry: HTMLButtonElement;
   /** One form, moved to where it was opened. */
   chooser: HTMLFormElement;
   chooserTitle: HTMLElement;
   chooserList: HTMLUListElement;
   chooserStatus: HTMLElement;
+  chooserSave: HTMLButtonElement;
   chooserCancel: HTMLButtonElement;
 }
 
@@ -451,6 +517,7 @@ export function createHabitsPainter(
   els.adjust.addEventListener("click", () => controller().openChooser());
   els.offerOpen.addEventListener("click", () => controller().openChooser());
   els.offerDismiss.addEventListener("click", () => controller().dismiss());
+  els.retry.addEventListener("click", () => void controller().refresh());
   els.hardDay.addEventListener(
     "change",
     () => void controller().hardDay(els.hardDay.checked),
@@ -531,7 +598,13 @@ export function createHabitsPainter(
       if (child !== els.chooser) (child as HTMLElement).hidden = choosing;
     }
     els.chooser.hidden = !choosing;
-    els.dismissed.hidden = !(state.view === "hidden" && state.justDismissed);
+    els.failed.hidden = state.view !== "failed";
+    const dismissed = state.view === "hidden" && state.justDismissed;
+    const wasDismissed = !els.dismissed.hidden;
+    els.dismissed.hidden = !dismissed;
+    // The button just tapped is gone; the note that replaces it takes the
+    // focus and is read out.
+    if (dismissed && !wasDismissed) els.dismissed.focus();
 
     if (state.view === "list") {
       paintList(state.day);
@@ -545,6 +618,10 @@ export function createHabitsPainter(
       if (els.chooser.parentElement !== host) host.append(els.chooser);
       els.chooserStatus.classList.toggle("error", state.error !== null);
       els.chooserStatus.textContent = state.error ?? "";
+      // Not `disabled`, which would drop the focus while saving.
+      for (const button of [els.chooserSave, els.chooserCancel]) {
+        button.setAttribute("aria-disabled", String(state.saving));
+      }
       // Painted once per opening, so a repaint cannot undo a mark.
       if (previous !== "choose") {
         paintChoices(state.choices);

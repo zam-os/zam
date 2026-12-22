@@ -600,12 +600,24 @@ button.chip {
   border-radius: var(--radius-row);
 }
 
-#habits-status:empty {
-  display: none;
-}
-
 #habits-status {
   margin: var(--gap-2) var(--gap-4) 0;
+}
+
+/* Empty it takes no room but stays rendered: a screen reader announces only
+   what changes in a region it already knows. */
+#habits-status:empty {
+  min-height: 0;
+  margin-top: 0;
+}
+
+.habits-failed {
+  margin: var(--gap-3) var(--gap-4) 0;
+}
+
+.habits-chooser .btn[aria-disabled="true"] {
+  opacity: 0.4;
+  cursor: default;
 }
 
 /* Opened from the offer, the form uses the offer's card. */

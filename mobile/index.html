@@ -313,7 +313,7 @@
                 </p>
                 <ul id="habits-chooser-list" class="habits-list" aria-labelledby="habits-chooser-title"></ul>
                 <p id="habits-chooser-status" class="status" aria-live="polite"></p>
-                <button class="btn primary" type="submit" data-i18n="habits_save">Übernehmen</button>
+                <button id="habits-chooser-save" class="btn primary" type="submit" data-i18n="habits_save">Übernehmen</button>
                 <button id="habits-chooser-cancel" class="btn" type="button" data-i18n="cancel">Abbrechen</button>
               </form>
             </section>
@@ -345,7 +345,11 @@
               <button id="habits-offer-open" class="btn" type="button" data-i18n="habits_offer_open">Ansehen</button>
               <button id="habits-offer-dismiss" class="btn plain" type="button" data-i18n="habits_offer_dismiss">Nicht jetzt</button>
             </div>
-            <p id="habits-dismissed" class="t-footnote" role="status" data-i18n="habits_dismissed" hidden>
+            <div id="habits-failed" class="habits-failed" hidden>
+              <p class="t-footnote" data-i18n="habits_unread">Deine Gewohnheiten konnten gerade nicht geladen werden.</p>
+              <button id="habits-retry" class="btn plain" type="button" data-i18n="habits_retry">Erneut versuchen</button>
+            </div>
+            <p id="habits-dismissed" class="t-footnote" tabindex="-1" data-i18n="habits_dismissed" hidden>
               In Ordnung. Unter „Einstellungen“ kannst du Gewohnheiten jederzeit einblenden.
             </p>
 

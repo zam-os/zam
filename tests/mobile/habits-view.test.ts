@@ -6,10 +6,13 @@
 import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
   createHabitsController,
+  createHabitsPainter,
+  type HabitChoice,
   type HabitsController,
+  type HabitsElements,
   type HabitsSource,
   type HabitsState,
   habitError,
@@ -25,9 +28,12 @@ import type { Database } from "../../src/kernel/db/types.js";
 import {
   createHabit,
   getHabitDay,
+  type HabitDay,
   HabitRuleError,
   type HabitToday,
+  pauseHabit,
 } from "../../src/kernel/habits/habit.js";
+import { AcademyElement } from "../helpers/academy-dom.js";
 import {
   createTauriInvokeStub,
   type TauriInvokeStub,
@@ -76,7 +82,7 @@ describe("habits on Heute", () => {
     habits = createHabitsController({
       source: {
         read: () => source.read(),
-        choose: (ids) => source.choose(ids),
+        choose: (change) => source.choose(change),
         tick: (id, day, done) => source.tick(id, day, done),
         hardDay: (short) => source.hardDay(short),
       },
@@ -91,6 +97,7 @@ describe("habits on Heute", () => {
   });
 
   afterEach(() => {
+    vi.useRealTimers();
     stub.close();
     rmSync(dir, { recursive: true, force: true });
     setLocale("de");
@@ -164,6 +171,65 @@ describe("habits on Heute", () => {
       expect(paused.map((habit) => habit.starter_id)).toEqual(["walk"]);
     });
 
+    it("saves only what was changed, so another device's habit survives", async () => {
+      await adopt("walk");
+      habits.openChooser();
+      await kernelHabitsSource(
+        db,
+        () => userId,
+        () => "de",
+      ).choose({ adopt: ["vegetables"], pause: [] });
+      await habits.choose(["walk", "evening-reset"]);
+      expect(rows().map((row) => row.text)).toEqual([
+        "Gemüse oder Obst dazu",
+        "10 Minuten gehen",
+        "12 Minuten Tagesreset",
+      ]);
+    });
+
+    it("changes nothing at all when part of the save fails", async () => {
+      await adopt("walk", "evening-reset");
+      await db.exec(
+        `CREATE TRIGGER broken BEFORE INSERT ON habits
+           BEGIN SELECT RAISE(ABORT, 'disk full'); END`,
+      );
+      habits.openChooser();
+      await habits.choose(["air-rooms"]);
+      expect(now()).toMatchObject({ view: "choose", saving: false });
+      habits.closeChooser();
+      expect(rows().map((row) => row.text)).toEqual([
+        "10 Minuten gehen",
+        "12 Minuten Tagesreset",
+      ]);
+    });
+
+    it("cannot be cancelled or sent twice while it is being saved", async () => {
+      await habits.refresh();
+      habits.openChooser();
+      const real = source;
+      const held = gate();
+      let calls = 0;
+      source = {
+        ...source,
+        choose: async (change) => {
+          calls++;
+          await held.opened;
+          return real.choose(change);
+        },
+      };
+      const from = painted.length;
+      const saved = habits.choose(["walk"]);
+      expect(now()).toMatchObject({ view: "choose", saving: true });
+      habits.closeChooser();
+      const again = habits.choose(["air-rooms"]);
+      held.open();
+      await Promise.all([saved, again]);
+      expect(calls).toBe(1);
+      expect(rows().map((row) => row.text)).toEqual(["10 Minuten gehen"]);
+      const views = painted.slice(from).map((state) => state.view);
+      expect(views).not.toContain("offer");
+    });
+
     it("keeps the form open with its marks when saving fails", async () => {
       await habits.refresh();
       habits.openChooser();
@@ -228,19 +294,48 @@ describe("habits on Heute", () => {
       expect(list().error).toBeNull();
     });
 
-    it("counts for the day on screen", async () => {
+    it("just after midnight counts for the day on screen", async () => {
+      vi.useFakeTimers({ toFake: ["Date"] });
+      vi.setSystemTime(new Date(2026, 11, 22, 23, 58));
       await adopt("walk");
-      const days: string[] = [];
+      vi.setSystemTime(new Date(2026, 11, 23, 0, 2));
+      await habits.tick(rows()[0].id);
+      expect(list().day.day).toBe("2026-12-23");
+      expect(rows()[0]).toMatchObject({ done: false, note: "1 von 1 Tag" });
+      expect(await checkedDays()).toEqual(["2026-12-22"]);
+    });
+
+    it("reaches the kernel in the order of the taps", async () => {
+      await adopt("walk");
+      const id = rows()[0].id;
       const real = source;
+      const held = gate();
+      let first = true;
       source = {
         ...source,
-        tick: (id, day, done) => {
-          days.push(day);
-          return real.tick(id, day, done);
+        tick: async (habitId, day, done) => {
+          if (first) {
+            first = false;
+            await held.opened;
+          }
+          return real.tick(habitId, day, done);
         },
       };
-      await habits.tick(rows()[0].id);
-      expect(days).toEqual([list().day.day]);
+      const on = habits.tick(id);
+      const off = habits.tick(id);
+      held.open();
+      await Promise.all([on, off]);
+      expect(rows()[0].done).toBe(false);
+      expect(await checkedDays()).toEqual([]);
+    });
+
+    it("says it in the learner's language when another device paused the habit", async () => {
+      await adopt("walk", "evening-reset");
+      const id = rows()[0].id;
+      await pauseHabit(db, { userId, habitId: id });
+      await habits.tick(id);
+      expect(list().error).toBe(t("habits_outdated"));
+      expect(rows().map((row) => row.text)).toEqual(["12 Minuten Tagesreset"]);
     });
 
     it("leaves a day the review log ticked alone", async () => {
@@ -284,7 +379,130 @@ describe("habits on Heute", () => {
     ).toEqual(["Einmal vor die Tür", "Tagebuch"]);
   });
 
+  describe("waking up on another day", () => {
+    beforeEach(async () => {
+      vi.useFakeTimers({ toFake: ["Date"] });
+      vi.setSystemTime(new Date(2026, 11, 22, 20, 0));
+      await adopt("walk");
+      await habits.tick(rows()[0].id);
+      vi.setSystemTime(new Date(2026, 11, 23, 7, 0));
+    });
+
+    it("never shows yesterday's tick as today's, nor lets a tap change it", async () => {
+      const id = rows()[0].id;
+      const online = source;
+      source = { ...source, read: async () => fail("offline") };
+      await habits.refresh();
+      expect(now()).toEqual({ view: "failed" });
+      await habits.tick(id);
+      expect(await checkedDays()).toEqual(["2026-12-22"]);
+
+      source = online;
+      await habits.refresh();
+      expect(rows()[0]).toMatchObject({ done: false, note: "1 von 1 Tag" });
+    });
+
+    it("takes the old list away before the slow answer arrives", async () => {
+      const id = rows()[0].id;
+      const real = source;
+      const held = gate();
+      source = {
+        ...source,
+        read: async () => {
+          await held.opened;
+          return real.read();
+        },
+      };
+      const read = habits.refresh();
+      expect(now().view).toBe("hidden");
+      await habits.tick(id);
+      held.open();
+      await read;
+      expect(rows()[0].done).toBe(false);
+      expect(await checkedDays()).toEqual(["2026-12-22"]);
+    });
+  });
+
+  describe("another library", () => {
+    it("is never painted over by an answer of the old one", async () => {
+      await adopt("walk");
+      const real = source;
+      const held = gate();
+      const old = await real.read();
+      let started = false;
+      source = {
+        ...source,
+        read: async () => {
+          started = true;
+          await held.opened;
+          return old;
+        },
+      };
+      const late = habits.refresh();
+      // On its way to the library, not only waiting in the line.
+      await vi.waitFor(() => expect(started).toBe(true));
+      habits.forget();
+      const from = painted.length;
+      held.open();
+      await late;
+      expect(painted.slice(from)).toEqual([]);
+      source = { ...source, read: async () => fail("no such table: habits") };
+      await habits.refresh();
+      expect(now().view).toBe("hidden");
+    });
+
+    it("does not receive a tap that was still waiting", async () => {
+      await adopt("walk", "evening-reset");
+      const real = source;
+      const held = gate();
+      const ticked: string[] = [];
+      source = {
+        ...source,
+        tick: async (id, day, done) => {
+          ticked.push(id);
+          await held.opened;
+          return real.tick(id, day, done);
+        },
+      };
+      const [first, second] = rows();
+      const taps = [habits.tick(first.id), habits.tick(second.id)];
+      await vi.waitFor(() => expect(ticked).toEqual([first.id]));
+      habits.forget();
+      held.open();
+      await Promise.all(taps);
+      expect(ticked).toEqual([first.id]);
+    });
+
+    it("closes the form and the note of the old one", async () => {
+      await habits.refresh();
+      habits.openChooser();
+      habits.forget();
+      expect(now()).toEqual({ view: "hidden", justDismissed: false });
+    });
+  });
+
   describe("a library that does not answer", () => {
+    it("says so on the first read, and clears it with the next answer", async () => {
+      const online = source;
+      source = { ...source, read: async () => fail("HTTP 503") };
+      await habits.refresh();
+      expect(now()).toEqual({ view: "failed" });
+      source = online;
+      await habits.refresh();
+      expect(now()).toEqual({ view: "offer" });
+    });
+
+    it("drops the message of a failed tick once the list was read again", async () => {
+      await adopt("walk");
+      const online = source;
+      source = { ...source, tick: async () => fail("HTTP 503") };
+      await habits.tick(rows()[0].id);
+      expect(list().error).not.toBeNull();
+      source = online;
+      await habits.refresh();
+      expect(list().error).toBeNull();
+    });
+
     it("shows nothing when it has no habit tables, as one an older ZAM keeps", async () => {
       await db.exec("DROP TABLE habit_checks; DROP TABLE habits;");
       await habits.refresh();
@@ -308,6 +526,13 @@ describe("habits on Heute", () => {
       expect(now().view).toBe("hidden");
     });
   });
+
+  async function checkedDays(): Promise<string[]> {
+    const checks = (await db
+      .prepare("SELECT day FROM habit_checks ORDER BY day")
+      .all()) as Array<{ day: string }>;
+    return checks.map((check) => check.day);
+  }
 
   it("says how the days went in both languages, without a word for a missed one", async () => {
     await adopt("walk");
@@ -355,9 +580,19 @@ describe("mobile habits wiring", () => {
     expect(visible.slice(0, 400)).toContain("habits.refresh()");
     const tab = main.slice(main.indexOf("nav.onTabChange("));
     expect(tab.slice(0, 120)).toContain("habits.refresh()");
+    for (const moment of [
+      'window.addEventListener("online"',
+      "applyLocale(stored);",
+      "await synchronize((message) => setStatus(message, true));",
+    ]) {
+      expect(main.slice(main.indexOf(moment)).slice(0, 160), moment).toContain(
+        "habits.refresh()",
+      );
+    }
     for (const open of [
       "async function openLocalLibrary",
       'setStatus(t("opening_server_db"))',
+      "async openRemote(remoteUrl, authToken)",
     ]) {
       expect(main.slice(main.indexOf(open)).slice(0, 160)).toContain(
         "habits.forget()",
@@ -372,6 +607,264 @@ describe("mobile habits wiring", () => {
     );
   });
 });
+
+/** What the painter needs of a browser, and no more. */
+class PageElement extends AcademyElement {
+  static focused: PageElement | null = null;
+  hidden = false;
+  checked = false;
+  override focus(): void {
+    PageElement.focused = this;
+  }
+  scrollIntoView(): void {}
+  querySelectorAll(): PageElement[] {
+    return (this.all("input") as PageElement[]).filter((box) => box.checked);
+  }
+  attribute(name: string): string | undefined {
+    return this.attributes.get(name);
+  }
+  words(): string {
+    return [
+      this.textContent,
+      ...this.children.map((c) => (c as PageElement).words()),
+    ]
+      .filter(Boolean)
+      .join(" | ");
+  }
+}
+
+describe("the habits painter", () => {
+  const names = [
+    "section",
+    "adjust",
+    "list",
+    "hardDay",
+    "body",
+    "status",
+    "offer",
+    "offerOpen",
+    "offerDismiss",
+    "dismissed",
+    "failed",
+    "retry",
+    "chooser",
+    "chooserTitle",
+    "chooserList",
+    "chooserStatus",
+    "chooserSave",
+    "chooserCancel",
+  ] as const;
+  let page: Record<(typeof names)[number], PageElement>;
+  let calls: unknown[][];
+  let paint: (state: HabitsState) => void;
+
+  const habit = (id: string, more: Partial<HabitToday> = {}): HabitToday => ({
+    id,
+    user_id: userId,
+    starter_id: null,
+    title: `Habit ${id}`,
+    cue: "Abends",
+    short_form: "Kurz",
+    rhythm: "daily",
+    position: 1,
+    started_on: "2026-12-01",
+    paused_on: null,
+    created_at: "",
+    updated_at: "",
+    done: false,
+    done_by: null,
+    week: [
+      { day: "2026-12-20", state: "before" },
+      { day: "2026-12-21", state: "done" },
+      { day: "2026-12-22", state: "open" },
+    ],
+    done_days: 1,
+    counted_days: 1,
+    ...more,
+  });
+  const listOf = (
+    habits: HabitToday[],
+    more: Partial<HabitDay> = {},
+    error: string | null = null,
+  ): HabitsState => ({
+    view: "list",
+    day: {
+      day: "2026-12-22",
+      time_zone: "Europe/Berlin",
+      short_day: false,
+      habits,
+      paused: [],
+      ...more,
+    },
+    error,
+  });
+  const choices: HabitChoice[] = ["a", "b"].map((id) => ({
+    id,
+    cue: "Abends",
+    title: id,
+    shortForm: "Kurz",
+    active: false,
+    checked: id === "a",
+  }));
+  const choose = (more = {}): HabitsState => ({
+    view: "choose",
+    from: "offer",
+    choices,
+    saving: false,
+    error: null,
+    ...more,
+  });
+  const buttons = () => page.list.all("button") as PageElement[];
+
+  beforeEach(() => {
+    setLocale("de");
+    PageElement.focused = null;
+    vi.stubGlobal("document", {
+      createElement: (tag: string) => new PageElement(tag),
+      createElementNS: (_: string, tag: string) => new PageElement(tag),
+    });
+    page = Object.fromEntries(
+      names.map((name) => [name, new PageElement(name)]),
+    ) as typeof page;
+    page.section.append(page.body, page.chooser);
+    calls = [];
+    const controller = new Proxy({} as HabitsController, {
+      get:
+        (_, name) =>
+        (...args: unknown[]) => {
+          calls.push([name, ...args]);
+        },
+    });
+    paint = createHabitsPainter(
+      page as unknown as HabitsElements,
+      { t, tf },
+      () => controller,
+    );
+  });
+
+  afterEach(() => vi.unstubAllGlobals());
+
+  it("tells assistive technology what each row is and whether it is ticked", () => {
+    paint(
+      listOf([
+        habit("a"),
+        habit("b", { done: true, done_by: "reviews", cue: "" }),
+      ]),
+    );
+    const [open, done] = buttons();
+    expect(open.attribute("role")).toBe("checkbox");
+    expect(open.attribute("aria-checked")).toBe("false");
+    expect(open.attribute("aria-disabled")).toBeUndefined();
+    expect(open.words()).toBe("Abends | Habit a | 1 von 1 Tag");
+    expect(done.attribute("aria-checked")).toBe("true");
+    expect(done.attribute("aria-disabled")).toBe("true");
+    const dots = open
+      .all("span")
+      .filter((dot) => dot.className.startsWith("habit-dot "));
+    expect(dots.map((dot) => dot.className)).toEqual([
+      "habit-dot before",
+      "habit-dot done",
+      "habit-dot open",
+    ]);
+    open.click();
+    expect(calls).toEqual([["tick", "a"]]);
+  });
+
+  it("keeps the row under the finger, and builds new ones only for a new list", () => {
+    paint(listOf([habit("a"), habit("b")]));
+    const before = buttons();
+    paint(listOf([habit("a", { done: true }), habit("b")]));
+    expect(buttons()[0]).toBe(before[0]);
+    expect(buttons()[0].attribute("aria-checked")).toBe("true");
+    paint(listOf([habit("b"), habit("a")]));
+    expect(buttons()[0]).not.toBe(before[0]);
+  });
+
+  it("shows the short forms and the switch on a hard day", () => {
+    paint(listOf([habit("a")], { short_day: true }));
+    expect(page.hardDay.checked).toBe(true);
+    expect(buttons()[0].words()).toContain("Kurz");
+    paint(listOf([habit("a")]));
+    expect(page.hardDay.checked).toBe(false);
+  });
+
+  it("says when all is done, and an error instead of it", () => {
+    paint(listOf([habit("a", { done: true }), habit("b")]));
+    expect(page.status.textContent).toBe("");
+    paint(listOf([habit("a", { done: true })]));
+    expect(page.status.textContent).toBe(t("habits_all_done"));
+    paint(listOf([habit("a", { done: true })], {}, "kaputt"));
+    expect(page.status.textContent).toBe("kaputt");
+    expect(page.status.classList.contains("error")).toBe(true);
+  });
+
+  it("does not undo the learner's marks when it paints the form again", () => {
+    paint(choose());
+    const boxes = page.chooserList.all("input") as PageElement[];
+    expect(boxes.map((box) => box.checked)).toEqual([true, false]);
+    boxes[1].checked = true;
+    paint(choose({ error: "kaputt" }));
+    expect(page.chooserList.all("input")).toEqual(boxes);
+    page.chooser.emit("submit", { preventDefault() {} });
+    expect(calls[0][0]).toBe("choose");
+    expect(calls[0][1]).toHaveLength(2);
+  });
+
+  it("marks both buttons of the form as unavailable while it is being saved", () => {
+    paint(choose({ saving: true }));
+    for (const button of [page.chooserSave, page.chooserCancel]) {
+      expect(button.attribute("aria-disabled")).toBe("true");
+      expect(button.disabled).toBe(false);
+    }
+    paint(choose());
+    expect(page.chooserSave.attribute("aria-disabled")).toBe("false");
+  });
+
+  it("moves the focus with the content: into the form, back, and to the note", () => {
+    paint({ view: "offer" });
+    expect(PageElement.focused).toBeNull();
+    paint(choose());
+    expect(PageElement.focused).toBe(page.chooserTitle);
+    paint({ view: "offer" });
+    expect(PageElement.focused).toBe(page.offerOpen);
+    paint({ view: "hidden", justDismissed: true });
+    expect(PageElement.focused).toBe(page.dismissed);
+    expect(page.dismissed.hidden).toBe(false);
+  });
+
+  it("shows one thing at a time", () => {
+    const visible = () =>
+      (["section", "offer", "dismissed", "failed", "chooser"] as const).filter(
+        (name) => !page[name].hidden,
+      );
+    paint({ view: "hidden", justDismissed: false });
+    expect(visible()).toEqual([]);
+    paint({ view: "failed" });
+    expect(visible()).toEqual(["failed"]);
+    page.retry.click();
+    expect(calls).toEqual([["refresh"]]);
+    paint({ view: "offer" });
+    expect(visible()).toEqual(["offer"]);
+    paint(choose());
+    expect(visible()).toEqual(["offer", "chooser"]);
+    expect(page.chooser.parentElement).toBe(page.offer);
+    paint(listOf([habit("a")]));
+    expect(visible()).toEqual(["section"]);
+    paint(choose({ from: "list" }));
+    expect(visible()).toEqual(["section", "chooser"]);
+    expect(page.chooser.parentElement).toBe(page.section);
+    expect(page.body.hidden).toBe(true);
+  });
+});
+
+/** A promise that stays closed until the test opens it. */
+function gate(): { opened: Promise<void>; open(): void } {
+  let open = () => {};
+  const opened = new Promise<void>((resolve) => {
+    open = resolve;
+  });
+  return { opened, open };
+}
 
 function fail(message: string): never {
   throw new Error(message);
