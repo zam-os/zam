@@ -1,0 +1,621 @@
+/**
+ * The elements of the habits on the "Heute" tab. What is shown is decided in
+ * `habits-view.ts`; this file only turns that state into the page and taps
+ * into calls.
+ *
+ * Elements are kept and updated. Replacing the button under a finger would
+ * throw VoiceOver and the keyboard back to the top of the page. For the same
+ * reason the focus moves along whenever one part of the section makes way for
+ * another.
+ */
+
+import {
+  HABIT_TEXT_MAX,
+  type Habit,
+  type HabitDay,
+  type HabitWeekDay,
+  REVIEWS_HABIT_CARDS,
+} from "../../src/kernel/habits/habit.js";
+import {
+  dayWords,
+  type HabitRow,
+  type HabitSuggestion,
+  type HabitsController,
+  type HabitsState,
+  type HabitsText,
+  habitRow,
+  whyWords,
+} from "./habits-view.js";
+
+function byId<T extends HTMLElement>(id: string): T {
+  const node = document.getElementById(id);
+  if (!node) throw new Error(`missing element #${id}`);
+  return node as T;
+}
+
+/** Everything the painter needs of `index.html`. */
+export function habitsElements() {
+  return {
+    /** At the top of the tab: the list, and what opens in its place. */
+    section: byId("habits"),
+    head: byId("habits-head"),
+    adjust: byId<HTMLButtonElement>("habits-adjust"),
+    body: byId("habits-body"),
+    list: byId("habits-list"),
+    hardDay: byId<HTMLInputElement>("habits-hard-day"),
+    status: byId("habits-status"),
+
+    /** Below the cards: nobody has to pass an offer to reach their review. */
+    offer: byId("habits-offer"),
+    offerText: byId("habits-offer-text"),
+    offerOpen: byId<HTMLButtonElement>("habits-offer-open"),
+    offerDismiss: byId<HTMLButtonElement>("habits-offer-dismiss"),
+    dismissed: byId("habits-dismissed"),
+    failed: byId("habits-failed"),
+    retry: byId<HTMLButtonElement>("habits-retry"),
+
+    chooser: byId<HTMLFormElement>("habits-chooser"),
+    chooserTitle: byId("habits-chooser-title"),
+    chooserList: byId("habits-chooser-list"),
+    chooserStatus: byId("habits-chooser-status"),
+    chooserSave: byId<HTMLButtonElement>("habits-chooser-save"),
+    chooserCancel: byId<HTMLButtonElement>("habits-chooser-cancel"),
+
+    manage: byId("habits-manage"),
+    manageTitle: byId("habits-manage-title"),
+    manageStatus: byId("habits-manage-status"),
+    moved: byId("habits-moved"),
+    active: byId("habits-active"),
+    own: byId<HTMLButtonElement>("habits-own"),
+    pausedGroup: byId("habits-paused-group"),
+    paused: byId("habits-paused"),
+    suggestedGroup: byId("habits-suggested-group"),
+    suggested: byId("habits-suggested"),
+    manageDone: byId<HTMLButtonElement>("habits-manage-done"),
+
+    habit: byId("habits-habit"),
+    habitBack: byId<HTMLButtonElement>("habits-habit-back"),
+    habitCue: byId("habits-habit-cue"),
+    habitTitle: byId("habits-habit-title"),
+    habitShort: byId("habits-habit-short"),
+    habitPaused: byId("habits-habit-paused"),
+    week: byId("habits-week"),
+    weekHint: byId("habits-week-hint"),
+    days: byId("habits-days"),
+    weekReviews: byId("habits-week-reviews"),
+    habitStatus: byId("habits-habit-status"),
+    why: byId<HTMLAnchorElement>("habits-why"),
+    texts: byId<HTMLButtonElement>("habits-texts"),
+    pause: byId<HTMLButtonElement>("habits-pause"),
+    remove: byId<HTMLButtonElement>("habits-remove"),
+
+    form: byId<HTMLFormElement>("habits-form"),
+    formTitle: byId("habits-form-title"),
+    fieldTitle: byId<HTMLInputElement>("habits-field-title"),
+    fieldCue: byId<HTMLInputElement>("habits-field-cue"),
+    fieldShort: byId<HTMLInputElement>("habits-field-short"),
+    formStatus: byId("habits-form-status"),
+    formSave: byId<HTMLButtonElement>("habits-form-save"),
+    formCancel: byId<HTMLButtonElement>("habits-form-cancel"),
+  };
+}
+
+export type HabitsElements = ReturnType<typeof habitsElements>;
+
+// ── Building blocks ──────────────────────────────────────────────────────────
+
+const SVG = "http://www.w3.org/2000/svg";
+const CHECK = "M6.5 12.5l3.6 3.6 7.4-8";
+const UP = "M6 14.5l6-6 6 6";
+const DOWN = "M6 9.5l6 6 6-6";
+const PLUS = "M12 5.5v13M5.5 12h13";
+const CHEVRON = "M9 5.5l6.5 6.5L9 18.5";
+
+function icon(path: string): SVGSVGElement {
+  const svg = document.createElementNS(SVG, "svg");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("aria-hidden", "true");
+  const line = document.createElementNS(SVG, "path");
+  line.setAttribute("d", path);
+  svg.append(line);
+  return svg;
+}
+
+function span(className: string, text = ""): HTMLSpanElement {
+  const node = document.createElement("span");
+  node.className = className;
+  node.textContent = text;
+  return node;
+}
+
+/** A line that is not there when there is nothing to say. */
+function setText(node: HTMLElement, text: string): void {
+  node.textContent = text;
+  node.hidden = text === "";
+}
+
+function checkMark(): HTMLSpanElement {
+  const mark = span("habit-tick");
+  mark.setAttribute("aria-hidden", "true");
+  mark.append(icon(CHECK));
+  return mark;
+}
+
+function button(className: string, onTap: () => void): HTMLButtonElement {
+  const node = document.createElement("button");
+  node.type = "button";
+  node.className = className;
+  node.addEventListener("click", onTap);
+  return node;
+}
+
+/** Not `disabled`, which would drop the focus. */
+function setUnavailable(node: HTMLElement, unavailable: boolean): void {
+  if (unavailable) node.setAttribute("aria-disabled", "true");
+  else node.removeAttribute("aria-disabled");
+}
+
+/** Cue above, the habit, and a small line below it. */
+function rowWords(): {
+  node: HTMLSpanElement;
+  set(cue: string, title: string, small: string): void;
+} {
+  const node = span("row-text");
+  const cue = span("t-footnote");
+  const title = span("");
+  const small = span("t-footnote");
+  node.append(cue, title, small);
+  return {
+    node,
+    set(cueText, titleText, smallText) {
+      setText(cue, cueText);
+      title.textContent = titleText;
+      setText(small, smallText);
+    },
+  };
+}
+
+interface Kept<T> {
+  item: HTMLElement;
+  /** What takes the focus for this entry. */
+  main: HTMLElement;
+  update(entry: T): void;
+}
+
+/** A list that keeps one element per entry, also when the order changes. */
+function keptList<T extends { id: string }>(
+  list: HTMLElement,
+  create: (id: string) => Kept<T>,
+): {
+  paint(entries: readonly T[]): void;
+  main(id: string): HTMLElement | null;
+} {
+  let kept = new Map<string, Kept<T>>();
+  return {
+    paint(entries) {
+      const next = new Map(
+        entries.map((entry) => [
+          entry.id,
+          kept.get(entry.id) ?? create(entry.id),
+        ]),
+      );
+      const same = [...next.keys()].join() === [...kept.keys()].join();
+      kept = next;
+      for (const entry of entries) next.get(entry.id)?.update(entry);
+      if (same) return;
+      const focused = document.activeElement;
+      list.replaceChildren(...[...next.values()].map((entry) => entry.item));
+      // Moving an element takes the focus away from it.
+      if (focused && list.contains(focused)) (focused as HTMLElement).focus();
+    },
+    main: (id) => kept.get(id)?.main ?? null,
+  };
+}
+
+/** The parts that open in place of the list or the offer. */
+function isPanel(view: HabitsState["view"]): boolean {
+  return ["choose", "manage", "habit", "form"].includes(view);
+}
+
+// ── The painter ──────────────────────────────────────────────────────────────
+
+export function createHabitsPainter(
+  els: HabitsElements,
+  words: HabitsText,
+  controller: () => HabitsController,
+): (state: HabitsState) => void {
+  const { t, tf } = words;
+  let previous: HabitsState = { view: "hidden", justDismissed: false };
+  /** The suggestion just taken over; its row moves to the list above. */
+  let adopted: string | null = null;
+
+  els.adjust.addEventListener("click", () => controller().open());
+  els.offerOpen.addEventListener("click", () => controller().open());
+  els.offerDismiss.addEventListener("click", () => controller().dismiss());
+  els.retry.addEventListener("click", () => void controller().refresh());
+  els.hardDay.addEventListener(
+    "change",
+    () => void controller().hardDay(els.hardDay.checked),
+  );
+  for (const back of [
+    els.chooserCancel,
+    els.manageDone,
+    els.habitBack,
+    els.formCancel,
+  ]) {
+    back.addEventListener("click", () => controller().back());
+  }
+  els.chooser.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const checked = els.chooserList.querySelectorAll<HTMLInputElement>(
+      "input[type=checkbox]:checked",
+    );
+    void controller().choose([...checked].map((input) => input.value));
+  });
+  els.own.addEventListener("click", () => controller().openNew());
+  els.texts.addEventListener("click", () => controller().openTexts());
+  els.pause.addEventListener("click", () => {
+    if (previous.view === "habit") {
+      void controller().setPaused(previous.week !== null);
+    }
+  });
+  els.remove.addEventListener("click", () => void controller().remove());
+  els.form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    void controller().save({
+      title: els.fieldTitle.value,
+      cue: els.fieldCue.value,
+      shortForm: els.fieldShort.value,
+    });
+  });
+  for (const field of [els.fieldTitle, els.fieldCue, els.fieldShort]) {
+    field.maxLength = HABIT_TEXT_MAX;
+  }
+
+  // ── The list ───────────────────────────────────────────────────────────────
+
+  const rows = keptList<HabitRow>(els.list, (id) => {
+    const item = document.createElement("li");
+    const tick = button("row habit", () => void controller().tick(id));
+    tick.setAttribute("role", "checkbox");
+    const text = span("row-text");
+    const cue = span("t-footnote");
+    const title = span("");
+    const week = span("habit-week");
+    const dots = span("habit-dots");
+    dots.setAttribute("aria-hidden", "true");
+    const note = span("t-footnote");
+    week.append(dots, note);
+    text.append(cue, title, week);
+    tick.append(checkMark(), text);
+    const more = button("btn icon", () => controller().openHabit(id));
+    more.textContent = "⋯";
+    item.append(tick, more);
+    return {
+      item,
+      main: more,
+      update(row) {
+        tick.setAttribute("aria-checked", String(row.done));
+        setUnavailable(tick, row.locked);
+        setText(cue, row.cue);
+        title.textContent = row.text;
+        note.textContent = row.note;
+        dots.replaceChildren(
+          ...row.week.map((state) => span(`habit-dot ${state}`)),
+        );
+        more.setAttribute("aria-label", tf("habits_more", { title: row.text }));
+      },
+    };
+  });
+
+  function paintList(day: HabitDay, error: string | null): void {
+    rows.paint(
+      day.habits.map((habit) => habitRow(habit, day.short_day, words)),
+    );
+    els.hardDay.checked = day.short_day;
+    const finished = day.habits.every((habit) => habit.done);
+    paintStatus(els.status, error, finished ? t("habits_all_done") : "");
+  }
+
+  function paintStatus(
+    node: HTMLElement,
+    error: string | null,
+    otherwise = "",
+  ): void {
+    const text = error ?? otherwise;
+    const news = error !== null && node.textContent !== text;
+    node.classList.toggle("error", error !== null);
+    node.textContent = text;
+    // In a long list the tap can be far away from the message.
+    if (news) node.scrollIntoView({ block: "nearest" });
+  }
+
+  // ── The first choice ───────────────────────────────────────────────────────
+
+  function paintChoices(suggestions: readonly HabitSuggestion[]): void {
+    els.chooserList.replaceChildren(
+      ...suggestions.map((choice) => {
+        const item = document.createElement("li");
+        const label = document.createElement("label");
+        label.className = "row habit";
+        const input = document.createElement("input");
+        input.type = "checkbox";
+        input.className = "sr-only";
+        input.value = choice.id;
+        input.checked = choice.preselected;
+        const text = rowWords();
+        text.set(choice.cue, choice.title, shortWords(choice.shortForm));
+        label.append(input, checkMark(), text.node);
+        item.append(label);
+        return item;
+      }),
+    );
+  }
+
+  const shortWords = (text: string): string =>
+    text === "" ? "" : tf("habits_short_form", { text });
+
+  // ── The whole list ─────────────────────────────────────────────────────────
+
+  interface Movable extends Habit {
+    place: number;
+    of: number;
+  }
+
+  const active = keptList<Movable>(els.active, (id) => {
+    const item = document.createElement("li");
+    const up = button("icon-btn", () => void controller().move(id, -1));
+    const down = button("icon-btn", () => void controller().move(id, 1));
+    up.append(icon(UP));
+    down.append(icon(DOWN));
+    const { open, set } = habitButton(id);
+    item.append(up, down, open);
+    return {
+      item,
+      main: open,
+      update(habit) {
+        const { title, place, of } = habit;
+        set(habit);
+        up.setAttribute("aria-label", tf("habits_up", { title }));
+        down.setAttribute("aria-label", tf("habits_down", { title }));
+        setUnavailable(up, place === 1);
+        setUnavailable(down, place === of);
+      },
+    };
+  });
+
+  const paused = keptList<Habit>(els.paused, (id) => {
+    const item = document.createElement("li");
+    const { open, set } = habitButton(id);
+    item.append(open);
+    return { item, main: open, update: set };
+  });
+
+  /** Opens one habit. */
+  function habitButton(id: string): {
+    open: HTMLButtonElement;
+    set(habit: Habit): void;
+  } {
+    const open = button("row", () => controller().openHabit(id));
+    const text = rowWords();
+    const chevron = icon(CHEVRON);
+    chevron.setAttribute("class", "habit-chevron");
+    open.append(text.node, chevron);
+    return { open, set: (habit) => text.set(habit.cue, habit.title, "") };
+  }
+
+  const suggested = keptList<HabitSuggestion>(els.suggested, (id) => {
+    const item = document.createElement("li");
+    const add = button("row habit-add", () => {
+      adopted = id;
+      void controller().adopt(id);
+    });
+    const text = rowWords();
+    add.append(text.node, icon(PLUS));
+    item.append(add);
+    return {
+      item,
+      main: add,
+      update({ cue, title }) {
+        text.set(cue, title, "");
+        add.setAttribute("aria-label", tf("habits_add", { title }));
+      },
+    };
+  });
+
+  function paintManage(state: HabitsState & { view: "manage" }): void {
+    const { day, suggestions, moved } = state;
+    const of = day.habits.length;
+    active.paint(
+      day.habits.map((habit, index) => ({ ...habit, place: index + 1, of })),
+    );
+    els.active.hidden = of === 0;
+    paused.paint(day.paused);
+    els.pausedGroup.hidden = day.paused.length === 0;
+    suggested.paint(suggestions);
+    els.suggestedGroup.hidden = suggestions.length === 0;
+    els.moved.textContent = moved ? tf("habits_moved", { ...moved, of }) : "";
+    paintStatus(els.manageStatus, state.error);
+    if (state.busy) return;
+    const added = day.habits.find((habit) => habit.starter_id === adopted);
+    if (adopted !== null && added) active.main(added.id)?.focus();
+    adopted = null;
+  }
+
+  // ── One habit ──────────────────────────────────────────────────────────────
+
+  const days = keptList<HabitWeekDay & { id: string; busy: boolean }>(
+    els.days,
+    (id) => {
+      const node = button("habit-day", () => {
+        if (previous.view === "habit") {
+          void controller().tick(previous.habit.id, id);
+        }
+      });
+      node.setAttribute("role", "checkbox");
+      const name = span("t-footnote");
+      name.setAttribute("aria-hidden", "true");
+      node.append(name, checkMark());
+      return {
+        item: node,
+        main: node,
+        update({ day, state, done_by, busy }) {
+          const locale = words.locale();
+          name.textContent = dayWords(day, locale, { weekday: "short" });
+          const full = dayWords(day, locale, {
+            weekday: "long",
+            day: "numeric",
+            month: "long",
+          });
+          // Why a day cannot be tapped, for someone who does not see the specks
+          // and the note below.
+          const reason =
+            state === "before"
+              ? t("habits_day_before")
+              : done_by === "reviews"
+                ? t("habits_by_reviews")
+                : "";
+          node.setAttribute("aria-label", reason ? `${full}, ${reason}` : full);
+          node.setAttribute("aria-checked", String(state === "done"));
+          node.classList.toggle("before", state === "before");
+          setUnavailable(node, reason !== "" || busy);
+        },
+      };
+    },
+  );
+
+  function paintHabit(state: HabitsState & { view: "habit" }): void {
+    const { habit, week, lesson, armed, busy } = state;
+    setText(els.habitCue, habit.cue);
+    els.habitTitle.textContent = habit.title;
+    setText(els.habitShort, shortWords(habit.short_form));
+    setText(
+      els.habitPaused,
+      habit.paused_on === null
+        ? ""
+        : tf("habits_paused_since", {
+            day: dayWords(habit.paused_on, words.locale(), {
+              day: "numeric",
+              month: "long",
+            }),
+          }),
+    );
+    els.week.hidden = week === null;
+    const shown = week ?? [];
+    days.paint(shown.map((entry) => ({ ...entry, id: entry.day, busy })));
+    // Only where an earlier day can be tapped at all.
+    els.weekHint.hidden = !shown
+      .slice(0, -1)
+      .some((entry) => entry.state !== "before" && entry.done_by !== "reviews");
+    setText(
+      els.weekReviews,
+      shown.some((entry) => entry.done_by === "reviews")
+        ? tf("habits_week_reviews", { cards: REVIEWS_HABIT_CARDS })
+        : "",
+    );
+    paintStatus(els.habitStatus, state.error);
+    // The address comes from ZAM's code, never from the library.
+    els.why.hidden = lesson === null;
+    if (lesson) {
+      els.why.href = lesson.url;
+      els.why.hreflang = lesson.language;
+      els.why.textContent = whyWords(lesson, words);
+    }
+    els.pause.textContent = t(week ? "habits_pause" : "habits_resume");
+    els.remove.textContent = t(armed ? "habits_remove_sure" : "habits_remove");
+    for (const node of [els.habitBack, els.texts, els.pause, els.remove]) {
+      setUnavailable(node, busy);
+    }
+  }
+
+  // ── Texts ──────────────────────────────────────────────────────────────────
+
+  function paintForm(state: HabitsState & { view: "form" }): void {
+    const news = state.error !== null && els.formStatus.textContent === "";
+    paintStatus(els.formStatus, state.error);
+    // The one field that must not be empty.
+    const missing = state.error !== null && els.fieldTitle.value.trim() === "";
+    if (missing) els.fieldTitle.setAttribute("aria-invalid", "true");
+    else els.fieldTitle.removeAttribute("aria-invalid");
+    if (missing && news) els.fieldTitle.focus();
+    setUnavailable(els.formSave, state.busy);
+    setUnavailable(els.formCancel, state.busy);
+    // Filled once per opening, so a repaint cannot undo what was typed.
+    if (previous.view === "form") return;
+    els.formTitle.textContent = t(
+      state.habitId === null ? "habits_new" : "habits_texts",
+    );
+    els.fieldTitle.value = state.draft.title;
+    els.fieldCue.value = state.draft.cue;
+    els.fieldShort.value = state.draft.shortForm;
+  }
+
+  // ── Focus ──────────────────────────────────────────────────────────────────
+
+  /** Where the focus goes when one part makes way for another. */
+  function focusAfter(from: HabitsState, to: HabitsState): HTMLElement | null {
+    switch (to.view) {
+      case "hidden":
+        // The button just tapped is gone; the note that replaces it takes the
+        // focus and is read out.
+        return to.justDismissed ? els.dismissed : null;
+      case "failed":
+        return null;
+      case "offer":
+        return isPanel(from.view) ? els.offerOpen : null;
+      case "list": {
+        if (!isPanel(from.view)) return null;
+        const row = from.view === "habit" ? rows.main(from.habit.id) : null;
+        return row ?? els.adjust;
+      }
+      case "choose":
+        return els.chooserTitle;
+      case "manage": {
+        if (from.view === "form") return els.own;
+        const row =
+          from.view === "habit"
+            ? (active.main(from.habit.id) ?? paused.main(from.habit.id))
+            : null;
+        return row ?? els.manageTitle;
+      }
+      case "habit":
+        return from.view === "form" ? els.texts : els.habitTitle;
+      case "form":
+        return els.formTitle;
+    }
+  }
+
+  return (state) => {
+    const { view } = state;
+    els.section.hidden = !["list", "manage", "habit", "form"].includes(view);
+    els.head.hidden = view !== "list";
+    els.body.hidden = view !== "list";
+    els.manage.hidden = view !== "manage";
+    els.habit.hidden = view !== "habit";
+    els.form.hidden = view !== "form";
+    els.offer.hidden = view !== "offer" && view !== "choose";
+    els.offerText.hidden = view !== "offer";
+    els.chooser.hidden = view !== "choose";
+    els.failed.hidden = view !== "failed";
+    els.dismissed.hidden = !(view === "hidden" && state.justDismissed);
+
+    if (view === "list") paintList(state.day, state.error);
+    if (view === "manage") paintManage(state);
+    if (view === "habit") paintHabit(state);
+    if (view === "form") paintForm(state);
+    if (view === "choose") {
+      paintStatus(els.chooserStatus, state.error);
+      setUnavailable(els.chooserSave, state.busy);
+      setUnavailable(els.chooserCancel, state.busy);
+      // Painted once per opening, so a repaint cannot undo a mark.
+      if (previous.view !== "choose") paintChoices(state.suggestions);
+    }
+
+    const before = previous;
+    previous = state;
+    // A list that comes back after a pause of the app takes nothing over.
+    if (before.view === view || before.view === "hidden") return;
+    focusAfter(before, state)?.focus();
+    if (view === "choose") els.chooser.scrollIntoView({ block: "nearest" });
+  };
+}

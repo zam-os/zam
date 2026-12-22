@@ -1,6 +1,6 @@
 # Habit tracker — implementation plan
 
-**Status:** Phases 1 and 2 are built; the check on a phone is open. Phase 3 is next.\
+**Status:** Phases 1 to 3 are built; the check on a phone is open. Phase 4 is next.\
 **Decision:** [ADR 2026-12-22 — Habit Tracker](../adr/2026-12-22-habit-tracker.md). Its decisions are cited here as **D1–D9**.
 
 Each phase is one pull request and can be the last one for a while. This is a
@@ -64,13 +64,21 @@ exit evidence exists.
 
 ## Phase 3 — Phone: make it yours
 
-- [ ] An edit view: change texts, add, reorder, pause, resume, delete with a
-  confirmation.
-- [ ] Add a forgotten tick by tapping one of the seven days.
-- [ ] "Warum hilft das?" opens the lesson in the system browser. When the app
+- [x] "Anpassen" opens the whole list: change the order with two arrows, take
+  over a suggestion, add a habit of one's own, open a paused one. It replaces
+  the form with marks from phase 2, which stays for the first choice.
+- [x] One habit has a view of its own, one tap from the list: change the texts,
+  pause, resume, delete with a second tap.
+- [x] Add a forgotten tick there by tapping one of the seven days. The dots in
+  the list are too small to hit.
+- [x] "Warum hilft das?" opens the lesson in the system browser. When the app
   runs in another language than the lesson (`HabitLesson.language`), the link
   says so, for example "in German".
-- [ ] Exit: tests for every action, screenshots of the edit view.
+- [x] Tests for every action in `tests/mobile/habits-view.test.ts` and
+  `tests/mobile/habits-painter.test.ts`.
+- [x] Looked at in Chrome on the Vite dev server; the pull request lists what
+  was looked at.
+- [ ] Owner check on a real phone, with VoiceOver or TalkBack once.
 
 ## Phase 4 — One reminder
 

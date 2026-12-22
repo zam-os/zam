@@ -507,11 +507,61 @@ button.chip {
   padding: 0;
 }
 
-.habits-list li + li .row {
+.habits-list li {
+  display: flex;
+  align-items: center;
+}
+
+.habits-list li + li {
   border-top: 0.5px solid var(--separator);
 }
 
-.habit-text {
+/* The rest of the row belongs to the habit itself. */
+.habits-list .row {
+  flex: 1;
+  min-width: 0;
+}
+
+.habits-list .btn.icon {
+  margin-right: var(--gap-1);
+}
+
+.habits-list .icon-btn {
+  flex: none;
+}
+
+.habits-list .icon-btn + .row {
+  padding-left: var(--gap-1);
+}
+
+.habits-list [aria-disabled="true"].icon-btn {
+  color: var(--label-tertiary);
+}
+
+.habit-chevron,
+.habit-add svg {
+  flex: none;
+  fill: none;
+  stroke: var(--label-secondary);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.habit-chevron {
+  width: 18px;
+  height: 18px;
+}
+
+.habit-add svg {
+  width: 24px;
+  height: 24px;
+  stroke: var(--accent);
+}
+
+/* What the learner writes can be one long word. */
+.habits,
+#habits-offer {
   overflow-wrap: anywhere;
 }
 
@@ -615,15 +665,91 @@ button.chip {
   margin: var(--gap-3) var(--gap-4) 0;
 }
 
+.habits .btn[aria-disabled="true"],
 .habits-chooser .btn[aria-disabled="true"] {
   opacity: 0.4;
   cursor: default;
 }
 
-/* Opened from the offer, the form uses the offer's card. */
-#habits-offer .habits-chooser {
-  padding: 0;
+.habits-manage,
+.habits-offer-text,
+.habits-chooser {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-3);
+}
+
+/* An empty status line keeps no gap of its own in these columns. */
+.habits-manage .status:empty,
+.habits-chooser .status:empty,
+#habits-habit .status:empty,
+#habits-form .status:empty {
+  min-height: 0;
+  margin-top: calc(-1 * var(--gap-3));
+}
+
+#habits-week p,
+#habits-habit .row-text > * {
+  margin: 0;
+}
+
+.habits-back {
+  align-self: flex-start;
+}
+
+.habits-why {
+  align-self: flex-start;
+  text-decoration: none;
+}
+
+/* Seven days in one row, each wide enough to hit on a small phone. */
+.habit-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  margin: var(--gap-2) calc(-1 * var(--gap-2)) 0;
+}
+
+.habit-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gap-1);
+  min-height: var(--tap);
+  padding: var(--gap-2) 0;
+  border: 0;
+  border-radius: var(--radius-control);
   background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.habit-day[aria-disabled="true"] {
+  cursor: default;
+}
+
+.habit-day[aria-checked="true"] .habit-tick {
+  background: var(--green);
+  border-color: var(--green);
+}
+
+.habit-day[aria-checked="true"] .habit-tick svg {
+  opacity: 1;
+}
+
+#habits-week .habits-week-reviews {
+  margin-top: var(--gap-2);
+}
+
+/* The habit had not started yet: a speck, as in the list. */
+.habit-day.before .habit-tick {
+  border-color: transparent;
+  background: radial-gradient(
+    circle,
+    var(--label-tertiary) 2px,
+    transparent 3px
+  );
 }
 
 /* The rows bring their own padding; the card must not add a second one. */

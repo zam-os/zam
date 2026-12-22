@@ -1,31 +1,43 @@
 /**
- * The habits on the "Heute" tab (ADR 2026-12-22; plan phase 2).
+ * The habits on the "Heute" tab (ADR 2026-12-22; plan phases 2 and 3).
  *
  * Three pieces. The *source* is the kernel on Mobile's own database. The
  * *controller* knows what is on screen and is free of DOM, so its rules are
- * tested. The *painter* turns a state into elements and nothing else.
+ * tested. The *painter* (`habits-painter.ts`) turns a state into elements and
+ * nothing else.
  *
  * The kernel answers every tap with the whole day. Nothing here works out a
- * day, a count or a limit; before the answer arrives only the tick itself
- * changes, because a server database can take a moment.
+ * day, a count or a limit; before the answer arrives only the tick and the
+ * order change on screen, because a server database can take a moment.
  */
 
 import type { Database } from "../../src/kernel/db/types.js";
 import {
   adoptHabitStarters,
+  createHabit,
+  deleteHabit,
   getHabitDay,
+  HABIT_TEXT_MAX,
+  type Habit,
   type HabitDay,
   type HabitDayState,
   HabitRuleError,
   type HabitToday,
+  type HabitWeekDay,
   isHabitDayOver,
   MAX_ACTIVE_HABITS,
+  orderHabits,
   pauseHabit,
+  resumeHabit,
   setHabitCheck,
   setShortDay,
+  updateHabit,
 } from "../../src/kernel/habits/habit.js";
 import {
   HABIT_STARTERS,
+  type HabitLesson,
+  type HabitStarter,
+  habitStarter,
   habitStarterText,
 } from "../../src/kernel/habits/starters.js";
 import type { Locale } from "./i18n.js";
@@ -46,16 +58,24 @@ export function writeHabitsShown(
 
 // ── Source ───────────────────────────────────────────────────────────────────
 
-/** What the learner changed in the form, not what the list should be. */
-export interface HabitsChange {
-  adopt: readonly string[];
-  pause: readonly string[];
+/** What a learner writes about a habit; only the title is required. */
+export interface HabitDraft {
+  title: string;
+  cue: string;
+  shortForm: string;
 }
 
 export interface HabitsSource {
   read(): Promise<HabitDay>;
-  /** Saved as a whole or not at all. */
-  choose(change: HabitsChange): Promise<HabitDay>;
+  adopt(starterIds: readonly string[]): Promise<HabitDay>;
+  create(draft: HabitDraft): Promise<HabitDay>;
+  /** Only the texts that were changed. */
+  edit(habitId: string, changed: Partial<HabitDraft>): Promise<HabitDay>;
+  /** Every active habit once, in the new order. */
+  order(habitIds: readonly string[]): Promise<HabitDay>;
+  pause(habitId: string): Promise<HabitDay>;
+  resume(habitId: string): Promise<HabitDay>;
+  remove(habitId: string): Promise<HabitDay>;
   tick(habitId: string, day: string, done: boolean): Promise<HabitDay>;
   hardDay(short: boolean): Promise<HabitDay>;
 }
@@ -72,13 +92,15 @@ export function kernelHabitsSource(
   };
   return {
     read: async () => getHabitDay(db, learner()),
-    choose: async ({ adopt, pause }) =>
-      adoptHabitStarters(db, {
-        ...learner(),
-        starterIds: adopt,
-        pauseStarterIds: pause,
-        locale: locale(),
-      }),
+    adopt: async (starterIds) =>
+      adoptHabitStarters(db, { ...learner(), starterIds, locale: locale() }),
+    create: async (draft) => createHabit(db, { ...learner(), ...draft }),
+    edit: async (habitId, changed) =>
+      updateHabit(db, { ...learner(), habitId, ...changed }),
+    order: async (habitIds) => orderHabits(db, { ...learner(), habitIds }),
+    pause: async (habitId) => pauseHabit(db, { ...learner(), habitId }),
+    resume: async (habitId) => resumeHabit(db, { ...learner(), habitId }),
+    remove: async (habitId) => deleteHabit(db, { ...learner(), habitId }),
     tick: async (habitId, day, done) =>
       setHabitCheck(db, { ...learner(), habitId, day, done }),
     hardDay: async (short) => setShortDay(db, { ...learner(), short }),
@@ -87,14 +109,13 @@ export function kernelHabitsSource(
 
 // ── What is on screen ────────────────────────────────────────────────────────
 
-export interface HabitChoice {
+/** A starter as the learner reads it. */
+export interface HabitSuggestion {
   id: string;
   cue: string;
   title: string;
   shortForm: string;
-  /** Active when the form was opened. */
-  active: boolean;
-  checked: boolean;
+  preselected: boolean;
 }
 
 export type HabitsState =
@@ -102,37 +123,89 @@ export type HabitsState =
   | { view: "hidden"; justDismissed: boolean }
   /** Nothing could be read, so there is nothing to show but that. */
   | { view: "failed" }
+  /** No active habit. */
   | { view: "offer" }
+  /** The first choice, by someone who never had a habit. */
   | {
       view: "choose";
-      /** Where it was opened, and where it is shown. */
-      from: "offer" | "list";
-      choices: HabitChoice[];
-      saving: boolean;
+      suggestions: HabitSuggestion[];
+      busy: boolean;
       error: string | null;
     }
-  | { view: "list"; day: HabitDay; error: string | null };
-
-/**
- * What the chooser offers: the learner's own wording where they have one, and
- * the recommendation only to someone who has never chosen.
- */
-export function habitChoices(day: HabitDay, locale: Locale): HabitChoice[] {
-  const first = day.habits.length === 0 && day.paused.length === 0;
-  return HABIT_STARTERS.map((starter) => {
-    const text = habitStarterText(starter, locale);
-    const active = day.habits.find((h) => h.starter_id === starter.id);
-    const own =
-      active ?? day.paused.find((h) => h.starter_id === starter.id) ?? text;
-    return {
-      id: starter.id,
-      cue: own.cue,
-      title: own.title,
-      shortForm: own.short_form,
-      active: active !== undefined,
-      checked: first ? starter.preselected : active !== undefined,
+  | { view: "list"; day: HabitDay; error: string | null }
+  /** The whole list: its order, what is paused, what could be added. */
+  | {
+      view: "manage";
+      day: HabitDay;
+      suggestions: HabitSuggestion[];
+      /** The habit that was moved last, for a screen reader. */
+      moved: { title: string; place: number } | null;
+      busy: boolean;
+      error: string | null;
+    }
+  /** One habit. */
+  | {
+      view: "habit";
+      habit: Habit;
+      /** The last seven days; null while the habit is paused. */
+      week: HabitWeekDay[] | null;
+      lesson: HabitLesson | null;
+      /** The next tap on "Löschen" deletes. */
+      armed: boolean;
+      busy: boolean;
+      error: string | null;
+    }
+  /** The texts of one habit, or of a new one. */
+  | {
+      view: "form";
+      habitId: string | null;
+      /** What the fields hold when the form opens. */
+      draft: HabitDraft;
+      busy: boolean;
+      error: string | null;
     };
-  });
+
+/** Where the learner is. Each place knows the way back. */
+type Home = { at: "home" };
+type Manage = { at: "manage" };
+type OneHabit = { at: "habit"; id: string; back: Home | Manage };
+type Place =
+  | Home
+  | { at: "choose" }
+  | Manage
+  | OneHabit
+  | {
+      at: "form";
+      id: string | null;
+      draft: HabitDraft;
+      back: OneHabit | Manage;
+    };
+
+const HOME: Home = { at: "home" };
+const MANAGE: Manage = { at: "manage" };
+
+function suggestion(starter: HabitStarter, locale: Locale): HabitSuggestion {
+  const text = habitStarterText(starter, locale);
+  return {
+    id: starter.id,
+    cue: text.cue,
+    title: text.title,
+    shortForm: text.short_form,
+    preselected: starter.preselected,
+  };
+}
+
+/** The starters the learner does not have, not even set aside. */
+export function habitSuggestions(
+  day: HabitDay,
+  locale: Locale,
+): HabitSuggestion[] {
+  const taken = new Set(
+    [...day.habits, ...day.paused].map((habit) => habit.starter_id),
+  );
+  return HABIT_STARTERS.filter((starter) => !taken.has(starter.id)).map(
+    (starter) => suggestion(starter, locale),
+  );
 }
 
 export interface HabitsControllerDeps {
@@ -149,20 +222,48 @@ export interface HabitsController {
   refresh(): Promise<void>;
   /** Another library is about to open; nothing of this one may stay. */
   forget(): void;
-  openChooser(): void;
-  closeChooser(): void;
-  choose(starterIds: readonly string[]): Promise<void>;
-  tick(habitId: string): Promise<void>;
+  /** Tick, or take the tick back; without a day the one on screen. */
+  tick(habitId: string, day?: string): Promise<void>;
   hardDay(short: boolean): Promise<void>;
+
+  /** From the offer or the list: the first choice, or the whole list. */
+  open(): void;
+  openHabit(habitId: string): void;
+  /** The texts of the open habit. */
+  openTexts(): void;
+  /** An empty form for a habit of the learner's own. */
+  openNew(): void;
+  /** One step back, without saving. */
+  back(): void;
+
+  choose(starterIds: readonly string[]): Promise<void>;
+  adopt(starterId: string): Promise<void>;
+  move(habitId: string, by: -1 | 1): Promise<void>;
+  save(draft: HabitDraft): Promise<void>;
+  /** Pause the open habit, or go on with it. */
+  setPaused(paused: boolean): Promise<void>;
+  /** Delete the open habit; the first tap only asks. */
+  remove(): Promise<void>;
+
   /** "Nicht jetzt": hide the habits here and say where they went. */
   dismiss(): void;
   setShown(on: boolean): Promise<void>;
 }
 
+/** A message, and the place where its cause was tapped. */
+interface Failure {
+  text: string;
+  at: string;
+}
+
+const nameOf = (place: Place): string =>
+  "id" in place ? `${place.at} ${place.id}` : place.at;
+
 /** The requests to one library, answered in the order they were made. */
 interface Line {
   last: Promise<unknown>;
-  waiting: number;
+  /** Changes on their way. Reads do not count: they bring nothing along. */
+  changes: number;
 }
 
 type Outcome = "done" | "left" | { failure: unknown };
@@ -176,178 +277,377 @@ function hasNoHabits(failure: unknown): boolean {
   return failure instanceof Error && /no such table/i.test(failure.message);
 }
 
+/** One line of plain text: a paste can bring line breaks and tabs along. */
+function oneLine(text: string): string {
+  return text.replace(/\s+/gu, " ").trim();
+}
+
+function withTick(habit: HabitToday, on: HabitDay, day: string): HabitToday {
+  const done = habit.week.find((entry) => entry.day === day)?.state !== "done";
+  return {
+    ...habit,
+    done: day === on.day ? done : habit.done,
+    week: habit.week.map((entry) =>
+      entry.day === day
+        ? {
+            day,
+            state: done ? "done" : "open",
+            done_by: done ? "check" : null,
+          }
+        : entry,
+    ),
+  };
+}
+
 export function createHabitsController(
   deps: HabitsControllerDeps,
 ): HabitsController {
   const { source } = deps;
-  /** On screen, with ticks the kernel has not confirmed yet. */
+  /** On screen, with changes the kernel has not confirmed yet. */
   let day: HabitDay | null = null;
   /** The kernel's last answer. */
   let stored: HabitDay | null = null;
-  let choosing: { from: "offer" | "list"; choices: HabitChoice[] } | null =
-    null;
-  let saving = false;
+  let place: Place = HOME;
+  /** A change is being saved that must not be sent twice or walked away from. */
+  let busy = false;
+  let armed = false;
+  let moved: { title: string; place: number } | null = null;
   let failed = false;
-  let error: string | null = null;
+  let failure: Failure | null = null;
   let justDismissed = false;
+  let count = 0;
+  /** The number of the last saved change to one thing, such as the order. */
+  let settled = new Map<string, number>();
   // Replaced when another library opens: what still waits in the old line
   // must neither run on the new library nor paint the old one.
-  let line: Line = { last: Promise.resolve(), waiting: 0 };
+  let line: Line = { last: Promise.resolve(), changes: 0 };
+
+  const find = (on: HabitDay, id: string): Habit | undefined =>
+    [...on.habits, ...on.paused].find((habit) => habit.id === id);
 
   function state(): HabitsState {
     if (!deps.shown.get()) return { view: "hidden", justDismissed };
-    if (choosing) return { view: "choose", ...choosing, saving, error };
-    if (!day)
+    // Told where it happened: in a form it would read as if that had failed.
+    const error = failure?.at === nameOf(place) ? failure.text : null;
+    // Two places need no day: what is typed there outlasts midnight.
+    if (place.at === "choose") {
+      return {
+        view: "choose",
+        suggestions: HABIT_STARTERS.map((s) => suggestion(s, deps.locale())),
+        busy,
+        error,
+      };
+    }
+    if (place.at === "form") {
+      return {
+        view: "form",
+        habitId: place.id,
+        draft: place.draft,
+        busy,
+        error,
+      };
+    }
+    if (!day) {
       return failed ? { view: "failed" } : { view: "hidden", justDismissed };
+    }
+    if (place.at === "manage") {
+      const suggestions = habitSuggestions(day, deps.locale());
+      return { view: "manage", day, suggestions, moved, busy, error };
+    }
+    const habit = place.at === "habit" ? find(day, place.id) : undefined;
+    if (habit) {
+      return {
+        view: "habit",
+        habit,
+        week: day.habits.find((entry) => entry.id === habit.id)?.week ?? null,
+        lesson: habitStarter(habit.starter_id)?.lesson ?? null,
+        armed,
+        busy,
+        error,
+      };
+    }
     if (day.habits.length === 0) return { view: "offer" };
     return { view: "list", day, error };
   }
 
-  const paint = (): void => deps.paint(state());
+  /** The place is gone with its habit. A message about that comes along. */
+  function retreat(from: Place & { back: Place }): void {
+    place = from.back;
+    if (failure?.at === nameOf(from)) {
+      failure = { ...failure, at: nameOf(place) };
+    }
+  }
+
+  function paint(): void {
+    // The open habit was deleted, here or on another device.
+    if (place.at === "habit" && day && !find(day, place.id)) retreat(place);
+    deps.paint(state());
+  }
+
+  function go(to: Place): void {
+    // Read where it stood, so it is done with.
+    if (failure?.at === nameOf(place)) failure = null;
+    place = to;
+    armed = false;
+    moved = null;
+    paint();
+  }
 
   /**
    * One request after the other, so quick taps reach the kernel in the order
-   * they were made. Only the last answer goes on screen: an earlier one does
-   * not know the later taps yet.
+   * they were made. While another change is on its way an answer stays off the
+   * screen: it does not know the later taps yet.
    */
-  async function run(request: () => Promise<HabitDay>): Promise<Outcome> {
+  async function run(
+    request: () => Promise<HabitDay>,
+    isChange: boolean,
+  ): Promise<Outcome> {
     const mine = line;
-    mine.waiting += 1;
+    if (isChange) mine.changes += 1;
     const answer = mine.last.then(() => (mine === line ? request() : null));
     mine.last = answer.catch(() => {});
+    let after: HabitDay | null = null;
+    let problem: { failure: unknown } | null = null;
     try {
-      const after = await answer;
-      if (mine !== line || !after) return "left";
-      stored = after;
-      if (mine.waiting === 1) day = after;
-      return "done";
-    } catch (failure) {
-      return mine === line ? { failure } : "left";
-    } finally {
-      mine.waiting -= 1;
+      after = await answer;
+    } catch (cause) {
+      problem = { failure: cause };
     }
+    if (isChange) mine.changes -= 1;
+    if (mine !== line || (!after && !problem)) return "left";
+    if (after) stored = after;
+    // An answer can come after the night it was asked in. It must not bring
+    // back a day that is over.
+    if (mine.changes === 0 && (after || isChange)) {
+      if (stored && !isHabitDayOver(stored)) day = stored;
+      else if (problem) day = null;
+    }
+    return problem ?? "done";
+  }
+
+  /** Whether there is nothing to show because nothing could be read. */
+  function noteRead(outcome: "done" | { failure: unknown }): void {
+    failed = outcome !== "done" && !hasNoHabits(outcome.failure);
   }
 
   async function refresh(): Promise<void> {
     justDismissed = false;
+    armed = false;
     if (deps.shown.get()) {
       // Yesterday's ticks must not pass for today's, and a tap on them would
       // change yesterday. Better nothing until the new day is read.
       if (day && isHabitDayOver(day)) {
         day = null;
         stored = null;
-        error = null;
+        failed = false;
+        failure = null;
       }
       paint();
-      const outcome = await run(() => source.read());
+      const outcome = await run(() => source.read(), false);
       if (outcome === "left") return;
-      if (outcome === "done") {
-        failed = false;
-        error = null;
-      } else {
-        // With a list of today on screen this stays silent: a phone that
-        // wakes up may not have its network yet.
-        failed = !hasNoHabits(outcome.failure);
-      }
+      // With a list of today on screen a failure stays silent: a phone that
+      // wakes up may not have its network yet.
+      noteRead(outcome);
+      if (outcome === "done") failure = null;
     }
     paint();
   }
 
-  /** After a failed change the screen goes back to what is stored. */
-  async function change(request: () => Promise<HabitDay>): Promise<Outcome> {
-    error = null;
+  /**
+   * A change that shows at once. After a failure the screen goes back to what
+   * is stored. `what` names the thing that is set: once a later change to it
+   * was saved, an earlier failure is no news any more.
+   */
+  async function change(
+    what: string,
+    request: () => Promise<HabitDay>,
+  ): Promise<Outcome> {
+    const number = ++count;
+    const from = nameOf(place);
+    armed = false;
+    failure = null;
     paint();
-    const outcome = await run(request);
+    const outcome = await run(request, true);
     if (outcome === "left") return outcome;
-    if (outcome !== "done") {
-      const again = await run(() => source.read());
+    if (outcome === "done") {
+      settled.set(what, number);
+    } else {
+      const again = await run(() => source.read(), false);
       if (again === "left") return again;
-      if (again !== "done") day = stored;
-      error = deps.errorMessage(outcome.failure);
+      noteRead(again);
+      moved = null;
+      if ((settled.get(what) ?? 0) < number) {
+        failure = { text: deps.errorMessage(outcome.failure), at: from };
+      }
     }
     paint();
     return outcome;
   }
 
+  /** A change that shows once it is saved, and then goes on to `next`. */
+  async function submit(
+    request: () => Promise<HabitDay>,
+    next: Place = place,
+  ): Promise<void> {
+    if (busy) return;
+    busy = true;
+    moved = null;
+    const outcome = await change("submit", request);
+    // Another library is open, and `forget` has cleaned up.
+    if (outcome === "left") return;
+    busy = false;
+    if (outcome === "done") place = next;
+    // Someone deleted the habit whose texts were just sent.
+    if (place.at === "form" && place.id && day && !find(day, place.id)) {
+      retreat(place);
+    }
+    paint();
+  }
+
   return {
     refresh,
     forget() {
-      line = { last: Promise.resolve(), waiting: 0 };
+      line = { last: Promise.resolve(), changes: 0 };
+      settled = new Map();
       day = null;
       stored = null;
-      choosing = null;
-      saving = false;
+      busy = false;
       failed = false;
-      error = null;
+      failure = null;
       justDismissed = false;
-      paint();
+      go(HOME);
     },
-    openChooser() {
-      if (!day || choosing) return;
-      choosing = {
-        from: day.habits.length === 0 ? "offer" : "list",
-        choices: habitChoices(day, deps.locale()),
-      };
-      error = null;
-      paint();
-    },
-    closeChooser() {
-      // A save on its way cannot be called back, so it is not pretended.
-      if (saving) return;
-      choosing = null;
-      error = null;
-      paint();
-    },
-    async choose(starterIds) {
-      if (!choosing || saving) return;
-      const choices = choosing.choices.map((choice) => ({
-        ...choice,
-        checked: starterIds.includes(choice.id),
-      }));
-      // Only what the learner changed: another device may have added a habit
-      // since the form was opened.
-      const adopt = choices.filter((c) => c.checked && !c.active);
-      const pause = choices.filter((c) => !c.checked && c.active);
-      if (adopt.length + pause.length > 0) {
-        choosing = { ...choosing, choices };
-        saving = true;
-        const outcome = await change(() =>
-          source.choose({
-            adopt: adopt.map((choice) => choice.id),
-            pause: pause.map((choice) => choice.id),
-          }),
-        );
-        if (outcome === "left") return;
-        saving = false;
-        if (outcome !== "done") {
-          paint();
-          return;
-        }
-      }
-      choosing = null;
-      paint();
-    },
-    async tick(habitId) {
+    async tick(habitId, on) {
       const shown = day;
-      const habit = shown?.habits.find((entry) => entry.id === habitId);
-      // What the review log ticked is not the learner's to take back.
-      if (!shown || !habit || habit.done_by === "reviews") return;
-      const done = !habit.done;
-      day = {
-        ...shown,
-        habits: shown.habits.map((entry) =>
-          entry.id === habitId ? { ...entry, done } : entry,
-        ),
-      };
+      if (!shown || busy) return;
       // The day on screen, not the clock: a tap just after midnight belongs
       // to the list the learner is looking at.
-      await change(() => source.tick(habitId, shown.day, done));
+      const target = on ?? shown.day;
+      const entry = shown.habits
+        .find((habit) => habit.id === habitId)
+        ?.week.find((candidate) => candidate.day === target);
+      // What the review log ticked is not the learner's to take back.
+      if (!entry || entry.state === "before" || entry.done_by === "reviews") {
+        return;
+      }
+      day = {
+        ...shown,
+        habits: shown.habits.map((habit) =>
+          habit.id === habitId ? withTick(habit, shown, target) : habit,
+        ),
+      };
+      await change(`tick ${habitId} ${target}`, () =>
+        source.tick(habitId, target, entry.state !== "done"),
+      );
     },
     async hardDay(short) {
       if (!day) return;
       day = { ...day, short_day: short };
-      await change(() => source.hardDay(short));
+      await change("hard day", () => source.hardDay(short));
     },
+
+    open() {
+      if (!day || place.at !== "home") return;
+      const first = day.habits.length === 0 && day.paused.length === 0;
+      go(first ? { at: "choose" } : MANAGE);
+    },
+    openHabit(habitId) {
+      if (busy || (place.at !== "home" && place.at !== "manage")) return;
+      go({ at: "habit", id: habitId, back: place });
+    },
+    openTexts() {
+      if (busy || !day || place.at !== "habit") return;
+      const habit = find(day, place.id);
+      if (!habit) return;
+      const draft = {
+        title: habit.title,
+        cue: habit.cue,
+        shortForm: habit.short_form,
+      };
+      go({ at: "form", id: habit.id, draft, back: place });
+    },
+    openNew() {
+      if (busy || !day || place.at !== "manage") return;
+      // Said before three fields are filled in for nothing.
+      if (day.habits.length >= MAX_ACTIVE_HABITS) {
+        const full = new HabitRuleError("too_many", "No room for another one");
+        failure = { text: deps.errorMessage(full), at: nameOf(place) };
+        paint();
+        return;
+      }
+      const draft = { title: "", cue: "", shortForm: "" };
+      go({ at: "form", id: null, draft, back: MANAGE });
+    },
+    back() {
+      // A save on its way cannot be called back, so it is not pretended.
+      if (busy) return;
+      go(place.at === "habit" || place.at === "form" ? place.back : HOME);
+    },
+
+    async choose(starterIds) {
+      if (place.at !== "choose") return;
+      // Nothing fits: the whole list has room for a habit of their own.
+      if (starterIds.length === 0) {
+        if (!busy) go(MANAGE);
+        return;
+      }
+      await submit(() => source.adopt(starterIds), HOME);
+    },
+    async adopt(starterId) {
+      if (place.at !== "manage") return;
+      await submit(() => source.adopt([starterId]));
+    },
+    async move(habitId, by) {
+      if (busy || !day || place.at !== "manage") return;
+      const habits = [...day.habits];
+      const from = habits.findIndex((habit) => habit.id === habitId);
+      const to = from + by;
+      if (from < 0 || to < 0 || to >= habits.length) return;
+      const [habit] = habits.splice(from, 1);
+      habits.splice(to, 0, habit);
+      day = { ...day, habits };
+      moved = { title: habit.title, place: to + 1 };
+      const order = habits.map((entry) => entry.id);
+      await change("order", () => source.order(order));
+    },
+    async save(draft) {
+      if (busy || place.at !== "form") return;
+      const { id, back, draft: opened } = place;
+      const text: HabitDraft = {
+        title: oneLine(draft.title),
+        cue: oneLine(draft.cue),
+        shortForm: oneLine(draft.shortForm),
+      };
+      if (id === null) {
+        await submit(() => source.create(text), back);
+        return;
+      }
+      // Only what the learner changed: another device may have changed the
+      // rest since the form was opened.
+      const changed: Partial<HabitDraft> = {};
+      for (const field of ["title", "cue", "shortForm"] as const) {
+        if (text[field] !== opened[field]) changed[field] = text[field];
+      }
+      if (Object.keys(changed).length === 0) go(back);
+      else await submit(() => source.edit(id, changed), back);
+    },
+    async setPaused(paused) {
+      if (place.at !== "habit") return;
+      const { id } = place;
+      await submit(() => (paused ? source.pause(id) : source.resume(id)));
+    },
+    async remove() {
+      if (busy || place.at !== "habit") return;
+      const { id, back } = place;
+      if (!armed) {
+        armed = true;
+        failure = null;
+        paint();
+        return;
+      }
+      await submit(() => source.remove(id), back);
+    },
+
     dismiss() {
       deps.shown.set(false);
       justDismissed = true;
@@ -355,8 +655,7 @@ export function createHabitsController(
     },
     async setShown(on) {
       deps.shown.set(on);
-      choosing = null;
-      error = null;
+      if (!busy) go(HOME);
       await refresh();
     },
   };
@@ -367,16 +666,24 @@ export function createHabitsController(
 export interface HabitsText {
   t(key: string): string;
   tf(key: string, params: Record<string, string | number>): string;
+  locale(): Locale;
 }
 
 /** A failed change in the learner's language. */
-export function habitError(error: unknown, { t, tf }: HabitsText): string {
+export function habitError(
+  error: unknown,
+  { t, tf }: Pick<HabitsText, "t" | "tf">,
+): string {
   if (error instanceof HabitRuleError) {
+    if (error.code === "too_many") {
+      return tf("habits_too_many", { max: MAX_ACTIVE_HABITS });
+    }
+    if (error.code === "text") {
+      return tf("habits_text", { max: HABIT_TEXT_MAX });
+    }
     // Every other rule can only refuse a tap here when another device changed
     // the habit meanwhile. The list on screen is current again by then.
-    return error.code === "too_many"
-      ? tf("habits_too_many", { max: MAX_ACTIVE_HABITS })
-      : t("habits_outdated");
+    return t("habits_outdated");
   }
   return tf("habits_failed", {
     error: error instanceof Error ? error.message : t("habits_failed_unknown"),
@@ -419,226 +726,25 @@ export function habitRow(
   };
 }
 
-// ── Painter ──────────────────────────────────────────────────────────────────
-
-export interface HabitsElements {
-  /** The learner's habits, at the top of the tab. */
-  section: HTMLElement;
-  adjust: HTMLButtonElement;
-  list: HTMLUListElement;
-  hardDay: HTMLInputElement;
-  body: HTMLElement;
-  status: HTMLElement;
-  /** Below the cards: nobody has to pass an offer to reach their review. */
-  offer: HTMLElement;
-  offerOpen: HTMLButtonElement;
-  offerDismiss: HTMLButtonElement;
-  dismissed: HTMLElement;
-  failed: HTMLElement;
-  retry: HTMLButtonElement;
-  /** One form, moved to where it was opened. */
-  chooser: HTMLFormElement;
-  chooserTitle: HTMLElement;
-  chooserList: HTMLUListElement;
-  chooserStatus: HTMLElement;
-  chooserSave: HTMLButtonElement;
-  chooserCancel: HTMLButtonElement;
-}
-
-const SVG = "http://www.w3.org/2000/svg";
-
-function span(className: string, text = ""): HTMLSpanElement {
-  const node = document.createElement("span");
-  node.className = className;
-  node.textContent = text;
-  return node;
-}
-
-function checkMark(): HTMLSpanElement {
-  const mark = span("habit-tick");
-  mark.setAttribute("aria-hidden", "true");
-  const svg = document.createElementNS(SVG, "svg");
-  svg.setAttribute("viewBox", "0 0 24 24");
-  const path = document.createElementNS(SVG, "path");
-  path.setAttribute("d", "M6.5 12.5l3.6 3.6 7.4-8");
-  svg.append(path);
-  mark.append(svg);
-  return mark;
-}
-
-interface RowElements {
-  button: HTMLButtonElement;
-  cue: HTMLElement;
-  text: HTMLElement;
-  dots: HTMLElement;
-  note: HTMLElement;
-}
-
-function createRow(onTap: () => void): { item: HTMLLIElement } & RowElements {
-  const item = document.createElement("li");
-  const button = document.createElement("button");
-  button.type = "button";
-  button.className = "row habit";
-  button.setAttribute("role", "checkbox");
-  button.addEventListener("click", onTap);
-  const words = span("row-text");
-  const cue = span("t-footnote");
-  const text = span("habit-text");
-  const week = span("habit-week");
-  const dots = span("habit-dots");
-  dots.setAttribute("aria-hidden", "true");
-  const note = span("t-footnote");
-  week.append(dots, note);
-  words.append(cue, text, week);
-  button.append(checkMark(), words);
-  item.append(button);
-  return { item, button, cue, text, dots, note };
-}
-
-function updateRow(elements: RowElements, row: HabitRow): void {
-  const { button, cue, text, dots, note } = elements;
-  button.setAttribute("aria-checked", String(row.done));
-  if (row.locked) button.setAttribute("aria-disabled", "true");
-  else button.removeAttribute("aria-disabled");
-  cue.textContent = row.cue;
-  cue.hidden = row.cue === "";
-  text.textContent = row.text;
-  note.textContent = row.note;
-  dots.replaceChildren(...row.week.map((state) => span(`habit-dot ${state}`)));
-}
-
-export function createHabitsPainter(
-  els: HabitsElements,
-  words: HabitsText,
-  controller: () => HabitsController,
-): (state: HabitsState) => void {
-  const { t } = words;
-  // Rows are kept and updated: replacing the button under a finger would
-  // throw VoiceOver and the keyboard back to the top of the page.
-  let rows = new Map<string, RowElements>();
-  let previous: HabitsState["view"] = "hidden";
-
-  els.adjust.addEventListener("click", () => controller().openChooser());
-  els.offerOpen.addEventListener("click", () => controller().openChooser());
-  els.offerDismiss.addEventListener("click", () => controller().dismiss());
-  els.retry.addEventListener("click", () => void controller().refresh());
-  els.hardDay.addEventListener(
-    "change",
-    () => void controller().hardDay(els.hardDay.checked),
+/** A calendar day in words; it has no time and so no time zone. */
+export function dayWords(
+  day: string,
+  locale: Locale,
+  format: Intl.DateTimeFormatOptions,
+): string {
+  return new Intl.DateTimeFormat(locale, { ...format, timeZone: "UTC" }).format(
+    new Date(`${day}T00:00:00Z`),
   );
-  els.chooserCancel.addEventListener("click", () =>
-    controller().closeChooser(),
-  );
-  els.chooser.addEventListener("submit", (event) => {
-    event.preventDefault();
-    const checked = els.chooserList.querySelectorAll<HTMLInputElement>(
-      "input[type=checkbox]:checked",
-    );
-    void controller().choose([...checked].map((input) => input.value));
+}
+
+/** "Warum hilft das?", with the lesson's language where it is another one. */
+export function whyWords(
+  lesson: HabitLesson,
+  { t, tf, locale }: HabitsText,
+): string {
+  if (lesson.language === locale()) return t("habits_why");
+  const names = new Intl.DisplayNames([locale()], { type: "language" });
+  return tf("habits_why_in", {
+    language: names.of(lesson.language) ?? lesson.language,
   });
-
-  function paintList(day: HabitDay): void {
-    const next = day.habits.map((habit) =>
-      habitRow(habit, day.short_day, words),
-    );
-    if (next.map((row) => row.id).join() !== [...rows.keys()].join()) {
-      rows = new Map();
-      els.list.replaceChildren(
-        ...next.map((row) => {
-          const { item, ...elements } = createRow(
-            () => void controller().tick(row.id),
-          );
-          rows.set(row.id, elements);
-          return item;
-        }),
-      );
-    }
-    for (const row of next) {
-      const elements = rows.get(row.id);
-      if (elements) updateRow(elements, row);
-    }
-    els.hardDay.checked = day.short_day;
-  }
-
-  function paintChoices(choices: HabitChoice[]): void {
-    els.chooserList.replaceChildren(
-      ...choices.map((choice) => {
-        const item = document.createElement("li");
-        const label = document.createElement("label");
-        label.className = "row habit";
-        const input = document.createElement("input");
-        input.type = "checkbox";
-        input.className = "sr-only";
-        input.value = choice.id;
-        input.checked = choice.checked;
-        const text = span("row-text");
-        // The learner may have emptied either of the two smaller lines.
-        if (choice.cue) text.append(span("t-footnote", choice.cue));
-        text.append(span("habit-text", choice.title));
-        if (choice.shortForm) {
-          text.append(
-            span(
-              "t-footnote",
-              words.tf("habits_short_form", { text: choice.shortForm }),
-            ),
-          );
-        }
-        label.append(input, checkMark(), text);
-        item.append(label);
-        return item;
-      }),
-    );
-  }
-
-  return (state) => {
-    const choosing = state.view === "choose";
-    const inSection =
-      state.view === "list" || (choosing && state.from === "list");
-    els.section.hidden = !inSection;
-    els.body.hidden = choosing;
-    els.adjust.hidden = choosing;
-    els.offer.hidden = !(
-      state.view === "offer" ||
-      (choosing && state.from === "offer")
-    );
-    for (const child of els.offer.children) {
-      if (child !== els.chooser) (child as HTMLElement).hidden = choosing;
-    }
-    els.chooser.hidden = !choosing;
-    els.failed.hidden = state.view !== "failed";
-    const dismissed = state.view === "hidden" && state.justDismissed;
-    const wasDismissed = !els.dismissed.hidden;
-    els.dismissed.hidden = !dismissed;
-    // The button just tapped is gone; the note that replaces it takes the
-    // focus and is read out.
-    if (dismissed && !wasDismissed) els.dismissed.focus();
-
-    if (state.view === "list") {
-      paintList(state.day);
-      const finished = state.day.habits.every((habit) => habit.done);
-      els.status.classList.toggle("error", state.error !== null);
-      els.status.textContent =
-        state.error ?? (finished ? t("habits_all_done") : "");
-    }
-    if (choosing) {
-      const host = state.from === "list" ? els.section : els.offer;
-      if (els.chooser.parentElement !== host) host.append(els.chooser);
-      els.chooserStatus.classList.toggle("error", state.error !== null);
-      els.chooserStatus.textContent = state.error ?? "";
-      // Not `disabled`, which would drop the focus while saving.
-      for (const button of [els.chooserSave, els.chooserCancel]) {
-        button.setAttribute("aria-disabled", String(state.saving));
-      }
-      // Painted once per opening, so a repaint cannot undo a mark.
-      if (previous !== "choose") {
-        paintChoices(state.choices);
-        els.chooserTitle.focus();
-        els.chooser.scrollIntoView({ block: "nearest" });
-      }
-    }
-    // Closing the form must not drop the focus to the top of the page.
-    if (previous === "choose" && state.view === "list") els.adjust.focus();
-    if (previous === "choose" && state.view === "offer") els.offerOpen.focus();
-    previous = state.view;
-  };
 }

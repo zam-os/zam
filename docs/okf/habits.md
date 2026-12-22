@@ -8,7 +8,7 @@ tags:
   - data-model
   - privacy
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/habits.md"
-timestamp: 2026-12-22T15:00:00.000Z
+timestamp: 2026-12-22T18:05:00.000Z
 ---
 
 A habit is something a learner wants to hold on to every day, such as a short
@@ -28,12 +28,11 @@ ZAM suggests five starters in the order of a day. For a learner who has never
 chosen, three of them are preselected.
 Adopting one copies its texts, which are the learner's own from then on. The
 habit keeps the starter's id, and with it the link to the Academy lesson that
-explains it, where one exists. No surface opens that lesson yet. At most nine
-habits are active at once.
+explains it, where one exists. The address comes from ZAM's code, never from
+the library. At most nine habits are active at once.
 
 A starter added later takes its place in the day. Once the learner has arranged
-the list or added a habit of their own, it goes to the end. Starters added and
-set aside in one step are saved as a whole or not at all.
+the list or added a habit of their own, it goes to the end.
 
 # How a day is counted
 
@@ -45,7 +44,8 @@ set aside in one step are saved as a whole or not at all.
 - A tick can be added or taken back for the last seven days.
 - The habit "Review your ZAM cards" is done when three different cards were
   rated that day. The review log ticks it. The learner can tick it by hand,
-  but not take the log's tick back.
+  but not take the log's tick back. Each day of the week says who ticked it
+  (`done_by`).
 - "Today is a hard day" shows the short forms until midnight. A tick counts the
   same. ZAM stores neither which form was done nor a list of hard days.
 
@@ -77,12 +77,25 @@ The first tab is called "Heute" ("Today" in English). Active habits stand above
 the due cards; without any, a card below them offers the starters. "Nicht
 jetzt" hides the offer on that device, and a switch in the settings brings it
 back. A learner who sets ZAM up for school does not get the offer, because the
-starters describe a grown-up's day. "Anpassen" changes which starters are
-active. The Studio does not show habits yet.
+starters describe a grown-up's day. The Studio does not show habits yet.
 
-A tick shows at once and goes back with a reason if it could not be saved. A
-tap just after midnight counts for the day on screen. When the app wakes up on
-another day, the old list goes away before the new one is read
+| Where | What the learner can do |
+| --- | --- |
+| A row of the list | tick today; "⋯" opens the habit |
+| One habit | tick any of the last seven days, open "Warum hilft das?", change the texts, pause, resume, delete |
+| "Anpassen" | change the order, open an active or paused habit, take over a suggestion, add a habit of their own |
+
+"Warum hilft das?" opens the lesson in the system browser and names its
+language when the app runs in another one. Deleting asks for a second tap and
+takes every tick of the habit along. Someone who has set every habit aside gets
+to their paused ones from the offer, not to the recommendation.
+
+A tick, a new order and the hard-day switch show at once and go back if they
+could not be saved; the reason stands where the learner tapped. Any other
+change shows once it is saved. The form sends only the texts that were changed,
+so a change from another device survives. A tap just after midnight counts for
+the day on screen. When the app wakes up on another day, the old list goes away
+before the new one is read, and a late answer does not bring it back
 (`isHabitDayOver`), so yesterday's ticks cannot pass for today's. If nothing
 can be read, the tab says so and offers to try again. A paired library without
 habit tables shows no habits: the phone does not migrate it, the computer does.
@@ -91,5 +104,5 @@ habit tables shows no habits: the phone does not migrate it, the computer does.
 
 - [ADR 2026-12-22 — Habit Tracker](../adr/2026-12-22-habit-tracker.md)
 - [Belief: Free Capacity](../../beliefs/free-capacity/README.md)
-- Code: `src/kernel/habits/habit.ts`, `src/kernel/habits/starters.ts`, `src/kernel/db/schema.ts` (`HABIT_TABLES`, `PERSONAL_ONLY_TABLES`), `src/kernel/db/snapshot.ts`, `src/cli/deploy/team-provision.ts`, `mobile/src/habits-view.ts`
-- Tests: `tests/kernel/habits.test.ts`, `tests/kernel/postgres-team.test.ts`, `tests/mobile/habits-view.test.ts`
+- Code: `src/kernel/habits/habit.ts`, `src/kernel/habits/starters.ts`, `src/kernel/db/schema.ts` (`HABIT_TABLES`, `PERSONAL_ONLY_TABLES`), `src/kernel/db/snapshot.ts`, `src/cli/deploy/team-provision.ts`, `mobile/src/habits-view.ts`, `mobile/src/habits-painter.ts`
+- Tests: `tests/kernel/habits.test.ts`, `tests/kernel/postgres-team.test.ts`, `tests/mobile/habits-view.test.ts`, `tests/mobile/habits-painter.test.ts`

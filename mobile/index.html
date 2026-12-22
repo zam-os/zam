@@ -287,7 +287,7 @@
             <!-- Habits (ADR 2026-12-22): above the cards once there are any,
                  offered below them until then. -->
             <section id="habits" class="habits" aria-labelledby="habits-title" hidden>
-              <div class="habits-head">
+              <div id="habits-head" class="habits-head">
                 <h2 id="habits-title" class="group-title" data-i18n="habits_title">Gewohnheiten</h2>
                 <button id="habits-adjust" class="btn plain" type="button" data-i18n="habits_adjust">
                   Anpassen
@@ -304,17 +304,61 @@
                 </label>
                 <p id="habits-status" class="status" aria-live="polite"></p>
               </div>
-              <form id="habits-chooser" class="card habits-chooser" hidden>
-                <h3 id="habits-chooser-title" class="t-headline" tabindex="-1" data-i18n="habits_choose_title">
-                  Woran möchtest du festhalten?
-                </h3>
-                <p class="t-secondary" data-i18n="habits_choose_hint">
-                  Fang klein an. Drei reichen für den Anfang, und du kannst die Auswahl jederzeit ändern.
-                </p>
-                <ul id="habits-chooser-list" class="habits-list" aria-labelledby="habits-chooser-title"></ul>
-                <p id="habits-chooser-status" class="status" aria-live="polite"></p>
-                <button id="habits-chooser-save" class="btn primary" type="submit" data-i18n="habits_save">Übernehmen</button>
-                <button id="habits-chooser-cancel" class="btn" type="button" data-i18n="cancel">Abbrechen</button>
+              <div id="habits-manage" class="habits-manage" hidden>
+                <h2 id="habits-manage-title" class="t-headline" tabindex="-1" data-i18n="habits_manage">
+                  Gewohnheiten anpassen
+                </h2>
+                <p id="habits-manage-status" class="status" aria-live="polite"></p>
+                <p id="habits-moved" class="sr-only" aria-live="polite"></p>
+                <ul id="habits-active" class="list habits-list" aria-labelledby="habits-manage-title"></ul>
+                <button id="habits-own" class="btn" type="button" data-i18n="habits_own">Eigene Gewohnheit hinzufügen</button>
+                <div id="habits-paused-group">
+                  <h3 id="habits-paused-title" class="group-title" data-i18n="habits_paused">Pausiert</h3>
+                  <ul id="habits-paused" class="list habits-list" aria-labelledby="habits-paused-title"></ul>
+                </div>
+                <div id="habits-suggested-group">
+                  <h3 id="habits-suggested-title" class="group-title" data-i18n="habits_suggested">Vorschläge</h3>
+                  <ul id="habits-suggested" class="list habits-list" aria-labelledby="habits-suggested-title"></ul>
+                </div>
+                <button id="habits-manage-done" class="btn primary" type="button" data-i18n="done">Fertig</button>
+              </div>
+              <div id="habits-habit" class="card" hidden>
+                <button id="habits-habit-back" class="btn plain habits-back" type="button" data-i18n="habits_back">Zurück</button>
+                <div class="row-text">
+                  <p id="habits-habit-cue" class="t-footnote"></p>
+                  <h2 id="habits-habit-title" class="t-headline" tabindex="-1"></h2>
+                  <p id="habits-habit-short" class="t-footnote"></p>
+                </div>
+                <p id="habits-habit-paused" class="t-secondary"></p>
+                <div id="habits-week">
+                  <p id="habits-week-title" data-i18n="habits_week">Die letzten sieben Tage</p>
+                  <p id="habits-week-hint" class="t-footnote" data-i18n="habits_week_hint">Vergessen abzuhaken? Tippe auf den Tag.</p>
+                  <div id="habits-days" class="habit-days" role="group" aria-labelledby="habits-week-title"></div>
+                  <p id="habits-week-reviews" class="t-footnote habits-week-reviews"></p>
+                </div>
+                <p id="habits-habit-status" class="status" aria-live="polite"></p>
+                <a id="habits-why" class="btn plain habits-why" href="#" rel="noreferrer">Warum hilft das?</a>
+                <button id="habits-texts" class="btn" type="button" data-i18n="habits_texts">Texte ändern</button>
+                <button id="habits-pause" class="btn" type="button">Pausieren</button>
+                <button id="habits-remove" class="btn plain destructive" type="button">Löschen</button>
+              </div>
+              <form id="habits-form" class="card" novalidate hidden>
+                <h2 id="habits-form-title" class="t-headline" tabindex="-1"></h2>
+                <label class="field">
+                  <span data-i18n="habits_field_title">Was möchtest du tun?</span>
+                  <input id="habits-field-title" type="text" autocomplete="off" aria-describedby="habits-form-status" data-i18n-placeholder="habits_field_title_ph" />
+                </label>
+                <label class="field">
+                  <span data-i18n="habits_field_cue">Wann? (freiwillig)</span>
+                  <input id="habits-field-cue" type="text" autocomplete="off" data-i18n-placeholder="habits_field_cue_ph" />
+                </label>
+                <label class="field">
+                  <span data-i18n="habits_field_short">Was reicht an schweren Tagen? (freiwillig)</span>
+                  <input id="habits-field-short" type="text" autocomplete="off" data-i18n-placeholder="habits_field_short_ph" />
+                </label>
+                <p id="habits-form-status" class="status" aria-live="polite"></p>
+                <button id="habits-form-save" class="btn primary" type="submit" data-i18n="habits_save">Speichern</button>
+                <button id="habits-form-cancel" class="btn" type="button" data-i18n="cancel">Abbrechen</button>
               </form>
             </section>
 
@@ -338,12 +382,26 @@
             </div>
 
             <div id="habits-offer" class="card" hidden>
-              <p class="t-headline" data-i18n="habits_offer_title">Kleine Gewohnheiten für jeden Tag</p>
-              <p class="t-secondary" data-i18n="habits_offer_body">
-                Wenn der Alltag leichter läuft, bleibt mehr Zeit zum Lernen. ZAM schlägt dir ein paar Gewohnheiten vor und zeigt sie dir jeden Tag hier.
-              </p>
-              <button id="habits-offer-open" class="btn" type="button" data-i18n="habits_offer_open">Ansehen</button>
-              <button id="habits-offer-dismiss" class="btn plain" type="button" data-i18n="habits_offer_dismiss">Nicht jetzt</button>
+              <div id="habits-offer-text" class="habits-offer-text">
+                <p class="t-headline" data-i18n="habits_offer_title">Kleine Gewohnheiten für jeden Tag</p>
+                <p class="t-secondary" data-i18n="habits_offer_body">
+                  Wenn der Alltag leichter läuft, bleibt mehr Zeit zum Lernen. ZAM schlägt dir ein paar Gewohnheiten vor und zeigt sie dir jeden Tag hier.
+                </p>
+                <button id="habits-offer-open" class="btn" type="button" data-i18n="habits_offer_open">Ansehen</button>
+                <button id="habits-offer-dismiss" class="btn plain" type="button" data-i18n="habits_offer_dismiss">Nicht jetzt</button>
+              </div>
+              <form id="habits-chooser" class="habits-chooser" hidden>
+                <h3 id="habits-chooser-title" class="t-headline" tabindex="-1" data-i18n="habits_choose_title">
+                  Woran möchtest du festhalten?
+                </h3>
+                <p class="t-secondary" data-i18n="habits_choose_hint">
+                  Fang klein an. Drei reichen für den Anfang. Ändern und Eigenes ergänzen kannst du später jederzeit.
+                </p>
+                <ul id="habits-chooser-list" class="habits-list" aria-labelledby="habits-chooser-title"></ul>
+                <p id="habits-chooser-status" class="status" aria-live="polite"></p>
+                <button id="habits-chooser-save" class="btn primary" type="submit" data-i18n="habits_choose_save">Übernehmen</button>
+                <button id="habits-chooser-cancel" class="btn" type="button" data-i18n="cancel">Abbrechen</button>
+              </form>
             </div>
             <div id="habits-failed" class="habits-failed" hidden>
               <p class="t-footnote" data-i18n="habits_unread">Deine Gewohnheiten konnten gerade nicht geladen werden.</p>
