@@ -8,7 +8,7 @@ tags:
   - data-model
   - privacy
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/habits.md"
-timestamp: 2026-12-22T19:00:00.000Z
+timestamp: 2026-12-23T12:00:00.000Z
 ---
 
 A habit is something a learner wants to hold on to every day, such as a short
@@ -102,17 +102,19 @@ habit tables shows no habits: the phone does not migrate it, the computer does.
 
 # The daily reminder
 
-There is one reminder for cards and habits, not two. The app stores after each
-look at the library how many cards were due and whether a habit was open
-(`mobile/src/reminder.ts`), and hands the phone a finished text. Neither
-platform asks the library again before it shows that text, so it says what was
-true the last time ZAM was open.
+There is one reminder for cards and habits, not two. The app stores how many
+cards were due and whether a habit was open (`mobile/src/reminder.ts`), and
+hands the phone a finished text. It looks again after every tick, at the end of
+a session, and whenever ZAM comes to the front or goes to the back. Neither
+platform asks the library before it shows that text, so it says what was true
+the last time ZAM was open on this phone.
 
 - If no card was due and no habit open, the text is empty and the phone stays
   silent, also on the days after, until ZAM is opened again.
 - The text gives the number of due cards, but neither a number nor a name of
   habits: it can come on a later day, and it shows on the lock screen.
 - Habits that are hidden on the phone do not count.
+- What is stored belongs to one learner and is not carried over to the next.
 
 # Citations
 

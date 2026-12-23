@@ -1367,18 +1367,8 @@ describe("mobile habits wiring", () => {
     expect(main).toContain("wireExternalLink(habitsPage.why, openUrl)");
   });
 
-  it("tells the reminder, also when a session ends", () => {
+  it("tells the reminder", () => {
     expect(main).toContain("reminderNotes.note({ habitOpen })");
-    const end = main.slice(main.indexOf("async function noteSessionEnd"));
-    expect(end.slice(0, 400)).toMatch(
-      /habits\.refresh\(\)[\s\S]*noteDueCards\(/,
-    );
-    const drained = main.slice(
-      main.indexOf("async function offerAfterQueueFromReview"),
-    );
-    expect(drained.slice(0, 160)).toContain("noteSessionEnd()");
-    const stopped = main.slice(main.indexOf("await reviewSession.finish()"));
-    expect(stopped.slice(0, 80)).toContain("noteSessionEnd()");
   });
 
   it("calls the first tab Heute, in the bar, the title and both languages", () => {
@@ -1391,14 +1381,12 @@ describe("mobile habits wiring", () => {
   });
 
   it("reads again when the tab or the app comes back, and forgets a closed library", () => {
-    const visible = main.slice(
-      main.indexOf('document.visibilityState === "visible"'),
-    );
-    expect(visible.slice(0, 400)).toContain("habits.refresh()");
+    // The app and the network coming back: `reminder.test.ts` covers the callers.
+    const look = main.slice(main.indexOf("function lookAgain("));
+    expect(look.slice(0, 160)).toContain("habits.refresh()");
     const tab = main.slice(main.indexOf("nav.onTabChange("));
     expect(tab.slice(0, 120)).toContain("habits.refresh()");
     for (const moment of [
-      'window.addEventListener("online"',
       "applyLocale(stored);",
       "await synchronize((message) => setStatus(message, true));",
     ]) {

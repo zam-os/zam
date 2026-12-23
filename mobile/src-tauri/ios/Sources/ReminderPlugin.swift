@@ -121,14 +121,20 @@ class ReminderPlugin: Plugin {
   }
 
   private func reschedule(hour: Int, minute: Int, completion: @escaping (Error?) -> Void) {
-    // Nothing handed over yet, right after an update: what the older version
-    // scheduled stays until the app has looked at the library.
+    let center = UNUserNotificationCenter.current()
     guard let text = UserDefaults.standard.string(forKey: textKey) else {
-      completion(nil)
+      // Nothing handed over yet, right after an update: what the older version
+      // scheduled keeps its words, but moves to the time that is set now.
+      center.getPendingNotificationRequests { requests in
+        guard let old = requests.first(where: { $0.identifier == requestIdentifier }) else {
+          completion(nil)
+          return
+        }
+        Self.add(old.content, hour: hour, minute: minute, completion: completion)
+      }
       return
     }
 
-    let center = UNUserNotificationCenter.current()
     center.removePendingNotificationRequests(withIdentifiers: [requestIdentifier])
 
     // Matches DueReminderWorker.kt: no notification when nothing is open.
@@ -142,7 +148,16 @@ class ReminderPlugin: Plugin {
     content.body = text
     content.sound = .default
     content.badge = NSNumber(value: UserDefaults.standard.integer(forKey: badgeKey))
+    Self.add(content, hour: hour, minute: minute, completion: completion)
+  }
 
+  /// Every day at this time. A pending request of the same name is replaced.
+  private static func add(
+    _ content: UNNotificationContent,
+    hour: Int,
+    minute: Int,
+    completion: @escaping (Error?) -> Void
+  ) {
     var components = DateComponents()
     components.hour = hour
     components.minute = minute
@@ -152,7 +167,7 @@ class ReminderPlugin: Plugin {
       content: content,
       trigger: UNCalendarNotificationTrigger(dateMatching: components, repeats: true)
     )
-    center.add(request) { error in completion(error) }
+    UNUserNotificationCenter.current().add(request) { error in completion(error) }
   }
 
   private static func permissionState(from status: UNAuthorizationStatus) -> String {

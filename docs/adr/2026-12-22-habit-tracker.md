@@ -4,7 +4,7 @@
 **Date:** 2026-12-22\
 **Decider:** Thomas (project owner)\
 **Plan:** [docs/plans/2026-12-22-habit-tracker.md](../plans/2026-12-22-habit-tracker.md)\
-**Review:** Codex (GPT-6) and Antigravity (Gemini 4 Neon) on 2026-12-22 (zam-os/zam#508); Sonnet 5.6, Grok 4.7, MiMo-V2.6-Pro and a further review the same day (zam-os/zam#509); two reviews by Sonnet 5.6 the same day (zam-os/zam#510); see *Review record*\
+**Review:** Codex (GPT-6) and Antigravity (Gemini 4 Neon) on 2026-12-22 (zam-os/zam#508); Sonnet 5.6, Grok 4.7, MiMo-V2.6-Pro and a further review the same day (zam-os/zam#509); two reviews by Sonnet 5.6 the same day (zam-os/zam#510) and two more on 2026-12-23 (zam-os/zam#511); see *Review record*\
 **Amends:** [2026-08-08b](2026-08-08b-ios-information-architecture.md) Decision 1, the name of the first tab; [2026-07-21](2026-07-21-android-companion-tauri-shell.md) and [2026-07-26](2026-07-26-ipados-companion-target.md), what the daily reminder covers and where it is worded\
 **Belief:** [Free Capacity](../../beliefs/free-capacity/README.md)\
 **Related:**
@@ -260,3 +260,24 @@ and data, one at the interface, texts and docs. What they changed:
 - **Smaller ones:** an arrow that was 38 px wide, a form that could be filled in
   for a tenth habit, a message that did not fit its field, and faults that no
   test noticed.
+
+### Phase 4 (zam-os/zam#511)
+
+Two reviews by Sonnet 5.6 on 2026-12-23 looked at `b7bb6f7f`, one at what the
+app knows and when, one at the native code, the texts and the docs. What they
+changed:
+
+- **The number of due cards was stored too rarely.** Not when the app came back
+  after a night, so the reminder could stay silent although ZAM had been open
+  and cards were due. Not in the middle of a session, and not when a session
+  ended on the practice offer of an Academy card. The app now looks again
+  whenever it comes to the front or goes to the back, and at each end of a
+  session.
+- **The stored state belonged to nobody.** After a change of learner the open
+  habits of the old one could be told to the new one.
+- **A new time was ignored on iOS** right after an update, until the app had
+  read the library once.
+- **The setting promised more silence than a phone can keep** that does not know
+  what was done on another device. It now says what counts.
+- **The tests missed most faults in the native files** and in the count that the
+  dashboard hands over.

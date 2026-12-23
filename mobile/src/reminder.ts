@@ -89,6 +89,8 @@ export function millisUntilNext(
 
 /** What the app knew when it was last open. */
 export interface ReminderState {
+  /** Whose cards and habits these are. */
+  learner: string;
   /** Cards that were due. */
   cards: number;
   /** Whether a habit of that day was still open. */
@@ -102,14 +104,23 @@ export function parseReminderState(raw: string | null): ReminderState | null {
   if (!raw) return null;
   try {
     const value = JSON.parse(raw) as Partial<ReminderState> | null;
-    if (!value) return null;
+    if (!value || typeof value.learner !== "string") return null;
     return {
+      learner: value.learner,
       cards: clampInt(value.cards, 0, Number.MAX_SAFE_INTEGER, 0),
       habitOpen: value.habitOpen === true,
     };
   } catch {
     return null;
   }
+}
+
+/** New cards are an offer, not something that is due. */
+export function dueCards(queue: {
+  reviewCount: number;
+  relearnCount: number;
+}): number {
+  return queue.reviewCount + queue.relearnCount;
 }
 
 /** What the phone shows. An empty text means no notification at all. */
@@ -141,8 +152,10 @@ export function reminderMessage(
 }
 
 export interface ReminderNotes {
-  /** Part of the state changed. */
-  note(change: Partial<ReminderState>): Promise<void>;
+  /** Part of the state was read. */
+  note(change: Partial<Omit<ReminderState, "learner">>): Promise<void>;
+  /** Count the due cards again: time has passed, or the app is being left. */
+  recount(): Promise<void>;
   /** The learner's language changed. */
   translate(): Promise<void>;
 }
@@ -155,6 +168,9 @@ export interface ReminderNotes {
 export function createReminderNotes(deps: {
   storage: Pick<Storage, "getItem" | "setItem">;
   words: ReminderWords;
+  /** Who is learning; null until a library is open. */
+  learner(): string | null;
+  dueCards(learner: string): Promise<number>;
   send(message: ReminderMessage): Promise<unknown>;
 }): ReminderNotes {
   let state = parseReminderState(
@@ -162,9 +178,12 @@ export function createReminderNotes(deps: {
   );
   /** What the phone has, as far as this start of the app knows. */
   let sent: string | null = null;
+  /** The latest count that was asked for; an earlier answer is stale. */
+  let latest = 0;
 
   async function translate(): Promise<void> {
-    if (!state) return;
+    // Before a library is open, the language is only that of the device.
+    if (!state || state.learner !== deps.learner()) return;
     const message = reminderMessage(state, deps.words);
     const next = JSON.stringify(message);
     if (next === sent) return;
@@ -176,16 +195,37 @@ export function createReminderNotes(deps: {
     }
   }
 
+  const note: ReminderNotes["note"] = async (change) => {
+    const learner = deps.learner();
+    if (learner === null) return;
+    if (change.cards !== undefined) latest += 1;
+    // The other half is kept, but never that of another learner.
+    const known = state?.learner === learner ? state : null;
+    state = { cards: 0, habitOpen: false, ...known, ...change, learner };
+    try {
+      deps.storage.setItem(REMINDER_STATE_STORAGE_KEY, JSON.stringify(state));
+    } catch {
+      // The phone still gets its text.
+    }
+    await translate();
+  };
+
   return {
+    note,
     translate,
-    async note(change) {
-      state = { cards: 0, habitOpen: false, ...state, ...change };
+    async recount() {
+      const learner = deps.learner();
+      if (learner === null) return;
+      latest += 1;
+      const mine = latest;
       try {
-        deps.storage.setItem(REMINDER_STATE_STORAGE_KEY, JSON.stringify(state));
+        const cards = await deps.dueCards(learner);
+        if (mine === latest && learner === deps.learner()) {
+          await note({ cards });
+        }
       } catch {
-        // The phone still gets its text.
+        // The library cannot be asked right now: what is known stays.
       }
-      await translate();
     },
   };
 }

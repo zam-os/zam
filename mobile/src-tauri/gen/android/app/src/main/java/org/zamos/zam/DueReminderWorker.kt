@@ -61,13 +61,17 @@ class DueReminderWorker(
 
   /**
    * An update can install without the app being opened. Until it is, only the
-   * due count of the older version is there.
+   * due count of the older version is there, and the reminder says what that
+   * version would have said.
    */
   private fun storedText(context: Context): String {
     val preferences = context.getSharedPreferences(ReminderStore.PREFS, Context.MODE_PRIVATE)
     preferences.getString(ReminderStore.KEY_TEXT, null)?.let { return it }
-    val hadDueCards = preferences.getInt(ReminderStore.KEY_OLD_DUE_COUNT, 0) > 0
-    return if (hadDueCards) "Karten sind fällig" else ""
+    return when (val count = preferences.getInt(ReminderStore.KEY_OLD_DUE_COUNT, 0)) {
+      0 -> ""
+      1 -> "1 Karte ist fällig"
+      else -> "$count Karten sind fällig"
+    }
   }
 
   private fun ensureChannel(context: Context) {

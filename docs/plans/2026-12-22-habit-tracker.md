@@ -92,8 +92,9 @@ count the app stores whether a habit was open.
   either: a lock screen is no place for that.
 - [x] The app words the text (`mobile/src/reminder.ts`), in the learner's
   language. Kotlin and Swift show it, or nothing when it is empty.
-- [x] The state is stored after every tick and at the end of a session, not
-  only when the list is opened again.
+- [x] The state is stored after every tick, at the end of a session, and when
+  the app comes to the front or goes to the back, also in the middle of a
+  session. It belongs to one learner.
 - [x] A habit that is hidden on this phone is no reason for a reminder.
 - [x] The setting says when the reminder stays silent.
 - [x] Tests for the text, for the silent case and for the names between the
