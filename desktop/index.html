@@ -130,6 +130,84 @@
           </div>
         </div>
 
+        <!-- HABITS (ADR 2026-12-22): the same parts as on the phone, filled by
+             desktop/src/habits/. The list, and what opens in its place. -->
+        <section id="habits" class="card frosted habits" aria-labelledby="habits-title" hidden>
+          <div id="habits-head" class="today-card-head">
+            <h2 id="habits-title" data-i18n="habits_title">Habits</h2>
+            <button id="habits-adjust" class="btn ghost-btn btn-sm" type="button" data-i18n="habits_adjust">Adjust</button>
+          </div>
+          <div id="habits-body" class="habits-column">
+            <ul id="habits-list" class="habits-list"></ul>
+            <label class="settings-toggle habits-hard-day" for="habits-hard-day">
+              <input type="checkbox" id="habits-hard-day" />
+              <span>
+                <strong data-i18n="habits_hard_day">Today is a hard day</strong>
+                <span class="t-footnote" data-i18n="habits_hard_day_hint">Then the short form is enough. It counts the same.</span>
+              </span>
+            </label>
+            <p id="habits-status" class="status" aria-live="polite"></p>
+          </div>
+          <div id="habits-manage" class="habits-column" hidden>
+            <h2 id="habits-manage-title" tabindex="-1" data-i18n="habits_manage">Adjust your habits</h2>
+            <p id="habits-manage-status" class="status" aria-live="polite"></p>
+            <p id="habits-moved" class="sr-only" aria-live="polite"></p>
+            <ul id="habits-active" class="habits-list" aria-labelledby="habits-manage-title"></ul>
+            <button id="habits-own" class="btn secondary-btn" type="button" data-i18n="habits_own">Add a habit of your own</button>
+            <div id="habits-paused-group">
+              <h3 id="habits-paused-title" data-i18n="habits_paused">Paused</h3>
+              <ul id="habits-paused" class="habits-list" aria-labelledby="habits-paused-title"></ul>
+            </div>
+            <div id="habits-suggested-group">
+              <h3 id="habits-suggested-title" data-i18n="habits_suggested">Suggestions</h3>
+              <ul id="habits-suggested" class="habits-list" aria-labelledby="habits-suggested-title"></ul>
+            </div>
+            <button id="habits-manage-done" class="btn primary-btn" type="button" data-i18n="habits_done">Done</button>
+          </div>
+          <div id="habits-habit" class="habits-column" hidden>
+            <button id="habits-habit-back" class="btn ghost-btn btn-sm habits-back" type="button" data-i18n="habits_back">Back</button>
+            <div class="row-text">
+              <p id="habits-habit-cue" class="t-footnote"></p>
+              <h2 id="habits-habit-title" tabindex="-1"></h2>
+              <p id="habits-habit-short" class="t-footnote"></p>
+            </div>
+            <p id="habits-habit-paused" class="t-footnote"></p>
+            <div id="habits-week">
+              <p id="habits-week-title" data-i18n="habits_week">The last seven days</p>
+              <p id="habits-week-hint" class="t-footnote" data-i18n="habits_week_hint">Forgot to tick a day? Tick it here.</p>
+              <div id="habits-days" class="habit-days" role="group" aria-labelledby="habits-week-title"></div>
+              <p id="habits-week-reviews" class="t-footnote"></p>
+            </div>
+            <p id="habits-habit-status" class="status" aria-live="polite"></p>
+            <a id="habits-why" class="habits-why" href="#" rel="noreferrer">Why does this help?</a>
+            <div class="habits-actions">
+              <button id="habits-texts" class="btn secondary-btn" type="button" data-i18n="habits_texts">Change the texts</button>
+              <button id="habits-pause" class="btn secondary-btn" type="button">Pause</button>
+              <button id="habits-remove" class="btn ghost-btn habits-remove" type="button">Delete</button>
+            </div>
+          </div>
+          <form id="habits-form" class="habits-column" novalidate hidden>
+            <h2 id="habits-form-title" tabindex="-1"></h2>
+            <label class="settings-field" for="habits-field-title">
+              <span data-i18n="habits_field_title">What do you want to do?</span>
+              <input id="habits-field-title" type="text" autocomplete="off" aria-describedby="habits-form-status" data-i18n-placeholder="habits_field_title_ph" />
+            </label>
+            <label class="settings-field" for="habits-field-cue">
+              <span data-i18n="habits_field_cue">When? (optional)</span>
+              <input id="habits-field-cue" type="text" autocomplete="off" data-i18n-placeholder="habits_field_cue_ph" />
+            </label>
+            <label class="settings-field" for="habits-field-short">
+              <span data-i18n="habits_field_short">What is enough on a hard day? (optional)</span>
+              <input id="habits-field-short" type="text" autocomplete="off" data-i18n-placeholder="habits_field_short_ph" />
+            </label>
+            <p id="habits-form-status" class="status" aria-live="polite"></p>
+            <div class="habits-actions">
+              <button id="habits-form-save" class="btn primary-btn" type="submit" data-i18n="habits_save">Save</button>
+              <button id="habits-form-cancel" class="btn secondary-btn" type="button" data-i18n="model_btn_cancel">Cancel</button>
+            </div>
+          </form>
+        </section>
+
         <section class="card frosted today-week" id="today-week" aria-labelledby="lbl-week-title" hidden>
           <div class="today-card-head">
             <h2 id="lbl-week-title">This week</h2>
@@ -146,6 +224,34 @@
           </p>
           <div id="onboarding-checklist-items" class="onboarding-checklist-items"></div>
         </div>
+
+        <!-- Last on the page: nobody has to pass an offer to reach their cards. -->
+        <div id="habits-offer" class="card frosted habits" hidden>
+          <div id="habits-offer-text" class="habits-column">
+            <h2 data-i18n="habits_offer_title">Small habits for every day</h2>
+            <p data-i18n="habits_offer_body">When daily life runs more easily, there is more time to learn. ZAM suggests a few habits and shows them here every day.</p>
+            <div class="habits-actions">
+              <button id="habits-offer-open" class="btn secondary-btn" type="button" data-i18n="habits_offer_open">Have a look</button>
+              <button id="habits-offer-dismiss" class="btn ghost-btn" type="button" data-i18n="habits_offer_dismiss">Not now</button>
+            </div>
+          </div>
+          <form id="habits-chooser" class="habits-column" hidden>
+            <h2 id="habits-chooser-title" tabindex="-1" data-i18n="habits_choose_title">What do you want to hold on to?</h2>
+            <p data-i18n="habits_choose_hint">Start small. Three are enough to begin with. You can change them and add your own at any time.</p>
+            <ul id="habits-chooser-list" class="habits-list" aria-labelledby="habits-chooser-title"></ul>
+            <p class="t-footnote" data-i18n="habits_two_devices">Your phone shows the same habits when both devices share one library.</p>
+            <p id="habits-chooser-status" class="status" aria-live="polite"></p>
+            <div class="habits-actions">
+              <button id="habits-chooser-save" class="btn primary-btn" type="submit" data-i18n="habits_choose_save">Save</button>
+              <button id="habits-chooser-cancel" class="btn secondary-btn" type="button" data-i18n="model_btn_cancel">Cancel</button>
+            </div>
+          </form>
+        </div>
+        <div id="habits-failed" class="habits-failed" hidden>
+          <p data-i18n="habits_unread">Your habits could not be loaded just now.</p>
+          <button id="habits-retry" class="btn ghost-btn btn-sm" type="button" data-i18n="habits_retry">Try again</button>
+        </div>
+        <p id="habits-dismissed" class="habits-dismissed" tabindex="-1" data-i18n="habits_dismissed" hidden>All right. You can show habits at any time under Settings.</p>
       </section>
 
       <!-- FIRST-RUN ONBOARDING (ADR 2026-07-24) -->
@@ -799,6 +905,13 @@
                   <label><input type="radio" name="theme-select" value="dark" /><span id="theme-dark-option">Dark</span></label>
                 </div>
               </fieldset>
+              <label id="habits-setting" class="settings-toggle" for="habits-shown">
+                <input type="checkbox" id="habits-shown" />
+                <span>
+                  <strong data-i18n="habits_setting">Show habits under Today</strong>
+                  <span class="settings-card-help" data-i18n="habits_setting_hint">For this device. Hiding deletes nothing.</span>
+                </span>
+              </label>
             </article>
 
             <!-- VOICE MODE (ADR 2026-07-31). The preference is machine-local:

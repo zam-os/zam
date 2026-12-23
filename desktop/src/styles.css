@@ -5,6 +5,7 @@
 @import "@fontsource-variable/bricolage-grotesque";
 @import "./tokens.css";
 @import "./atlas/atlas.css";
+@import "./habits/habits.css";
 
 /* ==========================================================================
    ZAM Active-Recall Studio — "Karteikasten" theme

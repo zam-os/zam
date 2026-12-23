@@ -2,6 +2,7 @@ import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
+import { executeBridgeCommandJson } from "../../src/cli/commands/bridge.js";
 import { RLS_PROTECTED_TABLES } from "../../src/cli/deploy/rls-policies.js";
 import {
   ADMIN_TABLES,
@@ -884,6 +885,12 @@ describeWithPostgres("zam team on PostgreSQL (needs POSTGRES_URL)", () => {
         await expect(getHabitDay(asAlice, me)).rejects.toThrow(
           /personal library/,
         );
+        // The Studio gets the reason as a code and shows nothing.
+        expect(
+          await executeBridgeCommandJson("habits-day", ["--user", me.userId], {
+            database: asAlice,
+          }),
+        ).toMatchObject({ success: false, code: "team_library" });
 
         // No role may write the tables, whatever client it uses. Alice is a
         // curator, so she holds both group roles.

@@ -24,11 +24,13 @@ import {
   type HabitsState,
   habitError,
   habitRow,
+  whyWords,
+} from "../../desktop/src/habits/habits-view.js";
+import {
   kernelHabitsSource,
   readHabitsShown,
-  whyWords,
   writeHabitsShown,
-} from "../../mobile/src/habits-view.js";
+} from "../../mobile/src/habits-source.js";
 import {
   getLocale,
   messageKeys,

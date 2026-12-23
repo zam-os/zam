@@ -31,7 +31,7 @@ export interface HabitStarter {
   /** Preselected in the first offer. */
   preselected: boolean;
   lesson: HabitLesson | null;
-  texts: { de: HabitText; en: HabitText };
+  texts: Record<SupportedLocale, HabitText>;
 }
 
 /**
@@ -67,6 +67,31 @@ export const HABIT_STARTERS: readonly HabitStarter[] = [
         title: "Open the windows wide for 5 to 10 minutes",
         short_form: "One room",
       },
+      es: {
+        cue: "Al levantarte",
+        title: "Ventilar a fondo de 5 a 10 minutos",
+        short_form: "Una habitación",
+      },
+      fr: {
+        cue: "Après le lever",
+        title: "Aérer en grand 5 à 10 minutes",
+        short_form: "Une pièce",
+      },
+      pt: {
+        cue: "Depois de levantar",
+        title: "Abrir bem as janelas por 5 a 10 minutos",
+        short_form: "Um cômodo",
+      },
+      zh: {
+        cue: "起床后",
+        title: "开窗通风 5 到 10 分钟",
+        short_form: "一个房间",
+      },
+      ja: {
+        cue: "起きたあと",
+        title: "窓を大きく開けて5〜10分換気する",
+        short_form: "1部屋だけ",
+      },
     },
   },
   {
@@ -84,6 +109,31 @@ export const HABIT_STARTERS: readonly HabitStarter[] = [
         title: "Review your ZAM cards",
         short_form: "3 cards",
       },
+      es: {
+        cue: "Con el café",
+        title: "Repasar las tarjetas de ZAM",
+        short_form: "3 tarjetas",
+      },
+      fr: {
+        cue: "Avec le café",
+        title: "Réviser les cartes ZAM",
+        short_form: "3 cartes",
+      },
+      pt: {
+        cue: "Na hora do café",
+        title: "Revisar os cartões do ZAM",
+        short_form: "3 cartões",
+      },
+      zh: {
+        cue: "喝咖啡时",
+        title: "复习 ZAM 卡片",
+        short_form: "3 张卡片",
+      },
+      ja: {
+        cue: "コーヒーを飲みながら",
+        title: "ZAMのカードを復習する",
+        short_form: "3枚",
+      },
     },
   },
   {
@@ -100,6 +150,31 @@ export const HABIT_STARTERS: readonly HabitStarter[] = [
         cue: "At lunch",
         title: "Add vegetables or fruit",
         short_form: "One piece of fruit",
+      },
+      es: {
+        cue: "En la comida",
+        title: "Añadir verdura o fruta",
+        short_form: "Una pieza de fruta",
+      },
+      fr: {
+        cue: "Au déjeuner",
+        title: "Ajouter des légumes ou un fruit",
+        short_form: "Un fruit",
+      },
+      pt: {
+        cue: "No almoço",
+        title: "Acrescentar legumes ou frutas",
+        short_form: "Uma fruta",
+      },
+      zh: {
+        cue: "午餐时",
+        title: "加一份蔬菜或水果",
+        short_form: "一个水果",
+      },
+      ja: {
+        cue: "昼食のとき",
+        title: "野菜か果物を一品加える",
+        short_form: "果物を1つ",
       },
     },
   },
@@ -119,6 +194,31 @@ export const HABIT_STARTERS: readonly HabitStarter[] = [
         title: "Walk for 10 minutes",
         short_form: "Step outside once",
       },
+      es: {
+        cue: "Después del trabajo",
+        title: "Caminar 10 minutos",
+        short_form: "Salir un momento a la calle",
+      },
+      fr: {
+        cue: "Après le travail",
+        title: "Marcher 10 minutes",
+        short_form: "Sortir une fois devant la porte",
+      },
+      pt: {
+        cue: "Depois do trabalho",
+        title: "Caminhar por 10 minutos",
+        short_form: "Sair um pouco de casa",
+      },
+      zh: {
+        cue: "下班后",
+        title: "步行 10 分钟",
+        short_form: "出门走一走",
+      },
+      ja: {
+        cue: "仕事のあと",
+        title: "10分歩く",
+        short_form: "一度外に出る",
+      },
     },
   },
   {
@@ -136,6 +236,31 @@ export const HABIT_STARTERS: readonly HabitStarter[] = [
         title: "12-minute evening reset",
         short_form: "3 minutes: rubbish, dishes, clothes for tomorrow",
       },
+      es: {
+        cue: "Después de cenar",
+        title: "Poner orden 12 minutos",
+        short_form: "3 minutos: basura, platos, ropa para mañana",
+      },
+      fr: {
+        cue: "Après le dîner",
+        title: "12 minutes pour tout remettre en ordre",
+        short_form: "3 minutes : poubelle, vaisselle, vêtements pour demain",
+      },
+      pt: {
+        cue: "Depois do jantar",
+        title: "12 minutos para pôr a casa em ordem",
+        short_form: "3 minutos: lixo, louça, roupa para amanhã",
+      },
+      zh: {
+        cue: "晚饭后",
+        title: "花 12 分钟收拾整理",
+        short_form: "3 分钟：垃圾、碗碟、明天的衣服",
+      },
+      ja: {
+        cue: "夕食のあと",
+        title: "12分で一日の片付け",
+        short_form: "3分だけ：ゴミ、食器、明日の服",
+      },
     },
   },
 ];
@@ -144,10 +269,10 @@ export function habitStarter(id: string | null): HabitStarter | null {
   return HABIT_STARTERS.find((starter) => starter.id === id) ?? null;
 }
 
-/** A starter's texts in the learner's language, English where none exists. */
+/** A starter's texts in the learner's language. */
 export function habitStarterText(
   starter: HabitStarter,
   locale: SupportedLocale,
 ): HabitText {
-  return locale === "de" ? starter.texts.de : starter.texts.en;
+  return starter.texts[locale];
 }

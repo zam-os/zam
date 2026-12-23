@@ -1,14 +1,15 @@
 ---
 type: data-model
 title: Habits
-description: Habits are a few daily routines a learner keeps beside their cards; they have their own tables, never touch FSRS, exist only in a personal library, and appear on the phone's Heute tab.
+description: Habits are a few daily routines a learner keeps beside their cards; they have their own tables, never touch FSRS, exist only in a personal library, and appear on the Today page of the phone and the Studio.
 tags:
   - habits
   - mobile
+  - studio
   - data-model
   - privacy
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/habits.md"
-timestamp: 2026-12-23T12:00:00.000Z
+timestamp: 2026-12-23T14:40:00.000Z
 ---
 
 A habit is something a learner wants to hold on to every day, such as a short
@@ -26,7 +27,8 @@ free time and strength, and an easy day leaves more of both.
 
 ZAM suggests five starters in the order of a day. For a learner who has never
 chosen, three of them are preselected.
-Adopting one copies its texts, which are the learner's own from then on. The
+Adopting one copies its texts in the language of the app, and they are the
+learner's own from then on. The
 habit keeps the starter's id, and with it the link to the Academy lesson that
 explains it, where one exists. The address comes from ZAM's code, never from
 the library. At most nine habits are active at once.
@@ -71,13 +73,16 @@ habit call on PostgreSQL, a snapshot that holds habits is refused before
 anything is deleted, and no team role may write the tables. No agent tool and
 no model prompt reads habits.
 
-# On the phone
+# On Today
 
-The first tab is called "Heute" ("Today" in English). Active habits stand above
-the due cards; without any, a card below them offers the starters. "Nicht
-jetzt" hides the offer on that device, and a switch in the settings brings it
-back. A learner who sets ZAM up for school does not get the offer, because the
-starters describe a grown-up's day. The Studio does not show habits yet.
+Phone and Studio show the same habits on their first page, "Heute" ("Today" in
+English), as long as both open the same library. They share the controller, the
+painter and the words in `desktop/src/habits/`, so both follow the same rules.
+On the phone active habits stand above the due cards, in the Studio right below
+them. Without any, a card further down offers the starters. "Nicht jetzt" hides
+the offer on that device, and a switch in the settings brings it back. A
+learner who sets ZAM up for school does not get the offer, because the starters
+describe a grown-up's day.
 
 | Where | What the learner can do |
 | --- | --- |
@@ -94,11 +99,33 @@ A tick, a new order and the hard-day switch show at once and go back if they
 could not be saved; the reason stands where the learner tapped. Any other
 change shows once it is saved. The form sends only the texts that were changed,
 so a change from another device survives. A tap just after midnight counts for
-the day on screen. When the app wakes up on another day, the old list goes away
+the day on screen. When the app or its window wakes up on another day, the old list goes away
 before the new one is read, and a late answer does not bring it back
 (`isHabitDayOver`), so yesterday's ticks cannot pass for today's. If nothing
-can be read, the tab says so and offers to try again. A paired library without
+can be read, the page says so and offers to try again. A paired library without
 habit tables shows no habits: the phone does not migrate it, the computer does.
+
+# Through the bridge
+
+The phone calls the kernel on its own database. The Studio goes through ten
+commands of `zam bridge`, which only the desktop app calls: `habits-day`,
+`habits-adopt`, `habits-order`, `habits-hard-day`, `habit-create`,
+`habit-edit`, `habit-pause`, `habit-resume`, `habit-delete` and `habit-tick`.
+They are not on the Studio panel bridge, no MCP tool leads to them, and
+`zam bridge --help` leaves them out. That keeps habits out of an agent's way; it
+is no lock. A program that may run commands on the computer could call them,
+just as it could open the library file.
+
+Each takes `--user` and the window's `--time-zone`, and answers
+`{ "success": true, "today": HabitDay }`. A refusal by one of the habit rules
+is an answer too, `{ "success": false, "code": "too_many", "message": "…" }`,
+because an error loses its code on the way through the running bridge. For
+`team_library` the Studio shows neither habits nor their switch.
+
+The Studio reads the day after its dashboard, on each visit to Today, when the
+window or the network comes back, and when the day ends in a window that stayed
+open. Nothing of a library stays on screen once another library or learner is
+opened.
 
 # The daily reminder
 
@@ -120,5 +147,5 @@ the last time ZAM was open on this phone.
 
 - [ADR 2026-12-22 — Habit Tracker](../adr/2026-12-22-habit-tracker.md)
 - [Belief: Free Capacity](../../beliefs/free-capacity/README.md)
-- Code: `src/kernel/habits/habit.ts`, `src/kernel/habits/starters.ts`, `src/kernel/db/schema.ts` (`HABIT_TABLES`, `PERSONAL_ONLY_TABLES`), `src/kernel/db/snapshot.ts`, `src/cli/deploy/team-provision.ts`, `mobile/src/habits-view.ts`, `mobile/src/habits-painter.ts`, `mobile/src/reminder.ts`
-- Tests: `tests/kernel/habits.test.ts`, `tests/kernel/postgres-team.test.ts`, `tests/mobile/habits-view.test.ts`, `tests/mobile/habits-painter.test.ts`, `tests/mobile/reminder.test.ts`
+- Code: `src/kernel/habits/habit.ts`, `src/kernel/habits/starters.ts`, `src/kernel/db/schema.ts` (`HABIT_TABLES`, `PERSONAL_ONLY_TABLES`), `src/kernel/db/snapshot.ts`, `src/cli/deploy/team-provision.ts`, `src/cli/commands/bridge.ts`, `src/bridge/habits.ts`, `desktop/src/habits/`, `mobile/src/habits-source.ts`, `mobile/src/reminder.ts`
+- Tests: `tests/kernel/habits.test.ts`, `tests/kernel/postgres-team.test.ts`, `tests/cli/bridge-habits.test.ts`, `tests/desktop/habits-today.test.ts`, `tests/mobile/habits-view.test.ts`, `tests/mobile/habits-painter.test.ts`, `tests/mobile/reminder.test.ts`

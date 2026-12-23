@@ -12,6 +12,7 @@ import { homedir, tmpdir } from "node:os";
 import { basename, join, resolve } from "node:path";
 import { Command } from "commander";
 import { ulid } from "ulid";
+import type { HabitsResponse } from "../../bridge/habits.js";
 import { serializeZamPairPayload } from "../../bridge/mobile-pairing.js";
 import type { DiscussionTurn } from "../../bridge/protocol.js";
 import type {
@@ -20,6 +21,7 @@ import type {
   ChoiceEvidence,
   Database,
   EditorialState,
+  HabitDay,
   ListTokensOptions,
   NeighborhoodToken,
   Rating,
@@ -29,6 +31,7 @@ import type {
 } from "../../kernel/index.js";
 import {
   addTrustedFolder,
+  adoptHabitStarters,
   appendUiObservationReport,
   assignTokenToContext,
   BUILT_IN_SENSITIVE_MATCHERS,
@@ -45,6 +48,7 @@ import {
   confirmEndpoint,
   confirmFoundations,
   confirmSourceImport,
+  createHabit,
   createToken,
   credentialsNeedVaultAccess,
   DEFAULT_VOICE_ENGINE_PREFERENCE,
@@ -52,6 +56,7 @@ import {
   decidePostCapture,
   decidePreCapture,
   deleteCardForUser,
+  deleteHabit,
   deleteToken,
   deleteTokens,
   discoverSkills,
@@ -71,6 +76,7 @@ import {
   getDatabaseTargetInfo,
   getDisplayTitle,
   getDueSummary,
+  getHabitDay,
   getKnowledgeContextByName,
   getKnowledgeMapConfig,
   getLearningContentSource,
@@ -92,6 +98,7 @@ import {
   getTokenNeighborhood,
   getTokensDeleteImpact,
   getTursoCredentials,
+  HabitRuleError,
   hasCommand,
   hasNonAcademyCurriculumCells,
   importCurriculumCards,
@@ -122,13 +129,16 @@ import {
   type ModelCapability,
   type ModelEntry,
   newTokenEditorialState,
+  normalizeLocale,
   normalizeTopicTitle,
   openDatabase,
   openDatabaseWithSync,
+  orderHabits,
   PERSONA_DESCRIPTORS,
   PlanetError,
   pairCommands,
   parseStoredCardText,
+  pauseHabit,
   plainProjection,
   postgresVaultAccessPending,
   previewTextImport,
@@ -145,6 +155,7 @@ import {
   resolveLearningContentSelection,
   resolveObserverPolicy,
   restorePreviousLibrary,
+  resumeHabit,
   scheduleObservationSweeps,
   screenObservationGate,
   secretRefFromUri,
@@ -152,6 +163,7 @@ import {
   setActiveWorkspaceContext,
   setAgentConnectAutoDone,
   setBitwardenVaultEnabled,
+  setHabitCheck,
   setKnowledgeMapConfig,
   setLearningContentSource,
   setMachineVoicePreference,
@@ -159,6 +171,7 @@ import {
   setOnboardingPersona,
   setProviderApiKey,
   setSetting,
+  setShortDay,
   setStudyLearningSettings,
   setStudyWorkloadSettings,
   setTursoCredentials,
@@ -171,6 +184,7 @@ import {
   uiObservationLogExists,
   unassignTokenFromContext,
   unburySiblingCards,
+  updateHabit,
   updateToken,
   VOICE_ENGINE_PREFERENCES,
   type WorkspaceConfig,
@@ -9870,3 +9884,150 @@ bridgeCommand
       jsonError((err as Error).message || String(err));
     }
   });
+
+// ── zam bridge habits-* ─────────────────────────────────────────────────────
+
+// The learner's own habits (ADR 2026-12-22), for the Studio's Today page. Only
+// the desktop app calls these. They are not on the Studio panel bridge, no MCP
+// tool leads here and the help leaves them out, so an agent is never offered a
+// learner's habits.
+
+interface HabitOptions {
+  user?: string;
+  timeZone?: string;
+}
+
+function habitCommand(name: string, description: string) {
+  return bridgeCommand
+    .command(name, { hidden: true })
+    .description(`${description} (JSON)`)
+    .option("--user <id>", "User ID (default: whoami)")
+    .option(
+      "--time-zone <iana>",
+      "Learner IANA time zone for the local learning day",
+    );
+}
+
+/** Answers with the learner's day after `change`, or with its refusal. */
+async function answerHabits(
+  opts: HabitOptions,
+  change: (
+    db: Database,
+    learner: { userId: string; timeZone?: string },
+  ) => Promise<HabitDay>,
+): Promise<void> {
+  await withDb(async (db) => {
+    let answer: HabitsResponse;
+    try {
+      const userId = await resolveUser(opts, db, { json: true });
+      answer = {
+        success: true,
+        today: await change(db, { userId, timeZone: opts.timeZone }),
+      };
+    } catch (err) {
+      if (!(err instanceof HabitRuleError)) jsonError((err as Error).message);
+      answer = { success: false, code: err.code, message: err.message };
+    }
+    jsonOut(answer);
+  });
+}
+
+const commaList = (value: string): string[] =>
+  value
+    .split(",")
+    .map((part) => part.trim())
+    .filter(Boolean);
+
+habitCommand("habits-day", "Today's habits with their last seven days").action(
+  (opts) => answerHabits(opts, (db, learner) => getHabitDay(db, learner)),
+);
+
+habitCommand("habits-adopt", "Take over suggested habits")
+  .requiredOption("--starters <ids>", "Starter ids, separated by commas")
+  .requiredOption("--locale <code>", "Language of the texts, e.g. de")
+  .action((opts) =>
+    answerHabits(opts, (db, learner) =>
+      adoptHabitStarters(db, {
+        ...learner,
+        starterIds: commaList(opts.starters),
+        locale: normalizeLocale(opts.locale),
+      }),
+    ),
+  );
+
+habitCommand("habit-create", "Add a habit in the learner's own words")
+  .requiredOption("--title <text>", "What to do")
+  .option("--cue <text>", "When")
+  .option("--short-form <text>", "What is enough on a hard day")
+  .action((opts) =>
+    answerHabits(opts, (db, learner) =>
+      createHabit(db, {
+        ...learner,
+        title: opts.title,
+        cue: opts.cue,
+        shortForm: opts.shortForm,
+      }),
+    ),
+  );
+
+habitCommand("habit-edit", "Change the texts of a habit; the others stay")
+  .requiredOption("--habit <id>", "The habit")
+  .option("--title <text>", "What to do")
+  .option("--cue <text>", "When; empty clears it")
+  .option("--short-form <text>", "Enough on a hard day; empty clears it")
+  .action((opts) =>
+    answerHabits(opts, (db, learner) =>
+      updateHabit(db, {
+        ...learner,
+        habitId: opts.habit,
+        title: opts.title,
+        cue: opts.cue,
+        shortForm: opts.shortForm,
+      }),
+    ),
+  );
+
+habitCommand("habits-order", "Put the active habits into a new order")
+  .requiredOption("--habits <ids>", "Every active habit once, with commas")
+  .action((opts) =>
+    answerHabits(opts, (db, learner) =>
+      orderHabits(db, { ...learner, habitIds: commaList(opts.habits) }),
+    ),
+  );
+
+for (const [name, description, change] of [
+  ["habit-pause", "Pause a habit; its ticks stay", pauseHabit],
+  ["habit-resume", "Go on with a paused habit", resumeHabit],
+  ["habit-delete", "Delete a habit with all its ticks", deleteHabit],
+] as const) {
+  habitCommand(name, description)
+    .requiredOption("--habit <id>", "The habit")
+    .action((opts) =>
+      answerHabits(opts, (db, learner) =>
+        change(db, { ...learner, habitId: opts.habit }),
+      ),
+    );
+}
+
+habitCommand("habit-tick", "Tick a habit for one of the last seven days")
+  .requiredOption("--habit <id>", "The habit")
+  .option("--day <day>", "YYYY-MM-DD (default: today)")
+  .option("--undo", "Take the tick back")
+  .action((opts) =>
+    answerHabits(opts, (db, learner) =>
+      setHabitCheck(db, {
+        ...learner,
+        habitId: opts.habit,
+        day: opts.day,
+        done: opts.undo !== true,
+      }),
+    ),
+  );
+
+habitCommand("habits-hard-day", "Today the short versions are enough")
+  .option("--off", "Back to the full versions")
+  .action((opts) =>
+    answerHabits(opts, (db, learner) =>
+      setShortDay(db, { ...learner, short: opts.off !== true }),
+    ),
+  );

@@ -114,11 +114,24 @@ describe("habits", () => {
       }
     });
 
-    it("falls back to English where no translation exists", () => {
+    it("has its own words in each of ZAM's languages", () => {
       const walk = habitStarter("walk");
       if (!walk) throw new Error("missing starter");
       expect(habitStarterText(walk, "de").title).toBe("10 Minuten gehen");
-      expect(habitStarterText(walk, "fr")).toEqual(walk.texts.en);
+      expect(habitStarterText(walk, "fr").title).toBe("Marcher 10 minutes");
+      for (const { id, texts } of HABIT_STARTERS) {
+        expect(Object.keys(texts).sort(), id).toEqual([
+          "de",
+          "en",
+          "es",
+          "fr",
+          "ja",
+          "pt",
+          "zh",
+        ]);
+        const titles = Object.values(texts).map((text) => text.title);
+        expect(new Set(titles).size, id).toBe(7);
+      }
     });
 
     it("copies the chosen ones in the order of the day", async () => {

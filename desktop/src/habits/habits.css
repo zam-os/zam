@@ -1,0 +1,344 @@
+/* ── HABITS (ADR 2026-12-22) ──────────────────────────────────────────────
+   The painter gives phone and Studio the same class names; these are the
+   Studio's looks. A missed day is a hollow dot and nothing else: no red, no
+   gap in a chain. The count beside the dots says the same in words. */
+
+.habits {
+  padding: 22px 24px;
+  /* What the learner writes can be one long word. */
+  overflow-wrap: anywhere;
+}
+
+/* The columns below set a display of their own. */
+.habits[hidden],
+.habits [hidden],
+.habits-failed[hidden] {
+  display: none;
+}
+
+.habits-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.habits-column > * {
+  max-width: 100%;
+}
+
+.habits-column
+  > :is(.habits-list, .habits-hard-day, .settings-field, .row-text, div) {
+  width: 100%;
+}
+
+.habits h2 {
+  font-size: var(--fs-base);
+}
+
+/* The column has its own gap. */
+.habits .settings-field {
+  margin-top: 0;
+}
+
+/* A panel takes the focus on its heading, for a screen reader. */
+.habits h2:focus {
+  outline: none;
+}
+
+.habits h3 {
+  font-size: var(--fs-sm);
+  color: var(--color-muted);
+}
+
+.habits .t-footnote,
+.habits-failed,
+.habits-dismissed {
+  font-size: var(--fs-sm);
+  color: var(--color-muted);
+}
+
+.habits .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Empty it takes no room but stays rendered: a screen reader announces only
+   what changes in a region it already knows. */
+.habits .status {
+  font-size: var(--fs-sm);
+  color: var(--color-ink-2);
+}
+
+.habits .status.error {
+  color: var(--color-danger);
+}
+
+.habits .status:empty {
+  margin-top: calc(-1 * var(--space-3));
+}
+
+.habits-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.habits-back {
+  margin-left: -14px;
+}
+
+.habits .habits-remove {
+  color: var(--color-danger);
+}
+
+.habits .habits-remove:hover:not(:disabled) {
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+}
+
+.habits-why {
+  color: var(--color-accent);
+  font-size: var(--fs-md);
+}
+
+#habits-setting {
+  margin-top: var(--space-4);
+}
+
+#habits-setting[hidden] {
+  display: none;
+}
+
+.habits-failed {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* ── Rows ───────────────────────────────────────────────────────────────── */
+
+.habits-list {
+  list-style: none;
+}
+
+.habits-list li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.habits-list li + li {
+  border-top: 1px solid var(--color-line);
+}
+
+.habits .row {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 10px var(--space-2);
+  border: 0;
+  border-radius: var(--radius-control);
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.habits .row:hover:not([aria-disabled="true"]) {
+  background: var(--color-surface-2);
+}
+
+.habits .row-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.habits .btn.icon,
+.habits .icon-btn {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: none;
+  color: var(--color-ink-2);
+  cursor: pointer;
+}
+
+.habits .btn.icon:hover,
+.habits .icon-btn:hover:not([aria-disabled="true"]) {
+  background: var(--color-accent-soft);
+  color: var(--color-accent-ink);
+}
+
+.habits :is(.row, .icon-btn, .habit-day, .habits-why):focus-visible,
+.habits .row:has(input:focus-visible) {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 1px;
+}
+
+.habits [aria-disabled="true"] {
+  cursor: default;
+}
+
+.habits :is(.btn, .icon-btn)[aria-disabled="true"] {
+  opacity: 0.42;
+}
+
+.habits .icon-btn svg,
+.habit-chevron,
+.habit-add svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.habit-chevron {
+  color: var(--color-muted);
+}
+
+.habit-add svg {
+  color: var(--color-accent);
+}
+
+/* ── Ticks and dots ─────────────────────────────────────────────────────── */
+
+.habit-tick {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border: 1.5px solid var(--color-muted);
+  border-radius: 50%;
+}
+
+.habit-tick svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: var(--color-surface);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0;
+}
+
+.habits [aria-checked="true"] > .habit-tick,
+.habit input:checked + .habit-tick {
+  background: var(--color-success);
+  border-color: var(--color-success);
+}
+
+.habits [aria-checked="true"] > .habit-tick svg,
+.habit input:checked + .habit-tick svg {
+  opacity: 1;
+}
+
+.habit-week {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
+}
+
+.habit-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.habit-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.habit-dot.done {
+  background: var(--color-success);
+}
+
+.habit-dot.open {
+  border: 1.5px solid var(--color-muted);
+}
+
+/* The habit had not started yet: a speck, so the week keeps its width. */
+.habit-dot.before {
+  background: radial-gradient(
+    circle,
+    var(--color-line-strong) 1.5px,
+    transparent 2px
+  );
+}
+
+/* ── One habit ──────────────────────────────────────────────────────────── */
+
+.habit-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  max-width: 460px;
+  margin: var(--space-2) 0;
+}
+
+.habit-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-2) 0;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.habit-day:hover:not([aria-disabled="true"]) {
+  background: var(--color-surface-2);
+}
+
+.habit-day.before .habit-tick {
+  border-color: transparent;
+  background: radial-gradient(
+    circle,
+    var(--color-line-strong) 2px,
+    transparent 3px
+  );
+}
+
+/* Wide enough, the week stands beside the habit instead of below it, with the
+   count first: so the days of all habits stand in columns. */
+@media (min-width: 860px) {
+  #habits-list .row-text {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: var(--space-4);
+  }
+
+  #habits-list .habit-week {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    flex-direction: row-reverse;
+  }
+}

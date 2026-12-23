@@ -172,6 +172,7 @@ function profileRuntime() {
       desktopUserId: "alice",
       databaseCurrentUserId: "alice",
       zamUiSessionId: null,
+      habitsToday: { forget: vi.fn() },
       currentStudyLearningSettings: {},
       DEFAULT_STUDY_LEARNING_SETTINGS: {},
       studyLearningFallbackMode: () => "flash",
@@ -331,6 +332,8 @@ describe("Desktop paused sessions and profiles", () => {
     });
 
     context.handleServerDbReady();
+    // Nor may the old library's habits be ticked in the new one.
+    expect(context.habitsToday.forget).toHaveBeenCalledOnce();
     await context.loadDashboard.mock.results[0].value;
     await context.resumeStudySession();
 

@@ -1,10 +1,10 @@
 # Habit Tracker: A Few Daily Habits Beside the Cards
 
-**Status:** Accepted — phases 1 to 4 of five implemented\
+**Status:** Accepted — implemented; the check on a phone is open\
 **Date:** 2026-12-22\
 **Decider:** Thomas (project owner)\
 **Plan:** [docs/plans/2026-12-22-habit-tracker.md](../plans/2026-12-22-habit-tracker.md)\
-**Review:** Codex (GPT-6) and Antigravity (Gemini 4 Neon) on 2026-12-22 (zam-os/zam#508); Sonnet 5.6, Grok 4.7, MiMo-V2.6-Pro and a further review the same day (zam-os/zam#509); two reviews by Sonnet 5.6 the same day (zam-os/zam#510) and two more on 2026-12-23 (zam-os/zam#511); see *Review record*\
+**Review:** Codex (GPT-6) and Antigravity (Gemini 4 Neon) on 2026-12-22 (zam-os/zam#508); Sonnet 5.6, Grok 4.7, MiMo-V2.6-Pro and a further review the same day (zam-os/zam#509); two reviews by Sonnet 5.6 the same day (zam-os/zam#510) and two more each on 2026-12-23 (zam-os/zam#511, zam-os/zam#512); see *Review record*\
 **Amends:** [2026-08-08b](2026-08-08b-ios-information-architecture.md) Decision 1, the name of the first tab; [2026-07-21](2026-07-21-android-companion-tauri-shell.md) and [2026-07-26](2026-07-26-ipados-companion-target.md), what the daily reminder covers and where it is worded\
 **Belief:** [Free Capacity](../../beliefs/free-capacity/README.md)\
 **Related:**
@@ -281,3 +281,29 @@ changed:
   what was done on another device. It now says what counts.
 - **The tests missed most faults in the native files** and in the count that the
   dashboard hands over.
+
+### Phase 5 (zam-os/zam#512)
+
+Two reviews by Sonnet 5.6 on 2026-12-23 looked at `3377c1cb`, one at behaviour
+and data, one at the interface, texts and docs. What they changed:
+
+- **After a change of the learning profile the old learner's habits stayed**
+  until the new ones were read, and an open form with their text even longer. A
+  save was refused, so nothing was changed for the wrong person. The Studio now
+  clears the screen before it reads for someone else.
+- **A window left open overnight kept yesterday's list,** so the first tick of
+  the morning could count for the day before. It now notices the new day.
+- **The switch in the settings was shown on a team library** when habits were
+  switched off, and vanished when it was used. It follows the kind of library
+  now.
+- **The focus was lost** after a successful "try again".
+- **Texts:** a wrong plural in French and three unidiomatic phrases in French
+  and Portuguese.
+- **The tests missed faults in the wiring**, such as a wrong time zone, and an
+  own short form that was saved as the cue.
+
+Two sentences above no longer fit what was built. Decision 6 says "no command an agent can reach". No agent tool leads to the
+Studio's commands and the help does not list them, but a program that may run
+commands on the computer could call them, just as it could open the database.
+And the starter texts exist in all seven languages of the Studio now, not only
+in German and English.
