@@ -159,12 +159,25 @@ describe("zam bridge habits", () => {
       cue: "",
       short_form: "Eine Seite",
     });
-    // Nothing of an earlier command stays behind in the running bridge.
-    const next = await source.edit(id, { title: "Vorlesen" });
-    expect(next.habits[0]).toMatchObject({
+    const all = { title: "Vorlesen", cue: "Morgens", shortForm: "Ein Satz" };
+    expect((await source.edit(id, all)).habits[0]).toMatchObject({
       title: "Vorlesen",
-      cue: "",
-      short_form: "Eine Seite",
+      cue: "Morgens",
+      short_form: "Ein Satz",
+    });
+  });
+
+  it("leaves nothing of a command behind in the running bridge", async () => {
+    const source = sourceOn(db);
+    const draft = { cue: "Abends", shortForm: "Kurz" };
+    await source.create({ title: "Eins", ...draft });
+    const { habits } = await source.create({ title: "Zwei", ...draft });
+    await source.edit(habits[0].id, { cue: "Morgens", shortForm: "Lang" });
+    const day = await source.edit(habits[1].id, { title: "Drei" });
+    expect(day.habits[1]).toMatchObject({
+      title: "Drei",
+      cue: "Abends",
+      short_form: "Kurz",
     });
   });
 

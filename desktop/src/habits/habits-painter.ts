@@ -565,8 +565,15 @@ export function createHabitsPainter(
 
   // ── Focus ──────────────────────────────────────────────────────────────────
 
-  /** Where the focus goes when one part makes way for another. */
-  function focusAfter(from: HabitsState, to: HabitsState): HTMLElement | null {
+  /**
+   * Where the focus goes when one part makes way for another. Without a panel
+   * before it, a part only takes it over from the button to try again.
+   */
+  function focusAfter(
+    from: HabitsState,
+    to: HabitsState,
+    retried: boolean,
+  ): HTMLElement | null {
     switch (to.view) {
       case "hidden":
         // The button just tapped is gone; the note that replaces it takes the
@@ -575,9 +582,9 @@ export function createHabitsPainter(
       case "failed":
         return null;
       case "offer":
-        return isPanel(from.view) ? els.offerOpen : null;
+        return isPanel(from.view) || retried ? els.offerOpen : null;
       case "list": {
-        if (!isPanel(from.view)) return null;
+        if (!isPanel(from.view)) return retried ? els.adjust : null;
         const row = from.view === "habit" ? rows.main(from.habit.id) : null;
         return row ?? els.adjust;
       }
@@ -600,6 +607,8 @@ export function createHabitsPainter(
 
   return (state) => {
     const { view } = state;
+    // Asked before the button is hidden, which takes the focus away from it.
+    const retried = document.activeElement === els.retry;
     els.section.hidden = !["list", "manage", "habit", "form"].includes(view);
     els.head.hidden = view !== "list";
     els.body.hidden = view !== "list";
@@ -632,7 +641,7 @@ export function createHabitsPainter(
     previous = state;
     // A list that comes back after a pause of the app takes nothing over.
     if (before.view === view || before.view === "hidden") return;
-    focusAfter(before, state)?.focus();
+    focusAfter(before, state, retried)?.focus();
     if (view === "choose") els.chooser.scrollIntoView({ block: "nearest" });
   };
 }

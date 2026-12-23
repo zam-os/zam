@@ -113,8 +113,9 @@ count the app stores whether a habit was open.
 - [x] The same section on Today, and the starter texts in the Studio's other
   languages. Controller, painter and words are shared with the phone and moved
   to `desktop/src/habits/`; each surface has its own markup and styles.
-- [x] Today reads the habits after the dashboard, on each visit and when the
-  window or the network comes back. Nothing of the old library or learner stays.
+- [x] Today reads the habits after the dashboard, on each visit, when the
+  window or the network comes back, and when the day ends in an open window.
+  Nothing of the old library or learner stays.
 - [x] A switch in the settings, for this computer. A learner who set ZAM up for
   school starts with it off. On a team library neither habits nor the switch
   are shown.

@@ -61,7 +61,7 @@ describe("the words of the habits", () => {
     for (const [name, pack] of Object.entries(PACKS)) {
       for (const [key, text] of Object.entries(pack)) {
         expect(text, `${name} ${key}`).not.toMatch(
-          /\btipp|klick|\btap\b|\bclick|\bcliqu|\btouche[rz]|\btoca\b|\btoque\b|\bpulsa\b|\bhaz clic|点击|点按|タップ|クリック/i,
+          /\btipp|klick|\bdrück|\btap\b|\bpress\b|\bclick|\bcliqu|\btouche[rz]|\bappuy|\btoca\b|\btoque\b|\bpulsa\b|\bpresion|\bpression[ea]|\bhaz clic|点击|点按|按下|タップ|クリック|押し|押す/i,
         );
       }
     }
@@ -138,6 +138,8 @@ describe("the markup of the Today page", () => {
 describe("the habits of the open library", () => {
   let byId: Map<string, PageElement>;
   let wakers: Map<string, () => void>;
+  /** What the window runs every minute. */
+  let everyMinute: () => void;
   let store: Map<string, string>;
   let asked: string[];
   let answer: () => unknown;
@@ -180,7 +182,12 @@ describe("the habits of the open library", () => {
     onToday = true;
     hidden = false;
     const listen = (type: string, wake: () => void) => wakers.set(type, wake);
-    vi.stubGlobal("window", { addEventListener: listen });
+    vi.stubGlobal("window", {
+      addEventListener: listen,
+      setInterval: (check: () => void) => {
+        everyMinute = check;
+      },
+    });
     vi.stubGlobal("document", {
       get hidden() {
         return hidden;
@@ -211,6 +218,7 @@ describe("the habits of the open library", () => {
   });
 
   afterEach(() => {
+    vi.useRealTimers();
     vi.unstubAllGlobals();
     setCurrentLocale("en");
   });
@@ -233,7 +241,6 @@ describe("the habits of the open library", () => {
     persona = "school";
     await habits.refresh();
     expect(asked).toEqual([]);
-    expect(node("habits-setting").hidden).toBe(false);
     expect(node("habits-shown").checked).toBe(false);
 
     node("habits-shown").checked = true;
@@ -257,21 +264,19 @@ describe("the habits of the open library", () => {
     expect(asked).toEqual([]);
   });
 
-  it("shows neither habits nor the switch on a team library", async () => {
+  it("shows nothing on a team library, and habits again after it", async () => {
     answer = () => ({ success: false, code: "team_library", message: "no" });
     await habits.refresh();
     for (const id of ["habits", "habits-offer", "habits-failed"]) {
       expect(node(id).hidden, id).toBe(true);
     }
-    expect(node("habits-setting").hidden).toBe(true);
-    // The learner goes back to a library of their own.
     habits.forget();
     answer = () => ({ success: true, today: today() });
     await habits.refresh();
-    expect(node("habits-setting").hidden).toBe(false);
+    expect(node("habits-offer").hidden).toBe(false);
   });
 
-  it("keeps the switch when the habits could only not be read", async () => {
+  it("says so when the habits cannot be read", async () => {
     answer = () => {
       throw new Error("database is locked");
     };
@@ -279,13 +284,84 @@ describe("the habits of the open library", () => {
     await habits.refresh();
     vi.restoreAllMocks();
     expect(node("habits-failed").hidden).toBe(false);
-    expect(node("habits-setting").hidden).toBe(false);
   });
 
   it("leaves nothing of the library that was open before", async () => {
     await habits.refresh();
     habits.forget();
     expect(node("habits-offer").hidden).toBe(true);
+  });
+
+  it("shows the next learner nothing of the one before", async () => {
+    const habit = {
+      id: "h",
+      starter_id: null,
+      title: "Alices Tagebuch",
+      cue: "",
+      short_form: "",
+      paused_on: null,
+      done: false,
+      done_by: null,
+      week: [],
+      done_days: 0,
+      counted_days: 0,
+    } as unknown as HabitDay["habits"][number];
+    answer = () => ({ success: true, today: today({ habits: [habit] }) });
+    learner = "alice";
+    await habits.refresh();
+    // She leaves the form open, with her own text in it.
+    const [, more] = node("habits-list").all("button");
+    more.click();
+    node("habits-texts").emit("click");
+    expect(node("habits-form").hidden).toBe(false);
+
+    learner = "bob";
+    answer = () => {
+      throw new Error("offline");
+    };
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    const reading = habits.refresh();
+    expect(node("habits").hidden).toBe(true);
+    await reading;
+    vi.restoreAllMocks();
+    expect(node("habits").hidden).toBe(true);
+    expect(node("habits-failed").hidden).toBe(false);
+    expect(asked.at(-1)).toContain("--user bob");
+  });
+
+  it("reads the new day in a window that stayed open overnight", async () => {
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date(2026, 11, 23, 23, 50));
+    await habits.refresh();
+    asked = [];
+    vi.setSystemTime(new Date(2026, 11, 23, 23, 59));
+    everyMinute();
+    await settle();
+    expect(asked).toEqual([]);
+    vi.setSystemTime(new Date(2026, 11, 24, 0, 1));
+    everyMinute();
+    await settle();
+    everyMinute();
+    await settle();
+    expect(asked).toHaveLength(1);
+  });
+
+  it("puts the words of the new language on the page", () => {
+    const title = Object.assign(new PageElement("h2"), {
+      dataset: { i18n: "habits_title" },
+    });
+    document.querySelectorAll = (() => [title]) as never;
+    for (const name of ["title", "cue", "short"]) {
+      node(`habits-field-${name}`).dataset = {
+        i18nPlaceholder: `habits_field_${name}_ph`,
+      };
+    }
+    setCurrentLocale("fr");
+    habits.translate();
+    expect(title.textContent).toBe(HABITS_FR.habits_title);
+    expect(
+      (node("habits-field-cue") as unknown as HTMLInputElement).placeholder,
+    ).toBe(HABITS_FR.habits_field_cue_ph);
   });
 
   it("reads again when the window comes back to Today", async () => {
@@ -341,10 +417,29 @@ describe("where the Studio calls the habits", () => {
     );
   });
 
-  it("forgets with the library and with the learner", () => {
+  it("forgets with the library", () => {
     expect(body("handleServerDbReady")).toContain("habitsToday?.forget()");
-    expect(body("loadDashboard")).toMatch(
-      /previousDesktopUserId !== desktopUserId\) habitsToday\?\.forget\(\)/,
+  });
+
+  it("asks for the learner, the day and the start persona of the Studio", () => {
+    const start = main.indexOf('initPanel("habits", () => {');
+    expect(start).toBeGreaterThan(main.indexOf('"DOMContentLoaded"'));
+    const wiring = main.slice(start, main.indexOf("\n  });", start));
+    for (const line of [
+      "habitsToday = initHabitsToday({",
+      "learner: () => desktopUserId,",
+      "persona: () => onboardingPersonaId,",
+      "timeZone: learnerTimeZone,",
+      'document.getElementById("dashboard-view")!.classList.contains("active")',
+      "openExternal: (url: string) => void openUrl(url),",
+    ]) {
+      expect(wiring).toContain(line);
+    }
+  });
+
+  it("hides the switch on a team library", () => {
+    expect(body("loadDatabaseStatus")).toMatch(
+      /"habits-setting"\)!\.hidden =\s*result\.target\.kind === "postgres";/,
     );
   });
 });

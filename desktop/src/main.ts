@@ -5258,6 +5258,9 @@ async function loadDatabaseStatus(): Promise<void> {
   try {
     const result = await runBridge<DatabaseStatusResponse>("database-status");
     databaseCurrentUserId = result.userId;
+    // A team library has no habits (ADR 2026-12-22 D6): nothing to switch.
+    document.getElementById("habits-setting")!.hidden =
+      result.target.kind === "postgres";
     status.textContent =
       result.target.kind === "local"
         ? t("database_status_local")
@@ -6469,7 +6472,6 @@ async function loadDashboard() {
       pausedStudySession = null;
       syncPausedSessionUi();
     }
-    if (previousDesktopUserId !== desktopUserId) habitsToday?.forget();
     setCurrentLocale(settings.locale || "en");
     isLlmEnabled = settings.llm?.enabled || false;
     activeWorkspaceId = settings.activeWorkspaceId ?? activeWorkspaceId;

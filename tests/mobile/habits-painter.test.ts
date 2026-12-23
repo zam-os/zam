@@ -571,6 +571,19 @@ describe("the habits painter", () => {
     }
   });
 
+  it("hands the focus on from the button to try again", () => {
+    for (const [state, expected] of [
+      [listOf([habit("a")]), page.adjust],
+      [{ view: "offer" }, page.offerOpen],
+    ] as const) {
+      paint({ view: "offer" });
+      paint({ view: "failed" });
+      page.retry.focus();
+      paint(state);
+      expect(PageElement.focused).toBe(expected);
+    }
+  });
+
   it("shows one thing at a time", () => {
     const parts = [
       "section",

@@ -9,7 +9,7 @@ tags:
   - data-model
   - privacy
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/habits.md"
-timestamp: 2026-12-23T14:20:00.000Z
+timestamp: 2026-12-23T14:40:00.000Z
 ---
 
 A habit is something a learner wants to hold on to every day, such as a short
@@ -122,9 +122,10 @@ is an answer too, `{ "success": false, "code": "too_many", "message": "…" }`,
 because an error loses its code on the way through the running bridge. For
 `team_library` the Studio shows neither habits nor their switch.
 
-The Studio reads the day after its dashboard, on each visit to Today, and when
-the window or the network comes back. Nothing of a library stays on screen once
-another library or learner is opened.
+The Studio reads the day after its dashboard, on each visit to Today, when the
+window or the network comes back, and when the day ends in a window that stayed
+open. Nothing of a library stays on screen once another library or learner is
+opened.
 
 # The daily reminder
 

@@ -10,12 +10,14 @@ import { createHabitsPainter, habitsElements } from "./habits-painter.js";
 import {
   createHabitsController,
   type HabitsController,
-  type HabitsState,
   habitError,
 } from "./habits-view.js";
 
 /** Whether this computer shows habits; unset until the learner says so. */
 const SHOWN_STORAGE_KEY = "zam:habits-today";
+
+/** How often a window that stays open looks whether the day is over. */
+const DAY_CHECK_MS = 60_000;
 
 export interface HabitsTodayDeps {
   /** Null until a library is open. */
@@ -31,7 +33,10 @@ export interface HabitsTodayDeps {
 export interface HabitsToday {
   /** Read again. Does nothing until a library is open. */
   refresh(): Promise<void>;
-  /** Another library or learner: nothing of this one may stay. */
+  /**
+   * Another library is open: nothing of this one may stay. Another learner of
+   * the same library is noticed with the next read.
+   */
   forget(): void;
   /** The words of the page, after the language changed. */
   translate(): void;
@@ -39,7 +44,6 @@ export interface HabitsToday {
 
 export function initHabitsToday(deps: HabitsTodayDeps): HabitsToday {
   const page = habitsElements();
-  const setting = document.getElementById("habits-setting") as HTMLElement;
   const toggle = document.getElementById("habits-shown") as HTMLInputElement;
   const locale = () => LOCALES.find((id) => id === currentLocale) ?? "en";
   const words = { t, tf, locale };
@@ -53,7 +57,6 @@ export function initHabitsToday(deps: HabitsTodayDeps): HabitsToday {
       localStorage.setItem(SHOWN_STORAGE_KEY, on ? "yes" : "no"),
   };
 
-  let view: HabitsState["view"] = "hidden";
   const paint = createHabitsPainter(page, words, () => controller);
   const controller: HabitsController = createHabitsController({
     source: bridgeHabitsSource({
@@ -66,24 +69,28 @@ export function initHabitsToday(deps: HabitsTodayDeps): HabitsToday {
     errorMessage: (error) => habitError(error, words),
     shown,
     paint: (state) => {
-      view = state.view;
       toggle.checked = shown.get();
       paint(state);
     },
   });
 
+  const calendarDay = () => new Date().toDateString();
   let reading = 0;
+  /** Whose habits are on screen, and the day they were read on. */
+  let of: string | null = null;
+  let readOn = calendarDay();
   async function read(request: () => Promise<void>): Promise<void> {
-    if (deps.learner() === null) return;
+    const learner = deps.learner();
+    if (learner === null) return;
+    if (learner !== of) controller.forget();
+    of = learner;
+    readOn = calendarDay();
     reading += 1;
     try {
       await request();
     } finally {
       reading -= 1;
     }
-    // Switched on, read, and still nothing: a team library has no habits, so
-    // there is nothing to switch either.
-    setting.hidden = shown.get() && view === "hidden";
   }
   const refresh = () => read(() => controller.refresh());
 
@@ -103,6 +110,11 @@ export function initHabitsToday(deps: HabitsTodayDeps): HabitsToday {
   window.addEventListener("focus", wake);
   window.addEventListener("online", wake);
   document.addEventListener("visibilitychange", wake);
+  // Left open overnight it gets no event, and yesterday's list must not wait
+  // for the first tick of the morning.
+  window.setInterval(() => {
+    if (calendarDay() !== readOn) wake();
+  }, DAY_CHECK_MS);
 
   return {
     refresh,

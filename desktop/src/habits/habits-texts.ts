@@ -220,7 +220,7 @@ export const HABITS_ES: HabitTexts = {
 export const HABITS_FR: HabitTexts = {
   habits_title: "Habitudes",
   habits_adjust: "Adapter",
-  habits_days: "{done} jours sur {days}",
+  habits_days: "{done} sur {days} jours",
   habits_days_one: "{done} jour sur 1",
   habits_by_reviews: "coché par ZAM",
   habits_hard_day: "Aujourd'hui, c'est une journée difficile",
@@ -240,7 +240,7 @@ export const HABITS_FR: HabitTexts = {
   habits_short_form: "Les jours difficiles : {text}",
   habits_more: "En savoir plus : {title}",
   habits_manage: "Adapter vos habitudes",
-  habits_own: "Ajouter une habitude à vous",
+  habits_own: "Ajouter votre propre habitude",
   habits_paused: "En pause",
   habits_suggested: "Suggestions",
   habits_add: "Ajouter : {title}",
@@ -262,7 +262,7 @@ export const HABITS_FR: HabitTexts = {
   habits_resume: "Reprendre",
   habits_remove: "Supprimer",
   habits_remove_sure: "Vraiment supprimer avec tous les jours cochés ?",
-  habits_new: "Une habitude à vous",
+  habits_new: "Votre propre habitude",
   habits_field_title: "Que voulez-vous faire ?",
   habits_field_title_ph: "Jouer de la guitare 10 minutes",
   habits_field_cue: "Quand ? (facultatif)",
@@ -296,7 +296,7 @@ export const HABITS_PT: HabitTexts = {
   habits_all_done: "Seus hábitos de hoje estão feitos.",
   habits_offer_title: "Pequenos hábitos para cada dia",
   habits_offer_body:
-    "Quando o dia a dia flui melhor, sobra mais tempo para aprender. O ZAM sugere alguns hábitos e mostra-os aqui todos os dias.",
+    "Quando o dia a dia flui melhor, sobra mais tempo para aprender. O ZAM sugere alguns hábitos e os mostra aqui todos os dias.",
   habits_offer_open: "Ver",
   habits_offer_dismiss: "Agora não",
   habits_dismissed:
