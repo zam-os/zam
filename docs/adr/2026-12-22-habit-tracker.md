@@ -1,6 +1,6 @@
 # Habit Tracker: A Few Daily Habits Beside the Cards
 
-**Status:** Accepted — phases 1 to 4 of five implemented\
+**Status:** Accepted — implemented; the check on a phone is open\
 **Date:** 2026-12-22\
 **Decider:** Thomas (project owner)\
 **Plan:** [docs/plans/2026-12-22-habit-tracker.md](../plans/2026-12-22-habit-tracker.md)\

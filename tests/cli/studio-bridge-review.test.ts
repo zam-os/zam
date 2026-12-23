@@ -16,7 +16,10 @@ import { join } from "node:path";
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { InMemoryTransport } from "@modelcontextprotocol/sdk/inMemory.js";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { executeBridgeCommandJson } from "../../src/cli/commands/bridge.js";
+import {
+  bridgeCommand,
+  executeBridgeCommandJson,
+} from "../../src/cli/commands/bridge.js";
 import {
   createMcpServer,
   refusedStudioBridgeOption,
@@ -135,6 +138,22 @@ describe("Studio bridge review (ADR 2026-10-08b D3)", () => {
     }
   });
 
+  it("keeps a learner's habits off the bridge and away from agents (ADR 2026-12-22)", () => {
+    const habitCommands = bridgeCommand.commands
+      .map((command) => command.name())
+      .filter((name) => name.startsWith("habit"));
+    expect(habitCommands).toHaveLength(10);
+    for (const command of habitCommands) {
+      expect(STUDIO_BRIDGE_ALLOWED_COMMANDS.has(command), command).toBe(false);
+    }
+    expect(bridgeCommand.helpInformation()).not.toMatch(/habit/i);
+    const mcpSource = readFileSync(
+      join(__dirname, "../../src/cli/commands/mcp.ts"),
+      "utf8",
+    );
+    expect(mcpSource).not.toMatch(/habit/i);
+  });
+
   it("leaves naming a key and confirming an endpoint to desktop Settings (D5)", () => {
     expect(
       refusedStudioBridgeOption("model-upsert", ["--key-ref", "openrouter"]),
@@ -182,7 +201,11 @@ describe("Studio bridge review (ADR 2026-10-08b D3)", () => {
       "../../src/cli/bridge-handlers.ts",
     ]) {
       const source = readFileSync(join(__dirname, path), "utf8");
-      for (const fetcher of ["provider-client", "catalog-client", "safeFetch"]) {
+      for (const fetcher of [
+        "provider-client",
+        "catalog-client",
+        "safeFetch",
+      ]) {
         expect(source, `${path}: ${fetcher}`).not.toContain(fetcher);
       }
     }

@@ -273,15 +273,20 @@ import {
   type PreconditionOffer,
 } from "./study-offers.js";
 import { createMobileAtlas, kernelAtlasSource } from "./atlas.js";
-import { createHabitsPainter, habitsElements } from "./habits-painter.js";
+import {
+  createHabitsPainter,
+  habitsElements,
+} from "../../desktop/src/habits/habits-painter.js";
 import {
   createHabitsController,
   habitError,
   type HabitsController,
+} from "../../desktop/src/habits/habits-view.js";
+import {
   kernelHabitsSource,
   readHabitsShown,
   writeHabitsShown,
-} from "./habits-view.js";
+} from "./habits-source.js";
 import { SyncError, syncWithRetry } from "./sync.js";
 import { createNav } from "./ui/nav.js";
 import {

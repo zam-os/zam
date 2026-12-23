@@ -7,12 +7,12 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
   createHabitsPainter,
   habitsElements,
-} from "../../mobile/src/habits-painter.js";
+} from "../../desktop/src/habits/habits-painter.js";
 import type {
   HabitSuggestion,
   HabitsController,
   HabitsState,
-} from "../../mobile/src/habits-view.js";
+} from "../../desktop/src/habits/habits-view.js";
 import { getLocale, setLocale, t, tf } from "../../mobile/src/i18n.js";
 import {
   HABIT_TEXT_MAX,
@@ -20,51 +20,7 @@ import {
   type HabitToday,
   type HabitWeekDay,
 } from "../../src/kernel/habits/habit.js";
-import { AcademyElement } from "../helpers/academy-dom.js";
-
-/** What the painter needs of a browser, and no more. */
-class PageElement extends AcademyElement {
-  static focused: PageElement | null = null;
-  hidden = false;
-  checked = false;
-  href = "";
-  hreflang = "";
-  maxLength = 0;
-  scrolled = 0;
-  override focus(): void {
-    PageElement.focused = this;
-  }
-  /** As in a browser, what leaves the page loses the focus. */
-  override remove(): void {
-    if (this.contains(PageElement.focused)) PageElement.focused = null;
-    super.remove();
-  }
-  scrollIntoView(): void {
-    this.scrolled++;
-  }
-  contains(other: AcademyElement | null): boolean {
-    for (let node = other; node; node = node.parentElement) {
-      if (node === this) return true;
-    }
-    return false;
-  }
-  querySelectorAll(): PageElement[] {
-    return (this.all("input") as PageElement[]).filter((box) => box.checked);
-  }
-  attribute(name: string): string | undefined {
-    return this.attributes.get(name);
-  }
-  /** The text a learner sees. */
-  words(): string {
-    if (this.hidden) return "";
-    return [
-      this.textContent,
-      ...this.children.map((c) => (c as PageElement).words()),
-    ]
-      .filter(Boolean)
-      .join(" | ");
-  }
-}
+import { PageElement } from "../helpers/habits-dom.js";
 
 type Page = Record<keyof ReturnType<typeof habitsElements>, PageElement>;
 
@@ -282,6 +238,27 @@ describe("the habits painter", () => {
       expect(page.chooserStatus.textContent).toBe("kaputt");
       submit(page.chooser);
       expect(calls).toEqual([["choose", ["a", "b"]]]);
+    });
+
+    it("changes the language of an open choice and keeps the marks", () => {
+      paint(choose());
+      const [a, b] = page.chooserList.all("input") as PageElement[];
+      a.checked = false;
+      b.checked = true;
+      setLocale("en");
+      const inEnglish = suggestions.map((choice) => ({
+        ...choice,
+        title: `Suggestion ${choice.id}`,
+      }));
+      paint(choose({ suggestions: inEnglish }));
+      expect(page.chooserList.words()).toContain("Suggestion a");
+      submit(page.chooser);
+      expect(calls).toEqual([["choose", ["b"]]]);
+      // Opened again, the recommendation is marked.
+      paint(listOf([]));
+      paint(choose({ suggestions: inEnglish }));
+      submit(page.chooser);
+      expect(calls[1]).toEqual(["choose", ["a"]]);
     });
   });
 

@@ -25,7 +25,7 @@ function read(relative: string): string {
 
 const SOURCES = [
   "mobile/src/main.ts",
-  "mobile/src/habits-painter.ts",
+  "desktop/src/habits/habits-painter.ts",
   "mobile/src/ui/nav.ts",
   "mobile/src/setup/wizard.ts",
 ];

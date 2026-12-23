@@ -1,22 +1,20 @@
 /**
- * The habits on the "Heute" tab (ADR 2026-12-22; plan phases 2 and 3).
+ * The habits on "Heute" (ADR 2026-12-22), on the phone and in the Studio.
  *
- * Three pieces. The *source* is the kernel on Mobile's own database. The
- * *controller* knows what is on screen and is free of DOM, so its rules are
- * tested. The *painter* (`habits-painter.ts`) turns a state into elements and
- * nothing else.
+ * Three pieces. The *source* is the kernel: on Mobile's own database
+ * (`mobile/src/habits-source.ts`), or behind the bridge in the Studio
+ * (`habits-bridge.ts`). The *controller* knows what is on screen and is free
+ * of DOM, so its rules are tested. The *painter* (`habits-painter.ts`) turns a
+ * state into elements and nothing else.
  *
  * The kernel answers every tap with the whole day. Nothing here works out a
  * day, a count or a limit; before the answer arrives only the tick and the
  * order change on screen, because a server database can take a moment.
+ *
+ * Mobile imports this module: no Node built-ins, and nothing of the Studio.
  */
 
-import type { Database } from "../../src/kernel/db/types.js";
 import {
-  adoptHabitStarters,
-  createHabit,
-  deleteHabit,
-  getHabitDay,
   HABIT_TEXT_MAX,
   type Habit,
   type HabitDay,
@@ -26,35 +24,15 @@ import {
   type HabitWeekDay,
   isHabitDayOver,
   MAX_ACTIVE_HABITS,
-  orderHabits,
-  pauseHabit,
-  resumeHabit,
-  setHabitCheck,
-  setShortDay,
-  updateHabit,
-} from "../../src/kernel/habits/habit.js";
+} from "../../../src/kernel/habits/habit.js";
 import {
   HABIT_STARTERS,
   type HabitLesson,
   type HabitStarter,
   habitStarter,
   habitStarterText,
-} from "../../src/kernel/habits/starters.js";
-import type { Locale } from "./i18n.js";
-
-/** Whether this device shows habits; on until the learner says "Nicht jetzt". */
-const SHOWN_STORAGE_KEY = "zam.mobile-habits-shown.v1";
-
-export function readHabitsShown(storage: Pick<Storage, "getItem">): boolean {
-  return storage.getItem(SHOWN_STORAGE_KEY) !== "no";
-}
-
-export function writeHabitsShown(
-  storage: Pick<Storage, "setItem">,
-  on: boolean,
-): void {
-  storage.setItem(SHOWN_STORAGE_KEY, on ? "yes" : "no");
-}
+} from "../../../src/kernel/habits/starters.js";
+import type { SupportedLocale } from "../../../src/kernel/system/locale.js";
 
 // ── Source ───────────────────────────────────────────────────────────────────
 
@@ -78,33 +56,6 @@ export interface HabitsSource {
   remove(habitId: string): Promise<HabitDay>;
   tick(habitId: string, day: string, done: boolean): Promise<HabitDay>;
   hardDay(short: boolean): Promise<HabitDay>;
-}
-
-export function kernelHabitsSource(
-  db: Database,
-  userId: () => string | null,
-  locale: () => Locale,
-): HabitsSource {
-  const learner = (): { userId: string } => {
-    const id = userId();
-    if (!id) throw new Error("No learner is loaded.");
-    return { userId: id };
-  };
-  return {
-    read: async () => getHabitDay(db, learner()),
-    adopt: async (starterIds) =>
-      adoptHabitStarters(db, { ...learner(), starterIds, locale: locale() }),
-    create: async (draft) => createHabit(db, { ...learner(), ...draft }),
-    edit: async (habitId, changed) =>
-      updateHabit(db, { ...learner(), habitId, ...changed }),
-    order: async (habitIds) => orderHabits(db, { ...learner(), habitIds }),
-    pause: async (habitId) => pauseHabit(db, { ...learner(), habitId }),
-    resume: async (habitId) => resumeHabit(db, { ...learner(), habitId }),
-    remove: async (habitId) => deleteHabit(db, { ...learner(), habitId }),
-    tick: async (habitId, day, done) =>
-      setHabitCheck(db, { ...learner(), habitId, day, done }),
-    hardDay: async (short) => setShortDay(db, { ...learner(), short }),
-  };
 }
 
 // ── What is on screen ────────────────────────────────────────────────────────
@@ -184,7 +135,10 @@ type Place =
 const HOME: Home = { at: "home" };
 const MANAGE: Manage = { at: "manage" };
 
-function suggestion(starter: HabitStarter, locale: Locale): HabitSuggestion {
+function suggestion(
+  starter: HabitStarter,
+  locale: SupportedLocale,
+): HabitSuggestion {
   const text = habitStarterText(starter, locale);
   return {
     id: starter.id,
@@ -198,7 +152,7 @@ function suggestion(starter: HabitStarter, locale: Locale): HabitSuggestion {
 /** The starters the learner does not have, not even set aside. */
 export function habitSuggestions(
   day: HabitDay,
-  locale: Locale,
+  locale: SupportedLocale,
 ): HabitSuggestion[] {
   const taken = new Set(
     [...day.habits, ...day.paused].map((habit) => habit.starter_id),
@@ -210,13 +164,13 @@ export function habitSuggestions(
 
 export interface HabitsControllerDeps {
   source: HabitsSource;
-  locale(): Locale;
+  locale(): SupportedLocale;
   paint(state: HabitsState): void;
   errorMessage(error: unknown): string;
   /** Whether this device shows habits at all. */
   shown: { get(): boolean; set(on: boolean): void };
-  /** For the daily reminder: whether a habit of today is still open. */
-  habitOpen(open: boolean): void;
+  /** For the phone's daily reminder: whether a habit of today is still open. */
+  habitOpen?(open: boolean): void;
 }
 
 export interface HabitsController {
@@ -432,7 +386,7 @@ export function createHabitsController(
   /** A habit that is hidden here is no reason for a reminder either. */
   function tellReminder(on: HabitDay | null): void {
     const open = on?.habits.some((habit) => !habit.done) ?? false;
-    deps.habitOpen(open && deps.shown.get());
+    deps.habitOpen?.(open && deps.shown.get());
   }
 
   /** Whether there is nothing to show because nothing could be read. */
@@ -680,7 +634,7 @@ export function createHabitsController(
 export interface HabitsText {
   t(key: string): string;
   tf(key: string, params: Record<string, string | number>): string;
-  locale(): Locale;
+  locale(): SupportedLocale;
 }
 
 /** A failed change in the learner's language. */
@@ -743,7 +697,7 @@ export function habitRow(
 /** A calendar day in words; it has no time and so no time zone. */
 export function dayWords(
   day: string,
-  locale: Locale,
+  locale: SupportedLocale,
   format: Intl.DateTimeFormatOptions,
 ): string {
   return new Intl.DateTimeFormat(locale, { ...format, timeZone: "UTC" }).format(

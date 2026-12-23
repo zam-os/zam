@@ -198,6 +198,7 @@ import {
 } from "./radio-group.js";
 import { serialSave } from "./serial-save.js";
 import { renderSettingsToc } from "./settings-toc.js";
+import { type HabitsToday, initHabitsToday } from "./habits/habits-today.js";
 import { readUpUrl } from "./read-up.js";
 import type {
   AnswerPresentationResponse,
@@ -1123,6 +1124,7 @@ function initSettingsViewModeControls(): void {
 // ── STATIC TRANSLATIONS INITIALIZER ──────────────────────────────────────
 function initializeTranslations() {
   translateAcademyProviderSettings();
+  habitsToday?.translate();
   setNavLabel("nav-dashboard", t("nav_today"));
   setNavLabel("nav-settings", t("nav_settings"));
   setNavLabel("nav-stats", t("nav_stats"));
@@ -1802,6 +1804,7 @@ async function setLocale(locale: Locale): Promise<void> {
 
   // Re-render static chrome plus the localized dynamic panels currently shown.
   initializeTranslations();
+  void habitsToday?.refresh();
   void refreshSettingsData();
   // Device speech availability is per-language: a machine with an English
   // speech pack and no German one gains or loses voice mode on this switch.
@@ -5596,6 +5599,8 @@ function switchView(
     mainContainer?.classList.toggle('graph-full', viewId === "atlas-view");
   }
   if (viewId !== "study-view") studyAtlasRegion = null;
+  // Re-read on every visit: a review ticks the habit for the cards.
+  if (viewId === "dashboard-view") void habitsToday?.refresh();
   // Re-read on every visit: a review may have changed the map.
   if (viewId === "atlas-view") void openAtlas();
 
@@ -6464,6 +6469,7 @@ async function loadDashboard() {
       pausedStudySession = null;
       syncPausedSessionUi();
     }
+    if (previousDesktopUserId !== desktopUserId) habitsToday?.forget();
     setCurrentLocale(settings.locale || "en");
     isLlmEnabled = settings.llm?.enabled || false;
     activeWorkspaceId = settings.activeWorkspaceId ?? activeWorkspaceId;
@@ -6541,6 +6547,7 @@ async function loadDashboard() {
     dueSummaryLoaded = true;
     renderDueSummary();
     void loadTodayWeek();
+    void habitsToday?.refresh();
 
     // By what is past its schedule, not by the offer: when today's rule holds
     // everything back, starting still leads to the choice to keep going.
@@ -6845,6 +6852,9 @@ function clearDashboardError(): void {
 }
 
 // ── ACTIVE STUDY FLOW ─────────────────────────────────────────────────────
+/** Null until the page is wired; a failure there must not stop the Studio. */
+let habitsToday: HabitsToday | null = null;
+
 function learnerTimeZone(): string {
   return Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
 }
@@ -9618,6 +9628,7 @@ function handleServerDbReady(): void {
   zamUiSessionId = null;
   desktopUserId = null;
   databaseCurrentUserId = null;
+  habitsToday?.forget();
   syncPausedSessionUi();
   void loadDatabaseStatus();
   bootState = restartBoot(bootState);
@@ -9653,6 +9664,17 @@ window.addEventListener("DOMContentLoaded", () => {
     initMobilePairing(() => void loadDatabaseStatus()),
   );
   initPanel("study-learning", initStudyLearningControls);
+  initPanel("habits", () => {
+    habitsToday = initHabitsToday({
+      learner: () => desktopUserId,
+      persona: () => onboardingPersonaId,
+      timeZone: learnerTimeZone,
+      onToday: () =>
+        document.getElementById("dashboard-view")!.classList.contains("active"),
+      openExternal: (url: string) => void openUrl(url),
+    });
+    habitsToday.translate();
+  });
   initPanel("study-workload", initStudyWorkloadControls);
   scheduleBundledTileReconcile();
   // The topic import is a content import of its own (ADR 2026-10-14):

@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
+import { HABITS_DE, HABITS_EN } from "../../desktop/src/habits/habits-texts.js";
 import { TRANSLATION_PACKS } from "../../desktop/src/i18n.js";
 import {
   CONTENT_PATHS,
@@ -1339,8 +1340,11 @@ describe("desktop locale completeness", () => {
       );
 
       const usedKeys = collectUsedKeys(join(process.cwd(), "desktop", "src"));
+      // The habits' words are shared with the phone, in a file of their own.
+      expect(localeSource).toContain(`...HABITS_${locale.toUpperCase()},`);
+      const habits = locale === "en" ? HABITS_EN : HABITS_DE;
       const missing = [...usedKeys].filter(
-        (key) => !localeSource.includes(`    ${key}:`),
+        (key) => !localeSource.includes(`    ${key}:`) && !(key in habits),
       );
       expect(missing).toEqual([]);
     },

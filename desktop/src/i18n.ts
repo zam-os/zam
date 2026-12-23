@@ -7,6 +7,16 @@
 // Machine-translated; flagged for native review before the parity idea is
 // promoted (ideas/distribution/desktop-locale-parity.md).
 
+import {
+  HABITS_DE,
+  HABITS_EN,
+  HABITS_ES,
+  HABITS_FR,
+  HABITS_JA,
+  HABITS_PT,
+  HABITS_ZH,
+} from "./habits/habits-texts.js";
+
 export type Locale = "en" | "de" | "es" | "fr" | "pt" | "zh" | "ja";
 
 // Selectable order in the language switcher.
@@ -25,6 +35,7 @@ export const LOCALE_LABELS: Record<Locale, string> = {
 
 export const TRANSLATION_PACKS: Record<string, Record<string, string>> = {
   es: {
+    ...HABITS_ES,
     // A cell no teacher has reviewed yet (ZAM Academy)
     academy_preview: "Vista previa · aún sin revisar por un docente",
     provider_switch_label: "Fuente",
@@ -1069,6 +1080,7 @@ export const TRANSLATION_PACKS: Record<string, Record<string, string>> = {
     settings_section_update: "Actualización",
   },
   fr: {
+    ...HABITS_FR,
     // A cell no teacher has reviewed yet (ZAM Academy)
     academy_preview: "Aperçu · pas encore vérifié par un enseignant",
     provider_switch_label: "Source",
@@ -2126,6 +2138,7 @@ export const TRANSLATION_PACKS: Record<string, Record<string, string>> = {
     settings_section_update: "Mise à jour",
   },
   pt: {
+    ...HABITS_PT,
     // A cell no teacher has reviewed yet (ZAM Academy)
     academy_preview: "Prévia · ainda não revisada por um professor",
     provider_switch_label: "Fonte",
@@ -3168,6 +3181,7 @@ export const TRANSLATION_PACKS: Record<string, Record<string, string>> = {
     settings_section_update: "Atualização",
   },
   zh: {
+    ...HABITS_ZH,
     // A cell no teacher has reviewed yet (ZAM Academy)
     academy_preview: "预览 · 尚未经教师审核",
     provider_switch_label: "来源",
@@ -4139,6 +4153,7 @@ export const TRANSLATION_PACKS: Record<string, Record<string, string>> = {
     settings_section_update: "更新",
   },
   ja: {
+    ...HABITS_JA,
     // A cell no teacher has reviewed yet (ZAM Academy)
     academy_preview: "プレビュー · 教師による確認前",
     provider_switch_label: "ソース",
@@ -5209,6 +5224,7 @@ export const BLOOM_PACKS: Record<string, Record<number, string>> = {
 // ── LOCALIZATION DICTIONARIES ─────────────────────────────────────────────
 const TRANSLATIONS: Record<string, Record<string, string>> = {
   en: {
+    ...HABITS_EN,
     ai_status_offline: "AI Offline",
     ai_status_online: "Local AI Online",
     ai_status_cloud_online: "Cloud AI · {model}",
@@ -7382,6 +7398,7 @@ const TRANSLATIONS: Record<string, Record<string, string>> = {
     km_copy: "Copy",
   },
   de: {
+    ...HABITS_DE,
     ai_status_offline: "KI offline",
     ai_status_online: "Lokale KI online",
     ai_status_cloud_online: "Cloud-KI · {model}",

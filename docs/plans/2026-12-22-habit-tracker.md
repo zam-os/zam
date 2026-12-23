@@ -1,6 +1,6 @@
 # Habit tracker — implementation plan
 
-**Status:** Phases 1 to 4 are built; the check on a phone is open. Phase 5 is next.\
+**Status:** All five phases are built; the check on a phone is open.\
 **Decision:** [ADR 2026-12-22 — Habit Tracker](../adr/2026-12-22-habit-tracker.md). Its decisions are cited here as **D1–D9**.
 
 Each phase is one pull request and can be the last one for a while. This is a
@@ -34,7 +34,8 @@ exit evidence exists.
 
 ## Phase 2 — Phone: see and tick
 
-- [x] The section has a file of its own, `mobile/src/habits-view.ts`. ADR
+- [x] The section has a file of its own, `mobile/src/habits-view.ts` (since
+  phase 5 in `desktop/src/habits/`, shared with the Studio). ADR
   2026-08-08b wants `main.ts` split before the next screen, and it has grown to
   about 6100 lines since; this phase adds only the wiring there.
 - [x] The first tab is called "Heute" / "Today" instead of "Lernen" / "Learn"
@@ -104,14 +105,25 @@ count the app stores whether a habit was open.
 
 ## Phase 5 — Studio
 
-- [ ] Bridge commands that the desktop app calls directly, like
+- [x] Bridge commands that the desktop app calls directly, like
   `academy-list`. They stay out of `STUDIO_BRIDGE_COMMANDS`, which is what the
   MCP panel may run, and `tests/cli/studio-bridge-review.test.ts` asserts
-  their absence.
-- [ ] The same section on Today, and the starter texts in the Studio's other
-  languages.
-- [ ] Exit: bridge tests including the refusal on the team library,
-  screenshots.
+  their absence. A refusal is an answer with a code, because an error loses its
+  code on the way through the running bridge.
+- [x] The same section on Today, and the starter texts in the Studio's other
+  languages. Controller, painter and words are shared with the phone and moved
+  to `desktop/src/habits/`; each surface has its own markup and styles.
+- [x] Today reads the habits after the dashboard, on each visit and when the
+  window or the network comes back. Nothing of the old library or learner stays.
+- [x] A switch in the settings, for this computer. A learner who set ZAM up for
+  school starts with it off. On a team library neither habits nor the switch
+  are shown.
+- [x] Exit: `tests/cli/bridge-habits.test.ts` with every command and the
+  refusal on the team library, on PostgreSQL also in
+  `tests/kernel/postgres-team.test.ts`; `tests/desktop/habits-today.test.ts` for
+  markup, words and wiring. Looked at in Chrome with the real bridge behind the
+  page; what was looked at is listed in the pull request, no screenshots are
+  kept.
 
 ## Later, each with its own ADR
 

@@ -1,7 +1,8 @@
 /**
- * The elements of the habits on the "Heute" tab. What is shown is decided in
+ * The elements of the habits on "Heute". What is shown is decided in
  * `habits-view.ts`; this file only turns that state into the page and taps
- * into calls.
+ * into calls. Phone and Studio have the same ids and classes in their
+ * `index.html`, each with its own styles.
  *
  * Elements are kept and updated. Replacing the button under a finger would
  * throw VoiceOver and the keyboard back to the top of the page. For the same
@@ -15,7 +16,7 @@ import {
   type HabitDay,
   type HabitWeekDay,
   REVIEWS_HABIT_CARDS,
-} from "../../src/kernel/habits/habit.js";
+} from "../../../src/kernel/habits/habit.js";
 import {
   dayWords,
   type HabitRow,
@@ -33,7 +34,7 @@ function byId<T extends HTMLElement>(id: string): T {
   return node as T;
 }
 
-/** Everything the painter needs of `index.html`. */
+/** Everything the painter needs of the page. */
 export function habitsElements() {
   return {
     /** At the top of the tab: the list, and what opens in its place. */
@@ -247,10 +248,7 @@ export function createHabitsPainter(
   }
   els.chooser.addEventListener("submit", (event) => {
     event.preventDefault();
-    const checked = els.chooserList.querySelectorAll<HTMLInputElement>(
-      "input[type=checkbox]:checked",
-    );
-    void controller().choose([...checked].map((input) => input.value));
+    void controller().choose(marked());
   });
   els.own.addEventListener("click", () => controller().openNew());
   els.texts.addEventListener("click", () => controller().openTexts());
@@ -332,7 +330,22 @@ export function createHabitsPainter(
 
   // ── The first choice ───────────────────────────────────────────────────────
 
-  function paintChoices(suggestions: readonly HabitSuggestion[]): void {
+  /** The language the choices are painted in. */
+  let choicesIn = "";
+
+  const marked = (): string[] =>
+    [
+      ...els.chooserList.querySelectorAll<HTMLInputElement>(
+        "input[type=checkbox]:checked",
+      ),
+    ].map((input) => input.value);
+
+  /** Without `marks`, what ZAM recommends is marked. */
+  function paintChoices(
+    suggestions: readonly HabitSuggestion[],
+    marks: readonly string[] | null,
+  ): void {
+    choicesIn = words.locale();
     els.chooserList.replaceChildren(
       ...suggestions.map((choice) => {
         const item = document.createElement("li");
@@ -342,7 +355,7 @@ export function createHabitsPainter(
         input.type = "checkbox";
         input.className = "sr-only";
         input.value = choice.id;
-        input.checked = choice.preselected;
+        input.checked = marks?.includes(choice.id) ?? choice.preselected;
         const text = rowWords();
         text.set(choice.cue, choice.title, shortWords(choice.shortForm));
         label.append(input, checkMark(), text.node);
@@ -540,11 +553,11 @@ export function createHabitsPainter(
     if (missing && news) els.fieldTitle.focus();
     setUnavailable(els.formSave, state.busy);
     setUnavailable(els.formCancel, state.busy);
-    // Filled once per opening, so a repaint cannot undo what was typed.
-    if (previous.view === "form") return;
     els.formTitle.textContent = t(
       state.habitId === null ? "habits_new" : "habits_texts",
     );
+    // Filled once per opening, so a repaint cannot undo what was typed.
+    if (previous.view === "form") return;
     els.fieldTitle.value = state.draft.title;
     els.fieldCue.value = state.draft.cue;
     els.fieldShort.value = state.draft.shortForm;
@@ -607,8 +620,12 @@ export function createHabitsPainter(
       paintStatus(els.chooserStatus, state.error);
       setUnavailable(els.chooserSave, state.busy);
       setUnavailable(els.chooserCancel, state.busy);
-      // Painted once per opening, so a repaint cannot undo a mark.
-      if (previous.view !== "choose") paintChoices(state.suggestions);
+      // Painted once per opening, so a repaint cannot undo a mark; and again
+      // with the marks when the learner changes the language meanwhile.
+      const opened = previous.view !== "choose";
+      if (opened || choicesIn !== words.locale()) {
+        paintChoices(state.suggestions, opened ? null : marked());
+      }
     }
 
     const before = previous;
