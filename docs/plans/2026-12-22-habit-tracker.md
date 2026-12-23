@@ -128,5 +128,9 @@ count the app stores whether a habit was open.
 
 ## Later, each with its own ADR
 
-Cleaning plan (weekly and monthly rhythms), meal suggestion, Sunday look back,
-maintenance and deadlines, sharing chores.
+Cleaning plan (weekly and monthly rhythms,
+[#513](https://github.com/zam-os/zam/issues/513)), meal suggestion
+([#514](https://github.com/zam-os/zam/issues/514)), Sunday look back
+([#515](https://github.com/zam-os/zam/issues/515)), maintenance and deadlines
+([#516](https://github.com/zam-os/zam/issues/516)), sharing chores
+([#517](https://github.com/zam-os/zam/issues/517)).
