@@ -1,6 +1,6 @@
 # Habit tracker — implementation plan
 
-**Status:** Phases 1 to 3 are built; the check on a phone is open. Phase 4 is next.\
+**Status:** Phases 1 to 4 are built; the check on a phone is open. Phase 5 is next.\
 **Decision:** [ADR 2026-12-22 — Habit Tracker](../adr/2026-12-22-habit-tracker.md). Its decisions are cited here as **D1–D9**.
 
 Each phase is one pull request and can be the last one for a while. This is a
@@ -85,12 +85,22 @@ exit evidence exists.
 The native reminder knows only what the app last stored (D8). Besides the due
 count the app stores whether a habit was open.
 
-- [ ] Android and iOS: the reminder comes when a card was due or a habit was
+- [x] Android and iOS: the reminder comes when a card was due or a habit was
   open, and is silent otherwise, also on the day after a finished one.
-- [ ] The text names no number of habits. It may come on a later day, and iOS
-  repeats it word for word until ZAM is opened again.
-- [ ] Exit: tests for the text and for the silent case, and a check on one
-  device per platform.
+- [x] The text names no number of habits. It may come on a later day, and iOS
+  repeats it word for word until ZAM is opened again. It names no habit
+  either: a lock screen is no place for that.
+- [x] The app words the text (`mobile/src/reminder.ts`), in the learner's
+  language. Kotlin and Swift show it, or nothing when it is empty.
+- [x] The state is stored after every tick, at the end of a session, and when
+  the app comes to the front or goes to the back, also in the middle of a
+  session. It belongs to one learner.
+- [x] A habit that is hidden on this phone is no reason for a reminder.
+- [x] The setting says when the reminder stays silent.
+- [x] Tests for the text, for the silent case and for the names between the
+  app, Rust, Kotlin and Swift.
+- [ ] Owner check on one device per platform. No CI job compiles the Kotlin
+  part; only a release does.
 
 ## Phase 5 — Studio
 

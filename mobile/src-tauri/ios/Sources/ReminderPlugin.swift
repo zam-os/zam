@@ -1,15 +1,15 @@
 // iOS counterpart of ReminderPlugin.kt / DueReminderWorker.kt.
 //
-// Android schedules a WorkManager job that wakes up, reads the last stored due
-// count, and posts a notification. iOS has no equivalent background worker for
-// this: an app that is not running cannot compute anything at fire time. So the
+// Android schedules a WorkManager job that wakes up, reads the last stored text,
+// and posts a notification. iOS has no equivalent background worker for this: an
+// app that is not running cannot compute anything at fire time. So the
 // notification content is baked in when it is scheduled, and refreshed whenever
-// the WebView reports a new due count via `updateDueCount`.
+// the WebView hands over a new text via `updateMessage`.
 //
-// Consequence, recorded in ADR 2026-07-26: the iOS reminder shows the due count
-// as of the last time the app was open, not as of the moment it fires. For a
-// daily study reminder that is accurate enough — the count only grows while the
-// app is closed, so the reminder understates rather than nags falsely.
+// Consequence, recorded in ADR 2026-07-26: the iOS reminder says what was true
+// the last time the app was open, not at the moment it fires, and repeats it word
+// for word until the app is opened again. The text is worded for that in
+// mobile/src/reminder.ts (ADR 2026-12-22 Decision 8).
 //
 // Command names and payload shapes are fixed by src/reminder.rs.
 
@@ -20,7 +20,8 @@ import UserNotifications
 import WebKit
 
 private let requestIdentifier = "zam-due-reminder"
-private let dueCountKey = "zam_reminder_due_count"
+private let textKey = "zam_reminder_text"
+private let badgeKey = "zam_reminder_badge"
 private let reminderHourKey = "zam_reminder_hour"
 private let reminderMinuteKey = "zam_reminder_minute"
 
@@ -29,8 +30,9 @@ struct SchedulePayloadArgs: Decodable {
   let initialDelayMs: Int64
 }
 
-struct DuePayloadArgs: Decodable {
-  let count: Int64
+struct MessagePayloadArgs: Decodable {
+  let text: String
+  let badge: Int64
 }
 
 class ReminderPlugin: Plugin {
@@ -91,14 +93,14 @@ class ReminderPlugin: Plugin {
     }
   }
 
-  /// Stores the latest due count and refreshes the pending notification so its
-  /// body matches. Mirrors ReminderStore.KEY_DUE_COUNT on Android.
-  @objc public func updateDueCount(_ invoke: Invoke) throws {
-    let args = try invoke.parseArgs(DuePayloadArgs.self)
-    let count = max(args.count, 0)
-    UserDefaults.standard.set(Int(count), forKey: dueCountKey)
-
+  /// Stores the latest text and refreshes the pending notification so its body
+  /// matches. An empty text means that there is nothing to remind of.
+  @objc public func updateMessage(_ invoke: Invoke) throws {
+    let args = try invoke.parseArgs(MessagePayloadArgs.self)
     let defaults = UserDefaults.standard
+    defaults.set(args.text, forKey: textKey)
+    defaults.set(Int(max(args.badge, 0)), forKey: badgeKey)
+
     guard
       defaults.object(forKey: reminderHourKey) != nil,
       defaults.object(forKey: reminderMinuteKey) != nil
@@ -113,29 +115,49 @@ class ReminderPlugin: Plugin {
       minute: defaults.integer(forKey: reminderMinuteKey)
     ) { _ in
       // A failed refresh must not fail the review loop that triggered it; the
-      // stored count is already updated and the next schedule() call recovers.
+      // stored text is already updated and the next schedule() call recovers.
       invoke.resolve()
     }
   }
 
   private func reschedule(hour: Int, minute: Int, completion: @escaping (Error?) -> Void) {
     let center = UNUserNotificationCenter.current()
+    guard let text = UserDefaults.standard.string(forKey: textKey) else {
+      // Nothing handed over yet, right after an update: what the older version
+      // scheduled keeps its words, but moves to the time that is set now.
+      center.getPendingNotificationRequests { requests in
+        guard let old = requests.first(where: { $0.identifier == requestIdentifier }) else {
+          completion(nil)
+          return
+        }
+        Self.add(old.content, hour: hour, minute: minute, completion: completion)
+      }
+      return
+    }
+
     center.removePendingNotificationRequests(withIdentifiers: [requestIdentifier])
 
-    let dueCount = UserDefaults.standard.integer(forKey: dueCountKey)
-    // Matches DueReminderWorker.kt: no notification when nothing is due.
-    guard dueCount > 0 else {
+    // Matches DueReminderWorker.kt: no notification when nothing is open.
+    guard !text.isEmpty else {
       completion(nil)
       return
     }
 
     let content = UNMutableNotificationContent()
     content.title = "ZAM"
-    // Same German strings as DueReminderWorker.kt — keep the two in sync.
-    content.body = dueCount == 1 ? "1 Karte ist fällig" : "\(dueCount) Karten sind fällig"
+    content.body = text
     content.sound = .default
-    content.badge = NSNumber(value: dueCount)
+    content.badge = NSNumber(value: UserDefaults.standard.integer(forKey: badgeKey))
+    Self.add(content, hour: hour, minute: minute, completion: completion)
+  }
 
+  /// Every day at this time. A pending request of the same name is replaced.
+  private static func add(
+    _ content: UNNotificationContent,
+    hour: Int,
+    minute: Int,
+    completion: @escaping (Error?) -> Void
+  ) {
     var components = DateComponents()
     components.hour = hour
     components.minute = minute
@@ -145,7 +167,7 @@ class ReminderPlugin: Plugin {
       content: content,
       trigger: UNCalendarNotificationTrigger(dateMatching: components, repeats: true)
     )
-    center.add(request) { error in completion(error) }
+    UNUserNotificationCenter.current().add(request) { error in completion(error) }
   }
 
   private static func permissionState(from status: UNAuthorizationStatus) -> String {

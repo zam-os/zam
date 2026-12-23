@@ -5,7 +5,10 @@ The iOS target builds: both Swift plugins compile and link, verified locally
 (Xcode 26.6) and in CI (Xcode 16.4). **First hardware install done 2026-07-28**
 (0.22.2 via TestFlight, iPad 9th generation): the app installs and launches,
 and QR pairing failed on an ACL gap that no compile gate could see — fixed in
-decision 2 below. Pairing end-to-end is still unproven on a device. **Supersedes the "iOS" and
+decision 2 below. Pairing end-to-end is still unproven on a device. The
+reminder's text is worded in the WebView since
+[2026-12-22](2026-12-22-habit-tracker.md), no longer in Kotlin and Swift.
+**Supersedes the "iOS" and
 "tablet/large-screen layouts" non-goals** in
 `docs/plans/2026-07-21-android-companion-app.md`.
 **Deciders:** Thomas (project owner)

@@ -66,6 +66,8 @@ describe("habits on Heute", () => {
   let db: Database;
   let store: Map<string, string>;
   let painted: HabitsState[];
+  /** What the daily reminder was told, in order. */
+  let told: boolean[];
   let source: HabitsSource;
   let habits: HabitsController;
 
@@ -110,6 +112,7 @@ describe("habits on Heute", () => {
     db = createTauriDatabase(stub.invoke);
     store = new Map();
     painted = [];
+    told = [];
     const storage = {
       getItem: (key: string) => store.get(key) ?? null,
       setItem: (key: string, value: string) => void store.set(key, value),
@@ -134,6 +137,7 @@ describe("habits on Heute", () => {
         get: () => readHabitsShown(storage),
         set: (on) => writeHabitsShown(storage, on),
       },
+      habitOpen: (open) => void told.push(open),
     });
   });
 
@@ -1003,6 +1007,15 @@ describe("habits on Heute", () => {
       expect(list().day.day).toBe("2026-12-23");
     });
 
+    it("tells the reminder nothing about a day that is over", async () => {
+      const yesterday = await source.read();
+      vi.setSystemTime(new Date(2026, 11, 24, 7, 0));
+      const before = told.length;
+      source = { ...source, tick: async () => yesterday };
+      await habits.tick(rows()[0].id);
+      expect(told).toHaveLength(before);
+    });
+
     it("says that nothing can be read when a tap after midnight fails with the network", async () => {
       source = {
         ...source,
@@ -1036,6 +1049,78 @@ describe("habits on Heute", () => {
         { day: "2026-12-22", state: "done", done_by: "check" },
         { day: "2026-12-23", state: "open", done_by: null },
       ]);
+    });
+  });
+
+  describe("the daily reminder", () => {
+    it("knows after each tick whether something is left", async () => {
+      await habits.refresh();
+      expect(told.at(-1)).toBe(false);
+      await adopt("walk", "evening-reset");
+      expect(told.at(-1)).toBe(true);
+      const [walk, reset] = rows();
+      await habits.tick(walk.id);
+      expect(told.at(-1)).toBe(true);
+      await habits.tick(reset.id);
+      expect(told.at(-1)).toBe(false);
+      await habits.tick(walk.id);
+      expect(told.at(-1)).toBe(true);
+      habits.openHabit(walk.id);
+      await habits.setPaused(true);
+      expect(told.at(-1)).toBe(false);
+    });
+
+    it("hears nothing of habits that are hidden on this phone", async () => {
+      await adopt("walk");
+      await habits.setShown(false);
+      expect(told.at(-1)).toBe(false);
+      const { id } = (await source.read()).habits[0];
+      await habits.refresh();
+      expect(told.at(-1)).toBe(false);
+      await habits.setShown(true);
+      expect(told.at(-1)).toBe(true);
+      await habits.tick(id);
+      expect(told.at(-1)).toBe(false);
+    });
+
+    it("is not told of a hidden habit by an answer that comes late", async () => {
+      await adopt("walk", "evening-reset");
+      const real = source;
+      const held = gate();
+      source = {
+        ...source,
+        tick: async (id, day, done) => {
+          await held.opened;
+          return real.tick(id, day, done);
+        },
+      };
+      const tick = habits.tick(rows()[0].id);
+      const hidden = habits.setShown(false);
+      held.open();
+      await Promise.all([tick, hidden]);
+      expect(told.at(-1)).toBe(false);
+    });
+
+    it("keeps what it knew while nothing can be read, or before the answer is there", async () => {
+      await adopt("walk");
+      const real = source;
+      const before = told.length;
+      source = { ...source, read: async () => fail("offline") };
+      await habits.refresh();
+      habits.forget();
+      await habits.refresh();
+      expect(told).toHaveLength(before);
+      source = real;
+      await habits.refresh();
+      expect(told.at(-1)).toBe(true);
+    });
+
+    it("forgets the habits of a library that was left for one without any", async () => {
+      await adopt("walk");
+      habits.forget();
+      source = { ...source, read: async () => fail("no such table: habits") };
+      await habits.refresh();
+      expect(told.at(-1)).toBe(false);
     });
   });
 
@@ -1282,6 +1367,10 @@ describe("mobile habits wiring", () => {
     expect(main).toContain("wireExternalLink(habitsPage.why, openUrl)");
   });
 
+  it("tells the reminder", () => {
+    expect(main).toContain("reminderNotes.note({ habitOpen })");
+  });
+
   it("calls the first tab Heute, in the bar, the title and both languages", () => {
     const html = read("mobile/index.html");
     expect(html.match(/data-i18n="tab_learn">Heute</g)).toHaveLength(2);
@@ -1292,14 +1381,12 @@ describe("mobile habits wiring", () => {
   });
 
   it("reads again when the tab or the app comes back, and forgets a closed library", () => {
-    const visible = main.slice(
-      main.indexOf('document.visibilityState === "visible"'),
-    );
-    expect(visible.slice(0, 400)).toContain("habits.refresh()");
+    // The app and the network coming back: `reminder.test.ts` covers the callers.
+    const look = main.slice(main.indexOf("function lookAgain("));
+    expect(look.slice(0, 160)).toContain("habits.refresh()");
     const tab = main.slice(main.indexOf("nav.onTabChange("));
     expect(tab.slice(0, 120)).toContain("habits.refresh()");
     for (const moment of [
-      'window.addEventListener("online"',
       "applyLocale(stored);",
       "await synchronize((message) => setStatus(message, true));",
     ]) {

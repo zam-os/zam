@@ -237,6 +237,8 @@ import {
   parseReminderConfig,
   parseTimeInput,
   REMINDER_STORAGE_KEY,
+  createReminderNotes,
+  dueCards,
   type ReminderConfig,
 } from "./reminder.js";
 import {
@@ -877,6 +879,14 @@ let currentUserId: string | null = null;
 let reminderConfig: ReminderConfig = parseReminderConfig(
   localStorage.getItem(REMINDER_STORAGE_KEY),
 );
+const reminderNotes = createReminderNotes({
+  storage: localStorage,
+  words: { t, tf },
+  learner: () => currentUserId,
+  dueCards: async (userId) =>
+    dueCards(await buildReviewQueue(db, { userId, onePerAtom: true })),
+  send: ({ text, badge }) => invoke("reminder_update", { text, badge }),
+});
 let currentImportDraft: MobileTokenDraft | null = null;
 let multiDraftController: MultiDraftController<MobileTokenDraft> | null = null;
 let takingSharedImport = false;
@@ -1171,6 +1181,7 @@ function chooseSettingsViewMode(mode: SettingsViewMode): void {
 /** Switch the UI locale (from the paired settings, else the device) and repaint. */
 function applyLocale(source: string | null | undefined): void {
   setLocale(resolveLocale(source));
+  void reminderNotes.translate();
   applyStaticTranslations();
   applySettingsViewMode(settingsViewMode);
 }
@@ -2713,6 +2724,7 @@ async function decidePrecondition(
 async function offerAfterQueueFromReview(
   summary: MobileReviewSummary,
 ): Promise<void> {
+  lookAgain();
   pendingSessionSummary = summary;
   if (!currentUserId) {
     renderSessionSummary(summary);
@@ -3766,10 +3778,11 @@ async function refresh(userId: string): Promise<void> {
     startReviewButton.disabled = true;
     nav.setDueBadge(0);
     hideQueueOffer();
-    await updateReminderDue(0);
+    void reminderNotes.note({ cards: 0 });
     return;
   }
   const queue = await buildReviewQueue(db, { userId, onePerAtom: true });
+  void reminderNotes.note({ cards: dueCards(queue) });
   if (queue.items.length === 0) {
     // A library with cards but nothing scheduled is a good day, not an empty
     // screen — say so rather than showing "0".
@@ -3778,13 +3791,11 @@ async function refresh(userId: string): Promise<void> {
     queueList.replaceChildren();
     startReviewButton.disabled = true;
     nav.setDueBadge(0);
-    await updateReminderDue(0);
     await renderDashboardOffers(userId);
     return;
   }
   hideQueueOffer();
   renderQueue(queue);
-  await updateReminderDue(queue.reviewCount + queue.relearnCount);
 }
 
 async function restoreReviewSession(userId: string): Promise<void> {
@@ -4196,7 +4207,10 @@ async function finishRating(
       : academyPracticeLink(sourceLink, result.rating, t("source_open_lesson"));
     if (practice) {
       // „Sitzung beenden“ on the offer still shows the finished queue's summary.
-      if (result.summary) pendingSessionSummary = result.summary;
+      if (result.summary) {
+        pendingSessionSummary = result.summary;
+        lookAgain();
+      }
       showAcademyPracticeOffer(practice, () => {
         // As during a rating: ending the session while the end-of-queue
         // offers load would let them replace the summary it shows.
@@ -4312,6 +4326,7 @@ const habits: HabitsController = createHabitsController({
     get: () => readHabitsShown(localStorage),
     set: (on) => writeHabitsShown(localStorage, on),
   },
+  habitOpen: (habitOpen) => void reminderNotes.note({ habitOpen }),
   paint: createHabitsPainter(
     habitsPage,
     { t, tf, locale: getLocale },
@@ -4531,6 +4546,7 @@ stopReviewButton.addEventListener("click", async () => {
       return;
     }
     renderSessionSummary(await reviewSession.finish());
+    lookAgain();
   } catch (error) {
     setReviewStatus(
       tf("session_end_failed", { error: errorMessage(error) }),
@@ -5987,17 +6003,26 @@ async function start(): Promise<void> {
   }
 }
 
-window.addEventListener("online", () => {
-  if (currentUserId) void habits.refresh();
-});
+/**
+ * Read again what is left for today, for the list and for the reminder. The
+ * phone says later what this found, so it has to run whenever ZAM may be left:
+ * a session has ended, or the app goes to the back in the middle of one.
+ */
+function lookAgain(): void {
+  if (!currentUserId) return;
+  void habits.refresh();
+  void reminderNotes.recount();
+}
+window.addEventListener("online", lookAgain);
 window.addEventListener("focus", () => {
   window.setTimeout(() => void takeSharedImport(), 150);
 });
 document.addEventListener("visibilitychange", () => {
+  // Coming back: the app may have slept past midnight, and cards may have
+  // become due. Leaving: best effort, the phone may stop the app any moment.
+  lookAgain();
   if (document.visibilityState === "visible") {
     window.setTimeout(() => void takeSharedImport(), 150);
-    // The app may have slept past midnight; yesterday's ticks are not today's.
-    if (currentUserId) void habits.refresh();
     return;
   }
   // Where a session cannot outlive backgrounding (iOS), end it explicitly:
@@ -6018,15 +6043,6 @@ function setReminderStatus(text: string, isError = false): void {
 function renderReminderControls(): void {
   reminderEnabled.checked = reminderConfig.enabled;
   reminderTime.value = formatTimeInput(reminderConfig);
-}
-
-/** Best-effort: hand the latest due count to the native reminder store. */
-async function updateReminderDue(dueCount: number): Promise<void> {
-  try {
-    await invoke("reminder_update_due", { count: Math.max(0, dueCount) });
-  } catch {
-    // The daily reminder is best-effort and must never break the queue view.
-  }
 }
 
 /** Persist config and (re)schedule or cancel the daily WorkManager reminder. */
