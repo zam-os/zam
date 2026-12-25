@@ -10,7 +10,7 @@ tags:
   - offline
   - academy
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/mobile-standalone-libraries.md"
-timestamp: 2026-12-20T07:39:01.983Z
+timestamp: 2026-12-25T10:18:00.000Z
 ---
 
 ZAM Mobile is a standalone learning app on Android and iOS. An unpaired first
@@ -41,7 +41,11 @@ replica.
 The Rust shell owns the local or remote libSQL connection. The WebView uses the
 same TypeScript kernel and node-free provisioning path on both mobile
 platforms, so scheduling, migrations, snapshots, and token/card behavior do not
-fork into Android or iOS implementations.
+fork into Android or iOS implementations. On every remote connect (and on retry
+after an interrupted pass), Mobile checks `zam_schema_version` and runs
+idempotent schema migrations itself whenever the server database trails the
+app's schema — never downgrading a newer schema — so mobile-only learners on a
+server database receive schema upgrades without a desktop client.
 
 # ZAM Academy browsing and active learning paths
 
@@ -206,4 +210,4 @@ due cards and no new card. The map itself is not on Mobile yet.
 
 - [ADR 2026-08-08 — ZAM on iPadOS Is a Standalone App, Not a Companion](../adr/2026-08-08-ios-standalone-app.md)
 - [ADR 2026-08-09 — Free Offline Learning and Anki Interoperability](../adr/2026-08-09-free-offline-learning-and-anki-interoperability.md)
-- Code: `mobile/src/main.ts`, `mobile/src/setup/first-run.ts`, `mobile/src/setup/upgrade.ts`, `mobile/src-tauri/src/db.rs`, `src/kernel/db/provision.ts`, `tests/mobile/first-run.test.ts`, `tests/mobile/upgrade.test.ts`
+- Code: `mobile/src/main.ts`, `mobile/src/provider.ts`, `mobile/src/setup/first-run.ts`, `mobile/src/setup/remote-schema.ts`, `mobile/src/setup/upgrade.ts`, `mobile/src-tauri/src/db.rs`, `src/kernel/db/provision.ts`, `tests/mobile/first-run.test.ts`, `tests/mobile/remote-schema.test.ts`, `tests/mobile/upgrade.test.ts`

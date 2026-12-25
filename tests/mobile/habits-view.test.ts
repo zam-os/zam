@@ -1392,7 +1392,7 @@ describe("mobile habits wiring", () => {
       "applyLocale(stored);",
       "await synchronize((message) => setStatus(message, true));",
     ]) {
-      expect(main.slice(main.indexOf(moment)).slice(0, 160), moment).toContain(
+      expect(main.slice(main.indexOf(moment)).slice(0, 200), moment).toContain(
         "habits.refresh()",
       );
     }

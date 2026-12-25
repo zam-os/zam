@@ -30,6 +30,8 @@ export type InvokeFn = (
 
 type WireValue = string | number | null | { $blob: string };
 
+const TABLE_INFO_PRAGMA = /^\s*table_info\s*\(\s*['"]?(\w+)['"]?\s*\)\s*$/i;
+
 interface WireRunResult {
   changes: number;
   lastInsertRowid: number;
@@ -137,6 +139,7 @@ export function createTauriDatabase(invoke: InvokeFn): Database {
   let transactionQueue: Promise<unknown> = Promise.resolve();
 
   const db: Database = {
+    dialect: "sqlite",
     prepare(sql: string): Statement {
       return {
         run(...params: unknown[]): Promise<RunResult> {
@@ -157,7 +160,13 @@ export function createTauriDatabase(invoke: InvokeFn): Database {
     },
 
     async pragma(source: string): Promise<unknown> {
-      return query(`PRAGMA ${source}`, []);
+      // Match `src/kernel/db/remote/provider.ts`: table-valued pragma queries
+      // work identically on local SQLite and remote Turso/sqld over Hrana.
+      const tableInfo = TABLE_INFO_PRAGMA.exec(source);
+      const sql = tableInfo
+        ? `SELECT * FROM pragma_table_info('${tableInfo[1]}')`
+        : `PRAGMA ${source}`;
+      return query(sql, []);
     },
 
     transaction<T>(fn: (tx: Database) => Promise<T>): Promise<T> {

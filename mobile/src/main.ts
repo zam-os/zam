@@ -253,6 +253,7 @@ import {
   prepareLocalLibrary,
   prepareStandaloneLaunch,
 } from "./setup/first-run.js";
+import { createRemoteSchemaUpgrader } from "./setup/remote-schema.js";
 import { starterCards } from "./setup/starter-content.js";
 import { REMOTE_NOT_EMPTY, upgradeToServerDatabase } from "./setup/upgrade.js";
 import { initSetupWizard, type SetupChoices } from "./setup/wizard.js";
@@ -325,6 +326,8 @@ import {
 } from "./voice.js";
 
 const db = createTauriDatabase((command, args) => invoke(command, args));
+const remoteSchema = createRemoteSchemaUpgrader(db);
+const showUpgrade = () => setStatus(t("upgrading_server_db"));
 const nav = createNav();
 type SettingsViewMode = "simple" | "advanced";
 const SETTINGS_VIEW_MODE_STORAGE_KEY = "zam:settings-view-mode";
@@ -3845,6 +3848,7 @@ async function connect(
 ): Promise<void> {
   setStatus(t("opening_server_db"));
   habits.forget();
+  remoteSchema.reset();
   await invoke("db_close");
   await invoke("db_open", {
     syncUrl: payload.database.url,
@@ -3865,6 +3869,22 @@ async function connect(
         ? error
         : new SyncError("transient", errorMessage(error));
     if (requireInitialSync) throw error;
+  }
+
+  if (!syncError) {
+    try {
+      await remoteSchema.ensure(
+        requireInitialSync
+          ? () => setPairingStatus(t("upgrading_server_db"))
+          : showUpgrade,
+      );
+    } catch (error) {
+      syncError =
+        error instanceof SyncError
+          ? error
+          : new SyncError("transient", errorMessage(error));
+      if (requireInitialSync) throw syncError;
+    }
   }
 
   currentUserId = payload.learner.userId;
@@ -4338,10 +4358,17 @@ const habits: HabitsController = createHabitsController({
     () => habits,
   ),
 });
-habitsShown.addEventListener(
-  "change",
-  () => void habits.setShown(habitsShown.checked),
-);
+habitsShown.addEventListener("change", () => {
+  const on = habitsShown.checked;
+  if (on && currentPairing && !remoteSchema.isReady()) {
+    void remoteSchema.ensure(showUpgrade).then(
+      () => habits.setShown(on),
+      () => habits.setShown(on),
+    );
+    return;
+  }
+  void habits.setShown(on);
+});
 
 startReviewButton.addEventListener("click", async () => {
   if (!currentUserId) return;
@@ -4582,6 +4609,7 @@ resyncButton.addEventListener("click", async () => {
   try {
     setStatus(t("syncing"));
     await synchronize((message) => setStatus(message, true));
+    await remoteSchema.ensure(showUpgrade);
     await refresh(currentUserId);
     void habits.refresh();
     connection.textContent = t("synced");
@@ -4608,6 +4636,7 @@ resyncButton.addEventListener("click", async () => {
  */
 async function openLocalLibrary(setup: LocalSetup): Promise<void> {
   habits.forget();
+  remoteSchema.reset();
   currentUserId = setup.userId;
   currentPairing = null;
   learnerLocale = setup.locale;
@@ -5833,11 +5862,13 @@ async function runUpgrade(replaceRemote: boolean): Promise<void> {
         local: db,
         async openRemote(remoteUrl, authToken) {
           habits.forget();
+          remoteSchema.reset();
           await invoke("db_close");
           await invoke("db_open", { syncUrl: remoteUrl, authToken });
           return db;
         },
         async reopenLocal() {
+          remoteSchema.reset();
           await invoke("db_close");
           await invoke("db_open", {});
           return db;
@@ -5913,7 +5944,9 @@ async function runUpgrade(replaceRemote: boolean): Promise<void> {
     learner.hidden = false;
     learner.textContent = userId;
     connection.textContent = t("synced");
+    remoteSchema.markReady();
     await refresh(userId);
+    void habits.refresh();
     void refreshStorageRow();
   } catch (error) {
     setUpgradeStatus(
@@ -6018,7 +6051,13 @@ function lookAgain(): void {
   void habits.refresh();
   void reminderNotes.recount();
 }
-window.addEventListener("online", lookAgain);
+window.addEventListener("online", () => {
+  if (currentPairing && currentUserId && !remoteSchema.isReady()) {
+    void remoteSchema.ensure(showUpgrade).then(lookAgain, lookAgain);
+    return;
+  }
+  lookAgain();
+});
 window.addEventListener("focus", () => {
   window.setTimeout(() => void takeSharedImport(), 150);
 });
