@@ -81,11 +81,14 @@ async function readSchemaVersion(db: Database): Promise<number | null> {
 }
 
 async function writeSchemaVersion(db: Database): Promise<void> {
+  // Never lower a marker another, newer client wrote while migrations ran.
   await db
     .prepare(
       `INSERT INTO ${SCHEMA_VERSION_TABLE} (singleton, version)
        VALUES (1, ?)
-       ON CONFLICT(singleton) DO UPDATE SET version = excluded.version`,
+       ON CONFLICT(singleton) DO UPDATE
+         SET version = excluded.version
+         WHERE ${SCHEMA_VERSION_TABLE}.version < excluded.version`,
     )
     .run(CURRENT_SCHEMA_VERSION);
 }

@@ -10,6 +10,11 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { createTauriDatabase } from "../../mobile/src/provider.js";
+import {
+  CURRENT_SCHEMA_VERSION,
+  ensureSchemaAndMigrations,
+  getSchemaVersion,
+} from "../../src/kernel/db/provision.js";
 import { describeDatabaseContract } from "../helpers/db-contract.js";
 import { createTauriInvokeStub } from "../helpers/tauri-invoke-stub.js";
 
@@ -48,6 +53,27 @@ describe("mobile Tauri IPC provider pragma translation", () => {
       expect(cols.map((c) => c.name)).toEqual(["id", "title"]);
       expect(queries).toContain("SELECT * FROM pragma_table_info('sample')");
       expect(db.dialect).toBe("sqlite");
+    } finally {
+      stub.close();
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  it("completes full schema migrations even when the remote server rejects raw PRAGMA statements", {
+    timeout: 60_000,
+  }, async () => {
+    const dir = mkdtempSync(join(tmpdir(), "zam-mobile-remote-pragma-"));
+    const stub = createTauriInvokeStub(join(dir, "remote.db"));
+    const db = createTauriDatabase(async (command, args) => {
+      const sql = typeof args?.sql === "string" ? args.sql : "";
+      if (/^\s*PRAGMA\b/i.test(sql)) {
+        throw "unsupported statement";
+      }
+      return stub.invoke(command, args);
+    });
+    try {
+      await ensureSchemaAndMigrations(db);
+      expect(await getSchemaVersion(db)).toBe(CURRENT_SCHEMA_VERSION);
     } finally {
       stub.close();
       rmSync(dir, { recursive: true, force: true });

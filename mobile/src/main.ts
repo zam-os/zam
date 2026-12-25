@@ -253,7 +253,11 @@ import {
   prepareLocalLibrary,
   prepareStandaloneLaunch,
 } from "./setup/first-run.js";
-import { createRemoteSchemaUpgrader } from "./setup/remote-schema.js";
+import {
+  createRemoteSchemaUpgrader,
+  recoverRemoteOnline,
+  toggleHabitsShown,
+} from "./setup/remote-schema.js";
 import { starterCards } from "./setup/starter-content.js";
 import { REMOTE_NOT_EMPTY, upgradeToServerDatabase } from "./setup/upgrade.js";
 import { initSetupWizard, type SetupChoices } from "./setup/wizard.js";
@@ -288,7 +292,7 @@ import {
   readHabitsShown,
   writeHabitsShown,
 } from "./habits-source.js";
-import { SyncError, syncWithRetry } from "./sync.js";
+import { classifySyncError, SyncError, syncWithRetry } from "./sync.js";
 import { createNav } from "./ui/nav.js";
 import {
   initRadioGroupKeyboard,
@@ -328,6 +332,8 @@ import {
 const db = createTauriDatabase((command, args) => invoke(command, args));
 const remoteSchema = createRemoteSchemaUpgrader(db);
 const showUpgrade = () => setStatus(t("upgrading_server_db"));
+let remoteStartupIncomplete = false;
+let resumingRemoteStartup = false;
 const nav = createNav();
 type SettingsViewMode = "simple" | "advanced";
 const SETTINGS_VIEW_MODE_STORAGE_KEY = "zam:settings-view-mode";
@@ -3842,13 +3848,50 @@ function promptRepair(reason: string): void {
   setPairingStatus(reason, true);
 }
 
+function setRemoteOnline(): void {
+  connection.textContent = t("synced");
+  connection.classList.remove("offline");
+}
+
+function setRemoteOffline(error: unknown): void {
+  connection.textContent = t("offline");
+  connection.classList.add("offline");
+  setStatus(tf("offline_sync_failed", { error: errorMessage(error) }), true);
+}
+
+async function resumeRemoteStartup(): Promise<void> {
+  if (
+    !currentPairing ||
+    !remoteStartupIncomplete ||
+    resumingRemoteStartup ||
+    scanButton.disabled
+  ) {
+    return;
+  }
+  resumingRemoteStartup = true;
+  try {
+    await connect(currentPairing, false);
+  } catch (error) {
+    const message = errorMessage(error);
+    if (classifySyncError(message) === "auth") {
+      remoteStartupIncomplete = false;
+      promptRepair(tf("token_expired_repair", { message }));
+      return;
+    }
+    showPairing(false);
+    setPairingStatus(tf("stored_pairing_failed", { error: message }), true);
+  } finally {
+    resumingRemoteStartup = false;
+  }
+}
+
 async function connect(
   payload: ZamPairPayloadV1,
   requireInitialSync: boolean,
 ): Promise<void> {
   setStatus(t("opening_server_db"));
   habits.forget();
-  remoteSchema.reset();
+  await remoteSchema.reset();
   await invoke("db_close");
   await invoke("db_open", {
     syncUrl: payload.database.url,
@@ -3873,11 +3916,12 @@ async function connect(
 
   if (!syncError) {
     try {
-      await remoteSchema.ensure(
+      const outcome = await remoteSchema.ensure(
         requireInitialSync
           ? () => setPairingStatus(t("upgrading_server_db"))
           : showUpgrade,
       );
+      if (outcome.status === "cancelled") return;
     } catch (error) {
       syncError =
         error instanceof SyncError
@@ -3900,6 +3944,7 @@ async function connect(
   await restoreReviewSession(payload.learner.userId);
   await takeSharedImport();
   openPendingImport();
+  remoteStartupIncomplete = false;
   connection.textContent = syncError ? t("offline") : t("synced");
   connection.classList.toggle("offline", Boolean(syncError));
   if (syncError?.kind === "auth") {
@@ -3931,6 +3976,7 @@ async function applyPairing(input: string | unknown): Promise<void> {
       // leaves no database open at all: every screen renders "database is not
       // open" and only a force-quit recovers. Put the local library back.
       try {
+        await remoteSchema.reset();
         await invoke("db_close");
         await invoke("db_open", {});
         const setup = await prepareLocalLibrary(db);
@@ -4360,14 +4406,21 @@ const habits: HabitsController = createHabitsController({
 });
 habitsShown.addEventListener("change", () => {
   const on = habitsShown.checked;
-  if (on && currentPairing && !remoteSchema.isReady()) {
-    void remoteSchema.ensure(showUpgrade).then(
-      () => habits.setShown(on),
-      () => habits.setShown(on),
-    );
-    return;
-  }
-  void habits.setShown(on);
+  void toggleHabitsShown(on, {
+    hasPairing: () => Boolean(currentPairing),
+    isSchemaReady: () => remoteSchema.isReady(),
+    isShown: () => readHabitsShown(localStorage),
+    setShown: (next) => habits.setShown(next),
+    refreshHabits: () => habits.refresh(),
+    ensureSchema: () => remoteSchema.ensure(showUpgrade),
+    refreshAfterUpgrade: async () => {
+      if (currentUserId) await refresh(currentUserId);
+      setRemoteOnline();
+    },
+    setOffline: setRemoteOffline,
+    promptAuthRepair: (message) =>
+      promptRepair(tf("token_expired_repair", { message })),
+  });
 });
 
 startReviewButton.addEventListener("click", async () => {
@@ -4609,7 +4662,7 @@ resyncButton.addEventListener("click", async () => {
   try {
     setStatus(t("syncing"));
     await synchronize((message) => setStatus(message, true));
-    await remoteSchema.ensure(showUpgrade);
+    if ((await remoteSchema.ensure(showUpgrade)).status === "cancelled") return;
     await refresh(currentUserId);
     void habits.refresh();
     connection.textContent = t("synced");
@@ -4636,7 +4689,8 @@ resyncButton.addEventListener("click", async () => {
  */
 async function openLocalLibrary(setup: LocalSetup): Promise<void> {
   habits.forget();
-  remoteSchema.reset();
+  remoteStartupIncomplete = false;
+  await remoteSchema.reset();
   currentUserId = setup.userId;
   currentPairing = null;
   learnerLocale = setup.locale;
@@ -5862,13 +5916,13 @@ async function runUpgrade(replaceRemote: boolean): Promise<void> {
         local: db,
         async openRemote(remoteUrl, authToken) {
           habits.forget();
-          remoteSchema.reset();
+          await remoteSchema.reset();
           await invoke("db_close");
           await invoke("db_open", { syncUrl: remoteUrl, authToken });
           return db;
         },
         async reopenLocal() {
-          remoteSchema.reset();
+          await remoteSchema.reset();
           await invoke("db_close");
           await invoke("db_open", {});
           return db;
@@ -5944,6 +5998,7 @@ async function runUpgrade(replaceRemote: boolean): Promise<void> {
     learner.hidden = false;
     learner.textContent = userId;
     connection.textContent = t("synced");
+    remoteStartupIncomplete = false;
     remoteSchema.markReady();
     await refresh(userId);
     void habits.refresh();
@@ -5964,6 +6019,7 @@ upgradeReplaceButton.addEventListener("click", () => void runUpgrade(true));
 
 /** Run the first run the wizard collected, then open what it produced. */
 async function startOnThisDevice(choices: SetupChoices): Promise<void> {
+  await remoteSchema.reset();
   await invoke("db_close");
   await invoke("db_open", {});
   const setup = await completeFirstRun(db, {
@@ -6005,15 +6061,19 @@ async function start(): Promise<void> {
       const payload = parseZamPairPayload(stored);
       currentPairing = payload;
       currentUserId = payload.learner.userId;
+      remoteStartupIncomplete = true;
       showApp(payload);
       await connect(payload, false);
       return;
     } catch (error) {
+      const message = errorMessage(error);
+      if (classifySyncError(message) === "auth") {
+        remoteStartupIncomplete = false;
+        promptRepair(tf("token_expired_repair", { message }));
+        return;
+      }
       showPairing(false);
-      setPairingStatus(
-        tf("stored_pairing_failed", { error: errorMessage(error) }),
-        true,
-      );
+      setPairingStatus(tf("stored_pairing_failed", { error: message }), true);
       return;
     }
   }
@@ -6052,11 +6112,21 @@ function lookAgain(): void {
   void reminderNotes.recount();
 }
 window.addEventListener("online", () => {
-  if (currentPairing && currentUserId && !remoteSchema.isReady()) {
-    void remoteSchema.ensure(showUpgrade).then(lookAgain, lookAgain);
-    return;
-  }
-  lookAgain();
+  void recoverRemoteOnline({
+    hasPairing: () => Boolean(currentPairing),
+    isStartupIncomplete: () => remoteStartupIncomplete,
+    isSchemaReady: () => remoteSchema.isReady(),
+    resumeStartup: resumeRemoteStartup,
+    ensureSchema: () => remoteSchema.ensure(showUpgrade),
+    refreshDashboard: async () => {
+      if (currentUserId) await refresh(currentUserId);
+    },
+    lookAgain,
+    setOnline: setRemoteOnline,
+    setOffline: setRemoteOffline,
+    promptAuthRepair: (message) =>
+      promptRepair(tf("token_expired_repair", { message })),
+  });
 });
 window.addEventListener("focus", () => {
   window.setTimeout(() => void takeSharedImport(), 150);

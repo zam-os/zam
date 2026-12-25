@@ -738,6 +738,26 @@ describe("multi-statement migration guards", () => {
     expect(row.editorial_state).toBe("deprecated");
     await db.close();
   });
+
+  it("never lowers zam_schema_version when a newer client writes it mid-migration", async () => {
+    const db = await openDatabase({
+      dbPath: join(tempDir(), "monotonic-marker.db"),
+      initialize: true,
+      useConfiguredCloud: false,
+    });
+    const newer = CURRENT_SCHEMA_VERSION + 2;
+    await db
+      .prepare("UPDATE zam_schema_version SET version = ? WHERE singleton = 1")
+      .run(newer);
+
+    await applySchemaAndMigrations(db);
+
+    const row = (await db
+      .prepare("SELECT version FROM zam_schema_version WHERE singleton = 1")
+      .get()) as { version: number };
+    expect(row.version).toBe(newer);
+    await db.close();
+  });
 });
 
 /**
