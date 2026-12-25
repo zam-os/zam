@@ -9,7 +9,7 @@ tags:
   - data-model
   - privacy
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/habits.md"
-timestamp: 2026-12-23T14:40:00.000Z
+timestamp: 2026-12-25T10:18:00.000Z
 ---
 
 A habit is something a learner wants to hold on to every day, such as a short
@@ -102,8 +102,10 @@ so a change from another device survives. A tap just after midnight counts for
 the day on screen. When the app or its window wakes up on another day, the old list goes away
 before the new one is read, and a late answer does not bring it back
 (`isHabitDayOver`), so yesterday's ticks cannot pass for today's. If nothing
-can be read, the page says so and offers to try again. A paired library without
-habit tables shows no habits: the phone does not migrate it, the computer does.
+can be read, the page says so and offers to try again. When a phone connects to
+a paired server library, it runs the schema migrations itself so habits appear
+without a desktop step; if the habit tables are still absent (for instance after
+an interrupted upgrade), the page keeps habits hidden.
 
 # Through the bridge
 
@@ -147,5 +149,5 @@ the last time ZAM was open on this phone.
 
 - [ADR 2026-12-22 — Habit Tracker](../adr/2026-12-22-habit-tracker.md)
 - [Belief: Free Capacity](../../beliefs/free-capacity/README.md)
-- Code: `src/kernel/habits/habit.ts`, `src/kernel/habits/starters.ts`, `src/kernel/db/schema.ts` (`HABIT_TABLES`, `PERSONAL_ONLY_TABLES`), `src/kernel/db/snapshot.ts`, `src/cli/deploy/team-provision.ts`, `src/cli/commands/bridge.ts`, `src/bridge/habits.ts`, `desktop/src/habits/`, `mobile/src/habits-source.ts`, `mobile/src/reminder.ts`
-- Tests: `tests/kernel/habits.test.ts`, `tests/kernel/postgres-team.test.ts`, `tests/cli/bridge-habits.test.ts`, `tests/desktop/habits-today.test.ts`, `tests/mobile/habits-view.test.ts`, `tests/mobile/habits-painter.test.ts`, `tests/mobile/reminder.test.ts`
+- Code: `src/kernel/habits/habit.ts`, `src/kernel/habits/starters.ts`, `src/kernel/db/schema.ts` (`HABIT_TABLES`, `PERSONAL_ONLY_TABLES`), `src/kernel/db/snapshot.ts`, `src/cli/deploy/team-provision.ts`, `src/cli/commands/bridge.ts`, `src/bridge/habits.ts`, `desktop/src/habits/`, `mobile/src/habits-source.ts`, `mobile/src/setup/remote-schema.ts`, `mobile/src/reminder.ts`
+- Tests: `tests/kernel/habits.test.ts`, `tests/kernel/postgres-team.test.ts`, `tests/cli/bridge-habits.test.ts`, `tests/desktop/habits-today.test.ts`, `tests/mobile/habits-view.test.ts`, `tests/mobile/habits-painter.test.ts`, `tests/mobile/remote-schema.test.ts`, `tests/mobile/reminder.test.ts`

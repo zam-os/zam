@@ -70,6 +70,9 @@ const DE: Messages = {
   upgrade_failed:
     "Umzug fehlgeschlagen: {error}. Du lernst weiter auf diesem Gerät.",
   upgrade_already: "Du lernst bereits auf einer Server-Datenbank.",
+  upgrade_busy: "Ein anderer Verbindungswechsel läuft noch. Bitte kurz warten.",
+  upgrade_not_local:
+    "Der Lernbereich auf diesem Gerät ist gerade nicht aktiv. Bitte schließe zuerst die andere Verbindung ab.",
   // AI connect (ADR 2026-07-24 §5)
   local_ai_heading: "Lokale KI",
   local_ai_desc:
@@ -337,6 +340,7 @@ const DE: Messages = {
   learner_label: "Lernender",
   opening_server_db: "Verbinde mit Server-Datenbank (online)…",
   syncing: "Prüfe Server-Verbindung…",
+  upgrading_server_db: "Datenbank wird aktualisiert…",
   synced: "Online",
   offline: "Offline",
   sync_retry: "Synchronisierung wiederholt (Versuch {attempt}): {error}",
@@ -730,6 +734,10 @@ const EN: Messages = {
   upgrade_failed:
     "The move failed: {error}. You are still learning on this device.",
   upgrade_already: "You are already learning on a server database.",
+  upgrade_busy:
+    "Another connection switch is still in progress. Please wait a moment.",
+  upgrade_not_local:
+    "The on-device library is not currently active. Finish the other connection first.",
   local_ai_heading: "Local AI",
   local_ai_desc:
     "Choose per task whether ZAM prefers the model on this device. Anything this device cannot do says so.",
@@ -984,6 +992,7 @@ const EN: Messages = {
   learner_label: "Learner",
   opening_server_db: "Connecting to the server database (online)…",
   syncing: "Checking server connection…",
+  upgrading_server_db: "Updating database…",
   synced: "Online",
   offline: "Offline",
   sync_retry: "Sync retried (attempt {attempt}): {error}",

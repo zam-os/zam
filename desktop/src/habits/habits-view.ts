@@ -225,8 +225,9 @@ interface Line {
 type Outcome = "done" | "left" | { failure: unknown };
 
 /**
- * A paired library that no newer ZAM has opened yet has no habit tables, and a
- * team library has no habits. There is nothing to show, and nothing is wrong.
+ * A library whose habit tables are still missing (for example before a remote
+ * schema upgrade could finish) or a team library has no habits. There is
+ * nothing to show, and nothing is wrong.
  */
 function hasNoHabits(failure: unknown): boolean {
   if (failure instanceof HabitRuleError) return failure.code === "team_library";

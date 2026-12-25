@@ -18,10 +18,12 @@ import {
 import { starterCards } from "../../mobile/src/setup/starter-content.js";
 import {
   REMOTE_NOT_EMPTY,
+  SOURCE_NOT_LOCAL,
   upgradeToServerDatabase,
 } from "../../mobile/src/setup/upgrade.js";
 import { applySchemaAndMigrations } from "../../src/kernel/db/provision.js";
 import type { Database } from "../../src/kernel/db/types.js";
+import { createHabit } from "../../src/kernel/habits/habit.js";
 import { buildReviewQueue } from "../../src/kernel/scheduler/queue.js";
 import { createTauriInvokeStub } from "../helpers/tauri-invoke-stub.js";
 
@@ -257,5 +259,62 @@ describe("upgradeToServerDatabase", { timeout: PROVISIONING_TIMEOUT }, () => {
       },
     });
     expect(openRemote).toHaveBeenCalledTimes(1);
+  });
+
+  it("refuses to move when the active connection is not local so server B rows never reach server C", async () => {
+    const workspace = dir();
+    const localDb = open(join(workspace, "local.db"));
+    const serverBDb = open(join(workspace, "server-b.db"));
+    const serverCPath = join(workspace, "server-c.db");
+
+    await completeFirstRun(localDb, {
+      locale: "de",
+      persona: "private",
+      starterCards: starterCards("de"),
+    });
+    await createHabit(localDb, { userId: LOCAL_USER_ID, title: "Local habit" });
+
+    await applySchemaAndMigrations(serverBDb);
+    await serverBDb
+      .prepare(
+        `INSERT INTO user_config (key, value) VALUES ('user.id', 'server-b-user')`,
+      )
+      .run();
+    await createHabit(serverBDb, {
+      userId: "server-b-user",
+      title: "Server B habit",
+    });
+
+    const openRemote = vi.fn(async () => open(serverCPath));
+    const reopenLocal = vi.fn(async () => localDb);
+
+    // Even if the shared handle currently points to remote server B, describeLocal
+    // catches it before reading any snapshot rows or opening C.
+    const result = await upgradeToServerDatabase(
+      {
+        local: serverBDb,
+        describeLocal: async () => ({ mode: "remote" }),
+        openRemote,
+        reopenLocal,
+      },
+      {
+        url: "libsql://c.turso.io",
+        authToken: "token-c",
+      },
+    );
+
+    expect(result.ok).toBe(false);
+    expect(result.error).toBe(SOURCE_NOT_LOCAL);
+    expect(openRemote).not.toHaveBeenCalled();
+    expect(reopenLocal).not.toHaveBeenCalled();
+
+    // Server C never received a single table or row from B.
+    const serverCDb = open(serverCPath);
+    const tables = (await serverCDb
+      .prepare(
+        `SELECT COUNT(*) AS n FROM sqlite_master WHERE type='table' AND name='habits'`,
+      )
+      .get()) as { n: number };
+    expect(Number(tables.n)).toBe(0);
   });
 });

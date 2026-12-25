@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-25
+
+- **Update** — [Standalone Mobile Libraries](mobile-standalone-libraries.md)
+- **Update** — [Habits](habits.md)
+
 ## 2026-12-23
 
 - **Update** — [Habits](habits.md)
