@@ -24,17 +24,17 @@ All phases ship in one pull request (one commit per phase, per `AGENTS.md`).
 
 ## Phase 2 — Kernel
 
-- [ ] `src/kernel/habits/starters.ts`: add `rhythm` to every starter and add
+- [x] `src/kernel/habits/starters.ts`: add `rhythm` to every starter and add
   the 7 cleaning-plan starters (4 weekly, 3 monthly; 4 preselected) in all 7
   languages with verified `meister-klarheit-ordnung` lesson links.
-- [ ] `src/kernel/habits/habit.ts` and `src/kernel/index.ts`:
+- [x] `src/kernel/habits/habit.ts` and `src/kernel/index.ts`:
   - Support `daily`, `weekly` (ISO week Mon–Sun, 4-week window) and `monthly`
     (calendar month, 4-month window) while still skipping unknown rhythms.
   - Per-rhythm active limits (`9` daily, `6` weekly, `6` monthly).
   - `checked_today` on `HabitToday` and `selectTodayChores` (`TODAY_CHORE_LIMIT = 2`).
   - Period-aware `setHabitCheck`, `readDay` query window, `createHabit` with
     optional `rhythm`, and per-rhythm starter ordering in `adoptHabitStarters`.
-- [ ] Tests in `tests/kernel/habits.test.ts` covering starters, ISO week and
+- [x] Tests in `tests/kernel/habits.test.ts` covering starters, ISO week and
   month boundaries, leap year, DST, flight west, ticking/unticking across days
   in a period, past-period ticks, pause/resume, per-rhythm caps, `selectTodayChores`,
   unknown future rhythms, snapshots, and team-library refusal.
