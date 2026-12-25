@@ -10,7 +10,7 @@ tags:
   - offline
   - academy
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/mobile-standalone-libraries.md"
-timestamp: 2026-12-25T10:18:00.000Z
+timestamp: 2026-12-25T15:19:14.000Z
 ---
 
 ZAM Mobile is a standalone learning app on Android and iOS. An unpaired first
@@ -29,6 +29,14 @@ A local library and a server-backed library are two explicit modes. Local mode
 has no upstream, hides synchronization controls, and rejects `db_sync` rather
 than claiming to be synchronized. QR pairing remains available as an explicit
 takeover for a learner who already has a server-backed ZAM library.
+
+When a learner pairs by QR code or enters the connection details manually,
+Mobile checks the new library and loads its dashboard before saving the
+pairing. If either check or the save fails, Mobile tries to reopen the
+previous library. Once the save succeeds, the new library stays selected
+even if loading the review session fails. Mobile retries that session on
+the saved library when connectivity returns or the learner taps **Sync now**.
+Rejected credentials prompt the learner to pair again.
 
 Moving a local library to a server database is a learner-chosen multi-device
 upgrade. ZAM exports a portable snapshot before opening the remote, provisions

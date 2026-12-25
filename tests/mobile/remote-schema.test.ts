@@ -27,9 +27,14 @@ import {
 import { messageKeys, t, tf } from "../../mobile/src/i18n.js";
 import { createTauriDatabase } from "../../mobile/src/provider.js";
 import {
+  MOBILE_REVIEW_STORAGE_KEY,
+  MobileReviewSession,
+} from "../../mobile/src/review-session.js";
+import {
   type ConnectionTurn,
   createConnectionCoordinator,
   createRemoteSchemaUpgrader,
+  finishRemoteStartup,
   recoverRemoteOnline,
   toggleHabitsShown,
 } from "../../mobile/src/setup/remote-schema.js";
@@ -46,6 +51,8 @@ import {
 } from "../../src/kernel/db/provision.js";
 import type { Database } from "../../src/kernel/db/types.js";
 import { createHabit, getHabitDay } from "../../src/kernel/habits/habit.js";
+import { ensureCard } from "../../src/kernel/models/card.js";
+import { createToken } from "../../src/kernel/models/token.js";
 import {
   createTauriInvokeStub,
   type TauriInvokeStub,
@@ -689,19 +696,24 @@ describe("createConnectionCoordinator", {
       target: "B" | "C",
       opts: { holdSave?: boolean; failOpen?: boolean } = {},
     ) =>
-      coordinator.run("manual", async (turn) => {
+      coordinator.run("manual", async () => {
         const previousPairing = currentPairing;
         try {
           if (opts.failOpen) throw new Error(`cannot open ${target}`);
           activeLibrary = target;
-          if (opts.holdSave) {
-            saveBStarted.release();
-            await releaseSaveB.promise;
-          }
-          savedPairing = target;
-          // Commit point: persisted pairing updates currentPairing immediately.
-          currentPairing = target;
-          if (turn.isSuperseded()) return;
+          await finishRemoteStartup({
+            async savePairing() {
+              if (opts.holdSave) {
+                saveBStarted.release();
+                await releaseSaveB.promise;
+              }
+              savedPairing = target;
+            },
+            selectPairing() {
+              currentPairing = target;
+            },
+            restoreSession: async () => {},
+          });
         } catch {
           activeLibrary = previousPairing;
         }
@@ -710,6 +722,7 @@ describe("createConnectionCoordinator", {
     // 1. User submits B; pairing_save(B) is in flight.
     const pairB = pair("B", { holdSave: true });
     await saveBStarted.promise;
+    expect(currentPairing).toBe("A");
 
     // 2. Submitting C while B is still saving is rejected as busy.
     const overlappingC = await pair("C", { failOpen: true });
@@ -729,6 +742,130 @@ describe("createConnectionCoordinator", {
     expect(currentPairing).toBe("B");
     expect(activeLibrary).toBe("B");
   });
+});
+
+describe("finishRemoteStartup", { timeout: PROVISIONING_TIMEOUT }, () => {
+  it("propagates a failed save for rollback before selecting the new library", async () => {
+    const selectPairing = vi.fn();
+    const restoreSession = vi.fn(async () => {});
+    await expect(
+      finishRemoteStartup({
+        async savePairing() {
+          throw new Error("keychain unavailable");
+        },
+        selectPairing,
+        restoreSession,
+      }),
+    ).rejects.toThrow("keychain unavailable");
+    expect(selectPairing).not.toHaveBeenCalled();
+    expect(restoreSession).not.toHaveBeenCalled();
+  });
+
+  it.each([
+    { source: "A", query: "FROM sessions", recovery: "retry" },
+    { source: "A", query: "FROM sessions", recovery: "restart" },
+    { source: "B", query: "FROM session_steps", recovery: "retry" },
+  ])(
+    "keeps B on $recovery after an interrupted lookup of a session from $source",
+    async ({ source, query, recovery }) => {
+      const a = openStub();
+      const b = openStub();
+      await applySchemaAndMigrations(a.db);
+      await applySchemaAndMigrations(b.db);
+      const previous = source === "A" ? a : b;
+      const token = await createToken(previous.db, {
+        slug: "session-source",
+        concept: source,
+        domain: "test",
+        bloom_level: 1,
+        question: "Which library?",
+      });
+      await ensureCard(previous.db, token.id, "me");
+      const data = new Map<string, string>();
+      const storage = {
+        getItem: (key: string) => data.get(key) ?? null,
+        setItem: (key: string, value: string) => data.set(key, value),
+        removeItem: (key: string) => data.delete(key),
+      };
+      const original = new MobileReviewSession(previous.db, storage);
+      expect(await original.start("me", { maxNew: 1 })).toBe(true);
+      const snapshot = data.get(MOBILE_REVIEW_STORAGE_KEY);
+      let saved = previous.stub;
+      let selected = previous.stub;
+      const handle = createSwitchableTauriDb(selected);
+      const session = new MobileReviewSession(handle.db, storage);
+      handle.switchTo(b.stub);
+      handle.setIntercept(async (target, command, args) => {
+        if (command === "db_query" && String(args?.sql).includes(query)) {
+          throw new Error("connection interrupted");
+        }
+        return target.invoke(command, args);
+      });
+
+      // Only a rejection would send applyPairing back to A.
+      const result = await finishRemoteStartup({
+        async savePairing() {
+          saved = b.stub;
+        },
+        selectPairing() {
+          selected = b.stub;
+        },
+        async restoreSession() {
+          await session.restore("me");
+        },
+      });
+      expect(result).toMatchObject({
+        retryStartup: true,
+        error: { kind: "transient", message: "connection interrupted" },
+      });
+      expect(selected).toBe(b.stub);
+      expect(saved).toBe(b.stub);
+      expect(data.get(MOBILE_REVIEW_STORAGE_KEY)).toBe(snapshot);
+      // The session can already appear active while its steps are still missing.
+      expect(session.active).toBe(source === "B");
+
+      handle.setIntercept(null);
+      const resumed =
+        recovery === "restart"
+          ? new MobileReviewSession(handle.db, storage)
+          : session;
+      const recovered = await finishRemoteStartup({
+        selectPairing() {
+          handle.switchTo(recovery === "restart" ? saved : selected);
+        },
+        async restoreSession() {
+          await resumed.restore("me");
+        },
+      });
+      expect(recovered.retryStartup).toBe(false);
+      expect(recovered.error).toBeUndefined();
+      // The learner ID matches in both libraries. Only B's own session resumes.
+      expect(resumed.currentItem?.tokenId).toBe(
+        source === "B" ? token.id : undefined,
+      );
+      expect(data.has(MOBILE_REVIEW_STORAGE_KEY)).toBe(source === "B");
+    },
+  );
+
+  it.each(["sync", "restore"])(
+    "requests repair if credentials are rejected during %s",
+    async (step) => {
+      const auth = new SyncError("auth", "403 Forbidden");
+      const result = await finishRemoteStartup({
+        syncError: step === "sync" ? auth : undefined,
+        selectPairing() {},
+        async restoreSession() {
+          throw new Error(
+            step === "sync" ? "connection interrupted" : auth.message,
+          );
+        },
+      });
+      expect(result).toMatchObject({
+        retryStartup: false,
+        error: { kind: "auth", message: auth.message },
+      });
+    },
+  );
 });
 
 describe("recoverRemoteOnline", { timeout: PROVISIONING_TIMEOUT }, () => {
@@ -1086,12 +1223,16 @@ describe("mobile remote schema upgrade wiring", () => {
     }
 
     const connectIdx = main.indexOf("async function connect(");
-    const body = main.slice(connectIdx, connectIdx + 2600);
+    const body = main.slice(
+      connectIdx,
+      main.indexOf("async function applyPairing(", connectIdx),
+    );
     const resetIdx = body.indexOf("await remoteSchema.reset()");
     const syncIdx = body.indexOf("await synchronize(");
     const ensureIdx = body.indexOf("await remoteSchema.ensure(");
     const refreshIdx = body.indexOf("await refresh(payload.learner.userId)");
-    const saveIdx = body.indexOf('await invoke("pairing_save"');
+    const finishIdx = body.indexOf("await finishRemoteStartup(");
+    const saveIdx = body.indexOf('"pairing_save"');
     const commitIdx = body.indexOf("currentPairing = payload;", saveIdx);
     const afterSaveSupersededIdx = body.indexOf(
       "if (superseded()) return;",
@@ -1102,9 +1243,20 @@ describe("mobile remote schema upgrade wiring", () => {
     expect(syncIdx).toBeGreaterThan(resetIdx);
     expect(ensureIdx).toBeGreaterThan(syncIdx);
     expect(refreshIdx).toBeGreaterThan(ensureIdx);
-    expect(saveIdx).toBeGreaterThan(refreshIdx);
+    expect(finishIdx).toBeGreaterThan(refreshIdx);
+    expect(saveIdx).toBeGreaterThan(finishIdx);
     expect(commitIdx).toBeGreaterThan(saveIdx);
     expect(afterSaveSupersededIdx).toBeGreaterThan(commitIdx);
+    expect(body.indexOf("await restoreReviewSession(")).toBeGreaterThan(
+      afterSaveSupersededIdx,
+    );
+    const settings = main.slice(
+      main.indexOf("async function refreshStudyLearningSettings("),
+      main.indexOf("async function saveStudyLearningSettings("),
+    );
+    expect(settings).toContain(
+      "reviewSession.active && !remoteStartupIncomplete",
+    );
 
     for (const fn of [
       "async function resumeRemoteStartup(",
@@ -1141,6 +1293,10 @@ describe("mobile remote schema upgrade wiring", () => {
       main.indexOf('resyncButton.addEventListener("click"'),
       main.indexOf("async function openLocalLibrary"),
     );
+    expect(resync).toContain("if (remoteStartupIncomplete)");
+    const resumeIdx = resync.indexOf("await resumeRemoteStartup()");
+    expect(resumeIdx).toBeGreaterThan(-1);
+    expect(resync.indexOf("await synchronize(")).toBeGreaterThan(resumeIdx);
     expect(resync).toContain("remoteSchema.ensure(");
 
     const toggle = main.slice(
@@ -1161,6 +1317,7 @@ describe("mobile remote schema upgrade wiring", () => {
   it("defines the upgrading and switch-guard status texts in both German and English", () => {
     for (const key of [
       "upgrading_server_db",
+      "paired_session_retry",
       "upgrade_busy",
       "upgrade_not_local",
     ]) {

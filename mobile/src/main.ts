@@ -257,6 +257,7 @@ import {
   type ConnectionTurn,
   createConnectionCoordinator,
   createRemoteSchemaUpgrader,
+  finishRemoteStartup,
   recoverRemoteOnline,
   toggleHabitsShown,
 } from "./setup/remote-schema.js";
@@ -1556,7 +1557,9 @@ async function refreshStudyLearningSettings(): Promise<void> {
     }
     currentLearningSettings = settings;
     renderStudyLearningSettings(currentLearningSettings);
-    if (reviewSession.active) renderCurrentReview();
+    // A previous restore may have loaded a snapshot but not its completed
+    // steps. Let restoreReviewSession verify the current card before rendering.
+    if (reviewSession.active && !remoteStartupIncomplete) renderCurrentReview();
   } catch (error) {
     if (
       epoch !== learningSettingsEpoch ||
@@ -3879,7 +3882,12 @@ function setRemoteOffline(error: unknown): void {
   remoteDashboardRecoveryNeeded = true;
   connection.textContent = t("offline");
   connection.classList.add("offline");
-  setStatus(tf("offline_sync_failed", { error: errorMessage(error) }), true);
+  setStatus(
+    remoteStartupIncomplete
+      ? t("paired_session_retry")
+      : tf("offline_sync_failed", { error: errorMessage(error) }),
+    true,
+  );
 }
 
 async function resumeRemoteStartup(): Promise<void> {
@@ -3900,8 +3908,12 @@ async function resumeRemoteStartup(): Promise<void> {
         promptRepair(tf("token_expired_repair", { message }));
         return;
       }
-      showPairing(false);
-      setPairingStatus(tf("stored_pairing_failed", { error: message }), true);
+      if (nav.currentRoot() === "pairing") {
+        setPairingStatus(tf("stored_pairing_failed", { error: message }), true);
+      } else {
+        // Keep the dashboard and its retry button available after a failed retry.
+        setRemoteOffline(error);
+      }
     }
   });
 }
@@ -3965,32 +3977,35 @@ async function connect(
   currentUserId = payload.learner.userId;
   await refresh(payload.learner.userId);
   if (superseded()) return;
-  if (requireInitialSync) {
-    if (superseded()) return;
-    await invoke("pairing_save", {
-      payload: serializeZamPairPayload(payload),
-    });
-    // Commit point: once persisted, the next launch will open `payload`, so
-    // `currentPairing` and `currentUserId` must reflect it immediately before
-    // any supersession exit so rollback stays consistent with stored state.
-    currentPairing = payload;
-    currentUserId = payload.learner.userId;
-    if (superseded()) return;
-  }
-  currentPairing = payload;
-  showApp(payload);
-  await refreshStudyLearningSettings();
+  const { error, retryStartup } = await finishRemoteStartup({
+    syncError,
+    savePairing: requireInitialSync
+      ? () =>
+          invoke<void>("pairing_save", {
+            payload: serializeZamPairPayload(payload),
+          })
+      : undefined,
+    selectPairing() {
+      currentPairing = payload;
+      remoteStartupIncomplete = true;
+    },
+    async restoreSession() {
+      if (superseded()) return;
+      showApp(payload);
+      await refreshStudyLearningSettings();
+      if (superseded()) return;
+      await restoreReviewSession(payload.learner.userId);
+      if (superseded()) return;
+      await takeSharedImport();
+      if (!superseded()) openPendingImport();
+    },
+  });
   if (superseded()) return;
-  await restoreReviewSession(payload.learner.userId);
-  if (superseded()) return;
-  await takeSharedImport();
-  if (superseded()) return;
-  openPendingImport();
-  remoteStartupIncomplete = false;
-  if (syncError?.kind === "auth") {
-    promptRepair(tf("token_expired_repair", { message: syncError.message }));
-  } else if (syncError) {
-    setRemoteOffline(syncError);
+  remoteStartupIncomplete = retryStartup;
+  if (error?.kind === "auth") {
+    promptRepair(tf("token_expired_repair", { message: error.message }));
+  } else if (error) {
+    setRemoteOffline(error);
   } else {
     setRemoteOnline();
   }
@@ -4716,6 +4731,10 @@ resyncButton.addEventListener("click", async () => {
   if (!currentUserId || connectionCoordinator.isBusy()) return;
   resyncButton.disabled = true;
   try {
+    if (remoteStartupIncomplete) {
+      await resumeRemoteStartup();
+      return;
+    }
     setStatus(t("syncing"));
     await synchronize((message) => setStatus(message, true));
     if ((await remoteSchema.ensure(showUpgrade)).status === "cancelled") return;

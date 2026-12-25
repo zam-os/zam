@@ -305,6 +305,31 @@ export function createConnectionCoordinator(options?: {
   };
 }
 
+/**
+ * Saving the pairing is the last step that may roll back to the old library.
+ * A stored pairing skips the save. In either case, a failed session restore
+ * belongs to the selected library and must be retried there.
+ */
+export async function finishRemoteStartup(deps: {
+  syncError?: SyncError;
+  savePairing?(): Promise<void>;
+  selectPairing(): void;
+  restoreSession(): Promise<void>;
+}): Promise<{ error?: SyncError; retryStartup: boolean }> {
+  if (deps.savePairing) await deps.savePairing();
+  deps.selectPairing();
+  try {
+    await deps.restoreSession();
+    return { error: deps.syncError, retryStartup: false };
+  } catch (error) {
+    // A stored pairing can reach restoration after a failed sync. Retrying
+    // cannot fix rejected credentials, even if the session read timed out.
+    const failure =
+      deps.syncError?.kind === "auth" ? deps.syncError : toSyncError(error);
+    return { error: failure, retryStartup: failure.kind === "transient" };
+  }
+}
+
 export interface RemoteOnlineRecoveryDeps {
   hasPairing(): boolean;
   isStartupIncomplete(): boolean;

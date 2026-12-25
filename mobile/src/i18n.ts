@@ -334,6 +334,8 @@ const DE: Messages = {
   scan_failed: "Scan fehlgeschlagen: {error}",
   stored_pairing_failed:
     "Gespeicherte Kopplung konnte nicht geöffnet werden: {error}",
+  paired_session_retry:
+    "Kopplung gespeichert. Tippe oben auf „Jetzt synchronisieren“ (↻), um die Sitzung erneut zu laden.",
   // Top bar / status
   resync_aria: "Jetzt synchronisieren",
   settings_aria: "Einstellungen",
@@ -987,6 +989,8 @@ const EN: Messages = {
   camera_open: "Camera open — hold the whole QR code in view.",
   scan_failed: "Scan failed: {error}",
   stored_pairing_failed: "Could not open the stored pairing: {error}",
+  paired_session_retry:
+    "Pairing saved. Tap “Sync now” (↻) at the top to reload your session.",
   resync_aria: "Sync now",
   settings_aria: "Settings",
   learner_label: "Learner",
