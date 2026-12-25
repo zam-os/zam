@@ -98,3 +98,4 @@ Status: `Draft` → `Proposed` → `Accepted` → `Implemented` (or `Partially i
 | [2026-11-25](2026-11-25-private-academy-providers.md) | Private Academy Providers: Packages Behind a Login, Enrolled Like the ZAM Academy | Implemented — PR #500; live check run, lesson sign-in and „Fehler melden“ open |
 | [2026-12-03](2026-12-03-learning-paths-and-shared-knowledge.md) | Learning Paths from Onboarded Packages, Shared Knowledge Elements and Curriculum Versions | Proposed |
 | [2026-12-22](2026-12-22-habit-tracker.md) | Habit Tracker: A Few Daily Habits Beside the Cards | Accepted — implemented; the check on a phone is open |
+| [2026-12-25](2026-12-25-cleaning-plan.md) | Cleaning Plan: Weekly and Monthly Chores Beside the Daily Habits | Accepted — implemented; the check on a phone is open |
