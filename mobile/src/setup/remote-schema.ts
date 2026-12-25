@@ -305,6 +305,63 @@ export function createConnectionCoordinator(options?: {
   };
 }
 
+export type RemoteStartupResumeOutcome =
+  | "none"
+  | "active"
+  | "completed"
+  | "failed"
+  | "skipped";
+
+export type ReviewStartGate = "start" | "handled" | "blocked";
+
+/**
+ * Saving the pairing is the last step that may roll back to the old library.
+ * A stored pairing skips the save. In either case, a failed session restore
+ * belongs to the selected library and must be retried there.
+ */
+export async function finishRemoteStartup<T = void>(deps: {
+  syncError?: SyncError;
+  savePairing?(): Promise<void>;
+  selectPairing(): void;
+  restoreSession(): Promise<T>;
+}): Promise<{ value?: T; error?: SyncError; retryStartup: boolean }> {
+  if (deps.savePairing) await deps.savePairing();
+  deps.selectPairing();
+  try {
+    const value = await deps.restoreSession();
+    return { value, error: deps.syncError, retryStartup: false };
+  } catch (error) {
+    // A stored pairing can reach restoration after a failed sync. Retrying
+    // cannot fix rejected credentials, even if the session read timed out.
+    const failure =
+      deps.syncError?.kind === "auth" ? deps.syncError : toSyncError(error);
+    return { error: failure, retryStartup: failure.kind === "transient" };
+  }
+}
+
+/**
+ * Before starting a new review on a paired server library, finish any
+ * interrupted startup first so an unfinished session snapshot is restored
+ * rather than overwritten and `remoteStartupIncomplete` cannot stay armed
+ * underneath an active review.
+ */
+export async function prepareRemoteReviewStart(deps: {
+  isConnectionBusy(): boolean;
+  isStartupIncomplete(): boolean;
+  resumeStartup(): Promise<RemoteStartupResumeOutcome>;
+}): Promise<ReviewStartGate> {
+  if (deps.isConnectionBusy()) return "blocked";
+  if (!deps.isStartupIncomplete()) return "start";
+  const outcome = await deps.resumeStartup();
+  if (outcome === "active" || outcome === "completed") {
+    return "handled";
+  }
+  if (outcome === "none" && !deps.isStartupIncomplete()) {
+    return "start";
+  }
+  return "blocked";
+}
+
 export interface RemoteOnlineRecoveryDeps {
   hasPairing(): boolean;
   isStartupIncomplete(): boolean;
@@ -314,7 +371,7 @@ export interface RemoteOnlineRecoveryDeps {
   /** True while an exclusive connection switch (pairing/upgrade/startup) is running. */
   isConnectionBusy?(): boolean;
   /** Re-run full startup connect when boot failed on a stored pairing. */
-  resumeStartup(): Promise<void>;
+  resumeStartup(): Promise<unknown>;
   ensureSchema(): Promise<RemoteSchemaOutcome>;
   refreshDashboard(): Promise<void>;
   lookAgain(): void;

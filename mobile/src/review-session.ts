@@ -279,7 +279,17 @@ export class MobileReviewSession {
     return true;
   }
 
+  /**
+   * Drop the in-memory session handle without erasing the persisted snapshot.
+   * Used when switching libraries so a failed or pending restore cannot expose
+   * the previous library's session through `active`.
+   */
+  detach(): void {
+    this.snapshot = null;
+  }
+
   async restore(userId: string): Promise<MobileReviewRestoreResult> {
+    this.snapshot = null;
     const snapshot = parseSnapshot(
       this.storage.getItem(MOBILE_REVIEW_STORAGE_KEY),
     );
@@ -299,34 +309,40 @@ export class MobileReviewSession {
       this.clear();
       return { kind: "none" };
     }
+
+    if (!session.completed_at) {
+      const completed = (await this.db
+        .prepare(
+          "SELECT token_id FROM session_steps WHERE session_id = ? AND rating IS NOT NULL",
+        )
+        .all(snapshot.sessionId)) as { token_id: string }[];
+      const completedTokenIds = new Set(completed.map((row) => row.token_id));
+      while (
+        snapshot.currentIndex < snapshot.items.length &&
+        completedTokenIds.has(snapshot.items[snapshot.currentIndex].tokenId)
+      ) {
+        snapshot.currentIndex += 1;
+        this.resetCardAnswer(snapshot);
+      }
+    }
+
     this.snapshot = snapshot;
-    if (session.completed_at) {
-      return { kind: "completed", summary: await this.finish() };
+    try {
+      if (session.completed_at || !this.currentItem) {
+        return { kind: "completed", summary: await this.finish() };
+      }
+      await this.admitCurrent();
+      if (!this.currentItem) {
+        return { kind: "completed", summary: await this.finish() };
+      }
+      this.persist();
+      return { kind: "active" };
+    } catch (error) {
+      // Keep the persisted snapshot intact for retry/restart, but never expose
+      // an unverified or partially restored session in memory.
+      this.snapshot = null;
+      throw error;
     }
-
-    const completed = (await this.db
-      .prepare(
-        "SELECT token_id FROM session_steps WHERE session_id = ? AND rating IS NOT NULL",
-      )
-      .all(snapshot.sessionId)) as { token_id: string }[];
-    const completedTokenIds = new Set(completed.map((row) => row.token_id));
-    while (
-      snapshot.currentIndex < snapshot.items.length &&
-      completedTokenIds.has(snapshot.items[snapshot.currentIndex].tokenId)
-    ) {
-      snapshot.currentIndex += 1;
-      this.resetCardAnswer(snapshot);
-    }
-
-    if (!this.currentItem) {
-      return { kind: "completed", summary: await this.finish() };
-    }
-    await this.admitCurrent();
-    if (!this.currentItem) {
-      return { kind: "completed", summary: await this.finish() };
-    }
-    this.persist();
-    return { kind: "active" };
   }
 
   /** The current card was answered by tapping one of its fast-check options. */
