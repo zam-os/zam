@@ -23,6 +23,9 @@ import type { Locale } from "./i18n.js";
 /** Whether this device shows habits; on until the learner says "Nicht jetzt". */
 const SHOWN_STORAGE_KEY = "zam.mobile-habits-shown.v1";
 
+/** Whether the cleaning-plan offer below the cards is still shown here. */
+const CLEANING_OFFER_STORAGE_KEY = "zam.mobile-cleaning-offer.v1";
+
 export function readHabitsShown(storage: Pick<Storage, "getItem">): boolean {
   return storage.getItem(SHOWN_STORAGE_KEY) !== "no";
 }
@@ -32,6 +35,19 @@ export function writeHabitsShown(
   on: boolean,
 ): void {
   storage.setItem(SHOWN_STORAGE_KEY, on ? "yes" : "no");
+}
+
+export function readCleaningOfferShown(
+  storage: Pick<Storage, "getItem">,
+): boolean {
+  return storage.getItem(CLEANING_OFFER_STORAGE_KEY) !== "no";
+}
+
+export function writeCleaningOfferShown(
+  storage: Pick<Storage, "setItem">,
+  on: boolean,
+): void {
+  storage.setItem(CLEANING_OFFER_STORAGE_KEY, on ? "yes" : "no");
 }
 
 export function kernelHabitsSource(

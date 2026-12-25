@@ -300,7 +300,9 @@ import {
 } from "../../desktop/src/habits/habits-view.js";
 import {
   kernelHabitsSource,
+  readCleaningOfferShown,
   readHabitsShown,
+  writeCleaningOfferShown,
   writeHabitsShown,
 } from "./habits-source.js";
 import { classifySyncError, SyncError, syncWithRetry } from "./sync.js";
@@ -1223,6 +1225,7 @@ function applyLocale(source: string | null | undefined): void {
   void reminderNotes.translate();
   applyStaticTranslations();
   applySettingsViewMode(settingsViewMode);
+  habits.repaint();
 }
 
 /**
@@ -4514,10 +4517,14 @@ wireExternalLink(habitsPage.why, openUrl);
 const habits: HabitsController = createHabitsController({
   source: kernelHabitsSource(db, () => currentUserId, getLocale),
   locale: getLocale,
-  errorMessage: (error) => habitError(error, { t, tf }),
+  errorMessage: (error, rhythm) => habitError(error, { t, tf }, rhythm),
   shown: {
     get: () => readHabitsShown(localStorage),
     set: (on) => writeHabitsShown(localStorage, on),
+  },
+  cleaningOffer: {
+    get: () => readCleaningOfferShown(localStorage),
+    set: (on) => writeCleaningOfferShown(localStorage, on),
   },
   habitOpen: (habitOpen) => void reminderNotes.note({ habitOpen }),
   paint: createHabitsPainter(

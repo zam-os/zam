@@ -702,11 +702,96 @@ button.chip {
   text-decoration: none;
 }
 
-/* Seven days in one row, each wide enough to hit on a small phone. */
+/* Seven days (or four weeks/months) in one row, each wide enough to hit on a small phone. */
 .habit-days {
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));
   margin: var(--gap-2) calc(-1 * var(--gap-2)) 0;
+}
+
+.habit-days.habit-days--four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* Cleaning plan (ADR 2026-12-25) */
+.habits-chores {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-2);
+  margin-top: var(--gap-3);
+}
+
+#habits-list[hidden] + .habits-chores {
+  margin-top: 0;
+}
+
+.habits-chores-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--gap-1) var(--gap-3);
+  padding: 0 var(--gap-4);
+}
+
+.habits-chores-head .group-title,
+.habits-chores-head .t-footnote {
+  margin: 0;
+}
+
+.habits-chores-note {
+  margin: 0 var(--gap-4);
+}
+
+.habits-chores-toggle {
+  align-self: flex-start;
+  padding: var(--gap-2) var(--gap-4);
+}
+
+.habits-rhythm-group {
+  min-inline-size: 0;
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.habits-rhythm-group legend {
+  margin-bottom: var(--gap-2);
+}
+
+.habits-rhythm-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-2);
+}
+
+.habits-rhythm-option {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--gap-2);
+  min-height: var(--tap);
+  padding: 0 var(--gap-3);
+  border: 1px solid var(--separator);
+  border-radius: var(--radius-control);
+  background: var(--bg-elevated);
+  cursor: pointer;
+}
+
+.habits-rhythm-option:has(input:checked) {
+  border-color: var(--accent);
+}
+
+.habits-rhythm-option:has(input:focus-visible) {
+  outline: 3px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.habits-rhythm-option input {
+  accent-color: var(--accent);
+}
+
+.habits-rhythm-option input:focus-visible {
+  outline: none;
 }
 
 .habit-day {
@@ -721,6 +806,7 @@ button.chip {
   background: none;
   color: inherit;
   font: inherit;
+  text-align: center;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }

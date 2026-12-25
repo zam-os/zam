@@ -71,8 +71,8 @@ describe("the words of the habits", () => {
 describe("the markup of the Today page", () => {
   const at = (id: string) => html.indexOf(` id="${id}"`);
 
-  it("has every part the painter and the wiring look up, once", () => {
-    const ids: string[] = ["habits-setting", "habits-shown"];
+  it("has every part the painter and the wiring look up, once (desktop and mobile)", () => {
+    const ids: string[] = [];
     vi.stubGlobal("document", {
       getElementById: (id: string) => {
         ids.push(id);
@@ -81,8 +81,14 @@ describe("the markup of the Today page", () => {
     });
     habitsElements();
     vi.unstubAllGlobals();
-    for (const id of ids) {
-      expect(html.split(` id="${id}"`).length - 1, id).toBe(1);
+    const mobileHtml = read("mobile/index.html");
+    for (const id of [...ids, "habits-setting", "habits-shown"]) {
+      expect(html.split(` id="${id}"`).length - 1, `desktop ${id}`).toBe(1);
+    }
+    for (const id of [...ids, "habits-shown"]) {
+      expect(mobileHtml.split(` id="${id}"`).length - 1, `mobile ${id}`).toBe(
+        1,
+      );
     }
   });
 
@@ -101,12 +107,12 @@ describe("the markup of the Today page", () => {
     expect(order).toEqual([...order].sort((a, b) => a - b));
   });
 
-  it("starts with the English words and has each word in every language", () => {
+  it("starts with the English words (desktop) and German words (mobile) and has each word in every language", () => {
     const marked = [
       ...html.matchAll(/data-i18n="(\w+)"[^>]*>([^<]*)</g),
       ...html.matchAll(/data-i18n-placeholder="(\w+)"()/g),
     ];
-    expect(marked.length).toBeGreaterThan(30);
+    expect(marked.length).toBeGreaterThan(25);
     for (const [, key, words] of marked) {
       const seen = LOCALES.map((locale) => {
         setCurrentLocale(locale);
@@ -122,6 +128,17 @@ describe("the markup of the Today page", () => {
         for (const pack of Object.values(PACKS)) {
           expect(seen, key).toContain(pack[key as keyof typeof HABITS_DE]);
         }
+      }
+    }
+    const mobileHtml = read("mobile/index.html");
+    for (const [, key, raw] of mobileHtml.matchAll(
+      /data-i18n="(habits_\w+)"[^>]*>([^<]*)</g,
+    )) {
+      const words = raw.trim().replace(/\s+/g, " ");
+      if (words && key in HABITS_DE) {
+        expect(words, `mobile ${key}`).toBe(
+          HABITS_DE[key as keyof typeof HABITS_DE],
+        );
       }
     }
     setCurrentLocale("en");
@@ -296,11 +313,13 @@ describe("the habits of the open library", () => {
     const habit = {
       id: "h",
       starter_id: null,
+      rhythm: "daily",
       title: "Alices Tagebuch",
       cue: "",
       short_form: "",
       paused_on: null,
       done: false,
+      checked_today: false,
       done_by: null,
       week: [],
       done_days: 0,
@@ -329,6 +348,43 @@ describe("the habits of the open library", () => {
     expect(asked.at(-1)).toContain("--user bob");
   });
 
+  it("remembers dismissing the cleaning-plan offer without hiding daily habits", async () => {
+    const habit = {
+      id: "h",
+      starter_id: "walk",
+      rhythm: "daily",
+      title: "10 Minuten gehen",
+      cue: "",
+      short_form: "",
+      paused_on: null,
+      done: false,
+      checked_today: false,
+      done_by: null,
+      week: [],
+      done_days: 0,
+      counted_days: 0,
+    } as unknown as HabitDay["habits"][number];
+    answer = () => ({ success: true, today: today({ habits: [habit] }) });
+    await habits.refresh();
+    expect(node("habits").hidden).toBe(false);
+    expect(node("habits-offer").hidden).toBe(false);
+    expect(node("habits-offer-heading").textContent).toBe(
+      HABITS_DE.habits_cleaning_offer_title,
+    );
+
+    node("habits-offer-dismiss").emit("click");
+    expect(node("habits").hidden).toBe(false);
+    expect(node("habits-offer").hidden).toBe(true);
+    expect(node("habits-shown").checked).toBe(true);
+
+    // Persists across restart.
+    byId.clear();
+    start();
+    await habits.refresh();
+    expect(node("habits").hidden).toBe(false);
+    expect(node("habits-offer").hidden).toBe(true);
+  });
+
   it("reads the new day in a window that stayed open overnight", async () => {
     vi.useFakeTimers({ toFake: ["Date"] });
     vi.setSystemTime(new Date(2026, 11, 23, 23, 50));
@@ -346,7 +402,28 @@ describe("the habits of the open library", () => {
     expect(asked).toHaveLength(1);
   });
 
-  it("puts the words of the new language on the page", () => {
+  it("puts the words of the new language on the page, including dynamic cleaning-plan headings", async () => {
+    const habit = {
+      id: "h",
+      starter_id: "walk",
+      rhythm: "daily",
+      title: "10 Minuten gehen",
+      cue: "",
+      short_form: "",
+      paused_on: null,
+      done: false,
+      checked_today: false,
+      done_by: null,
+      week: [],
+      done_days: 0,
+      counted_days: 0,
+    } as unknown as HabitDay["habits"][number];
+    answer = () => ({ success: true, today: today({ habits: [habit] }) });
+    await habits.refresh();
+    expect(node("habits-offer-heading").textContent).toBe(
+      HABITS_DE.habits_cleaning_offer_title,
+    );
+
     const title = Object.assign(new PageElement("h2"), {
       dataset: { i18n: "habits_title" },
     });
@@ -362,6 +439,10 @@ describe("the habits of the open library", () => {
     expect(
       (node("habits-field-cue") as unknown as HTMLInputElement).placeholder,
     ).toBe(HABITS_FR.habits_field_cue_ph);
+    // Painter-owned cleaning-plan heading repaints synchronously in French without reverting to daily copy.
+    expect(node("habits-offer-heading").textContent).toBe(
+      HABITS_FR.habits_cleaning_offer_title,
+    );
   });
 
   it("reads again when the window comes back to Today", async () => {

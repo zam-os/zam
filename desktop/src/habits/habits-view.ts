@@ -1,5 +1,6 @@
 /**
- * The habits on "Heute" (ADR 2026-12-22), on the phone and in the Studio.
+ * The habits and cleaning plan on "Heute" (ADR 2026-12-22, ADR 2026-12-25),
+ * on the phone and in the Studio.
  *
  * Three pieces. The *source* is the kernel: on Mobile's own database
  * (`mobile/src/habits-source.ts`), or behind the bridge in the Studio
@@ -16,18 +17,22 @@
 
 import {
   HABIT_TEXT_MAX,
-  type Habit,
   type HabitDay,
   type HabitDayState,
   HabitRuleError,
   type HabitToday,
   type HabitWeekDay,
   isHabitDayOver,
-  MAX_ACTIVE_HABITS,
+  MAX_ACTIVE_BY_RHYTHM,
+  type ShownHabit,
 } from "../../../src/kernel/habits/habit.js";
 import {
+  CLEANING_STARTERS,
+  DAILY_HABIT_STARTERS,
+  HABIT_RHYTHMS,
   HABIT_STARTERS,
   type HabitLesson,
+  type HabitRhythm,
   type HabitStarter,
   habitStarter,
   habitStarterText,
@@ -36,11 +41,13 @@ import type { SupportedLocale } from "../../../src/kernel/system/locale.js";
 
 // ── Source ───────────────────────────────────────────────────────────────────
 
-/** What a learner writes about a habit; only the title is required. */
+/** What a learner writes about a habit or chore; only the title is required. */
 export interface HabitDraft {
   title: string;
   cue: string;
   shortForm: string;
+  /** Chosen on creation; omitted when editing an existing item. */
+  rhythm?: HabitRhythm;
 }
 
 export interface HabitsSource {
@@ -63,42 +70,52 @@ export interface HabitsSource {
 /** A starter as the learner reads it. */
 export interface HabitSuggestion {
   id: string;
+  rhythm: HabitRhythm;
   cue: string;
   title: string;
   shortForm: string;
   preselected: boolean;
 }
 
+export type ChooserKind = "daily" | "cleaning";
+
 export type HabitsState =
   /** Switched off, not read yet, or a library without habits. */
   | { view: "hidden"; justDismissed: boolean }
   /** Nothing could be read, so there is nothing to show but that. */
   | { view: "failed" }
-  /** No active habit. */
+  /** No active habit or chore. */
   | { view: "offer" }
-  /** The first choice, by someone who never had a habit. */
+  /** The first choice, for daily habits or the cleaning plan. */
   | {
       view: "choose";
+      kind: ChooserKind;
       suggestions: HabitSuggestion[];
       busy: boolean;
       error: string | null;
     }
-  | { view: "list"; day: HabitDay; error: string | null }
+  | {
+      view: "list";
+      day: HabitDay;
+      showAllChores: boolean;
+      cleaningOffer: boolean;
+      error: string | null;
+    }
   /** The whole list: its order, what is paused, what could be added. */
   | {
       view: "manage";
       day: HabitDay;
       suggestions: HabitSuggestion[];
-      /** The habit that was moved last, for a screen reader. */
-      moved: { title: string; place: number } | null;
+      /** The item that was moved last, within its rhythm, for a screen reader. */
+      moved: { title: string; place: number; of: number } | null;
       busy: boolean;
       error: string | null;
     }
-  /** One habit. */
+  /** One habit or chore. */
   | {
       view: "habit";
-      habit: Habit;
-      /** The last seven days; null while the habit is paused. */
+      habit: ShownHabit;
+      /** History window; null while the item is paused. */
       week: HabitWeekDay[] | null;
       lesson: HabitLesson | null;
       /** The next tap on "Löschen" deletes. */
@@ -106,7 +123,7 @@ export type HabitsState =
       busy: boolean;
       error: string | null;
     }
-  /** The texts of one habit, or of a new one. */
+  /** The texts of one habit or chore, or of a new one. */
   | {
       view: "form";
       habitId: string | null;
@@ -122,7 +139,7 @@ type Manage = { at: "manage" };
 type OneHabit = { at: "habit"; id: string; back: Home | Manage };
 type Place =
   | Home
-  | { at: "choose" }
+  | { at: "choose"; kind: ChooserKind }
   | Manage
   | OneHabit
   | {
@@ -142,6 +159,7 @@ function suggestion(
   const text = habitStarterText(starter, locale);
   return {
     id: starter.id,
+    rhythm: starter.rhythm,
     cue: text.cue,
     title: text.title,
     shortForm: text.short_form,
@@ -166,29 +184,37 @@ export interface HabitsControllerDeps {
   source: HabitsSource;
   locale(): SupportedLocale;
   paint(state: HabitsState): void;
-  errorMessage(error: unknown): string;
+  errorMessage(error: unknown, rhythm?: HabitRhythm): string;
   /** Whether this device shows habits at all. */
   shown: { get(): boolean; set(on: boolean): void };
-  /** For the phone's daily reminder: whether a habit of today is still open. */
+  /** Whether the cleaning-plan offer below the cards is still shown here. */
+  cleaningOffer?: { get(): boolean; set(on: boolean): void };
+  /** For the phone's daily reminder: whether a daily habit of today is open. */
   habitOpen?(open: boolean): void;
 }
 
 export interface HabitsController {
   /** Read again: the tab, the app or the network came back. */
   refresh(): Promise<void>;
+  /** Paint the current state again, e.g. after the language changed. */
+  repaint(): void;
   /** Another library is about to open; nothing of this one may stay. */
   forget(): void;
   /** Tick, or take the tick back; without a day the one on screen. */
   tick(habitId: string, day?: string): Promise<void>;
   hardDay(short: boolean): Promise<void>;
+  /** Unfold or fold the full list of weekly and monthly chores on Today. */
+  toggleShowAllChores(): void;
 
   /** From the offer or the list: the first choice, or the whole list. */
   open(): void;
+  /** From the offer or the cleaning offer: pick chores, or open paused ones. */
+  openCleaning(): void;
   openHabit(habitId: string): void;
   /** The texts of the open habit. */
   openTexts(): void;
-  /** An empty form for a habit of the learner's own. */
-  openNew(): void;
+  /** An empty form for a habit or chore of the learner's own. */
+  openNew(rhythm?: HabitRhythm): void;
   /** One step back, without saving. */
   back(): void;
 
@@ -203,6 +229,8 @@ export interface HabitsController {
 
   /** "Nicht jetzt": hide the habits here and say where they went. */
   dismiss(): void;
+  /** "Nicht jetzt" on the cleaning-plan offer: hides only that offer here. */
+  dismissCleaning(): void;
   setShown(on: boolean): Promise<void>;
 }
 
@@ -213,7 +241,11 @@ interface Failure {
 }
 
 const nameOf = (place: Place): string =>
-  "id" in place ? `${place.at} ${place.id}` : place.at;
+  "id" in place
+    ? `${place.at} ${place.id}`
+    : place.at === "choose"
+      ? `${place.at} ${place.kind}`
+      : place.at;
 
 /** The requests to one library, answered in the order they were made. */
 interface Line {
@@ -241,9 +273,11 @@ function oneLine(text: string): string {
 
 function withTick(habit: HabitToday, on: HabitDay, day: string): HabitToday {
   const done = habit.week.find((entry) => entry.day === day)?.state !== "done";
+  const isCurrent = habit.week.at(-1)?.day === day;
   return {
     ...habit,
-    done: day === on.day ? done : habit.done,
+    done: isCurrent ? done : habit.done,
+    checked_today: isCurrent && day === on.day ? done : habit.checked_today,
     week: habit.week.map((entry) =>
       entry.day === day
         ? {
@@ -260,6 +294,13 @@ export function createHabitsController(
   deps: HabitsControllerDeps,
 ): HabitsController {
   const { source } = deps;
+  let localCleaningOffer = true;
+  const cleaningOffer = deps.cleaningOffer ?? {
+    get: () => localCleaningOffer,
+    set: (on: boolean) => {
+      localCleaningOffer = on;
+    },
+  };
   /** On screen, with changes the kernel has not confirmed yet. */
   let day: HabitDay | null = null;
   /** The kernel's last answer. */
@@ -268,7 +309,8 @@ export function createHabitsController(
   /** A change is being saved that must not be sent twice or walked away from. */
   let busy = false;
   let armed = false;
-  let moved: { title: string; place: number } | null = null;
+  let showAllChores = false;
+  let moved: { title: string; place: number; of: number } | null = null;
   let failed = false;
   let failure: Failure | null = null;
   let justDismissed = false;
@@ -279,8 +321,11 @@ export function createHabitsController(
   // must neither run on the new library nor paint the old one.
   let line: Line = { last: Promise.resolve(), changes: 0 };
 
-  const find = (on: HabitDay, id: string): Habit | undefined =>
+  const find = (on: HabitDay, id: string): ShownHabit | undefined =>
     [...on.habits, ...on.paused].find((habit) => habit.id === id);
+
+  const hasAnyChore = (on: HabitDay): boolean =>
+    [...on.habits, ...on.paused].some((habit) => habit.rhythm !== "daily");
 
   function state(): HabitsState {
     if (!deps.shown.get()) return { view: "hidden", justDismissed };
@@ -288,9 +333,12 @@ export function createHabitsController(
     const error = failure?.at === nameOf(place) ? failure.text : null;
     // Two places need no day: what is typed there outlasts midnight.
     if (place.at === "choose") {
+      const starters =
+        place.kind === "cleaning" ? CLEANING_STARTERS : DAILY_HABIT_STARTERS;
       return {
         view: "choose",
-        suggestions: HABIT_STARTERS.map((s) => suggestion(s, deps.locale())),
+        kind: place.kind,
+        suggestions: starters.map((s) => suggestion(s, deps.locale())),
         busy,
         error,
       };
@@ -324,7 +372,17 @@ export function createHabitsController(
       };
     }
     if (day.habits.length === 0) return { view: "offer" };
-    return { view: "list", day, error };
+    const showCleaningOffer =
+      day.habits.some((entry) => entry.rhythm === "daily") &&
+      !hasAnyChore(day) &&
+      cleaningOffer.get();
+    return {
+      view: "list",
+      day,
+      showAllChores,
+      cleaningOffer: showCleaningOffer,
+      error,
+    };
   }
 
   /** The place is gone with its habit. A message about that comes along. */
@@ -377,6 +435,7 @@ export function createHabitsController(
     // back a day that is over.
     if (mine.changes === 0 && (after || isChange)) {
       if (stored && !isHabitDayOver(stored)) {
+        if (day && day.day !== stored.day) showAllChores = false;
         day = stored;
         tellReminder(day);
       } else if (problem) day = null;
@@ -384,9 +443,14 @@ export function createHabitsController(
     return problem ?? "done";
   }
 
-  /** A habit that is hidden here is no reason for a reminder either. */
+  /**
+   * Only open daily habits count in the daily reminder (ADR 2026-12-25 D5),
+   * and a habit that is hidden here is no reason for a reminder either.
+   */
   function tellReminder(on: HabitDay | null): void {
-    const open = on?.habits.some((habit) => !habit.done) ?? false;
+    const open =
+      on?.habits.some((habit) => habit.rhythm === "daily" && !habit.done) ??
+      false;
     deps.habitOpen?.(open && deps.shown.get());
   }
 
@@ -404,6 +468,7 @@ export function createHabitsController(
       if (day && isHabitDayOver(day)) {
         day = null;
         stored = null;
+        showAllChores = false;
         failed = false;
         failure = null;
       }
@@ -430,6 +495,7 @@ export function createHabitsController(
   async function change(
     what: string,
     request: () => Promise<HabitDay>,
+    rhythm?: HabitRhythm,
   ): Promise<Outcome> {
     const number = ++count;
     const from = nameOf(place);
@@ -446,7 +512,10 @@ export function createHabitsController(
       noteRead(again);
       moved = null;
       if ((settled.get(what) ?? 0) < number) {
-        failure = { text: deps.errorMessage(outcome.failure), at: from };
+        failure = {
+          text: deps.errorMessage(outcome.failure, rhythm),
+          at: from,
+        };
       }
     }
     paint();
@@ -457,11 +526,12 @@ export function createHabitsController(
   async function submit(
     request: () => Promise<HabitDay>,
     next: Place = place,
+    rhythm?: HabitRhythm,
   ): Promise<void> {
     if (busy) return;
     busy = true;
     moved = null;
-    const outcome = await change("submit", request);
+    const outcome = await change("submit", request, rhythm);
     // Another library is open, and `forget` has cleaned up.
     if (outcome === "left") return;
     busy = false;
@@ -475,12 +545,14 @@ export function createHabitsController(
 
   return {
     refresh,
+    repaint: paint,
     forget() {
       line = { last: Promise.resolve(), changes: 0 };
       settled = new Map();
       day = null;
       stored = null;
       busy = false;
+      showAllChores = false;
       failed = false;
       failure = null;
       justDismissed = false;
@@ -510,15 +582,30 @@ export function createHabitsController(
       );
     },
     async hardDay(short) {
-      if (!day) return;
+      if (!day || busy) return;
+      const wasExpanded = showAllChores;
+      showAllChores = false;
       day = { ...day, short_day: short };
-      await change("hard day", () => source.hardDay(short));
+      const outcome = await change("hard day", () => source.hardDay(short));
+      if (outcome !== "done" && outcome !== "left") {
+        showAllChores = wasExpanded;
+        paint();
+      }
+    },
+    toggleShowAllChores() {
+      if (!day || place.at !== "home") return;
+      showAllChores = !showAllChores;
+      paint();
     },
 
     open() {
       if (!day || place.at !== "home") return;
       const first = day.habits.length === 0 && day.paused.length === 0;
-      go(first ? { at: "choose" } : MANAGE);
+      go(first ? { at: "choose", kind: "daily" } : MANAGE);
+    },
+    openCleaning() {
+      if (!day || place.at !== "home") return;
+      go(hasAnyChore(day) ? MANAGE : { at: "choose", kind: "cleaning" });
     },
     openHabit(habitId) {
       if (busy || (place.at !== "home" && place.at !== "manage")) return;
@@ -528,23 +615,42 @@ export function createHabitsController(
       if (busy || !day || place.at !== "habit") return;
       const habit = find(day, place.id);
       if (!habit) return;
-      const draft = {
+      const draft: HabitDraft = {
         title: habit.title,
         cue: habit.cue,
         shortForm: habit.short_form,
       };
       go({ at: "form", id: habit.id, draft, back: place });
     },
-    openNew() {
+    openNew(requestedRhythm) {
       if (busy || !day || place.at !== "manage") return;
+      const countOf = (rhythm: HabitRhythm) =>
+        day?.habits.filter((habit) => habit.rhythm === rhythm).length ?? 0;
+      const chosenRhythm =
+        requestedRhythm !== undefined
+          ? countOf(requestedRhythm) < MAX_ACTIVE_BY_RHYTHM[requestedRhythm]
+            ? requestedRhythm
+            : null
+          : (HABIT_RHYTHMS.find(
+              (rhythm) => countOf(rhythm) < MAX_ACTIVE_BY_RHYTHM[rhythm],
+            ) ?? null);
       // Said before three fields are filled in for nothing.
-      if (day.habits.length >= MAX_ACTIVE_HABITS) {
+      if (chosenRhythm === null) {
+        const rhythm = requestedRhythm ?? "daily";
         const full = new HabitRuleError("too_many", "No room for another one");
-        failure = { text: deps.errorMessage(full), at: nameOf(place) };
+        failure = {
+          text: deps.errorMessage(full, rhythm),
+          at: nameOf(place),
+        };
         paint();
         return;
       }
-      const draft = { title: "", cue: "", shortForm: "" };
+      const draft: HabitDraft = {
+        title: "",
+        cue: "",
+        shortForm: "",
+        rhythm: chosenRhythm,
+      };
       go({ at: "form", id: null, draft, back: MANAGE });
     },
     back() {
@@ -555,27 +661,43 @@ export function createHabitsController(
 
     async choose(starterIds) {
       if (place.at !== "choose") return;
-      // Nothing fits: the whole list has room for a habit of their own.
+      const { kind } = place;
+      // Nothing fits: the whole list has room for an item of their own.
       if (starterIds.length === 0) {
         if (!busy) go(MANAGE);
         return;
       }
-      await submit(() => source.adopt(starterIds), HOME);
+      const rhythm: HabitRhythm =
+        kind === "cleaning"
+          ? starterIds.every((id) => habitStarter(id)?.rhythm === "monthly")
+            ? "monthly"
+            : "weekly"
+          : "daily";
+      await submit(() => source.adopt(starterIds), HOME, rhythm);
     },
     async adopt(starterId) {
       if (place.at !== "manage") return;
-      await submit(() => source.adopt([starterId]));
+      const rhythm = habitStarter(starterId)?.rhythm ?? "daily";
+      await submit(() => source.adopt([starterId]), place, rhythm);
     },
     async move(habitId, by) {
       if (busy || !day || place.at !== "manage") return;
-      const habits = [...day.habits];
-      const from = habits.findIndex((habit) => habit.id === habitId);
+      const target = day.habits.find((habit) => habit.id === habitId);
+      if (!target) return;
+      const groups: Record<HabitRhythm, HabitToday[]> = {
+        daily: day.habits.filter((h) => h.rhythm === "daily"),
+        weekly: day.habits.filter((h) => h.rhythm === "weekly"),
+        monthly: day.habits.filter((h) => h.rhythm === "monthly"),
+      };
+      const group = groups[target.rhythm];
+      const from = group.findIndex((habit) => habit.id === habitId);
       const to = from + by;
-      if (from < 0 || to < 0 || to >= habits.length) return;
-      const [habit] = habits.splice(from, 1);
-      habits.splice(to, 0, habit);
+      if (from < 0 || to < 0 || to >= group.length) return;
+      const [habit] = group.splice(from, 1);
+      group.splice(to, 0, habit);
+      const habits = [...groups.daily, ...groups.weekly, ...groups.monthly];
       day = { ...day, habits };
-      moved = { title: habit.title, place: to + 1 };
+      moved = { title: habit.title, place: to + 1, of: group.length };
       const order = habits.map((entry) => entry.id);
       await change("order", () => source.order(order));
     },
@@ -588,7 +710,8 @@ export function createHabitsController(
         shortForm: oneLine(draft.shortForm),
       };
       if (id === null) {
-        await submit(() => source.create(text), back);
+        const rhythm = draft.rhythm ?? opened.rhythm ?? "daily";
+        await submit(() => source.create({ ...text, rhythm }), back, rhythm);
         return;
       }
       // Only what the learner changed: another device may have changed the
@@ -603,7 +726,12 @@ export function createHabitsController(
     async setPaused(paused) {
       if (place.at !== "habit") return;
       const { id } = place;
-      await submit(() => (paused ? source.pause(id) : source.resume(id)));
+      const rhythm = day ? find(day, id)?.rhythm : undefined;
+      await submit(
+        () => (paused ? source.pause(id) : source.resume(id)),
+        place,
+        rhythm,
+      );
     },
     async remove() {
       if (busy || place.at !== "habit") return;
@@ -622,6 +750,10 @@ export function createHabitsController(
       justDismissed = true;
       paint();
     },
+    dismissCleaning() {
+      cleaningOffer.set(false);
+      paint();
+    },
     async setShown(on) {
       deps.shown.set(on);
       if (!busy) go(HOME);
@@ -638,14 +770,28 @@ export interface HabitsText {
   locale(): SupportedLocale;
 }
 
+/** A rhythm's label in the learner's language. */
+export function rhythmWords(
+  rhythm: HabitRhythm,
+  { t }: Pick<HabitsText, "t">,
+): string {
+  if (rhythm === "weekly") return t("habits_rhythm_weekly");
+  if (rhythm === "monthly") return t("habits_rhythm_monthly");
+  return t("habits_rhythm_daily");
+}
+
 /** A failed change in the learner's language. */
 export function habitError(
   error: unknown,
   { t, tf }: Pick<HabitsText, "t" | "tf">,
+  rhythm: HabitRhythm = "daily",
 ): string {
   if (error instanceof HabitRuleError) {
     if (error.code === "too_many") {
-      return tf("habits_too_many", { max: MAX_ACTIVE_HABITS });
+      const max = MAX_ACTIVE_BY_RHYTHM[rhythm];
+      return rhythm === "daily"
+        ? tf("habits_too_many", { max })
+        : tf("habits_too_many_rhythm", { max });
     }
     if (error.code === "text") {
       return tf("habits_text", { max: HABIT_TEXT_MAX });
@@ -661,10 +807,11 @@ export function habitError(
 
 export interface HabitRow {
   id: string;
+  rhythm: HabitRhythm;
   cue: string;
   text: string;
   week: HabitDayState[];
-  /** "5 von 7 Tagen", or who ticked it. Empty before the first counted day. */
+  /** "5 von 7 Tagen", "Diese Woche · 2 von 4 Wochen", or who ticked it. */
   note: string;
   done: boolean;
   locked: boolean;
@@ -675,17 +822,39 @@ export function habitRow(
   shortDay: boolean,
   { t, tf }: HabitsText,
 ): HabitRow {
-  const days = habit.counted_days;
-  const notes = [
-    days === 0
-      ? ""
-      : days === 1
-        ? tf("habits_days_one", { done: habit.done_days })
-        : tf("habits_days", { done: habit.done_days, days }),
-    habit.done_by === "reviews" ? t("habits_by_reviews") : "",
-  ];
+  const count = habit.counted_days;
+  let notes: string[];
+  if (habit.rhythm === "daily") {
+    notes = [
+      count === 0
+        ? ""
+        : count === 1
+          ? tf("habits_days_one", { done: habit.done_days })
+          : tf("habits_days", { done: habit.done_days, days: count }),
+      habit.done_by === "reviews" ? t("habits_by_reviews") : "",
+    ];
+  } else if (habit.rhythm === "weekly") {
+    notes = [
+      t("habits_this_week"),
+      count === 0
+        ? ""
+        : count === 1
+          ? tf("habits_weeks_one", { done: habit.done_days })
+          : tf("habits_weeks", { done: habit.done_days, count }),
+    ];
+  } else {
+    notes = [
+      t("habits_this_month"),
+      count === 0
+        ? ""
+        : count === 1
+          ? tf("habits_months_one", { done: habit.done_days })
+          : tf("habits_months", { done: habit.done_days, count }),
+    ];
+  }
   return {
     id: habit.id,
+    rhythm: habit.rhythm,
     cue: habit.cue,
     text: (shortDay && habit.short_form) || habit.title,
     week: habit.week.map((entry) => entry.state),

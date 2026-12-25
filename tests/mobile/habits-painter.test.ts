@@ -48,6 +48,7 @@ describe("the habits painter", () => {
     created_at: "",
     updated_at: "",
     done: false,
+    checked_today: false,
     done_by: null,
     week,
     done_days: 1,
@@ -69,16 +70,27 @@ describe("the habits painter", () => {
     habits: HabitToday[],
     more: Partial<HabitDay> = {},
     error: string | null = null,
-  ): HabitsState => ({ view: "list", day: dayOf(habits, more), error });
+    extra: { showAllChores?: boolean; cleaningOffer?: boolean } = {},
+  ): HabitsState => ({
+    view: "list",
+    day: dayOf(habits, more),
+    showAllChores: extra.showAllChores ?? false,
+    cleaningOffer: extra.cleaningOffer ?? false,
+    error,
+  });
   const suggestions: HabitSuggestion[] = ["a", "b"].map((id) => ({
     id,
+    rhythm: "daily",
     cue: "Abends",
     title: `Vorschlag ${id}`,
     shortForm: "Kurz",
     preselected: id === "a",
   }));
-  const choose = (more = {}): HabitsState => ({
+  const choose = (
+    more: Partial<HabitsState & { view: "choose" }> = {},
+  ): HabitsState => ({
     view: "choose",
+    kind: "daily",
     suggestions,
     busy: false,
     error: null,
@@ -264,7 +276,7 @@ describe("the habits painter", () => {
 
   describe("the whole list", () => {
     it("tells of a failure, and of a move only while it is news", () => {
-      const moved = { title: "Habit a", place: 1 };
+      const moved = { title: "Habit a", place: 1, of: 1 };
       paint(manage([habit("a")], { moved }));
       expect(page.moved.textContent).not.toBe("");
       paint(manage([habit("a")], { error: "kaputt" }));
@@ -325,7 +337,7 @@ describe("the habits painter", () => {
       PageElement.focused = down;
       paint(
         manage([habit("b"), habit("a")], {
-          moved: { title: "Habit a", place: 2 },
+          moved: { title: "Habit a", place: 2, of: 2 },
         }),
       );
       expect(PageElement.focused).toBe(down);
@@ -490,9 +502,17 @@ describe("the habits painter", () => {
       expect(calls).toEqual([["save", { ...draft, title: "Vorlesen" }]]);
 
       paint(manage([habit("a")]));
-      paint(form());
+      paint(form({ draft: { title: "", cue: "", shortForm: "", rhythm: "weekly" } }));
       expect(page.formTitle.textContent).toBe("Eigene Gewohnheit");
+      expect(page.rhythmGroup.hidden).toBe(false);
+      expect(page.rhythmWeekly.checked).toBe(true);
       expect(page.fieldTitle.value).toBe("");
+      typed(page.fieldTitle, "Blumen gießen");
+      submit(page.form);
+      expect(calls.at(-1)).toEqual([
+        "save",
+        { title: "Blumen gießen", cue: "", shortForm: "", rhythm: "weekly" },
+      ]);
     });
 
     it("leads to the field that is missing, and leaves the focus alone for any other failure", () => {
@@ -642,5 +662,206 @@ describe("the habits painter", () => {
       ["openTexts"],
       ["hardDay", true],
     ]);
+  });
+
+  describe("cleaning plan", () => {
+    const fourWeeks: HabitWeekDay[] = [
+      { day: "2026-12-06", state: "open", done_by: null },
+      { day: "2026-12-13", state: "done", done_by: "check" },
+      { day: "2026-12-20", state: "open", done_by: null },
+      { day: "2026-12-22", state: "open", done_by: null },
+    ];
+    const fourMonths: HabitWeekDay[] = [
+      { day: "2026-09-30", state: "before", done_by: null },
+      { day: "2026-10-31", state: "open", done_by: null },
+      { day: "2026-11-30", state: "done", done_by: "check" },
+      { day: "2026-12-22", state: "open", done_by: null },
+    ];
+    const weeklyChore = (id: string, more: Partial<HabitToday> = {}) =>
+      habit(id, {
+        rhythm: "weekly",
+        title: `Woche ${id}`,
+        cue: "Am Wochenende",
+        short_form: `Kurz ${id}`,
+        week: fourWeeks,
+        done_days: 1,
+        counted_days: 3,
+        ...more,
+      });
+    const monthlyChore = (id: string, more: Partial<HabitToday> = {}) =>
+      habit(id, {
+        rhythm: "monthly",
+        title: `Monat ${id}`,
+        cue: "Anfang des Monats",
+        short_form: `Kurz ${id}`,
+        week: fourMonths,
+        done_days: 1,
+        counted_days: 2,
+        ...more,
+      });
+
+    it("shows at most two chores on Today with summary and expand/collapse toggle", () => {
+      const chores = [
+        weeklyChore("w1"),
+        weeklyChore("w2"),
+        weeklyChore("w3"),
+        monthlyChore("m1"),
+      ];
+      paint(listOf([habit("d1"), ...chores]));
+      expect(page.chores.hidden).toBe(false);
+      expect(page.choresSummary.textContent).toBe(
+        "0 von 3 diese Woche · 0 von 1 diesen Monat",
+      );
+      expect(buttons(page.choresList)).toHaveLength(4); // 2 chores × (tick + more)
+      expect(page.choresToggle.hidden).toBe(false);
+      expect(page.choresToggle.textContent).toBe("Alle 4 zeigen");
+      expect(page.choresToggle.attribute("aria-expanded")).toBe("false");
+
+      page.choresToggle.click();
+      expect(calls).toEqual([["toggleShowAllChores"]]);
+
+      paint(listOf([habit("d1"), ...chores], {}, null, { showAllChores: true }));
+      expect(buttons(page.choresList)).toHaveLength(8);
+      expect(page.choresToggle.textContent).toBe("Weniger zeigen");
+      expect(page.choresToggle.attribute("aria-expanded")).toBe("true");
+    });
+
+    it("steps chores aside on a hard day and shows short forms when expanded", () => {
+      const chores = [weeklyChore("w1"), monthlyChore("m1")];
+      paint(listOf(chores, { short_day: true }));
+      expect(page.choresList.hidden).toBe(true);
+      expect(page.choresNote.textContent).toBe(
+        "Wochen- und Monatsaufgaben warten heute.",
+      );
+      expect(page.choresToggle.textContent).toBe("Trotzdem zeigen");
+
+      paint(listOf(chores, { short_day: true }, null, { showAllChores: true }));
+      expect(page.choresList.hidden).toBe(false);
+      expect(page.choresNote.hidden).toBe(true);
+      expect(buttons(page.choresList)[0].words()).toContain("Kurz w1");
+    });
+
+    it("shows a calm completion line when all chores were finished earlier in the period", () => {
+      const doneEarlier = [
+        weeklyChore("w1", { done: true, checked_today: false }),
+        weeklyChore("w2", { done: true, checked_today: false }),
+      ];
+      paint(listOf(doneEarlier));
+      expect(page.choresList.hidden).toBe(true);
+      expect(page.choresNote.textContent).toBe(
+        "Für diese Woche ist alles erledigt.",
+      );
+      expect(page.choresToggle.textContent).toBe("Alle 2 zeigen");
+    });
+
+    it("shows the cleaning-plan offer below cards for daily-only learners and routes its buttons", () => {
+      paint(listOf([habit("d1")], {}, null, { cleaningOffer: true }));
+      expect(page.offer.hidden).toBe(false);
+      expect(page.offerText.hidden).toBe(false);
+      expect(page.offerCleaning.hidden).toBe(true);
+      expect(page.offerHeading.textContent).toBe(t("habits_cleaning_offer_title"));
+      page.offerOpen.click();
+      page.offerDismiss.click();
+      expect(calls).toEqual([["openCleaning"], ["dismissCleaning"]]);
+    });
+
+    it("paints the cleaning chooser with cleaning copy and rhythm prefixes", () => {
+      paint(
+        choose({
+          kind: "cleaning",
+          suggestions: [
+            {
+              id: "clean-bath",
+              rhythm: "weekly",
+              cue: "Am Wochenende",
+              title: "Bad reinigen",
+              shortForm: "Waschbecken",
+              preselected: true,
+            },
+            {
+              id: "clean-fridge",
+              rhythm: "monthly",
+              cue: "Anfang des Monats",
+              title: "Kühlschrank",
+              shortForm: "Boden",
+              preselected: true,
+            },
+          ],
+        }),
+      );
+      expect(page.chooserTitle.textContent).toBe(
+        t("habits_cleaning_choose_title"),
+      );
+      expect(page.chooserHint.textContent).toBe(
+        t("habits_cleaning_choose_hint"),
+      );
+      expect(page.chooserList.words()).toContain("Jede Woche · Am Wochenende");
+      expect(page.chooserList.words()).toContain(
+        "Jeden Monat · Anfang des Monats",
+      );
+    });
+
+    it("paints 4-period weekly and monthly detail views with accessible labels", () => {
+      paint(one({ habit: weeklyChore("w1"), week: fourWeeks }));
+      expect(page.habitRhythm.textContent).toBe("Jede Woche");
+      expect(page.weekTitle.textContent).toBe("Die letzten vier Wochen");
+      expect(page.days.classList.contains("habit-days--four")).toBe(true);
+      const weekButtons = buttons(page.days);
+      expect(weekButtons).toHaveLength(4);
+      expect(weekButtons[3].attribute("aria-label")).toBe(
+        "Woche ab 21. Dezember",
+      );
+
+      paint(one({ habit: monthlyChore("m1"), week: fourMonths }));
+      expect(page.habitRhythm.textContent).toBe("Jeden Monat");
+      expect(page.weekTitle.textContent).toBe("Die letzten vier Monate");
+      const monthButtons = buttons(page.days);
+      expect(monthButtons).toHaveLength(4);
+      expect(monthButtons[0].attribute("aria-label")).toContain(
+        "September 2026",
+      );
+      expect(monthButtons[0].attribute("aria-label")).toContain(
+        "vor dem Beginn",
+      );
+      expect(monthButtons[3].attribute("aria-label")).toBe("Dezember 2026");
+    });
+
+    it("returns focus to offerOpen on cleaning chooser cancel, to adjust on save, and toggles active aria-labelledby", () => {
+      paint(listOf([habit("d1")], {}, null, { cleaningOffer: true }));
+      paint(choose({ kind: "cleaning" }));
+      PageElement.focused = null;
+      paint(listOf([habit("d1")], {}, null, { cleaningOffer: true }));
+      expect(PageElement.focused).toBe(page.offerOpen);
+
+      paint(choose({ kind: "cleaning" }));
+      PageElement.focused = null;
+      paint(listOf([habit("d1"), weeklyChore("w1")]));
+      expect(PageElement.focused).toBe(page.adjust);
+
+      // Manage view toggles aria-labelledby on #habits-active when rhythm headings appear.
+      paint(manage([habit("d1")]));
+      expect(page.activeDailyTitle.hidden).toBe(true);
+      expect(page.active.attribute("aria-labelledby")).toBe(
+        "habits-manage-title",
+      );
+      paint(manage([habit("d1"), weeklyChore("w1"), monthlyChore("m1")]));
+      expect(page.activeDailyTitle.hidden).toBe(false);
+      expect(page.active.attribute("aria-labelledby")).toBe(
+        "habits-active-daily-title",
+      );
+      expect(page.activeWeeklyGroup.hidden).toBe(false);
+      expect(page.activeMonthlyGroup.hidden).toBe(false);
+
+      // Edit mode hides the rhythm radio group, and busy create mode ignores radio change.
+      paint(form({ habitId: "w1", draft: { title: "Bad", cue: "", shortForm: "" } }));
+      expect(page.rhythmGroup.hidden).toBe(true);
+      paint(manage([habit("d1")]));
+      paint(form({ draft: { title: "", cue: "", shortForm: "", rhythm: "weekly" } }));
+      paint(form({ draft: { title: "", cue: "", shortForm: "", rhythm: "weekly" }, busy: true }));
+      page.rhythmMonthly.checked = true;
+      page.rhythmMonthly.emit("change");
+      expect(page.rhythmWeekly.checked).toBe(true);
+      expect(page.rhythmMonthly.checked).toBe(false);
+    });
   });
 });
