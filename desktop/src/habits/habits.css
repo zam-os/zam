@@ -337,18 +337,22 @@
 
 .habits-rhythm-group {
   width: 100%;
+  min-inline-size: 0;
   border: 0;
   padding: 0;
   margin: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
 }
 
 .habits-rhythm-group legend {
   font-size: var(--fs-sm);
   font-weight: 500;
   margin-bottom: var(--space-2);
+}
+
+.habits-rhythm-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
 }
 
 .habits-rhythm-option {
@@ -376,6 +380,10 @@
   accent-color: var(--color-accent);
 }
 
+.habits-rhythm-option input:focus-visible {
+  outline: none;
+}
+
 .habit-day {
   display: flex;
   flex-direction: column;
@@ -387,6 +395,7 @@
   background: none;
   color: inherit;
   font: inherit;
+  text-align: center;
   cursor: pointer;
 }
 

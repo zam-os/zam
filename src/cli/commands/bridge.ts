@@ -9938,8 +9938,11 @@ const commaList = (value: string): string[] =>
     .map((part) => part.trim())
     .filter(Boolean);
 
-habitCommand("habits-day", "Today's habits with their last seven days").action(
-  (opts) => answerHabits(opts, (db, learner) => getHabitDay(db, learner)),
+habitCommand(
+  "habits-day",
+  "Today's habits and cleaning chores with their history windows",
+).action((opts) =>
+  answerHabits(opts, (db, learner) => getHabitDay(db, learner)),
 );
 
 habitCommand("habits-adopt", "Take over suggested habits")
@@ -10011,7 +10014,10 @@ for (const [name, description, change] of [
     );
 }
 
-habitCommand("habit-tick", "Tick a habit for one of the last seven days")
+habitCommand(
+  "habit-tick",
+  "Tick a habit or chore for a day or period in its window",
+)
   .requiredOption("--habit <id>", "The habit")
   .option("--day <day>", "YYYY-MM-DD (default: today)")
   .option("--undo", "Take the tick back")

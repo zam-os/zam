@@ -10,7 +10,7 @@ tags:
   - data-model
   - privacy
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/habits.md"
-timestamp: 2026-12-25T19:35:00.000Z
+timestamp: 2026-12-25T19:45:00.000Z
 ---
 
 Habits and the cleaning plan cover small routines a learner wants to hold on
@@ -36,7 +36,7 @@ ZAM offers twelve starters in all seven Studio languages:
 - **Cleaning plan (7 starters, 4 preselected):** four weekly chores (bathroom,
   kitchen and 60 °C cloths, floors, bed linen and towels) and three monthly
   chores (fridge, 60 °C washing-machine care, descaling and filters). Every
-  cleaning starter links to its matching lesson in
+  cleaning starter links to its matching German lesson in
   `zam-academy:meister-klarheit-ordnung`.
 
 Adopting a starter copies its texts in the language of the app, and they are
@@ -98,7 +98,7 @@ no model prompt reads habits.
 # On Today
 
 Phone and Studio show the same habits and cleaning plan on their first page,
-"Heute" ("Today" in English), as long as both open the same library. They share
+"Today" ("Heute" in German), as long as both open the same library. They share
 the controller, the painter and the words in `desktop/src/habits/`, so both
 follow the same rules. On the phone the active section stands above the due
 cards, in the Studio right below them.
@@ -123,10 +123,10 @@ deleting data.
 | Where | What the learner can do |
 | --- | --- |
 | A row on Today | tick today / the current period; "⋯" opens the item |
-| One item | tick any of the last 7 days, 4 weeks, or 4 months; open "Warum hilft das?"; change texts; pause; resume; delete |
-| "Anpassen" | reorder within each rhythm, open active or paused items, adopt any remaining daily/weekly/monthly suggestion, add an own item with rhythm choice |
+| One item | tick any of the last 7 days, 4 weeks, or 4 months; open "Why does this help?"; change texts; pause; resume; delete |
+| "Adjust" | reorder within each rhythm, open active or paused items, adopt any remaining daily/weekly/monthly suggestion, add an own item with rhythm choice |
 
-"Warum hilft das?" opens the lesson in the system browser and names its
+"Why does this help?" opens the lesson in the system browser and names its
 language when the app runs in another one. Deleting asks for a second tap and
 takes every tick along.
 
@@ -149,7 +149,9 @@ hidden commands of `zam bridge`, which only the desktop app calls:
 `habit-create` (with optional `--rhythm daily|weekly|monthly`), `habit-edit`,
 `habit-pause`, `habit-resume`, `habit-delete` and `habit-tick`. They are not on
 the Studio panel bridge, no MCP tool leads to them, and `zam bridge --help`
-leaves them out.
+leaves them out. That keeps habits out of an agent's way; it is not a lock,
+since a program that may run commands on the computer could still call them,
+just as it could open the library file.
 
 Each takes `--user` and the window's `--time-zone`, and answers
 `{ "success": true, "today": HabitDay }` or
@@ -167,7 +169,9 @@ There is one reminder for cards and habits, not two. The app stores how many
 cards were due and whether a **daily** habit was open (`mobile/src/reminder.ts`),
 and hands the phone a finished text. Open weekly and monthly chores do not
 trigger the daily reminder. It looks again after every tick, at the end of a
-session, and whenever ZAM comes to the front or goes to the back.
+session, and whenever ZAM comes to the front or goes to the back. Neither
+platform asks the library again before showing that text, so it reflects what
+was true the last time ZAM was open on this phone.
 
 - If no card was due and no daily habit open, the text is empty and the phone
   stays silent, also on the days after, until ZAM is opened again.

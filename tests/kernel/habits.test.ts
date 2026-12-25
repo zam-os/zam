@@ -1280,5 +1280,100 @@ describe("habits", () => {
       expect(onHard.hiddenCount).toBe(4);
       expect(onHard.all).toHaveLength(4);
     });
+
+    it("handles same-week pause/resume, DST transitions, flight west and unknown-rhythm starter collisions", async () => {
+      // Tick Monday, pause Tuesday, resume Thursday (same ISO week): week remains done and can be unticked.
+      const { habits: created } = await createHabit(db, {
+        ...on("2026-12-21"),
+        title: "Clean bath",
+        rhythm: "weekly",
+      });
+      const bathId = created[0].id;
+      await setHabitCheck(db, {
+        ...on("2026-12-21"),
+        habitId: bathId,
+        done: true,
+      });
+      await pauseHabit(db, { ...on("2026-12-22"), habitId: bathId });
+      const resumed = await resumeHabit(db, {
+        ...on("2026-12-24"),
+        habitId: bathId,
+      });
+      expect(resumed.habits[0].done).toBe(true);
+      const unticked = await setHabitCheck(db, {
+        ...on("2026-12-24"),
+        habitId: bathId,
+        done: false,
+      });
+      expect(unticked.habits[0].done).toBe(false);
+
+      // DST spring forward (2027-03-28) and fall back (2027-10-31) keep exact 7-day ISO weeks.
+      const spring = await getHabitDay(db, {
+        userId,
+        timeZone,
+        now: new Date("2027-04-02T10:00:00.000Z"),
+      });
+      expect(spring.habits[0].week.map((e) => e.day)).toEqual([
+        "2027-03-14",
+        "2027-03-21",
+        "2027-03-28",
+        "2027-04-02",
+      ]);
+      const autumn = await getHabitDay(db, {
+        userId,
+        timeZone,
+        now: new Date("2027-11-03T11:00:00.000Z"),
+      });
+      expect(autumn.habits[0].week.map((e) => e.day)).toEqual([
+        "2027-10-17",
+        "2027-10-24",
+        "2027-10-31",
+        "2027-11-03",
+      ]);
+
+      // Flight west across midnight on a weekly chore still counts from today without failing.
+      const instant = new Date("2026-12-21T23:10:00.000Z"); // Tue in Berlin, Mon in New York
+      const berlin = await adoptHabitStarters(db, {
+        userId,
+        timeZone,
+        now: instant,
+        starterIds: ["clean-kitchen"],
+        locale: "en",
+      });
+      const kitchenId = berlin.habits.find(
+        (h) => h.starter_id === "clean-kitchen",
+      )!.id;
+      const nyTicked = await setHabitCheck(db, {
+        userId,
+        timeZone: "America/New_York",
+        now: instant,
+        habitId: kitchenId,
+        done: true,
+      });
+      expect(
+        nyTicked.habits.find((h) => h.id === kitchenId),
+      ).toMatchObject({ done: true, checked_today: true });
+
+      // An existing row whose starter_id matches a known cleaning starter but has an unknown rhythm
+      // is left completely untouched by adoptHabitStarters.
+      await db
+        .prepare("UPDATE habits SET rhythm = 'quarterly' WHERE id = ?")
+        .run(kitchenId);
+      const before = await db
+        .prepare("SELECT * FROM habits WHERE id = ?")
+        .get(kitchenId);
+      const afterAdopt = await adoptHabitStarters(db, {
+        ...on("2026-12-24"),
+        starterIds: ["clean-kitchen", "clean-floors"],
+        locale: "en",
+      });
+      expect(afterAdopt.habits.some((h) => h.id === kitchenId)).toBe(false);
+      expect(
+        afterAdopt.habits.some((h) => h.starter_id === "clean-floors"),
+      ).toBe(true);
+      expect(
+        await db.prepare("SELECT * FROM habits WHERE id = ?").get(kitchenId),
+      ).toEqual(before);
+    });
   });
 });

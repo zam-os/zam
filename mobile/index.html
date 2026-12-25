@@ -350,8 +350,8 @@
                 </div>
                 <p id="habits-habit-paused" class="t-secondary"></p>
                 <div id="habits-week">
-                  <p id="habits-week-title" data-i18n="habits_week">Die letzten sieben Tage</p>
-                  <p id="habits-week-hint" class="t-footnote" data-i18n="habits_week_hint">Vergessen abzuhaken? Hak den Tag hier nach.</p>
+                  <p id="habits-week-title">Die letzten sieben Tage</p>
+                  <p id="habits-week-hint" class="t-footnote">Vergessen abzuhaken? Hak den Tag hier nach.</p>
                   <div id="habits-days" class="habit-days" role="group" aria-labelledby="habits-week-title"></div>
                   <p id="habits-week-reviews" class="t-footnote habits-week-reviews"></p>
                 </div>
@@ -365,18 +365,20 @@
                 <h2 id="habits-form-title" class="t-headline" tabindex="-1"></h2>
                 <fieldset id="habits-field-rhythm" class="habits-rhythm-group">
                   <legend class="t-footnote" data-i18n="habits_field_rhythm">Wie oft?</legend>
-                  <label class="habits-rhythm-option" for="habits-rhythm-daily">
-                    <input id="habits-rhythm-daily" type="radio" name="habit-rhythm" value="daily" checked />
-                    <span data-i18n="habits_rhythm_daily">Jeden Tag</span>
-                  </label>
-                  <label class="habits-rhythm-option" for="habits-rhythm-weekly">
-                    <input id="habits-rhythm-weekly" type="radio" name="habit-rhythm" value="weekly" />
-                    <span data-i18n="habits_rhythm_weekly">Jede Woche</span>
-                  </label>
-                  <label class="habits-rhythm-option" for="habits-rhythm-monthly">
-                    <input id="habits-rhythm-monthly" type="radio" name="habit-rhythm" value="monthly" />
-                    <span data-i18n="habits_rhythm_monthly">Jeden Monat</span>
-                  </label>
+                  <div class="habits-rhythm-options">
+                    <label class="habits-rhythm-option" for="habits-rhythm-daily">
+                      <input id="habits-rhythm-daily" type="radio" name="habit-rhythm" value="daily" checked />
+                      <span data-i18n="habits_rhythm_daily">Jeden Tag</span>
+                    </label>
+                    <label class="habits-rhythm-option" for="habits-rhythm-weekly">
+                      <input id="habits-rhythm-weekly" type="radio" name="habit-rhythm" value="weekly" />
+                      <span data-i18n="habits_rhythm_weekly">Jede Woche</span>
+                    </label>
+                    <label class="habits-rhythm-option" for="habits-rhythm-monthly">
+                      <input id="habits-rhythm-monthly" type="radio" name="habit-rhythm" value="monthly" />
+                      <span data-i18n="habits_rhythm_monthly">Jeden Monat</span>
+                    </label>
+                  </div>
                 </fieldset>
                 <label class="field">
                   <span data-i18n="habits_field_title">Was möchtest du tun?</span>
@@ -417,8 +419,8 @@
 
             <div id="habits-offer" class="card" hidden>
               <div id="habits-offer-text" class="habits-offer-text">
-                <p id="habits-offer-heading" class="t-headline" data-i18n="habits_offer_title">Kleine Gewohnheiten für jeden Tag</p>
-                <p id="habits-offer-body" class="t-secondary" data-i18n="habits_offer_body">
+                <p id="habits-offer-heading" class="t-headline">Kleine Gewohnheiten für jeden Tag</p>
+                <p id="habits-offer-body" class="t-secondary">
                   Wenn der Alltag leichter läuft, bleibt mehr Zeit zum Lernen. ZAM schlägt dir ein paar Gewohnheiten vor und zeigt sie dir jeden Tag hier.
                 </p>
                 <button id="habits-offer-open" class="btn" type="button" data-i18n="habits_offer_open">Ansehen</button>
@@ -426,10 +428,10 @@
                 <button id="habits-offer-dismiss" class="btn plain" type="button" data-i18n="habits_offer_dismiss">Nicht jetzt</button>
               </div>
               <form id="habits-chooser" class="habits-chooser" hidden>
-                <h3 id="habits-chooser-title" class="t-headline" tabindex="-1" data-i18n="habits_choose_title">
+                <h3 id="habits-chooser-title" class="t-headline" tabindex="-1">
                   Woran möchtest du festhalten?
                 </h3>
-                <p id="habits-chooser-hint" class="t-secondary" data-i18n="habits_choose_hint">
+                <p id="habits-chooser-hint" class="t-secondary">
                   Fang klein an. Drei reichen für den Anfang. Ändern und Eigenes ergänzen kannst du später jederzeit.
                 </p>
                 <ul id="habits-chooser-list" class="habits-list" aria-labelledby="habits-chooser-title"></ul>

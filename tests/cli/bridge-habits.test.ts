@@ -231,6 +231,33 @@ describe("zam bridge habits", () => {
         rhythm: "yearly" as never,
       }),
     ).rejects.toMatchObject({ code: "unknown_rhythm" });
+    await expect(
+      source.create({
+        title: "Leer",
+        cue: "",
+        shortForm: "",
+        rhythm: "" as never,
+      }),
+    ).rejects.toMatchObject({ code: "unknown_rhythm" });
+
+    // A failed weekly create does not leak --rhythm into the next daily create.
+    await expect(
+      source.create({
+        title: "   ",
+        cue: "",
+        shortForm: "",
+        rhythm: "weekly",
+      }),
+    ).rejects.toMatchObject({ code: "text" });
+    const afterFailedWeekly = await source.create({
+      title: "Nach Fehler täglich",
+      cue: "",
+      shortForm: "",
+    });
+    expect(
+      afterFailedWeekly.habits.find((h) => h.title === "Nach Fehler täglich")
+        ?.rhythm,
+    ).toBe("daily");
   });
 
   it("adopts the starters in the Studio's language", async () => {
@@ -316,6 +343,7 @@ describe("zam bridge habits", () => {
       () => team.read(),
       () => team.adopt(["air-rooms"]),
       () => team.create(draft),
+      () => team.create({ ...draft, rhythm: "weekly" }),
       () => team.edit(id, { title: "Laufen" }),
       () => team.order([id]),
       () => team.pause(id),
@@ -327,7 +355,7 @@ describe("zam bridge habits", () => {
       await expect(attempt()).rejects.toMatchObject({ code: "team_library" });
     }
     // Every habit command there is.
-    expect(sent.map(([command]) => command).sort()).toEqual(
+    expect([...new Set(sent.map(([command]) => command))].sort()).toEqual(
       bridgeCommand.commands
         .map((command) => command.name())
         .filter((name) => name.startsWith("habit"))

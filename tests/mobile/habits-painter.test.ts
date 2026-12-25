@@ -825,5 +825,43 @@ describe("the habits painter", () => {
       );
       expect(monthButtons[3].attribute("aria-label")).toBe("Dezember 2026");
     });
+
+    it("returns focus to offerOpen on cleaning chooser cancel, to adjust on save, and toggles active aria-labelledby", () => {
+      paint(listOf([habit("d1")], {}, null, { cleaningOffer: true }));
+      paint(choose({ kind: "cleaning" }));
+      PageElement.focused = null;
+      paint(listOf([habit("d1")], {}, null, { cleaningOffer: true }));
+      expect(PageElement.focused).toBe(page.offerOpen);
+
+      paint(choose({ kind: "cleaning" }));
+      PageElement.focused = null;
+      paint(listOf([habit("d1"), weeklyChore("w1")]));
+      expect(PageElement.focused).toBe(page.adjust);
+
+      // Manage view toggles aria-labelledby on #habits-active when rhythm headings appear.
+      paint(manage([habit("d1")]));
+      expect(page.activeDailyTitle.hidden).toBe(true);
+      expect(page.active.attribute("aria-labelledby")).toBe(
+        "habits-manage-title",
+      );
+      paint(manage([habit("d1"), weeklyChore("w1"), monthlyChore("m1")]));
+      expect(page.activeDailyTitle.hidden).toBe(false);
+      expect(page.active.attribute("aria-labelledby")).toBe(
+        "habits-active-daily-title",
+      );
+      expect(page.activeWeeklyGroup.hidden).toBe(false);
+      expect(page.activeMonthlyGroup.hidden).toBe(false);
+
+      // Edit mode hides the rhythm radio group, and busy create mode ignores radio change.
+      paint(form({ habitId: "w1", draft: { title: "Bad", cue: "", shortForm: "" } }));
+      expect(page.rhythmGroup.hidden).toBe(true);
+      paint(manage([habit("d1")]));
+      paint(form({ draft: { title: "", cue: "", shortForm: "", rhythm: "weekly" } }));
+      paint(form({ draft: { title: "", cue: "", shortForm: "", rhythm: "weekly" }, busy: true }));
+      page.rhythmMonthly.checked = true;
+      page.rhythmMonthly.emit("change");
+      expect(page.rhythmWeekly.checked).toBe(true);
+      expect(page.rhythmMonthly.checked).toBe(false);
+    });
   });
 });

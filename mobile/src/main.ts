@@ -1225,6 +1225,7 @@ function applyLocale(source: string | null | undefined): void {
   void reminderNotes.translate();
   applyStaticTranslations();
   applySettingsViewMode(settingsViewMode);
+  habits.repaint();
 }
 
 /**

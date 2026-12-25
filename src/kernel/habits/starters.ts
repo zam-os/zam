@@ -357,7 +357,7 @@ export const HABIT_STARTERS: readonly HabitStarter[] = [
       },
       zh: {
         cue: "每周一次",
-        title: "清洁厨房并 60 °C 清洗抹布",
+        title: "清洁厨房并用 60 °C 清洗抹布",
         short_form: "水槽、台面并换一条干净抹布",
       },
       ja: {
@@ -480,12 +480,13 @@ export const HABIT_STARTERS: readonly HabitStarter[] = [
       es: {
         cue: "A principio de mes",
         title: "Revisar y limpiar la nevera",
-        short_form: "Revisar lo abierto y pasar un paño abajo",
+        short_form: "Revisar lo abierto y limpiar la balda inferior",
       },
       fr: {
         cue: "En début de mois",
         title: "Vérifier et nettoyer le réfrigérateur",
-        short_form: "Vérifier les produits ouverts et essuyer le bas",
+        short_form:
+          "Vérifier les produits ouverts et essuyer la clayette du bas",
       },
       pt: {
         cue: "No início do mês",
@@ -531,7 +532,7 @@ export const HABIT_STARTERS: readonly HabitStarter[] = [
       fr: {
         cue: "Une fois par mois",
         title: "Lavage à 60 °C pour entretenir la machine",
-        short_form: "Une lessive à 60 °C avec lessive en poudre",
+        short_form: "Un cycle à 60 °C avec de la lessive en poudre",
       },
       pt: {
         cue: "Uma vez por mês",

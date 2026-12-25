@@ -62,7 +62,9 @@ export function bridgeHabitsSource(deps: BridgeHabitsDeps): HabitsSource {
         cue,
         "--short-form",
         shortForm,
-        ...(rhythm && rhythm !== "daily" ? ["--rhythm", rhythm] : []),
+        ...(rhythm !== undefined && rhythm !== "daily"
+          ? ["--rhythm", rhythm]
+          : []),
       ),
     edit: (habitId, { title, cue, shortForm }) =>
       ask(

@@ -295,6 +295,22 @@ export function createHabitsPainter(
     }
   });
   els.remove.addEventListener("click", () => void controller().remove());
+  let selectedRhythm: HabitRhythm = "daily";
+  for (const [radio, value] of [
+    [els.rhythmDaily, "daily"],
+    [els.rhythmWeekly, "weekly"],
+    [els.rhythmMonthly, "monthly"],
+  ] as const) {
+    radio.addEventListener("change", () => {
+      if (previous.view === "form" && previous.busy) {
+        els.rhythmDaily.checked = selectedRhythm === "daily";
+        els.rhythmWeekly.checked = selectedRhythm === "weekly";
+        els.rhythmMonthly.checked = selectedRhythm === "monthly";
+        return;
+      }
+      selectedRhythm = value;
+    });
+  }
   els.form.addEventListener("submit", (event) => {
     event.preventDefault();
     const creating = previous.view === "form" && previous.habitId === null;
@@ -588,7 +604,12 @@ export function createHabitsPainter(
     const monthly = day.habits.filter((h) => h.rhythm === "monthly");
     const hasChores = weekly.length > 0 || monthly.length > 0;
 
-    els.activeDailyTitle.hidden = !(daily.length > 0 && hasChores);
+    const showDailyHeading = daily.length > 0 && hasChores;
+    els.activeDailyTitle.hidden = !showDailyHeading;
+    els.active.setAttribute(
+      "aria-labelledby",
+      showDailyHeading ? "habits-active-daily-title" : "habits-manage-title",
+    );
     active.paint(
       daily.map((habit, index) => ({
         ...habit,
@@ -791,6 +812,7 @@ export function createHabitsPainter(
     els.fieldCue.value = state.draft.cue;
     els.fieldShort.value = state.draft.shortForm;
     const rhythm = state.draft.rhythm ?? "daily";
+    selectedRhythm = rhythm;
     els.rhythmDaily.checked = rhythm === "daily";
     els.rhythmWeekly.checked = rhythm === "weekly";
     els.rhythmMonthly.checked = rhythm === "monthly";
@@ -818,6 +840,9 @@ export function createHabitsPainter(
         return isPanel(from.view) || retried ? els.offerOpen : null;
       case "list": {
         if (!isPanel(from.view)) return retried ? els.adjust : null;
+        if (from.view === "choose" && from.kind === "cleaning" && to.cleaningOffer) {
+          return els.offerOpen;
+        }
         if (from.view === "habit") {
           return (
             rows.main(from.habit.id) ??
@@ -864,6 +889,7 @@ export function createHabitsPainter(
     els.failed.hidden = view !== "failed";
     els.dismissed.hidden = !(view === "hidden" && state.justDismissed);
 
+    if (view !== "manage") adopted = null;
     if (view === "offer") {
       els.offerHeading.textContent = t("habits_offer_title");
       els.offerBody.textContent = t("habits_offer_body");

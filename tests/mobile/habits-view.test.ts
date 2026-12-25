@@ -1419,7 +1419,7 @@ describe("habits on Heute", () => {
       expect(told.at(-1)).toBe(false);
     });
 
-    it("toggles showAllChores and folds chores back when switching on a hard day", async () => {
+    it("toggles showAllChores, folds back on hardDay toggle and rolls back on failure", async () => {
       await habits.refresh();
       habits.openCleaning();
       await habits.choose([
@@ -1431,9 +1431,67 @@ describe("habits on Heute", () => {
       expect(list().showAllChores).toBe(false);
       habits.toggleShowAllChores();
       expect(list().showAllChores).toBe(true);
+
+      // Failed hardDay(true) restores showAllChores.
+      const online = source;
+      source = { ...source, hardDay: async () => fail("HTTP 503") };
+      await habits.hardDay(true);
+      expect(list().day.short_day).toBe(false);
+      expect(list().showAllChores).toBe(true);
+      source = online;
+
       await habits.hardDay(true);
       expect(list().day.short_day).toBe(true);
       expect(list().showAllChores).toBe(false);
+
+      // Expanding "Show anyway" then turning hard day off folds back to the calm view.
+      habits.toggleShowAllChores();
+      expect(list().showAllChores).toBe(true);
+      await habits.hardDay(false);
+      expect(list().day.short_day).toBe(false);
+      expect(list().showAllChores).toBe(false);
+    });
+
+    it("resets showAllChores when a midnight tick crosses into a new day", async () => {
+      vi.useFakeTimers({ toFake: ["Date"] });
+      vi.setSystemTime(new Date(2026, 11, 27, 23, 58)); // Sunday night
+      await habits.refresh();
+      habits.openCleaning();
+      await habits.choose(["clean-bath", "clean-kitchen", "clean-floors"]);
+      habits.toggleShowAllChores();
+      expect(list().showAllChores).toBe(true);
+
+      vi.setSystemTime(new Date(2026, 11, 28, 0, 2)); // Monday morning
+      await habits.tick(list().day.habits[0].id);
+      expect(list().day.day).toBe("2026-12-28");
+      expect(list().showAllChores).toBe(false);
+    });
+
+    it("hides cleaningOffer when chores exist only as paused and reports full-cap errors when all rhythms are full", async () => {
+      await adopt("walk");
+      habits.openCleaning();
+      await habits.choose(["clean-bath"]);
+      const bathId = list().day.habits.find(
+        (h) => h.starter_id === "clean-bath",
+      )!.id;
+      await pauseHabit(db, { userId, habitId: bathId });
+      await habits.refresh();
+      expect(list().cleaningOffer).toBe(false);
+
+      // Fill all three rhythms to their limits and verify openNew() refuses before opening.
+      for (let i = 0; i < 8; i++) {
+        await createHabit(db, { userId, title: `D${i}`, rhythm: "daily" });
+      }
+      for (let i = 0; i < 6; i++) {
+        await createHabit(db, { userId, title: `W${i}`, rhythm: "weekly" });
+        await createHabit(db, { userId, title: `M${i}`, rhythm: "monthly" });
+      }
+      await habits.refresh();
+      habits.open();
+      habits.openNew();
+      expect(at("manage").error).toBe(tf("habits_too_many", { max: 9 }));
+      habits.openNew("weekly");
+      expect(at("manage").error).toBe(tf("habits_too_many_rhythm", { max: 6 }));
     });
 
     it("reorders weekly chores within their own rhythm without touching daily habits", async () => {

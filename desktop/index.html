@@ -192,8 +192,8 @@
             </div>
             <p id="habits-habit-paused" class="t-footnote"></p>
             <div id="habits-week">
-              <p id="habits-week-title" data-i18n="habits_week">The last seven days</p>
-              <p id="habits-week-hint" class="t-footnote" data-i18n="habits_week_hint">Forgot to tick a day? Tick it here.</p>
+              <p id="habits-week-title">The last seven days</p>
+              <p id="habits-week-hint" class="t-footnote">Forgot to tick a day? Tick it here.</p>
               <div id="habits-days" class="habit-days" role="group" aria-labelledby="habits-week-title"></div>
               <p id="habits-week-reviews" class="t-footnote"></p>
             </div>
@@ -209,18 +209,20 @@
             <h2 id="habits-form-title" tabindex="-1"></h2>
             <fieldset id="habits-field-rhythm" class="habits-rhythm-group">
               <legend data-i18n="habits_field_rhythm">How often?</legend>
-              <label class="habits-rhythm-option" for="habits-rhythm-daily">
-                <input id="habits-rhythm-daily" type="radio" name="habit-rhythm" value="daily" checked />
-                <span data-i18n="habits_rhythm_daily">Every day</span>
-              </label>
-              <label class="habits-rhythm-option" for="habits-rhythm-weekly">
-                <input id="habits-rhythm-weekly" type="radio" name="habit-rhythm" value="weekly" />
-                <span data-i18n="habits_rhythm_weekly">Every week</span>
-              </label>
-              <label class="habits-rhythm-option" for="habits-rhythm-monthly">
-                <input id="habits-rhythm-monthly" type="radio" name="habit-rhythm" value="monthly" />
-                <span data-i18n="habits_rhythm_monthly">Every month</span>
-              </label>
+              <div class="habits-rhythm-options">
+                <label class="habits-rhythm-option" for="habits-rhythm-daily">
+                  <input id="habits-rhythm-daily" type="radio" name="habit-rhythm" value="daily" checked />
+                  <span data-i18n="habits_rhythm_daily">Every day</span>
+                </label>
+                <label class="habits-rhythm-option" for="habits-rhythm-weekly">
+                  <input id="habits-rhythm-weekly" type="radio" name="habit-rhythm" value="weekly" />
+                  <span data-i18n="habits_rhythm_weekly">Every week</span>
+                </label>
+                <label class="habits-rhythm-option" for="habits-rhythm-monthly">
+                  <input id="habits-rhythm-monthly" type="radio" name="habit-rhythm" value="monthly" />
+                  <span data-i18n="habits_rhythm_monthly">Every month</span>
+                </label>
+              </div>
             </fieldset>
             <label class="settings-field" for="habits-field-title">
               <span data-i18n="habits_field_title">What do you want to do?</span>
@@ -262,8 +264,8 @@
         <!-- Last on the page: nobody has to pass an offer to reach their cards. -->
         <div id="habits-offer" class="card frosted habits" hidden>
           <div id="habits-offer-text" class="habits-column">
-            <h2 id="habits-offer-heading" data-i18n="habits_offer_title">Small habits for every day</h2>
-            <p id="habits-offer-body" data-i18n="habits_offer_body">When daily life runs more easily, there is more time to learn. ZAM suggests a few habits and shows them here every day.</p>
+            <h2 id="habits-offer-heading">Small habits for every day</h2>
+            <p id="habits-offer-body">When daily life runs more easily, there is more time to learn. ZAM suggests a few habits and shows them here every day.</p>
             <div class="habits-actions">
               <button id="habits-offer-open" class="btn secondary-btn" type="button" data-i18n="habits_offer_open">Have a look</button>
               <button id="habits-offer-cleaning" class="btn secondary-btn" type="button" data-i18n="habits_cleaning_offer_btn">Cleaning plan</button>
@@ -271,8 +273,8 @@
             </div>
           </div>
           <form id="habits-chooser" class="habits-column" hidden>
-            <h2 id="habits-chooser-title" tabindex="-1" data-i18n="habits_choose_title">What do you want to hold on to?</h2>
-            <p id="habits-chooser-hint" data-i18n="habits_choose_hint">Start small. Three are enough to begin with. You can change them and add your own at any time.</p>
+            <h2 id="habits-chooser-title" tabindex="-1">What do you want to hold on to?</h2>
+            <p id="habits-chooser-hint">Start small. Three are enough to begin with. You can change them and add your own at any time.</p>
             <ul id="habits-chooser-list" class="habits-list" aria-labelledby="habits-chooser-title"></ul>
             <p class="t-footnote" data-i18n="habits_two_devices">Your phone shows the same habits when both devices share one library.</p>
             <p id="habits-chooser-status" class="status" aria-live="polite"></p>

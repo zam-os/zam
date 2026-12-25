@@ -110,7 +110,7 @@ export const HABITS_DE = {
   habits_week_of: "Woche ab {day}",
   habits_field_rhythm: "Wie oft?",
   habits_too_many_rhythm:
-    "Mehr als {max} Aufgaben pro Rhythmus gehen nicht. Pausiere zuerst eine.",
+    "Mehr als {max} Aufgaben in diesem Rhythmus gehen nicht. Pausiere zuerst eine.",
 };
 
 type HabitTexts = Record<keyof typeof HABITS_DE, string>;
@@ -297,9 +297,9 @@ export const HABITS_ES: HabitTexts = {
   habits_cleaning_summary_week: "{done} de {total} esta semana",
   habits_cleaning_summary_month: "{done} de {total} este mes",
   habits_cleaning_wait: "Las tareas semanales y mensuales esperan hoy.",
-  habits_cleaning_done: "Todo está hecho por esta semana y este mes.",
-  habits_cleaning_done_week: "Todo está hecho por esta semana.",
-  habits_cleaning_done_month: "Todo está hecho por este mes.",
+  habits_cleaning_done: "Todo está hecho esta semana y este mes.",
+  habits_cleaning_done_week: "Todo está hecho esta semana.",
+  habits_cleaning_done_month: "Todo está hecho este mes.",
   habits_cleaning_show_all: "Mostrar las {count}",
   habits_cleaning_show_anyway: "Mostrar igualmente",
   habits_cleaning_show_less: "Mostrar menos",
@@ -309,7 +309,7 @@ export const HABITS_ES: HabitTexts = {
     "Lo que no ocurre cada día se olvida con facilidad. ZAM te propone unas pocas tareas semanales y mensuales, sin días fijos.",
   habits_cleaning_choose_title: "¿Qué quieres incluir en tu plan de limpieza?",
   habits_cleaning_choose_hint:
-    "Sin días fijos de la semana. En días difíciles el plan espera. Puedes cambiarlas y añadir las tuyas cuando quieras.",
+    "Sin días fijos de la semana. En días difíciles el plan espera. Puedes cambiar las tareas y añadir las tuyas cuando quieras.",
   habits_weeks_title: "Las últimas cuatro semanas",
   habits_weeks_hint: "¿Olvidaste marcar una semana? Márcala aquí.",
   habits_months_title: "Los últimos cuatro meses",
@@ -400,9 +400,9 @@ export const HABITS_FR: HabitTexts = {
   habits_cleaning_summary_month: "{done} sur {total} ce mois-ci",
   habits_cleaning_wait:
     "Les tâches de la semaine et du mois attendent aujourd'hui.",
-  habits_cleaning_done: "Tout est fait pour cette semaine et ce mois.",
+  habits_cleaning_done: "Tout est fait pour cette semaine et ce mois-ci.",
   habits_cleaning_done_week: "Tout est fait pour cette semaine.",
-  habits_cleaning_done_month: "Tout est fait pour ce mois.",
+  habits_cleaning_done_month: "Tout est fait pour ce mois-ci.",
   habits_cleaning_show_all: "Afficher les {count}",
   habits_cleaning_show_anyway: "Afficher quand même",
   habits_cleaning_show_less: "Afficher moins",
@@ -502,9 +502,9 @@ export const HABITS_PT: HabitTexts = {
   habits_cleaning_summary_week: "{done} de {total} esta semana",
   habits_cleaning_summary_month: "{done} de {total} este mês",
   habits_cleaning_wait: "As tarefas da semana e do mês esperam hoje.",
-  habits_cleaning_done: "Tudo está feito para esta semana e este mês.",
-  habits_cleaning_done_week: "Tudo está feito para esta semana.",
-  habits_cleaning_done_month: "Tudo está feito para este mês.",
+  habits_cleaning_done: "Tudo está feito nesta semana e neste mês.",
+  habits_cleaning_done_week: "Tudo está feito nesta semana.",
+  habits_cleaning_done_month: "Tudo está feito neste mês.",
   habits_cleaning_show_all: "Mostrar todas ({count})",
   habits_cleaning_show_anyway: "Mostrar mesmo assim",
   habits_cleaning_show_less: "Mostrar menos",
@@ -514,7 +514,7 @@ export const HABITS_PT: HabitTexts = {
     "O que não acontece todo dia acaba ficando para depois. O ZAM sugere algumas tarefas para a semana e o mês, sem dias fixos.",
   habits_cleaning_choose_title: "O que entra no seu plano de limpeza?",
   habits_cleaning_choose_hint:
-    "Sem dias fixos na semana. Em dias difíceis o plano espera. Você pode mudá-las e acrescentar as suas quando quiser.",
+    "Sem dias fixos na semana. Em dias difíceis o plano espera. Você pode mudar as tarefas e acrescentar as suas quando quiser.",
   habits_weeks_title: "As últimas quatro semanas",
   habits_weeks_hint: "Esqueceu de marcar uma semana? Marque aqui.",
   habits_months_title: "Os últimos quatro meses",
@@ -617,7 +617,7 @@ export const HABITS_ZH: HabitTexts = {
   habits_months_title: "最近四个月",
   habits_months_hint: "忘记勾选了？在这里补上那个月。",
   habits_week_of: "{day} 当周",
-  habits_field_rhythm: "频率",
+  habits_field_rhythm: "多久一次？",
   habits_too_many_rhythm: "同一频率最多只能有 {max} 项任务。请先暂停一项。",
 };
 

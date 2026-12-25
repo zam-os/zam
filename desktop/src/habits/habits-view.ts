@@ -196,6 +196,8 @@ export interface HabitsControllerDeps {
 export interface HabitsController {
   /** Read again: the tab, the app or the network came back. */
   refresh(): Promise<void>;
+  /** Paint the current state again, e.g. after the language changed. */
+  repaint(): void;
   /** Another library is about to open; nothing of this one may stay. */
   forget(): void;
   /** Tick, or take the tick back; without a day the one on screen. */
@@ -433,6 +435,7 @@ export function createHabitsController(
     // back a day that is over.
     if (mine.changes === 0 && (after || isChange)) {
       if (stored && !isHabitDayOver(stored)) {
+        if (day && day.day !== stored.day) showAllChores = false;
         day = stored;
         tellReminder(day);
       } else if (problem) day = null;
@@ -542,6 +545,7 @@ export function createHabitsController(
 
   return {
     refresh,
+    repaint: paint,
     forget() {
       line = { last: Promise.resolve(), changes: 0 };
       settled = new Map();
@@ -578,10 +582,15 @@ export function createHabitsController(
       );
     },
     async hardDay(short) {
-      if (!day) return;
-      if (short) showAllChores = false;
+      if (!day || busy) return;
+      const wasExpanded = showAllChores;
+      showAllChores = false;
       day = { ...day, short_day: short };
-      await change("hard day", () => source.hardDay(short));
+      const outcome = await change("hard day", () => source.hardDay(short));
+      if (outcome !== "done" && outcome !== "left") {
+        showAllChores = wasExpanded;
+        paint();
+      }
     },
     toggleShowAllChores() {
       if (!day || place.at !== "home") return;
@@ -658,7 +667,12 @@ export function createHabitsController(
         if (!busy) go(MANAGE);
         return;
       }
-      const rhythm: HabitRhythm = kind === "cleaning" ? "weekly" : "daily";
+      const rhythm: HabitRhythm =
+        kind === "cleaning"
+          ? starterIds.every((id) => habitStarter(id)?.rhythm === "monthly")
+            ? "monthly"
+            : "weekly"
+          : "daily";
       await submit(() => source.adopt(starterIds), HOME, rhythm);
     },
     async adopt(starterId) {

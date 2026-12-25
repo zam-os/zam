@@ -4,6 +4,7 @@
 **Date:** 2026-12-25\
 **Decider:** Thomas (project owner)\
 **Plan:** [docs/plans/2026-12-25-cleaning-plan.md](../plans/2026-12-25-cleaning-plan.md)\
+**Review:** Two independent reviews by Antigravity (Gemini Helium XHigh) on 2026-12-25 (zam-os/zam#522); see *Review record*\
 **Belief:** [Free Capacity](../../beliefs/free-capacity/README.md)\
 **Related:**
 [2026-12-22](2026-12-22-habit-tracker.md) (habit tracker, Decisions 3, 5, 6, 7, 8, 9) ·
@@ -184,10 +185,44 @@ access, and no hidden command on `STUDIO_BRIDGE_COMMANDS`.
   `STUDIO_BRIDGE_COMMANDS` and `zam bridge --help`.
 - **No native reminder changes.** Kotlin, Swift and Rust reminder code stay
   untouched.
-- **Starter texts and lessons** are maintained in all seven Studio languages
-  (German and English written by hand; Spanish, French, Portuguese, Chinese and
-  Japanese machine-translated, as in `desktop/src/habits/habits-texts.ts`).
+- **Starter texts** are maintained in all seven Studio languages (German and
+  English written by hand; Spanish, French, Portuguese, Chinese and Japanese
+  machine-translated, as in `desktop/src/habits/habits-texts.ts`). The linked
+  Academy lessons in `meister-klarheit-ordnung` are currently in German
+  (`language: "de"`); non-German UI shows a language hint on the link.
 
 ## Review record
 
-*(To be updated after the two review passes on the pull request.)*
+Two independent reviews by Antigravity (Gemini Helium XHigh) on 2026-12-25
+looked at `c798bf1b` in zam-os/zam#522 — one at kernel, data model, state
+machine, bridge, reminder and privacy; one at painter, accessibility, 7-language
+copy, Academy links and docs. Neither found a P0 or P1 blocker. What they
+changed:
+
+- **Locale switches overwrote dynamic cleaning-plan headings** (both reviews,
+  P2). Removed `data-i18n` from painter-owned headings/hints and added a
+  synchronous `repaint()` on locale change so cleaning offers, cleaning chooser
+  and weekly/monthly detail views stay translated even offline.
+- **Midnight rollover during a tick left `showAllChores` expanded, and
+  `hardDay` did not roll back `showAllChores` on failure or guard `busy`**
+  (Review 1, P2). Both are fixed and tested, and turning hard day off also
+  folds chores back to the calm two-item view.
+- **Cancelling the cleaning chooser returned focus to `#habits-adjust` instead
+  of `#habits-offer-open`, and `#habits-active` kept the outer heading label
+  when rhythm subheadings were shown** (Review 2, P2). Both focus return and
+  `aria-labelledby` now match the visible structure.
+- **Flex layout directly on `<fieldset>`** risked WebKit legend/overflow bugs
+  on narrow screens (Review 2, P2). Moved the flex row to a wrapper div inside
+  `<fieldset>` with `min-inline-size: 0`, cleared double focus rings on radio
+  inputs, guarded busy radio changes, and centered `.habit-day` labels.
+- **Copy, OKF and stale state** (Reviews 1 & 2, P2/P3): fixed Spanish and
+  Portuguese feminine-plural pronoun references in `habits_cleaning_choose_hint`,
+  polished phrasing in DE/ES/FR/PT/ZH, cleared stale `adopted` focus targets
+  on leave/`forget()`, updated hidden bridge command descriptions, restored
+  bridge/reminder caveats in `docs/okf/habits.md`, and clarified German-only
+  Academy lesson language here.
+
+Not taken over: computing `done_days`/`counted_days` optimistically in
+`withTick` (Review 1, P3). By design (ADR 2026-12-22), counts come only from
+the kernel so the surface never computes counts of its own.
+

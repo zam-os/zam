@@ -749,16 +749,20 @@ button.chip {
 }
 
 .habits-rhythm-group {
+  min-inline-size: 0;
   border: 0;
   padding: 0;
   margin: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--gap-2);
 }
 
 .habits-rhythm-group legend {
   margin-bottom: var(--gap-2);
+}
+
+.habits-rhythm-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-2);
 }
 
 .habits-rhythm-option {
@@ -786,6 +790,10 @@ button.chip {
   accent-color: var(--accent);
 }
 
+.habits-rhythm-option input:focus-visible {
+  outline: none;
+}
+
 .habit-day {
   display: flex;
   flex-direction: column;
@@ -798,6 +806,7 @@ button.chip {
   background: none;
   color: inherit;
   font: inherit;
+  text-align: center;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }

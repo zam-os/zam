@@ -139,6 +139,7 @@ export function initHabitsToday(deps: HabitsTodayDeps): HabitsToday {
       for (const field of [page.fieldTitle, page.fieldCue, page.fieldShort]) {
         field.placeholder = t(field.dataset.i18nPlaceholder as string);
       }
+      controller.repaint();
     },
   };
 }
