@@ -336,6 +336,8 @@ const DE: Messages = {
     "Gespeicherte Kopplung konnte nicht geöffnet werden: {error}",
   paired_session_retry:
     "Kopplung gespeichert. Tippe oben auf „Jetzt synchronisieren“ (↻), um die Sitzung erneut zu laden.",
+  session_restore_retry:
+    "Sitzung konnte nicht geladen werden ({error}). Tippe oben auf „Jetzt synchronisieren“ (↻).",
   // Top bar / status
   resync_aria: "Jetzt synchronisieren",
   settings_aria: "Einstellungen",
@@ -991,6 +993,8 @@ const EN: Messages = {
   stored_pairing_failed: "Could not open the stored pairing: {error}",
   paired_session_retry:
     "Pairing saved. Tap “Sync now” (↻) at the top to reload your session.",
+  session_restore_retry:
+    "Could not load your session ({error}). Tap “Sync now” (↻) at the top.",
   resync_aria: "Sync now",
   settings_aria: "Settings",
   learner_label: "Learner",

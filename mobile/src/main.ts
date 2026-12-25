@@ -244,6 +244,7 @@ import {
 import {
   type ChoicePick,
   type MobileReviewRatingResult,
+  type MobileReviewRestoreResult,
   MobileReviewSession,
   type MobileReviewSummary,
 } from "./review-session.js";
@@ -258,6 +259,9 @@ import {
   createConnectionCoordinator,
   createRemoteSchemaUpgrader,
   finishRemoteStartup,
+  prepareRemoteReviewStart,
+  type RemoteStartupResumeOutcome,
+  type ReviewStartGate,
   recoverRemoteOnline,
   toggleHabitsShown,
 } from "./setup/remote-schema.js";
@@ -1608,7 +1612,7 @@ async function saveStudyLearningSettings(): Promise<void> {
     currentLearningSettings = settings;
     renderStudyLearningSettings(currentLearningSettings);
     studyLearningStatus.textContent = t("study_learning_saved");
-    if (reviewSession.active) {
+    if (reviewSession.active && !remoteStartupIncomplete) {
       renderCurrentReview();
     }
   } catch (error) {
@@ -3078,6 +3082,7 @@ async function acceptKeepGoingFromDashboard(
   extraNew: number,
 ): Promise<void> {
   try {
+    if ((await prepareReviewStart()) !== "start") return;
     await pullForwardCards(db, userId, cardIds);
     hideQueueOffer();
     const started = await reviewSession.start(userId, { maxNew: extraNew });
@@ -3835,7 +3840,9 @@ async function refresh(userId: string): Promise<void> {
   renderQueue(queue);
 }
 
-async function restoreReviewSession(userId: string): Promise<void> {
+async function restoreReviewSession(
+  userId: string,
+): Promise<MobileReviewRestoreResult["kind"]> {
   const restored = await reviewSession.restore(userId);
   if (restored.kind === "active") {
     await loadPreconditionCache(userId);
@@ -3845,6 +3852,7 @@ async function restoreReviewSession(userId: string): Promise<void> {
   } else {
     showDashboard();
   }
+  return restored.kind;
 }
 
 /**
@@ -3878,35 +3886,52 @@ function setRemoteOnline(): void {
   connection.classList.remove("offline");
 }
 
-function setRemoteOffline(error: unknown): void {
+function setRemoteOffline(
+  error: unknown,
+  options?: { pairingJustSaved?: boolean },
+): void {
   remoteDashboardRecoveryNeeded = true;
   connection.textContent = t("offline");
   connection.classList.add("offline");
   setStatus(
     remoteStartupIncomplete
-      ? t("paired_session_retry")
+      ? options?.pairingJustSaved
+        ? t("paired_session_retry")
+        : tf("session_restore_retry", { error: errorMessage(error) })
       : tf("offline_sync_failed", { error: errorMessage(error) }),
     true,
   );
 }
 
-async function resumeRemoteStartup(): Promise<void> {
-  if (!currentPairing || !remoteStartupIncomplete || scanButton.disabled) {
-    return;
+async function resumeRemoteStartup(): Promise<RemoteStartupResumeOutcome> {
+  if (
+    !currentPairing ||
+    !remoteStartupIncomplete ||
+    scanButton.disabled ||
+    reviewSession.active ||
+    nav.currentRoot() === "review"
+  ) {
+    return "skipped";
   }
-  await connectionCoordinator.run("auto", async (turn) => {
-    if (!currentPairing || !remoteStartupIncomplete || turn.isSuperseded()) {
-      return;
+  const run = await connectionCoordinator.run("auto", async (turn) => {
+    if (
+      !currentPairing ||
+      !remoteStartupIncomplete ||
+      turn.isSuperseded() ||
+      reviewSession.active ||
+      nav.currentRoot() === "review"
+    ) {
+      return "skipped" as const;
     }
     try {
-      await connect(currentPairing, false, turn);
+      return await connect(currentPairing, false, turn);
     } catch (error) {
-      if (turn.isSuperseded()) return;
+      if (turn.isSuperseded()) return "skipped" as const;
       const message = errorMessage(error);
       if (classifySyncError(message) === "auth") {
         remoteStartupIncomplete = false;
         promptRepair(tf("token_expired_repair", { message }));
-        return;
+        return "failed" as const;
       }
       if (nav.currentRoot() === "pairing") {
         setPairingStatus(tf("stored_pairing_failed", { error: message }), true);
@@ -3914,7 +3939,17 @@ async function resumeRemoteStartup(): Promise<void> {
         // Keep the dashboard and its retry button available after a failed retry.
         setRemoteOffline(error);
       }
+      return "failed" as const;
     }
+  });
+  return run.status === "completed" ? run.value : "skipped";
+}
+
+function prepareReviewStart(): Promise<ReviewStartGate> {
+  return prepareRemoteReviewStart({
+    isConnectionBusy: () => connectionCoordinator.isBusy(),
+    isStartupIncomplete: () => remoteStartupIncomplete,
+    resumeStartup: resumeRemoteStartup,
   });
 }
 
@@ -3922,20 +3957,21 @@ async function connect(
   payload: ZamPairPayloadV1,
   requireInitialSync: boolean,
   turn?: ConnectionTurn,
-): Promise<void> {
+): Promise<RemoteStartupResumeOutcome> {
   const superseded = () => Boolean(turn?.isSuperseded());
-  if (superseded()) return;
+  if (superseded()) return "skipped";
   setStatus(t("opening_server_db"));
   habits.forget();
+  reviewSession.detach();
   await remoteSchema.reset();
-  if (superseded()) return;
+  if (superseded()) return "skipped";
   await invoke("db_close");
-  if (superseded()) return;
+  if (superseded()) return "skipped";
   await invoke("db_open", {
     syncUrl: payload.database.url,
     authToken: payload.database.token,
   });
-  if (superseded()) return;
+  if (superseded()) return "skipped";
 
   let syncError: SyncError | undefined;
   try {
@@ -3946,14 +3982,14 @@ async function connect(
         : (message) => setStatus(message, true),
     );
   } catch (error) {
-    if (superseded()) return;
+    if (superseded()) return "skipped";
     syncError =
       error instanceof SyncError
         ? error
         : new SyncError("transient", errorMessage(error));
     if (requireInitialSync) throw error;
   }
-  if (superseded()) return;
+  if (superseded()) return "skipped";
 
   if (!syncError) {
     try {
@@ -3962,9 +3998,9 @@ async function connect(
           ? () => setPairingStatus(t("upgrading_server_db"))
           : showUpgrade,
       );
-      if (outcome.status === "cancelled" || superseded()) return;
+      if (outcome.status === "cancelled" || superseded()) return "skipped";
     } catch (error) {
-      if (superseded()) return;
+      if (superseded()) return "skipped";
       syncError =
         error instanceof SyncError
           ? error
@@ -3972,12 +4008,16 @@ async function connect(
       if (requireInitialSync) throw syncError;
     }
   }
-  if (superseded()) return;
+  if (superseded()) return "skipped";
 
   currentUserId = payload.learner.userId;
   await refresh(payload.learner.userId);
-  if (superseded()) return;
-  const { error, retryStartup } = await finishRemoteStartup({
+  if (superseded()) return "skipped";
+  const {
+    value: restoredKind,
+    error,
+    retryStartup,
+  } = await finishRemoteStartup({
     syncError,
     savePairing: requireInitialSync
       ? () =>
@@ -3989,26 +4029,32 @@ async function connect(
       currentPairing = payload;
       remoteStartupIncomplete = true;
     },
-    async restoreSession() {
+    async restoreSession(): Promise<
+      MobileReviewRestoreResult["kind"] | undefined
+    > {
       if (superseded()) return;
       showApp(payload);
       await refreshStudyLearningSettings();
       if (superseded()) return;
-      await restoreReviewSession(payload.learner.userId);
+      const kind = await restoreReviewSession(payload.learner.userId);
       if (superseded()) return;
       await takeSharedImport();
       if (!superseded()) openPendingImport();
+      return kind;
     },
   });
-  if (superseded()) return;
+  if (superseded()) return "skipped";
   remoteStartupIncomplete = retryStartup;
   if (error?.kind === "auth") {
     promptRepair(tf("token_expired_repair", { message: error.message }));
-  } else if (error) {
-    setRemoteOffline(error);
-  } else {
-    setRemoteOnline();
+    return "failed";
   }
+  if (error) {
+    setRemoteOffline(error, { pairingJustSaved: requireInitialSync });
+    return "failed";
+  }
+  setRemoteOnline();
+  return restoredKind ?? "none";
 }
 
 async function applyPairing(input: string | unknown): Promise<void> {
@@ -4445,6 +4491,12 @@ const atlas = createMobileAtlas(
     tf,
     reviewRegion: async (tokenIds) => {
       if (!currentUserId) return false;
+      const gate = await prepareReviewStart();
+      if (gate === "handled") return true;
+      if (gate === "blocked") {
+        if (nav.currentRoot() === "app") showDashboard();
+        return true;
+      }
       const started = await reviewSession.start(currentUserId, { tokenIds });
       if (!started) return false;
       bonusIgnoredThisSession = false;
@@ -4498,6 +4550,11 @@ startReviewButton.addEventListener("click", async () => {
   if (!currentUserId) return;
   startReviewButton.disabled = true;
   try {
+    const gate = await prepareReviewStart();
+    if (gate !== "start") {
+      if (gate === "blocked") startReviewButton.disabled = false;
+      return;
+    }
     const started = await reviewSession.start(currentUserId);
     if (!started) {
       setStatus(t("no_due_cards"));
@@ -4764,6 +4821,7 @@ resyncButton.addEventListener("click", async () => {
  */
 async function openLocalLibrary(setup: LocalSetup): Promise<void> {
   habits.forget();
+  reviewSession.detach();
   remoteStartupIncomplete = false;
   remoteDashboardRecoveryNeeded = false;
   await remoteSchema.reset();
