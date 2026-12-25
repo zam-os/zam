@@ -16,6 +16,9 @@ import {
 /** Whether this computer shows habits; unset until the learner says so. */
 const SHOWN_STORAGE_KEY = "zam:habits-today";
 
+/** Whether the cleaning-plan offer below the cards is still shown here. */
+const CLEANING_OFFER_STORAGE_KEY = "zam:cleaning-offer";
+
 /** How often a window that stays open looks whether the day is over. */
 const DAY_CHECK_MS = 60_000;
 
@@ -57,6 +60,12 @@ export function initHabitsToday(deps: HabitsTodayDeps): HabitsToday {
       localStorage.setItem(SHOWN_STORAGE_KEY, on ? "yes" : "no"),
   };
 
+  const cleaningOffer = {
+    get: () => localStorage.getItem(CLEANING_OFFER_STORAGE_KEY) !== "no",
+    set: (on: boolean) =>
+      localStorage.setItem(CLEANING_OFFER_STORAGE_KEY, on ? "yes" : "no"),
+  };
+
   const paint = createHabitsPainter(page, words, () => controller);
   const controller: HabitsController = createHabitsController({
     source: bridgeHabitsSource({
@@ -66,8 +75,9 @@ export function initHabitsToday(deps: HabitsTodayDeps): HabitsToday {
       locale,
     }),
     locale,
-    errorMessage: (error) => habitError(error, words),
+    errorMessage: (error, rhythm) => habitError(error, words, rhythm),
     shown,
+    cleaningOffer,
     paint: (state) => {
       toggle.checked = shown.get();
       paint(state);

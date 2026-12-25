@@ -9959,6 +9959,7 @@ habitCommand("habit-create", "Add a habit in the learner's own words")
   .requiredOption("--title <text>", "What to do")
   .option("--cue <text>", "When")
   .option("--short-form <text>", "What is enough on a hard day")
+  .option("--rhythm <rhythm>", "daily, weekly, or monthly (default: daily)")
   .action((opts) =>
     answerHabits(opts, (db, learner) =>
       createHabit(db, {
@@ -9966,6 +9967,7 @@ habitCommand("habit-create", "Add a habit in the learner's own words")
         title: opts.title,
         cue: opts.cue,
         shortForm: opts.shortForm,
+        rhythm: opts.rhythm,
       }),
     ),
   );

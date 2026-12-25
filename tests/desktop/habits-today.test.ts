@@ -71,8 +71,8 @@ describe("the words of the habits", () => {
 describe("the markup of the Today page", () => {
   const at = (id: string) => html.indexOf(` id="${id}"`);
 
-  it("has every part the painter and the wiring look up, once", () => {
-    const ids: string[] = ["habits-setting", "habits-shown"];
+  it("has every part the painter and the wiring look up, once (desktop and mobile)", () => {
+    const ids: string[] = [];
     vi.stubGlobal("document", {
       getElementById: (id: string) => {
         ids.push(id);
@@ -81,8 +81,14 @@ describe("the markup of the Today page", () => {
     });
     habitsElements();
     vi.unstubAllGlobals();
-    for (const id of ids) {
-      expect(html.split(` id="${id}"`).length - 1, id).toBe(1);
+    const mobileHtml = read("mobile/index.html");
+    for (const id of [...ids, "habits-setting", "habits-shown"]) {
+      expect(html.split(` id="${id}"`).length - 1, `desktop ${id}`).toBe(1);
+    }
+    for (const id of [...ids, "habits-shown"]) {
+      expect(mobileHtml.split(` id="${id}"`).length - 1, `mobile ${id}`).toBe(
+        1,
+      );
     }
   });
 
@@ -296,11 +302,13 @@ describe("the habits of the open library", () => {
     const habit = {
       id: "h",
       starter_id: null,
+      rhythm: "daily",
       title: "Alices Tagebuch",
       cue: "",
       short_form: "",
       paused_on: null,
       done: false,
+      checked_today: false,
       done_by: null,
       week: [],
       done_days: 0,
@@ -327,6 +335,43 @@ describe("the habits of the open library", () => {
     expect(node("habits").hidden).toBe(true);
     expect(node("habits-failed").hidden).toBe(false);
     expect(asked.at(-1)).toContain("--user bob");
+  });
+
+  it("remembers dismissing the cleaning-plan offer without hiding daily habits", async () => {
+    const habit = {
+      id: "h",
+      starter_id: "walk",
+      rhythm: "daily",
+      title: "10 Minuten gehen",
+      cue: "",
+      short_form: "",
+      paused_on: null,
+      done: false,
+      checked_today: false,
+      done_by: null,
+      week: [],
+      done_days: 0,
+      counted_days: 0,
+    } as unknown as HabitDay["habits"][number];
+    answer = () => ({ success: true, today: today({ habits: [habit] }) });
+    await habits.refresh();
+    expect(node("habits").hidden).toBe(false);
+    expect(node("habits-offer").hidden).toBe(false);
+    expect(node("habits-offer-heading").textContent).toBe(
+      HABITS_DE.habits_cleaning_offer_title,
+    );
+
+    node("habits-offer-dismiss").emit("click");
+    expect(node("habits").hidden).toBe(false);
+    expect(node("habits-offer").hidden).toBe(true);
+    expect(node("habits-shown").checked).toBe(true);
+
+    // Persists across restart.
+    byId.clear();
+    start();
+    await habits.refresh();
+    expect(node("habits").hidden).toBe(false);
+    expect(node("habits-offer").hidden).toBe(true);
   });
 
   it("reads the new day in a window that stayed open overnight", async () => {

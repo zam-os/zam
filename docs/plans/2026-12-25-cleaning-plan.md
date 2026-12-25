@@ -41,12 +41,12 @@ All phases ship in one pull request (one commit per phase, per `AGENTS.md`).
 
 ## Phase 3 — Bridge, Phone and Studio UI
 
-- [ ] `src/cli/commands/bridge.ts` and `desktop/src/habits/habits-bridge.ts`:
+- [x] `src/cli/commands/bridge.ts` and `desktop/src/habits/habits-bridge.ts`:
   add optional `--rhythm` to `habit-create`, keeping the 10 hidden commands off
   `STUDIO_BRIDGE_COMMANDS` and `--help`.
-- [ ] `desktop/src/habits/habits-texts.ts`: add cleaning-plan copy in all 7
+- [x] `desktop/src/habits/habits-texts.ts`: add cleaning-plan copy in all 7
   languages without device-specific press verbs.
-- [ ] `desktop/src/habits/habits-view.ts`, `habits-painter.ts`, `habits-today.ts`,
+- [x] `desktop/src/habits/habits-view.ts`, `habits-painter.ts`, `habits-today.ts`,
   `habits.css`:
   - Separate daily and cleaning-plan lists inside `#habits` with `TODAY_CHORE_LIMIT = 2`,
     in-place expand/collapse, hard-day stepping aside + "Show anyway" short forms.
@@ -55,9 +55,9 @@ All phases ship in one pull request (one commit per phase, per `AGENTS.md`).
   - Only open daily habits notify the daily reminder (D5).
   - Rhythm grouping in "Adjust", 4-period history in One Habit detail, and
     rhythm radio selector in "Add your own".
-- [ ] `desktop/index.html`, `mobile/index.html`, `mobile/src/ui/components.css`,
+- [x] `desktop/index.html`, `mobile/index.html`, `mobile/src/ui/components.css`,
   `mobile/src/habits-source.ts`, `mobile/src/main.ts`.
-- [ ] Tests in `tests/cli/bridge-habits.test.ts`, `tests/mobile/habits-view.test.ts`,
+- [x] Tests in `tests/cli/bridge-habits.test.ts`, `tests/mobile/habits-view.test.ts`,
   `tests/mobile/habits-painter.test.ts`, `tests/desktop/habits-today.test.ts`,
   `tests/mobile/reminder.test.ts`.
 

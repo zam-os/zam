@@ -179,6 +179,58 @@ describe("zam bridge habits", () => {
       cue: "Abends",
       short_form: "Kurz",
     });
+
+    // A weekly rhythm on one create does not leak into the next daily create.
+    await source.create({
+      title: "Blumen gießen",
+      cue: "Sonntags",
+      shortForm: "",
+      rhythm: "weekly",
+    });
+    const afterDaily = await source.create({
+      title: "Tagebuch",
+      cue: "",
+      shortForm: "",
+    });
+    expect(
+      afterDaily.habits.find((h) => h.title === "Blumen gießen")?.rhythm,
+    ).toBe("weekly");
+    expect(afterDaily.habits.find((h) => h.title === "Tagebuch")?.rhythm).toBe(
+      "daily",
+    );
+  });
+
+  it("carries weekly and monthly cleaning-plan chores through the bridge", async () => {
+    const source = sourceOn(db);
+    let day = await source.adopt(["clean-bath", "clean-fridge"]);
+    expect(day.habits.map((h) => [h.rhythm, h.starter_id])).toEqual([
+      ["weekly", "clean-bath"],
+      ["monthly", "clean-fridge"],
+    ]);
+
+    day = await source.create({
+      title: "Filter prüfen",
+      cue: "Monatsanfang",
+      shortForm: "Nur Küche",
+      rhythm: "monthly",
+    });
+    const monthly = day.habits.find((h) => h.title === "Filter prüfen");
+    expect(monthly?.rhythm).toBe("monthly");
+
+    const bath = day.habits[0];
+    day = await source.tick(bath.id, day.day, true);
+    expect(day.habits[0]).toMatchObject({ done: true, checked_today: true });
+    day = await source.tick(bath.id, day.day, false);
+    expect(day.habits[0]).toMatchObject({ done: false, checked_today: false });
+
+    await expect(
+      source.create({
+        title: "Ungültig",
+        cue: "",
+        shortForm: "",
+        rhythm: "yearly" as never,
+      }),
+    ).rejects.toMatchObject({ code: "unknown_rhythm" });
   });
 
   it("adopts the starters in the Studio's language", async () => {

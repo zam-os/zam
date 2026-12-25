@@ -53,7 +53,7 @@ export function bridgeHabitsSource(deps: BridgeHabitsDeps): HabitsSource {
         "--locale",
         deps.locale(),
       ),
-    create: ({ title, cue, shortForm }) =>
+    create: ({ title, cue, shortForm, rhythm }) =>
       ask(
         "habit-create",
         "--title",
@@ -62,6 +62,7 @@ export function bridgeHabitsSource(deps: BridgeHabitsDeps): HabitsSource {
         cue,
         "--short-form",
         shortForm,
+        ...(rhythm && rhythm !== "daily" ? ["--rhythm", rhythm] : []),
       ),
     edit: (habitId, { title, cue, shortForm }) =>
       ask(

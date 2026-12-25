@@ -28,7 +28,9 @@ import {
 } from "../../desktop/src/habits/habits-view.js";
 import {
   kernelHabitsSource,
+  readCleaningOfferShown,
   readHabitsShown,
+  writeCleaningOfferShown,
   writeHabitsShown,
 } from "../../mobile/src/habits-source.js";
 import {
@@ -134,10 +136,14 @@ describe("habits on Heute", () => {
       }),
       locale: () => "de",
       paint: (state) => void painted.push(state),
-      errorMessage: (error) => habitError(error, words),
+      errorMessage: (error, rhythm) => habitError(error, words, rhythm),
       shown: {
         get: () => readHabitsShown(storage),
         set: (on) => writeHabitsShown(storage, on),
+      },
+      cleaningOffer: {
+        get: () => readCleaningOfferShown(storage),
+        set: (on) => writeCleaningOfferShown(storage, on),
       },
       habitOpen: (open) => void told.push(open),
     });
@@ -192,7 +198,7 @@ describe("habits on Heute", () => {
     it("leads someone who marks nothing to the list, where there is room for their own", async () => {
       await adopt();
       expect(at("manage").day.habits).toEqual([]);
-      expect(at("manage").suggestions).toHaveLength(5);
+      expect(at("manage").suggestions).toHaveLength(12);
     });
 
     it("leads someone who set everything aside to their habits, not to the recommendation", async () => {
@@ -255,11 +261,12 @@ describe("habits on Heute", () => {
       expect(at("manage").day.paused.map((h) => h.title)).toEqual([
         "10 Minuten gehen",
       ]);
-      expect(at("manage").suggestions.map((s) => s.id)).toEqual([
-        "air-rooms",
-        "zam-cards",
-        "vegetables",
-      ]);
+      expect(
+        at("manage")
+          .suggestions.filter((s) => s.rhythm === "daily")
+          .map((s) => s.id),
+      ).toEqual(["air-rooms", "zam-cards", "vegetables"]);
+      expect(at("manage").suggestions).toHaveLength(10);
       habits.back();
       expect(rows()).toHaveLength(1);
     });
@@ -274,7 +281,10 @@ describe("habits on Heute", () => {
         "10 Minuten gehen",
         "12 Minuten Tagesreset",
       ]);
-      expect(at("manage").suggestions).toHaveLength(2);
+      expect(
+        at("manage").suggestions.filter((s) => s.rhythm === "daily"),
+      ).toHaveLength(2);
+      expect(at("manage").suggestions).toHaveLength(9);
     });
 
     it("shows a habit whose starter only a newer ZAM knows, and leaves it alone", async () => {
@@ -335,7 +345,11 @@ describe("habits on Heute", () => {
       const [first, , last] = at("manage").day.habits;
       const moves = [habits.move(first.id, 1), habits.move(first.id, 1)];
       expect(titles().at(-1)).toBe("ZAM-Karten wiederholen");
-      expect(at("manage").moved).toEqual({ title: first.title, place: 3 });
+      expect(at("manage").moved).toEqual({
+        title: first.title,
+        place: 3,
+        of: 3,
+      });
       await Promise.all(moves);
       const order = [
         "10 Minuten gehen",
@@ -400,20 +414,27 @@ describe("habits on Heute", () => {
       expect(at("manage").error).toBeNull();
     });
 
-    it("says that nine are enough before the learner writes a tenth", async () => {
+    it("says when a rhythm is full before opening the form, while letting other rhythms open", async () => {
       await adopt("walk");
       for (let n = 2; n <= 9; n++) {
         await createHabit(db, { userId, title: `Nummer ${n}` });
       }
       await habits.refresh();
       habits.open();
-      habits.openNew();
+      habits.openNew("daily");
       expect(at("manage").error).toBe(tf("habits_too_many", { max: 9 }));
+
+      // Without a rhythm argument, opening falls through to weekly which still has room.
+      habits.openNew();
+      expect(at("form").draft.rhythm).toBe("weekly");
+      habits.back();
+
       habits.openHabit(await idOf("Nummer 9"));
       await habits.setPaused(true);
       habits.back();
-      habits.openNew();
+      habits.openNew("daily");
       expect(at("form").error).toBeNull();
+      expect(at("form").draft.rhythm).toBe("daily");
     });
 
     it("goes back to the stored order with a reason when it could not be saved", async () => {
@@ -1330,6 +1351,9 @@ describe("habits on Heute", () => {
     expect(habitError(new HabitRuleError("too_many", "x"), words)).toBe(
       "You cannot have more than 9 habits at once. Pause one first.",
     );
+    expect(
+      habitError(new HabitRuleError("too_many", "x"), words, "weekly"),
+    ).toBe("You cannot have more than 6 chores for this rhythm. Pause one first.");
     expect(dayWords("2026-12-21", "en", { weekday: "long" })).toBe("Monday");
     expect(dayWords("2026-12-21", "de", { weekday: "short" })).toBe("Mo");
 
@@ -1338,6 +1362,146 @@ describe("habits on Heute", () => {
     expect(messageKeys("en").filter((k) => k.startsWith("habits_"))).toEqual(
       keys,
     );
+  });
+
+  describe("cleaning plan", () => {
+    it("offers the cleaning plan to fresh users and existing daily-habit users, and dismisses independently", async () => {
+      await habits.refresh();
+      expect(now()).toEqual({ view: "offer" });
+      habits.openCleaning();
+      const chosen = at("choose");
+      expect(chosen.kind).toBe("cleaning");
+      expect(chosen.suggestions).toHaveLength(7);
+      expect(
+        chosen.suggestions.filter((s) => s.preselected).map((s) => s.id),
+      ).toEqual(["clean-bath", "clean-kitchen", "clean-floors", "clean-fridge"]);
+      habits.back();
+      expect(now()).toEqual({ view: "offer" });
+
+      // Existing daily-habit learner sees the quiet cleaning offer below cards.
+      await adopt("walk");
+      expect(list().cleaningOffer).toBe(true);
+      habits.dismissCleaning();
+      expect(list().cleaningOffer).toBe(false);
+      // Daily habit stays visible.
+      expect(rows().map((r) => r.text)).toEqual(["10 Minuten gehen"]);
+    });
+
+    it("opens the cleaning chooser from the daily list and hides the offer once chores exist", async () => {
+      await adopt("walk");
+      expect(list().cleaningOffer).toBe(true);
+      habits.openCleaning();
+      expect(at("choose").kind).toBe("cleaning");
+      await habits.choose(["clean-bath", "clean-fridge"]);
+      expect(list().cleaningOffer).toBe(false);
+      expect(list().day.habits.map((h) => [h.rhythm, h.starter_id])).toEqual([
+        ["daily", "walk"],
+        ["weekly", "clean-bath"],
+        ["monthly", "clean-fridge"],
+      ]);
+    });
+
+    it("keeps weekly and monthly chores out of the daily reminder (ADR 2026-12-25 D5)", async () => {
+      await habits.refresh();
+      habits.openCleaning();
+      await habits.choose(["clean-bath", "clean-fridge"]);
+      expect(list().day.habits.every((h) => !h.done)).toBe(true);
+      expect(told.at(-1)).toBe(false);
+
+      // Adding a daily habit turns the reminder on; ticking the daily habit turns it off
+      // even while weekly and monthly chores remain open.
+      habits.open();
+      await habits.adopt("walk");
+      expect(told.at(-1)).toBe(true);
+      habits.back();
+      const walk = list().day.habits.find((h) => h.rhythm === "daily")!;
+      await habits.tick(walk.id);
+      expect(told.at(-1)).toBe(false);
+    });
+
+    it("toggles showAllChores and folds chores back when switching on a hard day", async () => {
+      await habits.refresh();
+      habits.openCleaning();
+      await habits.choose([
+        "clean-bath",
+        "clean-kitchen",
+        "clean-floors",
+        "clean-fridge",
+      ]);
+      expect(list().showAllChores).toBe(false);
+      habits.toggleShowAllChores();
+      expect(list().showAllChores).toBe(true);
+      await habits.hardDay(true);
+      expect(list().day.short_day).toBe(true);
+      expect(list().showAllChores).toBe(false);
+    });
+
+    it("reorders weekly chores within their own rhythm without touching daily habits", async () => {
+      await adopt("walk", "evening-reset");
+      habits.openCleaning();
+      await habits.choose(["clean-bath", "clean-kitchen", "clean-floors"]);
+      habits.open();
+      const weekly = at("manage").day.habits.filter(
+        (h) => h.rhythm === "weekly",
+      );
+      await habits.move(weekly[0].id, 1);
+      expect(at("manage").moved).toEqual({
+        title: weekly[0].title,
+        place: 2,
+        of: 3,
+      });
+      expect(
+        at("manage")
+          .day.habits.filter((h) => h.rhythm === "weekly")
+          .map((h) => h.starter_id),
+      ).toEqual(["clean-kitchen", "clean-bath", "clean-floors"]);
+      expect(
+        at("manage")
+          .day.habits.filter((h) => h.rhythm === "daily")
+          .map((h) => h.starter_id),
+      ).toEqual(["walk", "evening-reset"]);
+    });
+
+    it("creates custom weekly/monthly chores and formats weekly/monthly row notes", async () => {
+      await habits.refresh();
+      habits.open();
+      await habits.choose([]);
+      habits.openNew("weekly");
+      await habits.save({
+        title: "Blumen gießen",
+        cue: "Sonntags",
+        shortForm: "Nur Küche",
+        rhythm: "weekly",
+      });
+      habits.openNew("monthly");
+      await habits.save({
+        title: "Filter reinigen",
+        cue: "",
+        shortForm: "",
+        rhythm: "monthly",
+      });
+      habits.back();
+      const [weekly, monthly] = list().day.habits;
+      expect(habitRow(weekly, false, words).note).toBe("Diese Woche");
+      expect(habitRow(monthly, false, words).note).toBe("Diesen Monat");
+
+      await habits.tick(weekly.id);
+      await habits.tick(monthly.id);
+      const [weeklyDone, monthlyDone] = list().day.habits;
+      expect(habitRow(weeklyDone, false, words).note).toBe(
+        "Diese Woche · 1 von 1 Woche",
+      );
+      expect(habitRow(monthlyDone, false, words).note).toBe(
+        "Diesen Monat · 1 von 1 Monat",
+      );
+      setLocale("en");
+      expect(habitRow(weeklyDone, false, words).note).toBe(
+        "This week · 1 of 1 week",
+      );
+      expect(habitRow(monthlyDone, false, words).note).toBe(
+        "This month · 1 of 1 month",
+      );
+    });
   });
 });
 
