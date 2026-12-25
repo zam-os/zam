@@ -1,5 +1,6 @@
 /**
- * Schema upgrades and recovery for a paired server database on Mobile.
+ * Schema upgrades, connection serialization, and recovery for a paired server
+ * database on Mobile.
  *
  * A learner who uses ZAM only on Android or iOS — for instance after moving a
  * device-local library onto Turso (`upgradeToServerDatabase`) — has no desktop
@@ -32,14 +33,20 @@ export interface RemoteSchemaUpgrader {
    * confirmed ready, later calls return immediately without another round trip
    * until `reset()` is called.
    *
-   * Returns `{ status: "cancelled" }` if `reset()` switches connections before
-   * completion so stale SQL never reaches a newly opened library. Other
-   * failures are thrown as `SyncError` (`"auth"` vs `"transient"`) and leave
-   * `isReady()` false so a later retry can complete the idempotent upgrade.
+   * Returns `{ status: "cancelled" }` if `cancel()` or `reset()` invalidates
+   * the connection before completion so stale SQL never reaches a newly opened
+   * library. Other failures are thrown as `SyncError` (`"auth"` vs
+   * `"transient"`) and leave `isReady()` false so a later retry can complete
+   * the idempotent upgrade.
    */
   ensure(onMigrating?: () => void): Promise<RemoteSchemaOutcome>;
   /** Record that another step (e.g. `upgradeToServerDatabase`) already provisioned this connection. */
   markReady(version?: number): void;
+  /**
+   * Non-blocking invalidation: aborts any in-flight migration before its next
+   * SQL statement so a superseded connection turn can exit promptly.
+   */
+  cancel(): void;
   /**
    * Invalidate readiness, abort any in-flight migration before its next SQL
    * statement, and wait for the currently executing IPC call (if any) to settle
@@ -130,6 +137,20 @@ export function createRemoteSchemaUpgrader(db: Database): RemoteSchemaUpgrader {
     return scoped;
   };
 
+  const invalidate = (): void => {
+    const pending = inFlight;
+    generation += 1;
+    readyVersion = null;
+    inFlight = null;
+    if (pending) {
+      const settled = pending.then(
+        () => undefined,
+        () => undefined,
+      );
+      draining = draining.then(() => settled);
+    }
+  };
+
   return {
     isReady(): boolean {
       return readyVersion !== null;
@@ -180,19 +201,86 @@ export function createRemoteSchemaUpgrader(db: Database): RemoteSchemaUpgrader {
       readyVersion = version;
     },
 
+    cancel(): void {
+      invalidate();
+    },
+
     async reset(): Promise<void> {
-      const pending = inFlight;
-      generation += 1;
-      readyVersion = null;
-      inFlight = null;
-      if (pending) {
-        const settled = pending.then(
-          () => undefined,
-          () => undefined,
-        );
-        draining = draining.then(() => settled);
-      }
+      invalidate();
       await draining;
+    },
+  };
+}
+
+export interface ConnectionTurn {
+  /** True once a newer connection switch has been queued behind this turn. */
+  readonly isSuperseded: () => boolean;
+}
+
+export interface ConnectionCoordinator {
+  /** True while any connection switch is running or waiting in the queue. */
+  isBusy(): boolean;
+  /**
+   * Run a connection switch exclusively from close/open through migration,
+   * pairing persistence, and session restoration. Only one switch runs at a
+   * time. When a newer switch is queued behind an active one, the active
+   * turn's `isSuperseded()` flips to `true` immediately (and `onSupersede`
+   * runs so any active schema migration aborts before its next statement), and
+   * the newer switch starts only after the older turn exits.
+   *
+   * Pass `{ ifIdle: true }` for automatic background recovery so it never
+   * queues behind or supersedes a user-initiated pairing or upgrade.
+   */
+  run<T>(
+    task: (turn: ConnectionTurn) => Promise<T>,
+    options?: { ifIdle?: boolean },
+  ): Promise<T | undefined>;
+}
+
+export function createConnectionCoordinator(options?: {
+  onSupersede?: () => void;
+}): ConnectionCoordinator {
+  let latestTicket = 0;
+  let active = 0;
+  let tail: Promise<void> = Promise.resolve();
+
+  return {
+    isBusy(): boolean {
+      return active > 0;
+    },
+
+    run<T>(
+      task: (turn: ConnectionTurn) => Promise<T>,
+      runOptions?: { ifIdle?: boolean },
+    ): Promise<T | undefined> {
+      if (runOptions?.ifIdle && active > 0) {
+        return Promise.resolve(undefined);
+      }
+      const ticket = ++latestTicket;
+      if (active > 0) {
+        options?.onSupersede?.();
+      }
+      active += 1;
+      const turn: ConnectionTurn = {
+        isSuperseded: () => ticket !== latestTicket,
+      };
+
+      const prev = tail;
+      let releaseTurn = () => {};
+      tail = new Promise<void>((resolve) => {
+        releaseTurn = resolve;
+      });
+
+      return (async () => {
+        try {
+          await prev;
+          if (turn.isSuperseded()) return undefined;
+          return await task(turn);
+        } finally {
+          active -= 1;
+          releaseTurn();
+        }
+      })();
     },
   };
 }
@@ -201,6 +289,10 @@ export interface RemoteOnlineRecoveryDeps {
   hasPairing(): boolean;
   isStartupIncomplete(): boolean;
   isSchemaReady(): boolean;
+  /** True when an earlier dashboard refresh or sync failed and must be retried. */
+  needsDashboardRecovery(): boolean;
+  /** True while an exclusive connection switch (pairing/upgrade/startup) is running. */
+  isConnectionBusy?(): boolean;
   /** Re-run full startup connect when boot failed on a stored pairing. */
   resumeStartup(): Promise<void>;
   ensureSchema(): Promise<RemoteSchemaOutcome>;
@@ -213,16 +305,18 @@ export interface RemoteOnlineRecoveryDeps {
 
 /**
  * Finish remote recovery when network connectivity returns:
+ * - if a connection switch is already underway, do not compete with it;
  * - if startup with a stored pairing was interrupted, resume full startup so
  *   the learner leaves the error screen and restores their session;
- * - if the app is already open but an earlier schema upgrade failed, complete
- *   the upgrade, refresh the dashboard and connection state, and refresh
- *   habits/reminders;
+ * - if the app is already open but an earlier schema upgrade or dashboard
+ *   refresh failed, finish whichever step is still pending, update Online
+ *   status, and refresh habits/reminders;
  * - route expired/revoked credentials through the existing repair flow.
  */
 export async function recoverRemoteOnline(
   deps: RemoteOnlineRecoveryDeps,
 ): Promise<void> {
+  if (deps.isConnectionBusy?.()) return;
   if (!deps.hasPairing()) {
     deps.lookAgain();
     return;
@@ -231,13 +325,15 @@ export async function recoverRemoteOnline(
     await deps.resumeStartup();
     return;
   }
-  if (deps.isSchemaReady()) {
+  if (deps.isSchemaReady() && !deps.needsDashboardRecovery()) {
     deps.lookAgain();
     return;
   }
   try {
-    const outcome = await deps.ensureSchema();
-    if (outcome.status === "cancelled") return;
+    if (!deps.isSchemaReady()) {
+      const outcome = await deps.ensureSchema();
+      if (outcome.status === "cancelled") return;
+    }
     await deps.refreshDashboard();
     deps.setOnline();
     deps.lookAgain();
@@ -255,6 +351,7 @@ export async function recoverRemoteOnline(
 export interface ToggleHabitsShownDeps {
   hasPairing(): boolean;
   isSchemaReady(): boolean;
+  isConnectionBusy?(): boolean;
   /** Current persisted learner preference — read fresh after async work. */
   isShown(): boolean;
   setShown(on: boolean): Promise<void>;
@@ -277,7 +374,14 @@ export async function toggleHabitsShown(
   deps: ToggleHabitsShownDeps,
 ): Promise<void> {
   await deps.setShown(on);
-  if (!on || !deps.hasPairing() || deps.isSchemaReady()) return;
+  if (
+    !on ||
+    !deps.hasPairing() ||
+    deps.isSchemaReady() ||
+    deps.isConnectionBusy?.()
+  ) {
+    return;
+  }
 
   try {
     const outcome = await deps.ensureSchema();

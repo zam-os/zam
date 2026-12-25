@@ -28,6 +28,7 @@ import {
   SESSION_SUBTASK_TABLES,
   TILE_ATOM_TABLES,
 } from "./schema.js";
+import { dialectOf } from "./sql.js";
 import type { Database } from "./types.js";
 
 /**
@@ -81,14 +82,22 @@ async function readSchemaVersion(db: Database): Promise<number | null> {
 }
 
 async function writeSchemaVersion(db: Database): Promise<void> {
-  // Never lower a marker another, newer client wrote while migrations ran.
+  // Never lower a valid higher marker another, newer client wrote while
+  // migrations ran — but still repair invalid SQLite values ('bad', 53.5, …)
+  // that `readSchemaVersion` treats as missing.
+  const condition =
+    dialectOf(db) === "postgres"
+      ? `${SCHEMA_VERSION_TABLE}.version < excluded.version`
+      : `typeof(${SCHEMA_VERSION_TABLE}.version) != 'integer'
+         OR ${SCHEMA_VERSION_TABLE}.version < excluded.version
+         OR ${SCHEMA_VERSION_TABLE}.version > ${Number.MAX_SAFE_INTEGER}`;
   await db
     .prepare(
       `INSERT INTO ${SCHEMA_VERSION_TABLE} (singleton, version)
        VALUES (1, ?)
        ON CONFLICT(singleton) DO UPDATE
          SET version = excluded.version
-         WHERE ${SCHEMA_VERSION_TABLE}.version < excluded.version`,
+         WHERE ${condition}`,
     )
     .run(CURRENT_SCHEMA_VERSION);
 }

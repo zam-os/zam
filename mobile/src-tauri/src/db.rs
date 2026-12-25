@@ -20,11 +20,43 @@ use base64::engine::general_purpose::STANDARD as BASE64;
 use base64::Engine as _;
 use serde::Serialize;
 use serde_json::{json, Map, Value as Json};
+use std::sync::atomic::{AtomicU64, Ordering};
 use tauri::{AppHandle, Manager, State};
 use tokio::sync::Mutex;
 
 #[derive(Default)]
-pub struct DbState(Mutex<Option<OpenDatabase>>);
+pub struct DbState {
+    open: Mutex<Option<OpenDatabase>>,
+    /// Monotonic connection generation incremented on every open/close before
+    /// any network probe so a slow superseded `db_open` can never overwrite a
+    /// newer handle.
+    generation: AtomicU64,
+}
+
+impl DbState {
+    fn claim_generation(&self) -> u64 {
+        self.generation.fetch_add(1, Ordering::SeqCst) + 1
+    }
+
+    async fn install_if_current(
+        &self,
+        expected: u64,
+        next: OpenDatabase,
+    ) -> Result<String, String> {
+        let mut guard = self.open.lock().await;
+        if self.generation.load(Ordering::SeqCst) != expected {
+            return Err("database open superseded by a newer connection".to_string());
+        }
+        let location = next.location.clone();
+        *guard = Some(next);
+        Ok(location)
+    }
+
+    async fn close(&self) {
+        self.generation.fetch_add(1, Ordering::SeqCst);
+        *self.open.lock().await = None;
+    }
+}
 
 struct OpenDatabase {
     /// Kept alive so the remote/local client outlives `connection`.
@@ -151,6 +183,7 @@ pub async fn db_open(
     sync_url: Option<String>,
     auth_token: Option<String>,
 ) -> Result<String, String> {
+    let expected = state.claim_generation();
     let dir = app.path().app_data_dir().map_err(err)?;
     std::fs::create_dir_all(&dir).map_err(err)?;
     let (location, database, remote) = match database_mode(sync_url, auth_token)? {
@@ -201,13 +234,17 @@ pub async fn db_open(
     let connection = database.connect().map_err(err)?;
     configure_connection(&connection, remote).await?;
 
-    *state.0.lock().await = Some(OpenDatabase {
-        database,
-        connection,
-        remote,
-        location: location.clone(),
-    });
-    Ok(location)
+    state
+        .install_if_current(
+            expected,
+            OpenDatabase {
+                database,
+                connection,
+                remote,
+                location,
+            },
+        )
+        .await
 }
 
 /// What the app is actually connected to.
@@ -219,7 +256,7 @@ pub async fn db_open(
 /// history and the thing a backup has to cover.
 #[tauri::command]
 pub async fn db_describe(state: State<'_, DbState>) -> Result<Json, String> {
-    let guard = state.0.lock().await;
+    let guard = state.open.lock().await;
     let Some(open) = guard.as_ref() else {
         return Ok(json!({ "mode": "closed" }));
     };
@@ -250,7 +287,7 @@ pub async fn db_query(
     params: Vec<Json>,
 ) -> Result<Vec<Map<String, Json>>, String> {
     let values = convert_params(&params)?;
-    let guard = state.0.lock().await;
+    let guard = state.open.lock().await;
     let open = guard.as_ref().ok_or("database is not open")?;
 
     let mut rows = open
@@ -282,7 +319,7 @@ pub async fn db_execute(
     params: Vec<Json>,
 ) -> Result<ExecuteResult, String> {
     let values = convert_params(&params)?;
-    let guard = state.0.lock().await;
+    let guard = state.open.lock().await;
     let open = guard.as_ref().ok_or("database is not open")?;
 
     let changes = open
@@ -298,7 +335,7 @@ pub async fn db_execute(
 
 #[tauri::command]
 pub async fn db_execute_batch(state: State<'_, DbState>, sql: String) -> Result<(), String> {
-    let guard = state.0.lock().await;
+    let guard = state.open.lock().await;
     let open = guard.as_ref().ok_or("database is not open")?;
     open.connection.execute_batch(&sql).await.map_err(err)?;
     Ok(())
@@ -310,7 +347,7 @@ pub async fn db_execute_batch(state: State<'_, DbState>, sql: String) -> Result<
 /// on remote mode this only verifies the primary is reachable.
 #[tauri::command]
 pub async fn db_sync(state: State<'_, DbState>) -> Result<(), String> {
-    let guard = state.0.lock().await;
+    let guard = state.open.lock().await;
     let open = guard.as_ref().ok_or("database is not open")?;
     if !open.remote {
         return Err("database is local-only; nothing to sync".to_string());
@@ -324,13 +361,13 @@ pub async fn db_sync(state: State<'_, DbState>) -> Result<(), String> {
 
 #[tauri::command]
 pub async fn db_close(state: State<'_, DbState>) -> Result<(), String> {
-    *state.0.lock().await = None;
+    state.close().await;
     Ok(())
 }
 
 #[cfg(test)]
 mod tests {
-    use super::{configure_connection, database_mode, DatabaseMode};
+    use super::{configure_connection, database_mode, DatabaseMode, DbState, OpenDatabase};
 
     #[test]
     fn accepts_local_mode_when_both_sync_fields_are_absent() {
@@ -391,6 +428,87 @@ mod tests {
 
             // Must not error; remote Hrana rejects these PRAGMAs.
             configure_connection(&connection, true).await.unwrap();
+        });
+    }
+
+    #[test]
+    fn rejects_superseded_open_so_older_probe_never_replaces_newer_connection() {
+        tauri::async_runtime::block_on(async {
+            let state = DbState::default();
+            let gen_a = state.claim_generation();
+            let gen_b = state.claim_generation();
+
+            let db_a = libsql::Builder::new_local(":memory:")
+                .build()
+                .await
+                .unwrap();
+            let conn_a = db_a.connect().unwrap();
+            let db_b = libsql::Builder::new_local(":memory:")
+                .build()
+                .await
+                .unwrap();
+            let conn_b = db_b.connect().unwrap();
+
+            let installed = state
+                .install_if_current(
+                    gen_b,
+                    OpenDatabase {
+                        database: db_b,
+                        connection: conn_b,
+                        remote: true,
+                        location: "remote:libsql://b.turso.io".to_string(),
+                    },
+                )
+                .await
+                .unwrap();
+            assert_eq!(installed, "remote:libsql://b.turso.io");
+
+            let rejected = state
+                .install_if_current(
+                    gen_a,
+                    OpenDatabase {
+                        database: db_a,
+                        connection: conn_a,
+                        remote: true,
+                        location: "remote:libsql://a.turso.io".to_string(),
+                    },
+                )
+                .await;
+            assert!(rejected.is_err());
+
+            let guard = state.open.lock().await;
+            assert_eq!(
+                guard.as_ref().map(|open| open.location.as_str()),
+                Some("remote:libsql://b.turso.io")
+            );
+        });
+    }
+
+    #[test]
+    fn rejects_open_superseded_by_close() {
+        tauri::async_runtime::block_on(async {
+            let state = DbState::default();
+            let gen_a = state.claim_generation();
+            state.close().await;
+
+            let db_a = libsql::Builder::new_local(":memory:")
+                .build()
+                .await
+                .unwrap();
+            let conn_a = db_a.connect().unwrap();
+            let rejected = state
+                .install_if_current(
+                    gen_a,
+                    OpenDatabase {
+                        database: db_a,
+                        connection: conn_a,
+                        remote: false,
+                        location: "local".to_string(),
+                    },
+                )
+                .await;
+            assert!(rejected.is_err());
+            assert!(state.open.lock().await.is_none());
         });
     }
 }

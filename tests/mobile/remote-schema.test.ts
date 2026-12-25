@@ -27,6 +27,8 @@ import {
 import { messageKeys, t, tf } from "../../mobile/src/i18n.js";
 import { createTauriDatabase } from "../../mobile/src/provider.js";
 import {
+  type ConnectionTurn,
+  createConnectionCoordinator,
   createRemoteSchemaUpgrader,
   recoverRemoteOnline,
   toggleHabitsShown,
@@ -418,6 +420,148 @@ describe("createRemoteSchemaUpgrader", {
   });
 });
 
+describe("createConnectionCoordinator", {
+  timeout: PROVISIONING_TIMEOUT,
+}, () => {
+  it("serializes automatic recovery A and manual pairing B so active library, saved pairing, and migrated DB end up on B", async () => {
+    const libA = openStub("pair-a.db");
+    const libB = openStub("pair-b.db");
+    await seedSchema52(libA.db);
+    await seedSchema52(libB.db);
+
+    const handle = createSwitchableTauriDb(libA.stub);
+    const upgrader = createRemoteSchemaUpgrader(handle.db);
+    const coordinator = createConnectionCoordinator({
+      onSupersede: () => upgrader.cancel(),
+    });
+
+    const openAStarted = gate();
+    const releaseOpenA = gate();
+    let activeName: "A" | "B" | null = null;
+    let savedPairing: "A" | "B" | null = null;
+    let status: "Online" | "Offline" = "Offline";
+
+    const openNative = async (which: "A" | "B") => {
+      if (which === "A") {
+        openAStarted.release();
+        await releaseOpenA.promise;
+        handle.switchTo(libA.stub);
+        activeName = "A";
+      } else {
+        handle.switchTo(libB.stub);
+        activeName = "B";
+      }
+    };
+
+    const runConnect = async (
+      which: "A" | "B",
+      save: boolean,
+      turn: ConnectionTurn,
+    ) => {
+      if (turn.isSuperseded()) return;
+      await upgrader.reset();
+      if (turn.isSuperseded()) return;
+      await openNative(which);
+      if (turn.isSuperseded()) return;
+      const outcome = await upgrader.ensure();
+      if (outcome.status === "cancelled" || turn.isSuperseded()) return;
+      if (save) savedPairing = which;
+      status = "Online";
+    };
+
+    // 1. Automatic recovery for A starts and blocks in db_open(A)'s probe.
+    const autoA = coordinator.run((turn) => runConnect("A", false, turn), {
+      ifIdle: true,
+    });
+    await openAStarted.promise;
+
+    // 2. Learner manually pairs B while A's db_open probe is still in flight.
+    const manualB = coordinator.run((turn) => runConnect("B", true, turn));
+
+    // 3. Release A's probe: A exits immediately and B takes over exclusively.
+    releaseOpenA.release();
+    await Promise.all([autoA, manualB]);
+
+    expect(activeName).toBe("B");
+    expect(savedPairing).toBe("B");
+    expect(status).toBe("Online");
+    expect(await getSchemaVersion(libB.db)).toBe(CURRENT_SCHEMA_VERSION);
+    expect(await getSchemaVersion(libA.db)).toBe(52);
+  });
+
+  it("cancels an in-progress migration on A when manual pairing B supersedes it", async () => {
+    const libA = openStub("mid-ddl-a.db");
+    const libB = openStub("mid-ddl-b.db");
+    await seedSchema52(libA.db);
+    await seedSchema52(libB.db);
+
+    const handle = createSwitchableTauriDb(libA.stub);
+    const ddlStarted = gate();
+    const releaseDdl = gate();
+    let blocked = true;
+    handle.setIntercept(async (target, command, args) => {
+      if (blocked && target === libA.stub && command === "db_execute_batch") {
+        blocked = false;
+        ddlStarted.release();
+        await releaseDdl.promise;
+      }
+      return target.invoke(command, args);
+    });
+
+    const upgrader = createRemoteSchemaUpgrader(handle.db);
+    const coordinator = createConnectionCoordinator({
+      onSupersede: () => upgrader.cancel(),
+    });
+    let savedPairing: "A" | "B" | null = null;
+
+    const autoA = coordinator.run(
+      async (turn) => {
+        await upgrader.reset();
+        handle.switchTo(libA.stub);
+        const outcome = await upgrader.ensure();
+        if (outcome.status === "cancelled" || turn.isSuperseded()) return;
+        savedPairing = "A";
+      },
+      { ifIdle: true },
+    );
+    await ddlStarted.promise;
+
+    const manualB = coordinator.run(async (turn) => {
+      await upgrader.reset();
+      handle.switchTo(libB.stub);
+      const outcome = await upgrader.ensure();
+      if (outcome.status === "cancelled" || turn.isSuperseded()) return;
+      savedPairing = "B";
+    });
+
+    releaseDdl.release();
+    await Promise.all([autoA, manualB]);
+
+    expect(savedPairing).toBe("B");
+    expect(await getSchemaVersion(libB.db)).toBe(CURRENT_SCHEMA_VERSION);
+    expect(await getSchemaVersion(libA.db)).toBe(52);
+  });
+
+  it("does not let automatic recovery supersede an active manual pairing", async () => {
+    const coordinator = createConnectionCoordinator();
+    const holdManual = gate();
+    let manualSuperseded = false;
+    const autoTask = vi.fn(async () => {});
+
+    const manual = coordinator.run(async (turn) => {
+      await holdManual.promise;
+      manualSuperseded = turn.isSuperseded();
+    });
+
+    await coordinator.run(autoTask, { ifIdle: true });
+    holdManual.release();
+    await manual;
+
+    expect(autoTask).not.toHaveBeenCalled();
+    expect(manualSuperseded).toBe(false);
+  });
+});
+
 describe("recoverRemoteOnline", { timeout: PROVISIONING_TIMEOUT }, () => {
   it("resumes interrupted startup when connectivity returns after a failed boot", async () => {
     const resumeStartup = vi.fn(async () => {});
@@ -431,6 +575,7 @@ describe("recoverRemoteOnline", { timeout: PROVISIONING_TIMEOUT }, () => {
       hasPairing: () => true,
       isStartupIncomplete: () => true,
       isSchemaReady: () => false,
+      needsDashboardRecovery: () => false,
       resumeStartup,
       ensureSchema,
       refreshDashboard: vi.fn(async () => {}),
@@ -455,6 +600,7 @@ describe("recoverRemoteOnline", { timeout: PROVISIONING_TIMEOUT }, () => {
       hasPairing: () => true,
       isStartupIncomplete: () => false,
       isSchemaReady: () => upgrader.isReady(),
+      needsDashboardRecovery: () => true,
       resumeStartup: vi.fn(async () => {}),
       ensureSchema: () => upgrader.ensure(() => events.push("migrating")),
       refreshDashboard: async () => {
@@ -484,6 +630,90 @@ describe("recoverRemoteOnline", { timeout: PROVISIONING_TIMEOUT }, () => {
     expect(await getSchemaVersion(db)).toBe(CURRENT_SCHEMA_VERSION);
   });
 
+  it("retries dashboard recovery on a later online event even when schema is already ready", async () => {
+    const { db } = openStub();
+    await seedSchema52(db);
+    const upgrader = createRemoteSchemaUpgrader(db);
+
+    let failDashboard = true;
+    let needsDashboardRecovery = true;
+    let connectionLabel: "Online" | "Offline" = "Offline";
+    let dashboardRefreshes = 0;
+    const ensureSpy = vi.fn(() => upgrader.ensure());
+    const lookAgain = vi.fn();
+
+    const deps = {
+      hasPairing: () => true,
+      isStartupIncomplete: () => false,
+      isSchemaReady: () => upgrader.isReady(),
+      needsDashboardRecovery: () => needsDashboardRecovery,
+      resumeStartup: vi.fn(async () => {}),
+      ensureSchema: ensureSpy,
+      refreshDashboard: async () => {
+        dashboardRefreshes += 1;
+        if (failDashboard) throw new Error("network dropped");
+      },
+      lookAgain,
+      setOnline: () => {
+        needsDashboardRecovery = false;
+        connectionLabel = "Online";
+      },
+      setOffline: () => {
+        needsDashboardRecovery = true;
+        connectionLabel = "Offline";
+      },
+      promptAuthRepair: vi.fn(),
+    };
+
+    // Retry 1: migration succeeds, then refreshDashboard fails -> stays Offline.
+    await recoverRemoteOnline(deps);
+    expect(upgrader.isReady()).toBe(true);
+    expect(connectionLabel).toBe("Offline");
+    expect(needsDashboardRecovery).toBe(true);
+    expect(ensureSpy).toHaveBeenCalledTimes(1);
+
+    // Retry 2: schema is already ready, but dashboard recovery still runs and sets Online.
+    failDashboard = false;
+    await recoverRemoteOnline(deps);
+    expect(ensureSpy).toHaveBeenCalledTimes(1);
+    expect(dashboardRefreshes).toBe(2);
+    expect(connectionLabel).toBe("Online");
+    expect(needsDashboardRecovery).toBe(false);
+
+    // Retry 3: both schema and dashboard are healthy -> only lookAgain runs.
+    await recoverRemoteOnline(deps);
+    expect(dashboardRefreshes).toBe(2);
+    expect(lookAgain).toHaveBeenCalledTimes(3);
+  });
+
+  it("skips online recovery while a connection switch is already underway", async () => {
+    const resumeStartup = vi.fn(async () => {});
+    const ensureSchema = vi.fn(async () => ({
+      status: "current" as const,
+      version: CURRENT_SCHEMA_VERSION,
+    }));
+    const lookAgain = vi.fn();
+
+    await recoverRemoteOnline({
+      hasPairing: () => true,
+      isStartupIncomplete: () => true,
+      isSchemaReady: () => false,
+      needsDashboardRecovery: () => true,
+      isConnectionBusy: () => true,
+      resumeStartup,
+      ensureSchema,
+      refreshDashboard: vi.fn(async () => {}),
+      lookAgain,
+      setOnline: vi.fn(),
+      setOffline: vi.fn(),
+      promptAuthRepair: vi.fn(),
+    });
+
+    expect(resumeStartup).not.toHaveBeenCalled();
+    expect(ensureSchema).not.toHaveBeenCalled();
+    expect(lookAgain).not.toHaveBeenCalled();
+  });
+
   it("routes authentication failures during online recovery to the repair flow", async () => {
     const promptAuthRepair = vi.fn();
     const setOnline = vi.fn();
@@ -494,6 +724,7 @@ describe("recoverRemoteOnline", { timeout: PROVISIONING_TIMEOUT }, () => {
       hasPairing: () => true,
       isStartupIncomplete: () => false,
       isSchemaReady: () => false,
+      needsDashboardRecovery: () => true,
       resumeStartup: vi.fn(async () => {}),
       ensureSchema: async () => {
         throw new SyncError("auth", "HTTP 401 Unauthorized");
@@ -520,6 +751,7 @@ describe("recoverRemoteOnline", { timeout: PROVISIONING_TIMEOUT }, () => {
       hasPairing: () => true,
       isStartupIncomplete: () => false,
       isSchemaReady: () => false,
+      needsDashboardRecovery: () => true,
       resumeStartup: vi.fn(async () => {}),
       ensureSchema: async () => ({ status: "cancelled" }),
       refreshDashboard,
@@ -674,18 +906,18 @@ describe("mobile remote schema upgrade wiring", () => {
     "utf-8",
   );
 
-  it("drains remoteSchema before every db_close and upgrades before refreshing", () => {
+  it("drains remoteSchema before every db_close and serializes connection switches", () => {
     const closeMatches = [...main.matchAll(/await invoke\("db_close"\)/g)];
     expect(closeMatches.length).toBeGreaterThanOrEqual(4);
     for (const match of closeMatches) {
       const idx = match.index ?? 0;
-      expect(main.slice(Math.max(0, idx - 120), idx)).toContain(
+      expect(main.slice(Math.max(0, idx - 160), idx)).toContain(
         "await remoteSchema.reset()",
       );
     }
 
     const connectIdx = main.indexOf("async function connect(");
-    const body = main.slice(connectIdx, connectIdx + 1700);
+    const body = main.slice(connectIdx, connectIdx + 2200);
     const resetIdx = body.indexOf("await remoteSchema.reset()");
     const syncIdx = body.indexOf("await synchronize(");
     const ensureIdx = body.indexOf("await remoteSchema.ensure(");
@@ -695,6 +927,19 @@ describe("mobile remote schema upgrade wiring", () => {
     expect(syncIdx).toBeGreaterThan(resetIdx);
     expect(ensureIdx).toBeGreaterThan(syncIdx);
     expect(refreshIdx).toBeGreaterThan(ensureIdx);
+
+    for (const fn of [
+      "async function resumeRemoteStartup(",
+      "async function applyPairing(",
+      "async function runUpgrade(",
+      "async function startOnThisDevice(",
+      "async function start(",
+    ]) {
+      const startIdx = main.indexOf(fn);
+      expect(main.slice(startIdx, startIdx + 900), fn).toContain(
+        "connectionCoordinator.run(",
+      );
+    }
   });
 
   it("delegates online recovery, manual resync, and the habits toggle to the helpers", () => {
@@ -715,6 +960,8 @@ describe("mobile remote schema upgrade wiring", () => {
       main.indexOf('window.addEventListener("focus"'),
     );
     expect(online).toContain("recoverRemoteOnline(");
+    expect(online).toContain("needsDashboardRecovery");
+    expect(online).toContain("isConnectionBusy");
   });
 
   it("defines the upgrading status text in both German and English", () => {

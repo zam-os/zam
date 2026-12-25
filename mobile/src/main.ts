@@ -254,6 +254,8 @@ import {
   prepareStandaloneLaunch,
 } from "./setup/first-run.js";
 import {
+  type ConnectionTurn,
+  createConnectionCoordinator,
   createRemoteSchemaUpgrader,
   recoverRemoteOnline,
   toggleHabitsShown,
@@ -331,9 +333,12 @@ import {
 
 const db = createTauriDatabase((command, args) => invoke(command, args));
 const remoteSchema = createRemoteSchemaUpgrader(db);
+const connectionCoordinator = createConnectionCoordinator({
+  onSupersede: () => remoteSchema.cancel(),
+});
 const showUpgrade = () => setStatus(t("upgrading_server_db"));
 let remoteStartupIncomplete = false;
-let resumingRemoteStartup = false;
+let remoteDashboardRecoveryNeeded = false;
 const nav = createNav();
 type SettingsViewMode = "simple" | "advanced";
 const SETTINGS_VIEW_MODE_STORAGE_KEY = "zam:settings-view-mode";
@@ -3842,6 +3847,7 @@ async function synchronize(report?: (message: string) => void): Promise<void> {
 
 /** Route an expired/rotated token to re-pairing without discarding the session. */
 function promptRepair(reason: string): void {
+  remoteDashboardRecoveryNeeded = false;
   connection.textContent = t("offline");
   connection.classList.add("offline");
   showPairing(Boolean(currentPairing));
@@ -3849,54 +3855,63 @@ function promptRepair(reason: string): void {
 }
 
 function setRemoteOnline(): void {
+  remoteDashboardRecoveryNeeded = false;
   connection.textContent = t("synced");
   connection.classList.remove("offline");
 }
 
 function setRemoteOffline(error: unknown): void {
+  remoteDashboardRecoveryNeeded = true;
   connection.textContent = t("offline");
   connection.classList.add("offline");
   setStatus(tf("offline_sync_failed", { error: errorMessage(error) }), true);
 }
 
 async function resumeRemoteStartup(): Promise<void> {
-  if (
-    !currentPairing ||
-    !remoteStartupIncomplete ||
-    resumingRemoteStartup ||
-    scanButton.disabled
-  ) {
+  if (!currentPairing || !remoteStartupIncomplete || scanButton.disabled) {
     return;
   }
-  resumingRemoteStartup = true;
-  try {
-    await connect(currentPairing, false);
-  } catch (error) {
-    const message = errorMessage(error);
-    if (classifySyncError(message) === "auth") {
-      remoteStartupIncomplete = false;
-      promptRepair(tf("token_expired_repair", { message }));
-      return;
-    }
-    showPairing(false);
-    setPairingStatus(tf("stored_pairing_failed", { error: message }), true);
-  } finally {
-    resumingRemoteStartup = false;
-  }
+  await connectionCoordinator.run(
+    async (turn) => {
+      if (!currentPairing || !remoteStartupIncomplete || turn.isSuperseded()) {
+        return;
+      }
+      try {
+        await connect(currentPairing, false, turn);
+      } catch (error) {
+        if (turn.isSuperseded()) return;
+        const message = errorMessage(error);
+        if (classifySyncError(message) === "auth") {
+          remoteStartupIncomplete = false;
+          promptRepair(tf("token_expired_repair", { message }));
+          return;
+        }
+        showPairing(false);
+        setPairingStatus(tf("stored_pairing_failed", { error: message }), true);
+      }
+    },
+    { ifIdle: true },
+  );
 }
 
 async function connect(
   payload: ZamPairPayloadV1,
   requireInitialSync: boolean,
+  turn?: ConnectionTurn,
 ): Promise<void> {
+  const superseded = () => Boolean(turn?.isSuperseded());
+  if (superseded()) return;
   setStatus(t("opening_server_db"));
   habits.forget();
   await remoteSchema.reset();
+  if (superseded()) return;
   await invoke("db_close");
+  if (superseded()) return;
   await invoke("db_open", {
     syncUrl: payload.database.url,
     authToken: payload.database.token,
   });
+  if (superseded()) return;
 
   let syncError: SyncError | undefined;
   try {
@@ -3907,12 +3922,14 @@ async function connect(
         : (message) => setStatus(message, true),
     );
   } catch (error) {
+    if (superseded()) return;
     syncError =
       error instanceof SyncError
         ? error
         : new SyncError("transient", errorMessage(error));
     if (requireInitialSync) throw error;
   }
+  if (superseded()) return;
 
   if (!syncError) {
     try {
@@ -3921,8 +3938,9 @@ async function connect(
           ? () => setPairingStatus(t("upgrading_server_db"))
           : showUpgrade,
       );
-      if (outcome.status === "cancelled") return;
+      if (outcome.status === "cancelled" || superseded()) return;
     } catch (error) {
+      if (superseded()) return;
       syncError =
         error instanceof SyncError
           ? error
@@ -3930,66 +3948,82 @@ async function connect(
       if (requireInitialSync) throw syncError;
     }
   }
+  if (superseded()) return;
 
   currentUserId = payload.learner.userId;
   await refresh(payload.learner.userId);
+  if (superseded()) return;
   if (requireInitialSync) {
     await invoke("pairing_save", {
       payload: serializeZamPairPayload(payload),
     });
+    if (superseded()) return;
   }
   currentPairing = payload;
   showApp(payload);
   await refreshStudyLearningSettings();
+  if (superseded()) return;
   await restoreReviewSession(payload.learner.userId);
+  if (superseded()) return;
   await takeSharedImport();
+  if (superseded()) return;
   openPendingImport();
   remoteStartupIncomplete = false;
-  connection.textContent = syncError ? t("offline") : t("synced");
-  connection.classList.toggle("offline", Boolean(syncError));
   if (syncError?.kind === "auth") {
     promptRepair(tf("token_expired_repair", { message: syncError.message }));
   } else if (syncError) {
-    setStatus(tf("offline_sync_failed", { error: syncError.message }), true);
+    setRemoteOffline(syncError);
+  } else {
+    setRemoteOnline();
   }
 }
 
 async function applyPairing(input: string | unknown): Promise<void> {
   const payload = parseZamPairPayload(input);
-  const previousPairing = currentPairing;
-  const previousUserId = currentUserId;
   setPairingStatus(t("pairing_checking"));
   scanButton.disabled = true;
   try {
-    await connect(payload, true);
-  } catch (error) {
-    if (previousPairing) {
+    await connectionCoordinator.run(async (turn) => {
+      const previousPairing = currentPairing;
+      const previousUserId = currentUserId;
       try {
-        await connect(previousPairing, false);
-      } catch {
-        // Keep the re-pair screen usable even if the previous replica is unavailable.
+        await connect(payload, true, turn);
+      } catch (error) {
+        if (turn.isSuperseded()) return;
+        if (previousPairing) {
+          try {
+            await connect(previousPairing, false, turn);
+          } catch {
+            // Keep the re-pair screen usable even if the previous replica is unavailable.
+          }
+        } else if (previousUserId) {
+          // No previous pairing, but a learner *was* loaded — so this session came
+          // from a device-local library, and `connect` has already closed it in
+          // order to open the remote. A bad token or an unreachable host then
+          // leaves no database open at all: every screen renders "database is not
+          // open" and only a force-quit recovers. Put the local library back.
+          try {
+            await remoteSchema.reset();
+            if (turn.isSuperseded()) return;
+            await invoke("db_close");
+            if (turn.isSuperseded()) return;
+            await invoke("db_open", {});
+            if (turn.isSuperseded()) return;
+            const setup = await prepareLocalLibrary(db);
+            if (turn.isSuperseded()) return;
+            if (setup) await openLocalLibrary(setup);
+          } catch {
+            // Nothing further to try; the message below is still shown.
+          }
+        }
+        if (turn.isSuperseded()) return;
+        showPairing(Boolean(previousPairing) || Boolean(previousUserId));
+        setPairingStatus(
+          tf("pairing_failed", { error: errorMessage(error) }),
+          true,
+        );
       }
-    } else if (previousUserId) {
-      // No previous pairing, but a learner *was* loaded — so this session came
-      // from a device-local library, and `connect` has already closed it in
-      // order to open the remote. A bad token or an unreachable host then
-      // leaves no database open at all: every screen renders "database is not
-      // open" and only a force-quit recovers. Put the local library back.
-      try {
-        await remoteSchema.reset();
-        await invoke("db_close");
-        await invoke("db_open", {});
-        const setup = await prepareLocalLibrary(db);
-        if (setup) await openLocalLibrary(setup);
-      } catch {
-        // Nothing further to try; the message below is still shown.
-      }
-    }
-    showPairing(Boolean(previousPairing) || Boolean(previousUserId));
-    setPairingStatus(
-      tf("pairing_failed", { error: errorMessage(error) }),
-      true,
-    );
+    });
   } finally {
     scanButton.disabled = false;
   }
@@ -4409,6 +4443,7 @@ habitsShown.addEventListener("change", () => {
   void toggleHabitsShown(on, {
     hasPairing: () => Boolean(currentPairing),
     isSchemaReady: () => remoteSchema.isReady(),
+    isConnectionBusy: () => connectionCoordinator.isBusy(),
     isShown: () => readHabitsShown(localStorage),
     setShown: (next) => habits.setShown(next),
     refreshHabits: () => habits.refresh(),
@@ -4657,7 +4692,7 @@ backToQueueButton.addEventListener("click", async () => {
 });
 
 resyncButton.addEventListener("click", async () => {
-  if (!currentUserId) return;
+  if (!currentUserId || connectionCoordinator.isBusy()) return;
   resyncButton.disabled = true;
   try {
     setStatus(t("syncing"));
@@ -4665,12 +4700,12 @@ resyncButton.addEventListener("click", async () => {
     if ((await remoteSchema.ensure(showUpgrade)).status === "cancelled") return;
     await refresh(currentUserId);
     void habits.refresh();
-    connection.textContent = t("synced");
-    connection.classList.remove("offline");
+    setRemoteOnline();
   } catch (error) {
     if (error instanceof SyncError && error.kind === "auth") {
       promptRepair(tf("token_expired_repair", { message: error.message }));
     } else {
+      remoteDashboardRecoveryNeeded = true;
       connection.textContent = t("offline");
       connection.classList.add("offline");
       setStatus(tf("sync_failed", { error: errorMessage(error) }), true);
@@ -4690,6 +4725,7 @@ resyncButton.addEventListener("click", async () => {
 async function openLocalLibrary(setup: LocalSetup): Promise<void> {
   habits.forget();
   remoteStartupIncomplete = false;
+  remoteDashboardRecoveryNeeded = false;
   await remoteSchema.reset();
   currentUserId = setup.userId;
   currentPairing = null;
@@ -5911,98 +5947,102 @@ async function runUpgrade(replaceRemote: boolean): Promise<void> {
   upgradeStartButton.disabled = true;
   upgradeReplaceButton.disabled = true;
   try {
-    const result = await upgradeToServerDatabase(
-      {
-        local: db,
-        async openRemote(remoteUrl, authToken) {
-          habits.forget();
-          await remoteSchema.reset();
-          await invoke("db_close");
-          await invoke("db_open", { syncUrl: remoteUrl, authToken });
-          return db;
+    await connectionCoordinator.run(async (turn) => {
+      const result = await upgradeToServerDatabase(
+        {
+          local: db,
+          async openRemote(remoteUrl, authToken) {
+            habits.forget();
+            await remoteSchema.reset();
+            await invoke("db_close");
+            await invoke("db_open", { syncUrl: remoteUrl, authToken });
+            return db;
+          },
+          async reopenLocal() {
+            await remoteSchema.reset();
+            await invoke("db_close");
+            await invoke("db_open", {});
+            return db;
+          },
         },
-        async reopenLocal() {
-          await remoteSchema.reset();
-          await invoke("db_close");
-          await invoke("db_open", {});
-          return db;
+        {
+          url,
+          authToken: token,
+          replaceRemote,
+          // `upgrade_done` is a `tf` template with an {n}; the count only exists
+          // after the call returns, so the final message is set below.
+          onProgress: ({ stage }) => {
+            if (stage !== "done") setUpgradeStatus(t(`upgrade_${stage}`));
+          },
         },
-      },
-      {
-        url,
-        authToken: token,
-        replaceRemote,
-        // `upgrade_done` is a `tf` template with an {n}; the count only exists
-        // after the call returns, so the final message is set below.
-        onProgress: ({ stage }) => {
-          if (stage !== "done") setUpgradeStatus(t(`upgrade_${stage}`));
-        },
-      },
-    );
+      );
+      if (turn.isSuperseded()) return;
 
-    if (!result.ok) {
-      if (result.error === REMOTE_NOT_EMPTY) {
-        setUpgradeStatus(t("upgrade_not_empty"), true);
-        upgradeReplaceButton.hidden = false;
-      } else {
-        setUpgradeStatus(
-          tf("upgrade_failed", { error: result.error ?? "" }),
-          true,
-        );
+      if (!result.ok) {
+        if (result.error === REMOTE_NOT_EMPTY) {
+          setUpgradeStatus(t("upgrade_not_empty"), true);
+          upgradeReplaceButton.hidden = false;
+        } else {
+          setUpgradeStatus(
+            tf("upgrade_failed", { error: result.error ?? "" }),
+            true,
+          );
+        }
+        return;
       }
-      return;
-    }
 
-    // Store the pairing only now: it is what makes the switch survive a
-    // restart, and storing it before the transfer worked would strand the
-    // learner on an empty server database.
-    const userId = result.userId ?? currentUserId ?? "me";
-    const payload: ZamPairPayloadV1 = {
-      type: ZAM_PAIR_TYPE,
-      version: ZAM_PAIR_VERSION,
-      createdAt: new Date().toISOString(),
-      database: { url, token },
-      learner: { userId },
-      settings: { locale: learnerLocale ?? navigator.language },
-    };
+      // Store the pairing only now: it is what makes the switch survive a
+      // restart, and storing it before the transfer worked would strand the
+      // learner on an empty server database.
+      const userId = result.userId ?? currentUserId ?? "me";
+      const payload: ZamPairPayloadV1 = {
+        type: ZAM_PAIR_TYPE,
+        version: ZAM_PAIR_VERSION,
+        createdAt: new Date().toISOString(),
+        database: { url, token },
+        learner: { userId },
+        settings: { locale: learnerLocale ?? navigator.language },
+      };
 
-    let pairingStored = true;
-    try {
-      await invoke("pairing_save", {
-        payload: serializeZamPairPayload(payload),
-      });
-    } catch {
-      // The transfer already succeeded and this session is on the server
-      // database, so reporting "the move failed" would be the opposite of the
-      // truth. What is missing is only the *persistence* of the switch — and
-      // the keychain is known to refuse on unsigned builds (OSStatus -34018),
-      // so say precisely that instead.
-      pairingStored = false;
-    }
+      let pairingStored = true;
+      try {
+        await invoke("pairing_save", {
+          payload: serializeZamPairPayload(payload),
+        });
+      } catch {
+        // The transfer already succeeded and this session is on the server
+        // database, so reporting "the move failed" would be the opposite of the
+        // truth. What is missing is only the *persistence* of the switch — and
+        // the keychain is known to refuse on unsigned builds (OSStatus -34018),
+        // so say precisely that instead.
+        pairingStored = false;
+      }
+      if (turn.isSuperseded()) return;
 
-    // Without these the session still believes it is device-local: the
-    // "already on a server database" guard stays dead, and a second run would
-    // snapshot the remote into itself.
-    currentPairing = payload;
-    currentUserId = userId;
-    upgradeReplaceButton.hidden = true;
-    upgradeUrl.value = "";
-    upgradeToken.value = "";
-    setUpgradeStatus(
-      pairingStored
-        ? tf("upgrade_done", { n: result.transferred ?? 0 })
-        : tf("upgrade_done_unsaved", { n: result.transferred ?? 0 }),
-      !pairingStored,
-    );
-    resyncButton.hidden = false;
-    learner.hidden = false;
-    learner.textContent = userId;
-    connection.textContent = t("synced");
-    remoteStartupIncomplete = false;
-    remoteSchema.markReady();
-    await refresh(userId);
-    void habits.refresh();
-    void refreshStorageRow();
+      // Without these the session still believes it is device-local: the
+      // "already on a server database" guard stays dead, and a second run would
+      // snapshot the remote into itself.
+      currentPairing = payload;
+      currentUserId = userId;
+      upgradeReplaceButton.hidden = true;
+      upgradeUrl.value = "";
+      upgradeToken.value = "";
+      setUpgradeStatus(
+        pairingStored
+          ? tf("upgrade_done", { n: result.transferred ?? 0 })
+          : tf("upgrade_done_unsaved", { n: result.transferred ?? 0 }),
+        !pairingStored,
+      );
+      resyncButton.hidden = false;
+      learner.hidden = false;
+      learner.textContent = userId;
+      remoteStartupIncomplete = false;
+      setRemoteOnline();
+      remoteSchema.markReady();
+      await refresh(userId);
+      void habits.refresh();
+      void refreshStorageRow();
+    });
   } catch (error) {
     setUpgradeStatus(
       tf("upgrade_failed", { error: errorMessage(error) }),
@@ -6019,19 +6059,25 @@ upgradeReplaceButton.addEventListener("click", () => void runUpgrade(true));
 
 /** Run the first run the wizard collected, then open what it produced. */
 async function startOnThisDevice(choices: SetupChoices): Promise<void> {
-  await remoteSchema.reset();
-  await invoke("db_close");
-  await invoke("db_open", {});
-  const setup = await completeFirstRun(db, {
-    locale: choices.locale,
-    persona: choices.persona,
-    personaContextLabel: choices.personaContextLabel,
-    starterCards: starterCards(choices.locale),
+  await connectionCoordinator.run(async (turn) => {
+    await remoteSchema.reset();
+    if (turn.isSuperseded()) return;
+    await invoke("db_close");
+    if (turn.isSuperseded()) return;
+    await invoke("db_open", {});
+    if (turn.isSuperseded()) return;
+    const setup = await completeFirstRun(db, {
+      locale: choices.locale,
+      persona: choices.persona,
+      personaContextLabel: choices.personaContextLabel,
+      starterCards: starterCards(choices.locale),
+    });
+    if (turn.isSuperseded()) return;
+    // The starter habits are for grown-ups ("after work"). A pupil can still
+    // turn them on in the settings.
+    if (choices.persona === "school") writeHabitsShown(localStorage, false);
+    await openLocalLibrary(setup);
   });
-  // The starter habits are for grown-ups ("after work"). A pupil can still
-  // turn them on in the settings.
-  if (choices.persona === "school") writeHabitsShown(localStorage, false);
-  await openLocalLibrary(setup);
 }
 
 const setupWizard = initSetupWizard({
@@ -6057,48 +6103,54 @@ async function start(): Promise<void> {
   }
 
   if (stored) {
-    try {
-      const payload = parseZamPairPayload(stored);
-      currentPairing = payload;
-      currentUserId = payload.learner.userId;
-      remoteStartupIncomplete = true;
-      showApp(payload);
-      await connect(payload, false);
-      return;
-    } catch (error) {
-      const message = errorMessage(error);
-      if (classifySyncError(message) === "auth") {
-        remoteStartupIncomplete = false;
-        promptRepair(tf("token_expired_repair", { message }));
-        return;
+    await connectionCoordinator.run(async (turn) => {
+      try {
+        const payload = parseZamPairPayload(stored);
+        currentPairing = payload;
+        currentUserId = payload.learner.userId;
+        remoteStartupIncomplete = true;
+        showApp(payload);
+        await connect(payload, false, turn);
+      } catch (error) {
+        if (turn.isSuperseded()) return;
+        const message = errorMessage(error);
+        if (classifySyncError(message) === "auth") {
+          remoteStartupIncomplete = false;
+          promptRepair(tf("token_expired_repair", { message }));
+          return;
+        }
+        showPairing(false);
+        setPairingStatus(tf("stored_pairing_failed", { error: message }), true);
       }
-      showPairing(false);
-      setPairingStatus(tf("stored_pairing_failed", { error: message }), true);
-      return;
-    }
+    });
+    return;
   }
 
   // No pairing: Android and iOS both start from the device-local library. QR
   // pairing is a voluntary takeover, never a prerequisite (ADRs 2026-08-08
   // and 2026-08-09).
-  try {
-    const launch = await prepareStandaloneLaunch(db, () =>
-      invoke("db_open", {}),
-    );
-    if (launch.kind === "library") {
-      await openLocalLibrary(launch.setup);
-      return;
+  await connectionCoordinator.run(async (turn) => {
+    try {
+      const launch = await prepareStandaloneLaunch(db, () =>
+        invoke("db_open", {}),
+      );
+      if (turn.isSuperseded()) return;
+      if (launch.kind === "library") {
+        await openLocalLibrary(launch.setup);
+        return;
+      }
+      setupWizard.restart();
+      nav.showRoot("setup");
+    } catch (error) {
+      if (turn.isSuperseded()) return;
+      setupWizard.restart();
+      nav.showRoot("setup");
+      setupWizard.setStatus(
+        tf("local_open_failed", { error: errorMessage(error) }),
+        true,
+      );
     }
-    setupWizard.restart();
-    nav.showRoot("setup");
-  } catch (error) {
-    setupWizard.restart();
-    nav.showRoot("setup");
-    setupWizard.setStatus(
-      tf("local_open_failed", { error: errorMessage(error) }),
-      true,
-    );
-  }
+  });
 }
 
 /**
@@ -6116,6 +6168,8 @@ window.addEventListener("online", () => {
     hasPairing: () => Boolean(currentPairing),
     isStartupIncomplete: () => remoteStartupIncomplete,
     isSchemaReady: () => remoteSchema.isReady(),
+    needsDashboardRecovery: () => remoteDashboardRecoveryNeeded,
+    isConnectionBusy: () => connectionCoordinator.isBusy(),
     resumeStartup: resumeRemoteStartup,
     ensureSchema: () => remoteSchema.ensure(showUpgrade),
     refreshDashboard: async () => {
