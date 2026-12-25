@@ -1,6 +1,6 @@
 # Cleaning plan — implementation plan
 
-**Status:** In progress\
+**Status:** All four phases are built; the check on a phone is open.\
 **Decision:** [ADR 2026-12-25 — Cleaning Plan](../adr/2026-12-25-cleaning-plan.md). Its decisions are cited here as **D1–D6**.
 
 All phases ship in one pull request (one commit per phase, per `AGENTS.md`).
@@ -63,9 +63,9 @@ All phases ship in one pull request (one commit per phase, per `AGENTS.md`).
 
 ## Phase 4 — OKF, knowledge map and visual check
 
-- [ ] Update `docs/okf/habits.md` via `zam_okf_upsert` MCP tool.
-- [ ] Validate `docs/knowledge-map/map.json` with
+- [x] Update `docs/okf/habits.md` via `zam_okf_upsert` MCP tool.
+- [x] Validate `docs/knowledge-map/map.json` with
   `npm run dev -- knowledge-map validate --repo . --write`.
-- [ ] Visual check in headless Chrome (light and dark, Phone and Studio) and
+- [x] Visual check in headless Chrome (light and dark, Phone and Studio) and
   full verification suite.
 - [ ] Owner check on a real phone, with VoiceOver or TalkBack once.
