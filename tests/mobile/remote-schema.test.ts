@@ -33,6 +33,11 @@ import {
   recoverRemoteOnline,
   toggleHabitsShown,
 } from "../../mobile/src/setup/remote-schema.js";
+import {
+  REMOTE_NOT_EMPTY,
+  SOURCE_NOT_LOCAL,
+  upgradeToServerDatabase,
+} from "../../mobile/src/setup/upgrade.js";
 import { SyncError } from "../../mobile/src/sync.js";
 import {
   applySchemaAndMigrations,
@@ -40,7 +45,7 @@ import {
   getSchemaVersion,
 } from "../../src/kernel/db/provision.js";
 import type { Database } from "../../src/kernel/db/types.js";
-import { getHabitDay } from "../../src/kernel/habits/habit.js";
+import { createHabit, getHabitDay } from "../../src/kernel/habits/habit.js";
 import {
   createTauriInvokeStub,
   type TauriInvokeStub,
@@ -470,13 +475,15 @@ describe("createConnectionCoordinator", {
     };
 
     // 1. Automatic recovery for A starts and blocks in db_open(A)'s probe.
-    const autoA = coordinator.run((turn) => runConnect("A", false, turn), {
-      ifIdle: true,
-    });
+    const autoA = coordinator.run("auto", (turn) =>
+      runConnect("A", false, turn),
+    );
     await openAStarted.promise;
 
     // 2. Learner manually pairs B while A's db_open probe is still in flight.
-    const manualB = coordinator.run((turn) => runConnect("B", true, turn));
+    const manualB = coordinator.run("manual", (turn) =>
+      runConnect("B", true, turn),
+    );
 
     // 3. Release A's probe: A exits immediately and B takes over exclusively.
     releaseOpenA.release();
@@ -514,19 +521,16 @@ describe("createConnectionCoordinator", {
     });
     let savedPairing: "A" | "B" | null = null;
 
-    const autoA = coordinator.run(
-      async (turn) => {
-        await upgrader.reset();
-        handle.switchTo(libA.stub);
-        const outcome = await upgrader.ensure();
-        if (outcome.status === "cancelled" || turn.isSuperseded()) return;
-        savedPairing = "A";
-      },
-      { ifIdle: true },
-    );
+    const autoA = coordinator.run("auto", async (turn) => {
+      await upgrader.reset();
+      handle.switchTo(libA.stub);
+      const outcome = await upgrader.ensure();
+      if (outcome.status === "cancelled" || turn.isSuperseded()) return;
+      savedPairing = "A";
+    });
     await ddlStarted.promise;
 
-    const manualB = coordinator.run(async (turn) => {
+    const manualB = coordinator.run("manual", async (turn) => {
       await upgrader.reset();
       handle.switchTo(libB.stub);
       const outcome = await upgrader.ensure();
@@ -548,17 +552,182 @@ describe("createConnectionCoordinator", {
     let manualSuperseded = false;
     const autoTask = vi.fn(async () => {});
 
-    const manual = coordinator.run(async (turn) => {
+    const manual = coordinator.run("manual", async (turn) => {
       await holdManual.promise;
       manualSuperseded = turn.isSuperseded();
     });
 
-    await coordinator.run(autoTask, { ifIdle: true });
+    const skipped = await coordinator.run("auto", autoTask);
     holdManual.release();
     await manual;
 
+    expect(skipped).toEqual({ status: "skipped", reason: "busy" });
     expect(autoTask).not.toHaveBeenCalled();
     expect(manualSuperseded).toBe(false);
+  });
+
+  it("rejects a move to C during manual pairing to B and never copies B's rows into C", async () => {
+    const localLib = openStub("overlap-local.db");
+    const serverB = openStub("overlap-server-b.db");
+    const serverC = openStub("overlap-server-c.db");
+
+    await applySchemaAndMigrations(localLib.db);
+    await localLib.db
+      .prepare(
+        "INSERT INTO user_config (key, value) VALUES ('user.id', 'local-me')",
+      )
+      .run();
+    await createHabit(localLib.db, {
+      userId: "local-me",
+      title: "Local walk",
+    });
+
+    await applySchemaAndMigrations(serverB.db);
+    await serverB.db
+      .prepare(
+        "INSERT INTO user_config (key, value) VALUES ('user.id', 'server-b-user')",
+      )
+      .run();
+    await createHabit(serverB.db, {
+      userId: "server-b-user",
+      title: "Server B habit",
+    });
+
+    const handle = createSwitchableTauriDb(localLib.stub);
+    let activeMode: "local" | "remote" = "local";
+    const upgrader = createRemoteSchemaUpgrader(handle.db);
+    const coordinator = createConnectionCoordinator({
+      onSupersede: () => upgrader.cancel(),
+    });
+
+    const openBStarted = gate();
+    const releaseOpenB = gate();
+    let currentPairing: "B" | "C" | null = null;
+
+    // 1. User starts manual pairing to server B; probe is held.
+    const pairB = coordinator.run("manual", async (turn) => {
+      await upgrader.reset();
+      openBStarted.release();
+      await releaseOpenB.promise;
+      handle.switchTo(serverB.stub);
+      activeMode = "remote";
+      if (turn.isSuperseded()) return;
+      currentPairing = "B";
+    });
+    await openBStarted.promise;
+
+    // 2. While B is still opening, user attempts a move to empty server C.
+    const moveC = await coordinator.run("manual", async () => {
+      return upgradeToServerDatabase(
+        {
+          local: handle.db,
+          describeLocal: async () => ({ mode: activeMode }),
+          openRemote: async () => {
+            handle.switchTo(serverC.stub);
+            activeMode = "remote";
+            return handle.db;
+          },
+          reopenLocal: async () => {
+            handle.switchTo(localLib.stub);
+            activeMode = "local";
+            return handle.db;
+          },
+        },
+        { url: "libsql://c.turso.io", authToken: "tok-c" },
+      );
+    });
+    expect(moveC).toEqual({ status: "skipped", reason: "busy" });
+
+    // 3. Release B: pairing finishes cleanly on B (never superseded).
+    releaseOpenB.release();
+    await pairB;
+    expect(currentPairing).toBe("B");
+    expect(activeMode).toBe("remote");
+
+    // 4. Even if upgradeToServerDatabase is invoked directly with B active,
+    //    describeLocal() rejects it before touching C.
+    const directMove = await upgradeToServerDatabase(
+      {
+        local: handle.db,
+        describeLocal: async () => ({ mode: activeMode }),
+        openRemote: async () => {
+          handle.switchTo(serverC.stub);
+          return handle.db;
+        },
+        reopenLocal: async () => {
+          handle.switchTo(localLib.stub);
+          return handle.db;
+        },
+      },
+      { url: "libsql://c.turso.io", authToken: "tok-c" },
+    );
+    expect(directMove.ok).toBe(false);
+    expect(directMove.error).toBe(SOURCE_NOT_LOCAL);
+
+    // Server C never received any rows from B.
+    expect(handle.opsOn(serverC.stub)).toEqual([]);
+    const tablesOnC = (await serverC.db
+      .prepare(
+        "SELECT COUNT(*) AS n FROM sqlite_master WHERE type='table' AND name='habits'",
+      )
+      .get()) as { n: number };
+    expect(Number(tablesOnC.n)).toBe(0);
+    // Keep REMOTE_NOT_EMPTY referenced cleanly.
+    expect(REMOTE_NOT_EMPTY).toBe("remote_not_empty");
+  });
+
+  it("keeps saved pairing and rollback target identical when B saves and a subsequent switch to C fails", async () => {
+    const coordinator = createConnectionCoordinator();
+    const saveBStarted = gate();
+    const releaseSaveB = gate();
+
+    let savedPairing: "A" | "B" | "C" = "A";
+    let currentPairing: "A" | "B" | "C" = "A";
+    let activeLibrary: "A" | "B" | "C" = "A";
+
+    const pair = (
+      target: "B" | "C",
+      opts: { holdSave?: boolean; failOpen?: boolean } = {},
+    ) =>
+      coordinator.run("manual", async (turn) => {
+        const previousPairing = currentPairing;
+        try {
+          if (opts.failOpen) throw new Error(`cannot open ${target}`);
+          activeLibrary = target;
+          if (opts.holdSave) {
+            saveBStarted.release();
+            await releaseSaveB.promise;
+          }
+          savedPairing = target;
+          // Commit point: persisted pairing updates currentPairing immediately.
+          currentPairing = target;
+          if (turn.isSuperseded()) return;
+        } catch {
+          activeLibrary = previousPairing;
+        }
+      });
+
+    // 1. User submits B; pairing_save(B) is in flight.
+    const pairB = pair("B", { holdSave: true });
+    await saveBStarted.promise;
+
+    // 2. Submitting C while B is still saving is rejected as busy.
+    const overlappingC = await pair("C", { failOpen: true });
+    expect(overlappingC).toEqual({ status: "skipped", reason: "busy" });
+
+    // 3. B finishes saving -> both savedPairing and activeLibrary are B.
+    releaseSaveB.release();
+    await pairB;
+    expect(savedPairing).toBe("B");
+    expect(currentPairing).toBe("B");
+    expect(activeLibrary).toBe("B");
+
+    // 4. Now C is submitted after B finished and C fails -> rollback reopens B,
+    //    matching the persisted pairing that a restart will open.
+    await pair("C", { failOpen: true });
+    expect(savedPairing).toBe("B");
+    expect(currentPairing).toBe("B");
+    expect(activeLibrary).toBe("B");
   });
 });
 
@@ -917,16 +1086,25 @@ describe("mobile remote schema upgrade wiring", () => {
     }
 
     const connectIdx = main.indexOf("async function connect(");
-    const body = main.slice(connectIdx, connectIdx + 2200);
+    const body = main.slice(connectIdx, connectIdx + 2600);
     const resetIdx = body.indexOf("await remoteSchema.reset()");
     const syncIdx = body.indexOf("await synchronize(");
     const ensureIdx = body.indexOf("await remoteSchema.ensure(");
     const refreshIdx = body.indexOf("await refresh(payload.learner.userId)");
+    const saveIdx = body.indexOf('await invoke("pairing_save"');
+    const commitIdx = body.indexOf("currentPairing = payload;", saveIdx);
+    const afterSaveSupersededIdx = body.indexOf(
+      "if (superseded()) return;",
+      saveIdx,
+    );
 
     expect(resetIdx).toBeGreaterThan(-1);
     expect(syncIdx).toBeGreaterThan(resetIdx);
     expect(ensureIdx).toBeGreaterThan(syncIdx);
     expect(refreshIdx).toBeGreaterThan(ensureIdx);
+    expect(saveIdx).toBeGreaterThan(refreshIdx);
+    expect(commitIdx).toBeGreaterThan(saveIdx);
+    expect(afterSaveSupersededIdx).toBeGreaterThan(commitIdx);
 
     for (const fn of [
       "async function resumeRemoteStartup(",
@@ -940,6 +1118,22 @@ describe("mobile remote schema upgrade wiring", () => {
         "connectionCoordinator.run(",
       );
     }
+
+    const upgradeBody = main.slice(
+      main.indexOf("async function runUpgrade("),
+      main.indexOf("async function startOnThisDevice("),
+    );
+    expect(upgradeBody).toContain("connectionCoordinator.isBusy()");
+    expect(upgradeBody).toContain('invoke<DatabaseDescription>("db_describe")');
+    expect(upgradeBody).toContain("SOURCE_NOT_LOCAL");
+
+    const applyBody = main.slice(
+      main.indexOf("async function applyPairing("),
+      main.indexOf('scanButton.addEventListener("click"'),
+    );
+    expect(applyBody).toContain("connectionCoordinator.isManualBusy()");
+    expect(applyBody).toContain("setPairingBusy(true)");
+    expect(applyBody).toContain("setPairingBusy(false)");
   });
 
   it("delegates online recovery, manual resync, and the habits toggle to the helpers", () => {
@@ -964,8 +1158,14 @@ describe("mobile remote schema upgrade wiring", () => {
     expect(online).toContain("isConnectionBusy");
   });
 
-  it("defines the upgrading status text in both German and English", () => {
-    expect(messageKeys("de")).toContain("upgrading_server_db");
-    expect(messageKeys("en")).toContain("upgrading_server_db");
+  it("defines the upgrading and switch-guard status texts in both German and English", () => {
+    for (const key of [
+      "upgrading_server_db",
+      "upgrade_busy",
+      "upgrade_not_local",
+    ]) {
+      expect(messageKeys("de")).toContain(key);
+      expect(messageKeys("en")).toContain(key);
+    }
   });
 });

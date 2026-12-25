@@ -217,24 +217,32 @@ export interface ConnectionTurn {
   readonly isSuperseded: () => boolean;
 }
 
+export type SwitchKind = "auto" | "manual";
+
+export type ConnectionRunResult<T> =
+  | { status: "completed"; value: T }
+  | { status: "skipped"; reason: "busy" | "superseded" };
+
 export interface ConnectionCoordinator {
-  /** True while any connection switch is running or waiting in the queue. */
+  /** True while any connection switch (auto or manual) is active. */
   isBusy(): boolean;
+  /** True while a user-initiated manual switch is active. */
+  isManualBusy(): boolean;
   /**
    * Run a connection switch exclusively from close/open through migration,
-   * pairing persistence, and session restoration. Only one switch runs at a
-   * time. When a newer switch is queued behind an active one, the active
-   * turn's `isSuperseded()` flips to `true` immediately (and `onSupersede`
-   * runs so any active schema migration aborts before its next statement), and
-   * the newer switch starts only after the older turn exits.
+   * pairing persistence, and session restoration.
    *
-   * Pass `{ ifIdle: true }` for automatic background recovery so it never
-   * queues behind or supersedes a user-initiated pairing or upgrade.
+   * - `"auto"` switches run only when idle (never queue behind or supersede an
+   *   active switch).
+   * - `"manual"` switches skip with `{ status: "skipped", reason: "busy" }`
+   *   while another `"manual"` switch is active, and supersede an active
+   *   `"auto"` switch (firing `onSupersede` so any active auto migration aborts
+   *   promptly) before taking over exclusively once the auto turn exits.
    */
   run<T>(
+    kind: SwitchKind,
     task: (turn: ConnectionTurn) => Promise<T>,
-    options?: { ifIdle?: boolean },
-  ): Promise<T | undefined>;
+  ): Promise<ConnectionRunResult<T>>;
 }
 
 export function createConnectionCoordinator(options?: {
@@ -242,6 +250,7 @@ export function createConnectionCoordinator(options?: {
 }): ConnectionCoordinator {
   let latestTicket = 0;
   let active = 0;
+  let manualActive = 0;
   let tail: Promise<void> = Promise.resolve();
 
   return {
@@ -249,18 +258,26 @@ export function createConnectionCoordinator(options?: {
       return active > 0;
     },
 
+    isManualBusy(): boolean {
+      return manualActive > 0;
+    },
+
     run<T>(
+      kind: SwitchKind,
       task: (turn: ConnectionTurn) => Promise<T>,
-      runOptions?: { ifIdle?: boolean },
-    ): Promise<T | undefined> {
-      if (runOptions?.ifIdle && active > 0) {
-        return Promise.resolve(undefined);
+    ): Promise<ConnectionRunResult<T>> {
+      if (kind === "auto" && active > 0) {
+        return Promise.resolve({ status: "skipped", reason: "busy" });
+      }
+      if (kind === "manual" && manualActive > 0) {
+        return Promise.resolve({ status: "skipped", reason: "busy" });
       }
       const ticket = ++latestTicket;
       if (active > 0) {
         options?.onSupersede?.();
       }
       active += 1;
+      if (kind === "manual") manualActive += 1;
       const turn: ConnectionTurn = {
         isSuperseded: () => ticket !== latestTicket,
       };
@@ -271,13 +288,16 @@ export function createConnectionCoordinator(options?: {
         releaseTurn = resolve;
       });
 
-      return (async () => {
+      return (async (): Promise<ConnectionRunResult<T>> => {
         try {
           await prev;
-          if (turn.isSuperseded()) return undefined;
-          return await task(turn);
+          if (turn.isSuperseded()) {
+            return { status: "skipped", reason: "superseded" };
+          }
+          return { status: "completed", value: await task(turn) };
         } finally {
           active -= 1;
+          if (kind === "manual") manualActive -= 1;
           releaseTurn();
         }
       })();

@@ -261,7 +261,11 @@ import {
   toggleHabitsShown,
 } from "./setup/remote-schema.js";
 import { starterCards } from "./setup/starter-content.js";
-import { REMOTE_NOT_EMPTY, upgradeToServerDatabase } from "./setup/upgrade.js";
+import {
+  REMOTE_NOT_EMPTY,
+  SOURCE_NOT_LOCAL,
+  upgradeToServerDatabase,
+} from "./setup/upgrade.js";
 import { initSetupWizard, type SetupChoices } from "./setup/wizard.js";
 import { synthesizeViaCloud, transcribeViaCloud } from "./speech.js";
 import {
@@ -407,7 +411,18 @@ function element<T extends HTMLElement>(id: string): T {
 const scanButton = element<HTMLButtonElement>("scan-pairing-code");
 const cameraSettingsButton = element<HTMLButtonElement>("camera-settings");
 const cancelPairingButton = element<HTMLButtonElement>("cancel-pairing");
+const pairingBackButton = element<HTMLButtonElement>("pairing-back");
 const manualForm = element<HTMLFormElement>("manual-pairing-form");
+const manualSubmitButton = manualForm.querySelector<HTMLButtonElement>(
+  'button[type="submit"]',
+);
+
+function setPairingBusy(busy: boolean): void {
+  scanButton.disabled = busy;
+  if (manualSubmitButton) manualSubmitButton.disabled = busy;
+  cancelPairingButton.disabled = busy;
+  pairingBackButton.disabled = busy;
+}
 const manualUrl = element<HTMLInputElement>("manual-sync-url");
 const manualToken = element<HTMLInputElement>("manual-auth-token");
 const manualUser = element<HTMLInputElement>("manual-user-id");
@@ -3871,27 +3886,24 @@ async function resumeRemoteStartup(): Promise<void> {
   if (!currentPairing || !remoteStartupIncomplete || scanButton.disabled) {
     return;
   }
-  await connectionCoordinator.run(
-    async (turn) => {
-      if (!currentPairing || !remoteStartupIncomplete || turn.isSuperseded()) {
+  await connectionCoordinator.run("auto", async (turn) => {
+    if (!currentPairing || !remoteStartupIncomplete || turn.isSuperseded()) {
+      return;
+    }
+    try {
+      await connect(currentPairing, false, turn);
+    } catch (error) {
+      if (turn.isSuperseded()) return;
+      const message = errorMessage(error);
+      if (classifySyncError(message) === "auth") {
+        remoteStartupIncomplete = false;
+        promptRepair(tf("token_expired_repair", { message }));
         return;
       }
-      try {
-        await connect(currentPairing, false, turn);
-      } catch (error) {
-        if (turn.isSuperseded()) return;
-        const message = errorMessage(error);
-        if (classifySyncError(message) === "auth") {
-          remoteStartupIncomplete = false;
-          promptRepair(tf("token_expired_repair", { message }));
-          return;
-        }
-        showPairing(false);
-        setPairingStatus(tf("stored_pairing_failed", { error: message }), true);
-      }
-    },
-    { ifIdle: true },
-  );
+      showPairing(false);
+      setPairingStatus(tf("stored_pairing_failed", { error: message }), true);
+    }
+  });
 }
 
 async function connect(
@@ -3954,9 +3966,15 @@ async function connect(
   await refresh(payload.learner.userId);
   if (superseded()) return;
   if (requireInitialSync) {
+    if (superseded()) return;
     await invoke("pairing_save", {
       payload: serializeZamPairPayload(payload),
     });
+    // Commit point: once persisted, the next launch will open `payload`, so
+    // `currentPairing` and `currentUserId` must reflect it immediately before
+    // any supersession exit so rollback stays consistent with stored state.
+    currentPairing = payload;
+    currentUserId = payload.learner.userId;
     if (superseded()) return;
   }
   currentPairing = payload;
@@ -3979,11 +3997,12 @@ async function connect(
 }
 
 async function applyPairing(input: string | unknown): Promise<void> {
+  if (connectionCoordinator.isManualBusy()) return;
   const payload = parseZamPairPayload(input);
   setPairingStatus(t("pairing_checking"));
-  scanButton.disabled = true;
+  setPairingBusy(true);
   try {
-    await connectionCoordinator.run(async (turn) => {
+    await connectionCoordinator.run("manual", async (turn) => {
       const previousPairing = currentPairing;
       const previousUserId = currentUserId;
       try {
@@ -4025,7 +4044,7 @@ async function applyPairing(input: string | unknown): Promise<void> {
       }
     });
   } finally {
-    scanButton.disabled = false;
+    setPairingBusy(false);
   }
 }
 
@@ -4067,12 +4086,14 @@ manualForm.addEventListener("submit", (event) => {
 });
 
 cancelPairingButton.addEventListener("click", () => {
+  if (connectionCoordinator.isManualBusy()) return;
   if (currentPairing) showApp(currentPairing);
 });
 
 repairButton.addEventListener("click", () => showPairing(true));
 
-element<HTMLButtonElement>("pairing-back").addEventListener("click", () => {
+pairingBackButton.addEventListener("click", () => {
+  if (connectionCoordinator.isManualBusy()) return;
   if (currentUserId) showDashboard();
   else nav.showRoot("setup");
 });
@@ -5937,6 +5958,10 @@ async function runUpgrade(replaceRemote: boolean): Promise<void> {
     setUpgradeStatus(t("upgrade_already"), true);
     return;
   }
+  if (connectionCoordinator.isBusy()) {
+    setUpgradeStatus(t("upgrade_busy"), true);
+    return;
+  }
   const url = upgradeUrl.value.trim();
   const token = upgradeToken.value.trim();
   if (!url || !token) {
@@ -5947,10 +5972,15 @@ async function runUpgrade(replaceRemote: boolean): Promise<void> {
   upgradeStartButton.disabled = true;
   upgradeReplaceButton.disabled = true;
   try {
-    await connectionCoordinator.run(async (turn) => {
+    const runResult = await connectionCoordinator.run("manual", async (turn) => {
+      if (currentPairing) {
+        setUpgradeStatus(t("upgrade_already"), true);
+        return;
+      }
       const result = await upgradeToServerDatabase(
         {
           local: db,
+          describeLocal: () => invoke<DatabaseDescription>("db_describe"),
           async openRemote(remoteUrl, authToken) {
             habits.forget();
             await remoteSchema.reset();
@@ -5982,6 +6012,8 @@ async function runUpgrade(replaceRemote: boolean): Promise<void> {
         if (result.error === REMOTE_NOT_EMPTY) {
           setUpgradeStatus(t("upgrade_not_empty"), true);
           upgradeReplaceButton.hidden = false;
+        } else if (result.error === SOURCE_NOT_LOCAL) {
+          setUpgradeStatus(t("upgrade_not_local"), true);
         } else {
           setUpgradeStatus(
             tf("upgrade_failed", { error: result.error ?? "" }),
@@ -6017,13 +6049,16 @@ async function runUpgrade(replaceRemote: boolean): Promise<void> {
         // so say precisely that instead.
         pairingStored = false;
       }
+
+      // Commit point: once the transfer succeeded, reflect the server library
+      // immediately even if anything else ran behind this turn.
+      currentPairing = payload;
+      currentUserId = userId;
       if (turn.isSuperseded()) return;
 
       // Without these the session still believes it is device-local: the
       // "already on a server database" guard stays dead, and a second run would
       // snapshot the remote into itself.
-      currentPairing = payload;
-      currentUserId = userId;
       upgradeReplaceButton.hidden = true;
       upgradeUrl.value = "";
       upgradeToken.value = "";
@@ -6043,6 +6078,9 @@ async function runUpgrade(replaceRemote: boolean): Promise<void> {
       void habits.refresh();
       void refreshStorageRow();
     });
+    if (runResult.status === "skipped" && runResult.reason === "busy") {
+      setUpgradeStatus(t("upgrade_busy"), true);
+    }
   } catch (error) {
     setUpgradeStatus(
       tf("upgrade_failed", { error: errorMessage(error) }),
@@ -6059,7 +6097,8 @@ upgradeReplaceButton.addEventListener("click", () => void runUpgrade(true));
 
 /** Run the first run the wizard collected, then open what it produced. */
 async function startOnThisDevice(choices: SetupChoices): Promise<void> {
-  await connectionCoordinator.run(async (turn) => {
+  if (connectionCoordinator.isManualBusy()) return;
+  await connectionCoordinator.run("manual", async (turn) => {
     await remoteSchema.reset();
     if (turn.isSuperseded()) return;
     await invoke("db_close");
@@ -6103,7 +6142,7 @@ async function start(): Promise<void> {
   }
 
   if (stored) {
-    await connectionCoordinator.run(async (turn) => {
+    await connectionCoordinator.run("auto", async (turn) => {
       try {
         const payload = parseZamPairPayload(stored);
         currentPairing = payload;
@@ -6129,7 +6168,7 @@ async function start(): Promise<void> {
   // No pairing: Android and iOS both start from the device-local library. QR
   // pairing is a voluntary takeover, never a prerequisite (ADRs 2026-08-08
   // and 2026-08-09).
-  await connectionCoordinator.run(async (turn) => {
+  await connectionCoordinator.run("auto", async (turn) => {
     try {
       const launch = await prepareStandaloneLaunch(db, () =>
         invoke("db_open", {}),

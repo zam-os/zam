@@ -63,6 +63,13 @@ export interface UpgradeResult {
 export interface UpgradeIo {
   /** The currently open device-local database. */
   local: Database;
+  /**
+   * Optional verification of the currently active native connection before
+   * reading any snapshot rows. When supplied, `upgradeToServerDatabase` refuses
+   * unless `mode === "local"` so rows from a remote database can never be
+   * exported into another server database.
+   */
+  describeLocal?(): Promise<{ mode: string }>;
   /** Close the local connection and open the remote one. */
   openRemote(url: string, authToken: string): Promise<Database>;
   /** Re-open the device-local database after a failed switch. */
@@ -70,6 +77,7 @@ export interface UpgradeIo {
 }
 
 const REMOTE_NOT_EMPTY = "remote_not_empty";
+const SOURCE_NOT_LOCAL = "source_not_local";
 
 /**
  * Copy this device's library onto a server database and switch to it.
@@ -83,6 +91,17 @@ export async function upgradeToServerDatabase(
   options: UpgradeOptions,
 ): Promise<UpgradeResult & { db: Database }> {
   const report = (stage: UpgradeStage) => options.onProgress?.({ stage });
+
+  if (io.describeLocal) {
+    const info = await io.describeLocal();
+    if (info.mode !== "local") {
+      return {
+        ok: false,
+        error: SOURCE_NOT_LOCAL,
+        db: io.local,
+      };
+    }
+  }
 
   report("reading");
   const setup = await readLocalSetup(io.local);
@@ -149,4 +168,4 @@ export async function upgradeToServerDatabase(
   }
 }
 
-export { REMOTE_NOT_EMPTY };
+export { REMOTE_NOT_EMPTY, SOURCE_NOT_LOCAL };
