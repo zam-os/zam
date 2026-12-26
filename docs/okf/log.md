@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-26
+
+- **Update** — [Prerequisite Graph and Blocking](prerequisite-blocking.md)
+
 ## 2026-12-25
 
 - **Update** — [Standalone Mobile Libraries](mobile-standalone-libraries.md)

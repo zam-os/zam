@@ -7,7 +7,7 @@ tags:
   - scheduling
   - prerequisites
 resource: "https://github.com/zam-os/zam/blob/main/docs/okf/prerequisite-blocking.md"
-timestamp: 2026-11-21T13:00:00.000Z
+timestamp: 2026-12-26T17:00:00.000Z
 ---
 
 Tokens are connected by a **directed prerequisite graph** (table
@@ -105,6 +105,16 @@ offered for precondition self-assessment. The assessment endpoint additionally
 requires that the edge gate one of the learner's live, published cards:
 globally installed content is not personal work and cannot be self-certified.
 
+Installing a cell projects each hard atom edge onto `prerequisites`: every
+live item of the dependent atom requires the one item that represents the
+foundation. A soft edge projects nothing. When a later release declares a
+stored hard edge `soft`, the install removes the projected token edges between
+the two atoms, so an Again no longer blocks behind them, and a card
+blocked only by them returns with the learner's next successful review. This
+happens only in the install that softens the edge; a link someone adds by hand afterwards
+stays. An edge a release merely stops naming remains stored and hard, so a
+cell takes a hard edge back by declaring it `soft`, not by leaving it out.
+
 This graph does **not** create a proactive admission gate. Enrolling in a cell
 materializes its scoped practice-item cards, and a dependent card remains
 accessible. If a direct hard foundation reaches the queue, the learner may
@@ -122,7 +132,7 @@ used by bonus offers.
 
 # Citations
 - [ADR 2026-08-14 — Central Learning Atoms and Identity](../adr/2026-08-14-central-learning-atoms-and-identity.md)
-- Tests: `tests/kernel/precondition-assessment.test.ts`, `tests/kernel/tier-interaction-bonus.test.ts`, `tests/kernel/presentation.test.ts`
+- Tests: `tests/kernel/kvt-attach.test.ts`, `tests/kernel/precondition-assessment.test.ts`, `tests/kernel/tier-interaction-bonus.test.ts`, `tests/kernel/presentation.test.ts`
 - Code: `src/kernel/library/precondition-assessment.ts`, `src/kernel/library/bonus.ts`, `src/kernel/library/kvt-attach.ts`, `src/kernel/db/schema.ts`
 
 - [ADR 2026-03-27 — Stabilization and Workflow Integrity](../adr/2026-03-27-stabilization-and-workflow-integrity.md)
