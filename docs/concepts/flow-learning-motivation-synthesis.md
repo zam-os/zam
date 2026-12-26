@@ -22,6 +22,7 @@
 3. [Helium-Vertiefung: *Desirable Difficulties*, Anti-Sucht-Red-Teaming & Schulrealität](flow-learning-motivation-helium-deep-dive.md) (Gemini Helium XHigh, 60 Quellen, rev. nach Claude & Codex) — Briefings 1, 3 und 4 inkl. 3 real geerdeter Unterrichtsdurchläufe.
 4. [Carbon-Vertiefung: Algorithmik, Kernel-Invarianten & Lokal-First-Falsifikation](flow-learning-motivation-carbon-deep-dive.md) (Gemini Carbon High, 44 Quellen, rev. nach Claude & Codex) — Briefings 2, 5 und 6 inkl. KVT-Vermessung, Kernel-Audit und repariertem Prüfdesign.
 5. [Pilotprotokoll: Flow, Neugier und autonomes Wissenswachstum](flow-learning-motivation-pilot-protocol.md) — Stand der Schritte (a)–(c): `zam-academy`-Klärung, Einordnung der Offline-Diagnosen A1–A5 sowie das handgeschriebene 8-Paar-Pilotpaket (*Funktionen* & *Optik*).
+6. [Konzept (Runde 4): Bildgeführtes Flow-Lernen mit dem Agenten als Host und MCP App](flow-agent-host-mcp-app-concept.md) — Paradigmenwechsel weg von einer starren Lern-App hin zum flexiblen (auch audio-visuellen) Gespräch mit dem Host-Agenten über lehrplan-nahe Bild-Haken in einer ZAM MCP App (`ui://zam/discover`), inkl. 7 Review-Fragen für andere Agenten.
 
 ---
 
