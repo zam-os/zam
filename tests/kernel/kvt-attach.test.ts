@@ -3,16 +3,18 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
+  addPrerequisite,
   type Database,
   ensureCard,
   evaluateRating,
+  executeReviewAction,
   getCard,
   getPrerequisites,
   getTokenById,
   hasPendingCurriculumRetirements,
   installKvtTile,
-  type KvtTile,
   type KvtProgress,
+  type KvtTile,
   listLibraryTopics,
   materialiseKvtCards,
   openDatabase,
@@ -750,6 +752,103 @@ describe("installKvtTile", () => {
       kind: string;
     };
     expect(edge.kind).toBe("hard");
+  });
+
+  describe("when a release softens a hard edge", () => {
+    const CHILD_ITEM = "01K3X9A7R4B8C1D2E3F4G5H003";
+    const PARENT_ITEM = "01K3X9A7R4B8C1D2E3F4G5H001";
+    const UNRELATED_ITEM = "01K3X9A7R4B8C1D2E3F4G5H005";
+
+    /** The optics cell with `brechungQualitativ` → `strahlengangLot` soft. */
+    function softTile(): KvtTile {
+      const tile = loadTile();
+      tile.version = "softened";
+      const child = tile.atoms.find((a) => a.id === OPTIK.brechungQualitativ);
+      child!.prerequisites = [{ atom_id: OPTIK.strahlengangLot, type: "soft" }];
+      return tile;
+    }
+
+    async function requiredBy(tokenId: string): Promise<string[]> {
+      const rows = await getPrerequisites(db, tokenId);
+      return rows.map((row) => row.requires_id);
+    }
+
+    it("reaches the state of a library that only ever saw the soft edge", async () => {
+      await installKvtTile(db, softTile());
+      const fresh = await snapshot(db);
+      await db.close();
+
+      db = await openDatabase({
+        dbPath: join(tempDir, "updated.db"),
+        initialize: true,
+        useConfiguredCloud: false,
+      });
+      await installKvtTile(db, loadTile());
+      expect(await requiredBy(CHILD_ITEM)).toEqual([PARENT_ITEM]);
+
+      await installKvtTile(db, softTile());
+      expect(await requiredBy(CHILD_ITEM)).toEqual([]);
+      expect(await snapshot(db)).toBe(fresh);
+    });
+
+    it("lets the learner's next successful review release the blocked card", async () => {
+      await installKvtTile(db, loadTile());
+      await materialiseKvtCards(db, "learner-a", REALSCHULE_CELL);
+      const rate = async (tokenId: string, rating: 1 | 3) =>
+        executeReviewAction(db, {
+          action: "rate",
+          cardId: (await getCard(db, tokenId, "learner-a"))!.id,
+          userId: "learner-a",
+          rating,
+        });
+
+      await rate(CHILD_ITEM, 1);
+      expect((await getCard(db, CHILD_ITEM, "learner-a"))?.blocked).toBe(1);
+
+      await installKvtTile(db, softTile());
+      await rate(UNRELATED_ITEM, 3);
+      expect((await getCard(db, CHILD_ITEM, "learner-a"))?.blocked).toBe(0);
+
+      // And a later Again no longer blocks it.
+      await rate(CHILD_ITEM, 1);
+      expect((await getCard(db, CHILD_ITEM, "learner-a"))?.blocked).toBe(0);
+    });
+
+    it("installs a release that also turns the edge around", async () => {
+      await installKvtTile(db, loadTile());
+      const tile = softTile();
+      const parent = tile.atoms.find((a) => a.id === OPTIK.strahlengangLot);
+      parent!.prerequisites = [
+        { atom_id: OPTIK.brechungQualitativ, type: "hard" },
+      ];
+
+      await installKvtTile(db, tile);
+
+      expect(await requiredBy(CHILD_ITEM)).toEqual([]);
+      expect(await requiredBy(PARENT_ITEM)).toEqual([CHILD_ITEM]);
+    });
+
+    it("keeps an edge someone linked by hand while it was soft", async () => {
+      await installKvtTile(db, softTile());
+      await addPrerequisite(db, CHILD_ITEM, PARENT_ITEM);
+
+      const next = softTile();
+      next.version = "softened-2";
+      await installKvtTile(db, next);
+
+      expect(await requiredBy(CHILD_ITEM)).toEqual([PARENT_ITEM]);
+    });
+
+    it("keeps a hard edge a later release merely stops naming", async () => {
+      await installKvtTile(db, loadTile());
+      const tile = loadTile();
+      tile.atoms.find((a) => a.id === OPTIK.brechungQualitativ)!.prerequisites =
+        [];
+
+      await installKvtTile(db, tile);
+
+      expect(await requiredBy(CHILD_ITEM)).toEqual([PARENT_ITEM]);
+    });
   });
 
   it("never rewrites FSRS state on a second install", async () => {

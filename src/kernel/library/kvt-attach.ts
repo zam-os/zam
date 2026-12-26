@@ -823,6 +823,28 @@ async function reconcileDerivedEdges(
 }
 
 /**
+ * Remove the token edges derived from an atom edge that is no longer hard.
+ *
+ * Only for the install that softens it: from then on nothing derives an edge
+ * between these two atoms, so one found later was linked by hand and stays.
+ * Cards it blocked come back with the learner's next successful review
+ * (`unblockReady`).
+ */
+async function removeDerivedEdges(
+  tx: Database,
+  atomId: string,
+  requiresId: string,
+): Promise<void> {
+  await tx
+    .prepare(
+      `DELETE FROM prerequisites
+        WHERE token_id IN (SELECT id FROM tokens WHERE atom_id = ?)
+          AND requires_id IN (SELECT id FROM tokens WHERE atom_id = ?)`,
+    )
+    .run(atomId, requiresId);
+}
+
+/**
  * Install every atom and practice item in `tile`. Creates no cards.
  *
  * Idempotent: installing the same tile twice changes no row, no version and no
@@ -1496,9 +1518,32 @@ async function installTileInTransaction(
         .run(projected.provider, projected.topic_code, atom.id);
     }
 
+    const touched = tile.atoms.map((atom) => atom.id);
+    const placeholders = touched.map(() => "?").join(",");
+    const edgeKey = (atomId: string, requiresId: string) =>
+      `${atomId} ${requiresId}`;
+    const hardBefore = new Set(
+      (
+        (await tx
+          .prepare(
+            `SELECT atom_id, requires_id FROM atom_prerequisites
+              WHERE kind = 'hard' AND atom_id IN (${placeholders})`,
+          )
+          .all(...touched)) as Array<{ atom_id: string; requires_id: string }>
+      ).map((edge) => edgeKey(edge.atom_id, edge.requires_id)),
+    );
+
     for (const atom of tile.atoms) {
       for (const prereq of atom.prerequisites ?? []) {
         const kind = prereq.type === "soft" ? "soft" : "hard";
+        // Before any hard edge is derived below: a release that also turns
+        // the edge around would otherwise close a cycle with the old one.
+        if (
+          kind === "soft" &&
+          hardBefore.has(edgeKey(atom.id, prereq.atom_id))
+        ) {
+          await removeDerivedEdges(tx, atom.id, prereq.atom_id);
+        }
         await tx
           .prepare(
             `INSERT INTO atom_prerequisites (atom_id, requires_id, kind, rationale)
@@ -1515,9 +1560,9 @@ async function installTileInTransaction(
     // Reconcile from the *stored* atom edges, not from the ones this tile
     // happens to declare: a tile that only adds a practice item to an atom can
     // still change which item represents it, and the edges derived from the
-    // previous representative have to go with it.
-    const touched = tile.atoms.map((atom) => atom.id);
-    const placeholders = touched.map(() => "?").join(",");
+    // previous representative have to go with it. An edge the tile merely
+    // stopped naming is still stored and stays hard: a release takes a hard
+    // edge back by declaring it soft.
     const affectedEdges = (await tx
       .prepare(
         `SELECT atom_id, requires_id FROM atom_prerequisites
