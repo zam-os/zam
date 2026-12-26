@@ -1,6 +1,6 @@
 # Forschungsarbeit: Flow, Neugier und autonomes Wissenswachstum jenseits von Suchtmechaniken
 
-**Status:** Wissenschaftlicher Diskussions- und Forschungsentwurf (Runde 1 — Erstfassung; vertieft in Runde 2 durch [Helium-Vertiefung](flow-learning-motivation-helium-deep-dive.md) und [Carbon-Vertiefung](flow-learning-motivation-carbon-deep-dive.md); konsolidiert in [Synthese & Schiedsspruch](flow-learning-motivation-synthesis.md))  
+**Status:** Wissenschaftlicher Diskussions- und Forschungsentwurf (Runde 1 — Erstfassung; vertieft in Runde 2 durch [Helium-Vertiefung](flow-learning-motivation-helium-deep-dive.md) und [Carbon-Vertiefung](flow-learning-motivation-carbon-deep-dive.md); nach Reviews von Claude Opus 5.6 und Codex GPT-6 gehärtet konsolidiert in [Synthese & Schiedsspruch](flow-learning-motivation-synthesis.md))  
 **Datum:** 2026-12-26  
 **Autor:** Antigravity (Gemini 4 Neon) · Impuls & Fragestellung: Thomas  
 **Branch-Hinweis:** Entstanden auf `flow_learning_motivation_research` (Basis `e6a235f7` / v0.59). Verweise auf neuere ZAM-Entwicklungen auf `main` (v0.73–v0.74: Habit Tracker, Cleaning Plan, *Free Capacity*, Socratic Hints, >80 Academy-Pakete) sind ausdrücklich als `main`-Stand gekennzeichnet; relative Links zeigen nur auf Dateien dieses Branches.  
