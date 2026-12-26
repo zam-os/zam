@@ -1,6 +1,6 @@
 # Synthese & Schiedsspruch: Flow, Neugier und autonomes Wissenswachstum für ZAM
 
-**Status:** Konsolidierter und gehärteter Forschungsstand (Runde 3b — nach Reviews von Claude Opus 5.6 [#1](https://github.com/zam-os/zam/pull/524#issuecomment-8091902001) & [#2](https://github.com/zam-os/zam/pull/524#issuecomment-8096847385) sowie Codex GPT-6 auf PR #524) — bereit für Owner-Entscheidungen und einen gezielten Klein-Piloten / Mini-ADR  
+**Status:** Konsolidierter und gehärteter Forschungsstand mit Owner-Entscheidungen (2026-12-26) nach Reviews durch Claude Opus 5.6 ([#1](https://github.com/zam-os/zam/pull/524#issuecomment-8091902001) & [#2](https://github.com/zam-os/zam/pull/524#issuecomment-8096847385)) und Codex GPT-6 auf PR #524 — bereit für Schritt (a)–(c) vor einem ersten englischen ADR  
 **Datum:** 2026-12-26  
 **Beteiligte Agenten:** Antigravity / Gemini 4 Neon (Runde 1 & Synthese) · Antigravity / Gemini Helium XHigh (Briefings 1, 3, 4) · Antigravity / Gemini Carbon High (Briefings 2, 5, 6) · Reviews: Claude Code / Opus 5.6 (zwei Prüfdurchgänge), Codex / GPT-6 (Review + 9 Inline-Prüfungen) · Impuls & Entscheidungen: Thomas  
 **Zweck:** Einstiegspunkt dieses Forschungs-PRs. Fasst den über fünf Perspektiven gehärteten Konsens, alle korrigierten Irrtümer aus Runde 1–3, die verifizierten Code-/Fixture-Befunde auf `main` (`ef54eff3`) und den minimalen nächsten Prüfpfad zusammen — ausdrücklich **vor** jedem ADR oder Feature-Code.
@@ -54,9 +54,8 @@ Beide Reviewer bezweifeln unabhängig voneinander, dass eine rein individuelle A
 - **Option C (`buried_reason = 'pacing'`):** Auf `main` trennt `getSessionOffer()` (#478) fällige Wiederholungen und Neukarten auf Studio/Mobile bereits im Sitzungslimit; zudem ignoriert `pull-forward.ts` alles außer `precondition`.
 - **Numerische Wilson-Zielquoten (89,4 % / 92,1 %) und geclamptes $\tilde{y}$:** Wilsons $\text{ER} = \frac{1}{2}\operatorname{erfc}(\beta\Delta/\sqrt{2})$ schließt 50 % binäre Ratechance bereits ein; 89,4 % / 92,1 % waren eine Doppelkorrektur ohne Quelle.
 - **Vorgepredigte Karriere-Nutzenhaken:** Direkt vorgepredigter Nutzen kann bei wenig zuversichtlichen Lernenden bedrohlich wirken und Leistung senken (Canning & Harackiewicz, 2015).
+- **Gespeicherte Altersprofile *(Owner-Entscheidung 2026-12-26)*:** Ein einziger strenger, ruhiger Abschluss-Standard für alle ohne Altersabfrage/Altersprofil plus die direkte Einstiegswahl *„Erst ein Beispiel“* vs. *„Selbst probieren“*.
 - **Sofortiges Schemafeld `hook` über 256 Zellen & strikter `exam_relevant`-Filter:** Keine Schema-Erweiterung vor einem Hand-Piloten; `exam_relevant` fehlt in Mathe 8 komplett (0/41) und gilt in BwR 9 fast überall (44/46) — für Prüfungsfokus wählt der Lerner das Thema/die Lektion explizit.
-
-*(Hinweis: **Altersprofile** stehen bewusst **nicht** unter „Verworfen“, sondern in §5 als **offene Owner-Entscheidung** — Claude und Codex empfehlen zwar übereinstimmend einen einzigen strengen Standard ohne Altersabfrage, aber zwei Reviewer-Stimmen ersetzen keine Owner-Entscheidung.)*
 
 ### 2.2 Gehärtete Leitlinien für einen minimalen ersten Piloten (H1–H6 revidiert)
 
@@ -66,8 +65,8 @@ Beide Reviewer bezweifeln unabhängig voneinander, dass eine rein individuelle A
 | **H2 (Episoden-Flow)** | Endliche, thematisch kohärente Episode mit verpflichtendem inner-episodischem Kontrast (Brunmair & Richter, 2019). **Architekturpräzisierung:** Da `buildReviewQueue({ tokenIds })` aus `cards` liest, braucht Option B einen **eigenen kartenfreien Preview-Lesepfad** über installierte Inhalte/Übungen (ohne FSRS-Schreiben). | Kausaler Ordnungstest (geblockt vs. gemischt) zwingend auf **demselben Material** (nie neue Preview-Inhalte gegen fällige Bestandskarten vergleichen!). |
 | **H3 (Challenge-Rampe)** | Einstiegswahl **„Erst ein Beispiel“** vs. **„Selbst probieren“**; mittlere Stufe als *heuristischer* Herausforderungskorridor ohne magische Prozentzahl; mindestens 1 frischer, **ungesehener** Transfer-/Erklärschritt ohne Lösung (kein Spoiler durch Stufe 1!). **Code-Grenze:** `answer-presentation.ts:390–405` zeigt bei vorhandenem `binary_choice` immer nur 2 Optionen (vor `choice_distractors`) — für echten 3er-Kontrast braucht es ein `multiple_choice`-Item oder eine eigene Preview-Übung; verzögerter Transfer auf `ph8-totalreflexion` (nur Tier 1!) braucht eine eigene Aufgabe. | Im Within-Learner-Lektionsvergleich braucht **jede Lektion eine eigene, vorab festgelegte ungesehene Transferaufgabe vergleichbarer Schwierigkeit** nach 7 Tagen (inkl. 0-Karten-Lernender). |
 | **H4 (Lokal-First-Kompass)** | **Ausschließlich Baseline 0** in einem rein lesenden, deterministischen Kernel-Modul: erweiterter lokaler Hebel (`hard` + $0{,}35 \cdot \text{soft}$), Wurzelatome (`bloom_level <= 2`), Fundament-Frische ($R \ge 0{,}70$ abgeleitet), 2–3 transparente Slots (*Hunter / Dancer / Busybody*; *Dancer* über `connections`, Dual-Linsen-Differenz `schule` vs. `weltwissen` oder `token_embeddings` $0{,}72\text{–}0{,}90$, sonst ehrlich 2 Optionen). Explizite Themenwahl des Lerners hält fachfremde Exploration bei Prüfungsfokus sauber fern. | Erst wenn ein Offline-Replay auf realen Logs eine lernende Stufe 1 signifikant vor Baseline 0 sieht, darf Adaptivität ergänzt werden. |
-| **H5 (Kein Schuldenberg)** | **Option B allein:** Exploration auf installierten Paketen (`installKvtTile` $\to$ 0 Karten); am Stopppunkt freie Wahl ganzer **Atome** über `takeUnits()` — **ohne Vorauswahl** und mit ehrlicher Kartenanzahl-Angabe (1 Atom $\approx$ 2–3 Karten, z. B. 3 Karten bei `m8-fu-9-anwendungen` und `ph8-totalreflexion`). **Code-Grenze (`take.ts`):** Der `token:`-Zweig in `takeUnits()` akzeptiert nur eigene Karten mit `atom_id IS NULL` und liefert für Academy-Items still `{ cardsCreated: 0, skipped: 0 }`. Bestehende Today-Anzeige (`getSessionOffer()` auf `main`) bleibt unverändert. | Falls echte Einzel-Item-Aufnahme für Academy-Atome gewünscht wird, ist das **fehlender Kernel-Code** (eigenes Design/ADR nötig; Default bleibt Atom-Auswahl mit ehrlicher Kartenzahl). |
-| **H6 (Anti-Sucht-Guardrails)** | **Elf prüfbare Invarianten H6a–H6k** (keine Engagement-Zielfunktion, harter statischer Stopp ohne Autoplay, gleichrangiges „Fertig für heute“, keine Vorauswahl, Pflicht-`resolution`, Manipulations-Blocklist, keine variable Belohnungslotterie, Anti-Bindungs-Abschluss im KI-Dialog). Altersprofile vs. ein gemeinsamer strenger Standard bleibt **Owner-Entscheidung (§5)**. | Getrennte Messung von **Kontrollverlust** (*„Konntest du aufhören, als du wolltest?“*) und **Energie/Müdigkeit** mit explizitem Zähler/Nenner/Skips. |
+| **H5 (Kein Schuldenberg)** | **Option B allein:** Exploration auf installierten Paketen (`installKvtTile` $\to$ 0 Karten); am Stopppunkt freie Wahl ganzer **Atome** über `takeUnits()` — **ohne Vorauswahl** und mit ehrlicher Kartenanzahl-Angabe (1 Atom $\approx$ 2–3 Karten, z. B. 3 Karten bei `m8-fu-9-anwendungen` und `ph8-totalreflexion`; **Owner-Entscheidung 2026-12-26: erst einmal einfach mit ganzen Atomen starten**). **Code-Grenze (`take.ts`):** Der `token:`-Zweig in `takeUnits()` akzeptiert nur eigene Karten mit `atom_id IS NULL` und liefert für Academy-Items still `{ cardsCreated: 0, skipped: 0 }`. Bestehende Today-Anzeige (`getSessionOffer()` auf `main`) bleibt unverändert. | Echte Einzel-Item-Aufnahme für Academy-Atome bleibt für v1 bewusst außen vor (wäre neuer Kernel-Code, nur bei realem Bedarf später). |
+| **H6 (Anti-Sucht-Guardrails)** | **Elf prüfbare Invarianten H6a–H6k** als **ein einziger strenger, ruhiger Standard für alle** ohne Altersprofile (**Owner-Entscheidung 2026-12-26**): keine Engagement-Zielfunktion, harter statischer Stopp ohne Autoplay, gleichrangiges „Fertig für heute“, keine Vorauswahl, Pflicht-`resolution`, Manipulations-Blocklist, keine variable Belohnungslotterie, Anti-Bindungs-Abschluss im KI-Dialog. | Getrennte Messung von **Kontrollverlust** (*„Konntest du aufhören, als du wolltest?“*) und **Energie/Müdigkeit** mit explizitem Zähler/Nenner/Skips. |
 
 ---
 
@@ -98,23 +97,20 @@ Die früheren Überschätzungen der Offline-Logs und die Design-Vermischungen im
 
 ---
 
-## 5. Owner-Entscheidungen für Thomas (offen vs. entschieden)
+## 5. Owner-Entscheidungen (Thomas, 2026-12-26)
 
-### Bereits entschieden
+Alle Richtungspunkte aus der Forschungsrunde sind entschieden:
 
-- **Sprache *(Owner, 2026-12-26)*:** Die vier Forschungsdokumente unter `docs/concepts/` bleiben auf **Deutsch** (wie `central-learning-path-*.md`); erst der spätere ADR unter `docs/adr/` wird auf **Englisch** verfasst (die PR-Beschreibung auf GitHub ist bereits auf Englisch).
-- **`dueToday`-Schock:** Auf `main` erledigt (`getSessionOffer()` seit #478); kein `buried_reason = 'pacing'` nötig.
-
-### Offen für Owner-Entscheidung (mit Reviewer-Empfehlungen)
-
-1. **Zugang auf „Heute“:** Soll Entdecken jederzeit neben der ehrlichen Fälligkeitsanzeige offen stehen *(Empfehlung Claude + Codex: ja — Freischalten nach 3 Karten macht Neugier zur Pflicht-Belohnung und benachteiligt Lernende mit < 3 fälligen Karten)*, oder erst nach dem 3-Karten-Habit-Minimum aufklappen?
-2. **Altersprofile vs. ein strenger Standard:** Ein einziger ruhiger, strenger Standard für alle ohne Altersabfrage/Altersprofil plus Einstiegswahl *„Erst ein Beispiel“* vs. *„Selbst probieren“* *(Empfehlung Claude + Codex)* — oder optionale lokale Altersprofile (Grundschule / Mittelstufe / 16+) wie in Helium §3.2 skizziert?
-3. **Atom- vs. Einzel-Item-Aufnahme am Episodenende (`takeUnits()`):** Reicht das Anbieten ganzer Atome mit ehrlicher Kartenzahl (~2–3 Karten pro Atom, sofort mit bestehendem `takeUnits()` machbar), oder soll künftig eigener Kernel-Code für Academy-Einzel-Items entstehen?
-4. **Konkreter nächster Fahrplan *(Konvergenz Claude + Codex)*:**
+1. **Zugang auf „Heute“:** **Immer** — Entdecken bleibt jederzeit direkt neben der ehrlichen Fälligkeitsanzeige (`getSessionOffer()`) zugänglich, ohne 3-Karten-Schranke.
+2. **Altersprofile:** **Keine Altersprofile** (Empfehlung Claude + Codex) — ein einziger strenger, ruhiger Abschluss-Standard für alle ohne Altersabfrage, ergänzt um die direkte Einstiegswahl *„Erst ein Beispiel“* vs. *„Selbst probieren“*.
+3. **Aufnahme am Episodenende (`takeUnits()`):** **Erst einmal einfach starten** — ganze Atome mit ehrlicher Kartenzahl (~2–3 Karten/Atom) über bestehendes `takeUnits()`, kein neuer Einzel-Item-Kernel-Code in v1.
+4. **Nächster Fahrplan *(freigegeben)*:**
    - **(a)** In `zam-os/zam-academy`: *Beugung/Brechung*-Fehler beheben und die 2.243 untypisierten Kanten prüfen.
    - **(b)** Auf realen lokalen DBs zählen, wie viele nutzbare Zeilen die reparierten Diagnosen A2–A5 überhaupt liefern.
-   - **(c)** Kleiner Hand-Pilot auf **Lektionsebene** in *Funktionen* (Mathe 8, 10 Lektionen) und *Optik* (Physik 8, 9 Lektionen) — **mind. 6 Paare (12 Haken + 12 vorab festgelegte Transferaufgaben)** ohne Schemafeld (oder klar als deskriptiver 5-Paar-Pilot markiert; optional inkl. Zwei-Personen-Variante als offene Relatedness-Hypothese).
+   - **(c)** Kleiner Hand-Pilot auf **Lektionsebene** in *Funktionen* (Mathe 8, 10 Lektionen) und *Optik* (Physik 8, 9 Lektionen) — **mind. 6 Paare (12 Haken + 12 vorab festgelegte Transferaufgaben)** ohne Schemafeld (oder klar als deskriptiver 5-Paar-Pilot markiert; Relatedness bleibt als offene Hypothese nachgelagert/optional).
    - **(d)** Erst danach ein kompakter **ADR (auf Englisch)** mit **Baseline 0**, **Option B (inkl. kartenfreiem Preview-Lesepfad)** und **H6a–H6k**.
+5. **Sprache:** Die vier Forschungsdokumente unter `docs/concepts/` bleiben auf **Deutsch** (wie `central-learning-path-*.md`); erst der spätere ADR unter `docs/adr/` wird auf **Englisch** verfasst (PR-Beschreibung auf GitHub ist auf Englisch).
+6. **`dueToday`-Schock:** Auf `main` erledigt (`getSessionOffer()` seit #478); kein `buried_reason = 'pacing'` nötig.
 
 ---
 
