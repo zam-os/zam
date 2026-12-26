@@ -17,10 +17,11 @@
 
 ## 0. Dokumentenkarte (Lesereihenfolge)
 
-1. **Dieses Dokument** — gehärteter Runde-3b-Stand, Schiedsspruch, offene Owner-Entscheidungen.
+1. **Dieses Dokument** — gehärteter Runde-3b-Stand, Schiedsspruch und dokumentierte Owner-Entscheidungen (2026-12-26).
 2. [Erstfassung: Flow, Neugier und autonomes Wissenswachstum](flow-learning-motivation-research.md) (Gemini 4 Neon, 57 Quellen, mit Revisionshinweis über H1–H6) — interdisziplinärer Gesamtrahmen über sechs Disziplinen und Ausgangshypothesen **H1–H6**.
 3. [Helium-Vertiefung: *Desirable Difficulties*, Anti-Sucht-Red-Teaming & Schulrealität](flow-learning-motivation-helium-deep-dive.md) (Gemini Helium XHigh, 60 Quellen, rev. nach Claude & Codex) — Briefings 1, 3 und 4 inkl. 3 real geerdeter Unterrichtsdurchläufe.
 4. [Carbon-Vertiefung: Algorithmik, Kernel-Invarianten & Lokal-First-Falsifikation](flow-learning-motivation-carbon-deep-dive.md) (Gemini Carbon High, 44 Quellen, rev. nach Claude & Codex) — Briefings 2, 5 und 6 inkl. KVT-Vermessung, Kernel-Audit und repariertem Prüfdesign.
+5. [Pilotprotokoll: Flow, Neugier und autonomes Wissenswachstum](flow-learning-motivation-pilot-protocol.md) — Stand der Schritte (a)–(c): `zam-academy`-Klärung, Einordnung der Offline-Diagnosen A1–A5 sowie das handgeschriebene 8-Paar-Pilotpaket (*Funktionen* & *Optik*).
 
 ---
 
@@ -39,9 +40,9 @@ Die Ausgangsintuition des Owners — *Gewohnheit allein reicht nicht; echtes Wis
 
 ### Bewusst getrennt als offene Hypothese (Urteil, kein Befund): *Relatedness* bei echter Lernunlust
 
-Beide Reviewer bezweifeln unabhängig voneinander, dass eine rein individuelle App bei vollständiger Lernunlust allein ausreicht, weil auch reibungsarme Episoden ein Minimum an eigener Bereitschaft voraussetzen. Als **offene Hypothese** (ausdrücklich *kein* empirischer Befund) schlagen sie zwei ranking- und trackingfreie soziale Bausteine vor:
+Claude bezweifelt (ausdrücklich als Urteil markiert), dass eine rein individuelle App bei vollständiger Lernunlust allein ausreicht, weil auch reibungsarme Episoden ein Minimum an eigener Bereitschaft voraussetzen; Codex ergänzte eine optionale Zwei-Personen-Variante und hielt zugleich fest, dass eine Erklärung allein ebenfalls funktioniert. Als **offene Hypothese** (ausdrücklich *kein* empirischer Befund) bleiben zwei ranking- und trackingfreie soziale Bausteine nachgelagert vermerkt:
 - ein vom Lerner ausgelöstes **„Jemandem zeigen, was ich verstanden habe“** am Stopppunkt (Claude — ausdrücklich als Urteil markiert);
-- ein optionaler **Zwei-Personen-Modus auf einem Bildschirm** (*beide sagen vorher → kurzes Gespräch → der Lerner löst danach einen frischen Fall allein*; angelehnt an Peer Instruction in der Hochschul-Genetik, Smith et al., 2009 — die Motivationswirkung im Schulalltag bleibt ausdrücklich offen).
+- ein optionaler **Zwei-Personen-Modus auf einem Bildschirm** (*beide sagen vorher → kurzes Gespräch → der Lerner löst danach einen frischen Fall allein*; Codex, angelehnt an Peer Instruction in der Hochschul-Genetik, Smith et al., 2009 — die Motivationswirkung im Schulalltag bleibt ausdrücklich offen).
 
 ---
 
