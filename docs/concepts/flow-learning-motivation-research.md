@@ -261,6 +261,9 @@ Die Auswahl bleibt beim Menschen — das System lernt lokal-first aus den *frei 
 
 ## 6. Synthese für ZAM: Sechs prüfbare Gestaltungs- und Forschungshypothesen
 
+> [!NOTE]
+> **Revisionshinweis (Runde 2–3b):** Die nachfolgenden Hypothesen H1–H6 dokumentieren den unveränderten Diskussionsstand aus Runde 1. Mehrere Entwurfsdetails wurden in den nachfolgenden Prüfrunden (Helium, Carbon, Claude Opus 5.6, Codex GPT-6) geschärft oder verworfen — insbesondere entfällt in **H5** der persistierte „Orientierungsknoten“ (ersetzt durch Option B ohne zweiten Status), **H4** startet in v1 rein mit **Baseline 0** (ohne Bandit und ohne EWMA-Schätzer), **H3** behandelt ~85 % strikt als grobe Heuristik ohne starre Zielquote, und **H6** wurde zu elf prüfbaren Invarianten **H6a–H6k** konkretisiert. Maßgeblich für den aktuellen Stand ist **[flow-learning-motivation-synthesis.md](flow-learning-motivation-synthesis.md)**.
+
 Im Einklang mit ZAMs Architektur (AI-agnostischer Kernel, lokal-first, kein FSRS-Schreiben ohne echten Abruf, keine Punkte/Streaks) und der Vier-Ebenen-Methodik formulieren wir **sechs scharf geschnittene Hypothesen** — als Ausgangspunkt für kontroverse Prüfung durch weitere Agenten, **nicht** als beschlossene Features.
 
 ```mermaid
